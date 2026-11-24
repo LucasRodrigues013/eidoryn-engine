@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "choice envelope (runtime checks additional invariants)",
+  "type": "object",
+  "required": [
+    "id",
+    "source",
+    "literal",
+    "option",
+    "approve"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "literal": {
+      "type": "string",
+      "minLength": 1
+    },
+    "option": {
+      "type": "string"
+    },
+    "approve": {
+      "const": true
+    },
+    "free_text": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,27 @@
+# EIDORYN ENGINE 5.0 — Living World Architecture
+**5.0.0rc1 · candidata de engenharia · campanha oficial BLOQUEADA.**
+
+Distribuição evolutiva: os 180 arquivos da distribuição v4.6 permanecem byte a byte. O manifesto legado confere 179 arquivos (não inclui a si próprio). O motor novo está em `src/eidoryn`; o motor original, incluindo atlas, 306 entidades, interface, integrações, regras, dados e testes, permanece em `eidoryn-engine/`. A versão 5 não altera a revisão 001 nem promove cap002–004.
+
+## Executar sem dependências novas
+Python 3.10+ com SQLite. Da raiz, em Bash:
+```sh
+export PYTHONPATH=src
+python -m eidoryn recover-legacy . --summary
+python -m unittest discover -s tests_v5 -v
+python -m eidoryn init-synthetic /tmp/eidoryn-test.sqlite fixtures/synthetic.json
+python -m eidoryn resume /tmp/eidoryn-test.sqlite
+python -m eidoryn audit /tmp/eidoryn-test.sqlite
+python -m eidoryn backup /tmp/eidoryn-test.sqlite /tmp/eidoryn-test-backup.sqlite
+python -m eidoryn audit /tmp/eidoryn-test-backup.sqlite
+python -c 'from eidoryn.benchmark import run; import json; print(json.dumps([run(d) for d in (10,100,350)],ensure_ascii=False,indent=2))'
+```
+No PowerShell, use `$env:PYTHONPATH="src"`. Escolha caminhos novos para evitar sobrescrita. Para usar a CLI instalada, `python -m pip install -e .` é opcional (setuptools disponível). O núcleo não chama rede, API de modelos ou serviço pago. A suíte legada tem dependências próprias, listadas em `eidoryn-engine/requirements.txt`.
+
+- [Arquitetura](docs/architecture/LIVING_WORLD_V5.md)
+- [Decisão de autoridade](docs/decisions/ADR-001.md)
+- [Manual](docs/operations/MANUAL_V5.md) e [prompt](docs/operations/PROMPT_RETOMADA_V5.md)
+- [Inventário](docs/audits/SOURCES.md), [WORLDROOT](docs/audits/WORLDROOT_TRANSFER.md), [relatório](docs/audits/HOMOLOGACAO_RC1.md)
+- [Evidências](evidence/) e [políticas](config/author_policies.json)
+
+**Atenção:** arquivo narrativo privado. Não publicar o repositório. O runtime novo aceita somente modo `synthetic`. `recover-legacy` é leitura, não migração canônica. Não há integração automática entre conversas do ChatGPT e este processo Python; não alegue persistência em nuvem sem readback. Sem merge definitivo da candidata.

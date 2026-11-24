@@ -1,0 +1,29 @@
+# Inventário de fontes — 24/11/2026
+A distribuição oficial v4.6 de 10/11/2026 foi recuperada do Drive privado; os 179 registros do manifesto foram verificados, bem como o ZIP no ponteiro MOTOR_ATIVO. Não inferir conteúdo indisponível. O inventário abrangente de arquivos está em `MANIFESTO_SHA256_V4_6.json` (cada arquivo, tamanho e hash); `evidence/legacy-recovery.json` demonstra o teste da ponte. As datas abaixo referem-se à versão/documento, não a uma nova ação narrativa.
+
+| Fonte / versão / localização | Autoridade e integridade | Dependências / preservação / conflito / pendência |
+|---|---|---|
+| Arquivos anexos 01–06, starter v4.1, contrato e adendo v4.2 | base histórica de cânone e projeto; starter 5/5 hashes | regras preservadas; estados PRE_GAME antigos não prevalecem sobre rev001; não substituir o original |
+| [Drive raiz](https://drive.google.com/drive/folders/1TH7Csh5T1lVchmI8L61r8MQIDpjq_i3f) | autoridade de armazenamento histórico | pastas 00–09, HEAD + checkpoint + índice; consulta direta necessária pois busca textual omitiu JSON/ZIP |
+| [ZIP 4.6](https://drive.google.com/file/d/1982di74Ms0Mgg1Z7XWl2JkVzKCboQHGl/view), 10/11/2026 | SHA256 `73a894a9ca304dc75461bea594c62c66d34f5cf8b5dddcc7d8eafa86b13170d9` | 180 arquivos, 179 manifestados, preservados integralmente; 306 entidades únicas; suite v4.6 reexecutada 203/203 |
+| [Manifesto 4.6](https://drive.google.com/file/d/1oScNElmZpf5Zap0fWaehSw5u9XJ8ioxv/view) e [test report](https://drive.google.com/file/d/18qwJllA9zn8GTia89jCUj3KUNvONwpzO/view) | integridade e referência histórica | manifesto verificado; relatórios não substituem execução nova |
+| [MOTOR_ATIVO](https://drive.google.com/file/d/1J6YpC0D-SKex23lXq4_iAdfkaj4ZecEd/view), 4.6.0 | editorial, não checkpoint | hash ZIP; explicita que não roda sozinho |
+| [HEAD](https://drive.google.com/file/d/1IYy7ALEDy4TVFJ2DqfX2UsLqQ32tHomM/view), [checkpoint](https://drive.google.com/file/d/1-k7QYuC3rg56B77D9CPQuBa7f7wRJmzr/view) rev001 | canônico histórico; correspondência byte/identidade com ZIP | Elion/CREATION previamente existentes, fim 17 Brotar 843 à noite; não promover nova história; atualização futura exige reler fonte |
+| [Estado](https://drive.google.com/file/d/148rwkmitkEOrK-3U7muHv9VN6L-fKg7V/view) e [crônica](https://drive.google.com/file/d/1dkshcmIynCALlz-lPXHbqLpzTROPDqTO/view) | hashes HEAD conferidos | projeções históricas; mantidas |
+| [Capítulo 1](https://drive.google.com/file/d/1QCXDsxz3odYbFdQTn7QRidSgjoq741mw/view), eventos e manifesto dentro ZIP | texto literal confirmado rev001, SHA HEAD validado | evento histórico preservado; não migrado no journal v5 |
+| [Índice](https://drive.google.com/file/d/1hqNsKSvg-pYfo0cmPgJI5d4gcsNP_knn/view), [cap002](https://drive.google.com/file/d/1hFJTxUH4RazecX9ApVeJkScsjqHUDvmA/view), [cap003](https://drive.google.com/file/d/152By-r_Ucv__g8kKl1hAphkLXLQdZ9x8/view), [cap004](https://drive.google.com/file/d/1CJWtKL5-Ms7yQO6TRJ3W8A5l0PPbQRXC/view), [continuidade cap004](https://drive.google.com/file/d/1qzvP3Ov5lUy5D7YenwRle1EQOcvBFtw6/view) | rascunhos não canônicos, hash verificado | índice complementa lista vazia do HEAD antigo; último ponto 20 Brotar 843 20:47; nenhuma decisão dia 5 inferida |
+| docs v4.4–4.6, atlas, dossiers, causal, arcos, mapa, wiki e PDF | arquivos da distribuição, versão e manifesto | preservados sem reescrever; wiki congelada; não reinterpretar imagens/documentos não lidos individualmente |
+| [eidoryn-engine](https://github.com/LucasRodrigues013/eidoryn-engine) | privado, inicialmente vazio | inicialização controlada, sem outro repo; verificar publicação no recibo final |
+| [WORLDROOT](https://github.com/LucasRodrigues013/cronicas) r26.2 e main | referência técnica somente leitura | matriz separada, sem ficção importada, logs brutos e histórico completo não reexecutados |
+| Conversas | missão atual e trechos disponíveis neste projeto | nenhum acesso global garantido às conversas antigas; arquivos oficiais são evidência, não memória presumida |
+
+## Pesquisa externa e decisões
+- Microsoft Architecture Center, [Event Sourcing](https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing): journal, projeções, concorrência; rejeitada complexidade distribuída.
+- [SQLite atomic commit](https://sqlite.org/atomiccommit.html), [Online Backup](https://sqlite.org/backup.html): atomicidade, cópia consistente, readback.
+- Park et al., [Generative Agents](https://doi.org/10.1145/3586183.3606763): memória, reflexão, plano; adotadas observações, agendas e propostas, não agentes autônomos generativos.
+- [Ink](https://github.com/inkle/ink): separar estado, escolhas e narrativa; não trocar o formato original por script linear.
+- [Hypothesis stateful testing](https://hypothesis.readthedocs.io/en/latest/stateful.html): propriedades e sequências; pacote não disponível no ambiente, rodada determinística randomizada 2.000 datas e testes unittest reais, não alegar Hypothesis executado.
+- Jeff Orkin, [Three States and a Plan: The AI of F.E.A.R.](https://www.gdcvault.com/play/1013282/Three-States-and-a-Plan): objetivos e planejamento; utilidade simples, sem busca GOAP completa.
+- [Procedural Content Generation in Games](https://www.pcgbook.com/): conteúdo condicionado e avaliado; geração sintética não é cânone.
+- [GitHub secure use](https://docs.github.com/en/actions/reference/security/secure-use) e [GitHub Actions billing](https://docs.github.com/en/billing/managing-billing-for-your-products/managing-billing-for-github-actions): privilégios mínimos, franquias podem variar; nenhuma automação acionada.
+- Graphs/ECS: representação relacional de atores, arestas dirigidas e componentes textuais; não há necessidade comprovada de Neo4j ou ECS completo nesta escala. Estados explícitos e validação de transições reduzem regressões.

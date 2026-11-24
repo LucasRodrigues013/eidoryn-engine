@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "draft envelope (runtime checks additional invariants)",
+  "type": "object",
+  "required": [
+    "id",
+    "project",
+    "classification",
+    "base_revision",
+    "base_hash",
+    "intent_ref",
+    "prose",
+    "events",
+    "options"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "project": {
+      "const": "eidoryn"
+    },
+    "classification": {
+      "const": "RASCUNHO"
+    },
+    "base_revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "base_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "intent_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "prose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "director_prose": {
+      "type": "string"
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "options": {
+      "type": "array",
+      "oneOf": [
+        {
+          "maxItems": 0
+        },
+        {
+          "minItems": 3,
+          "maxItems": 3
+        }
+      ]
+    }
+  },
+  "additionalProperties": false
+}

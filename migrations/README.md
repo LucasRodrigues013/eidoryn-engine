@@ -1,0 +1,2 @@
+# Migrações
+DDL de schema 5 inicial é executado por `src/eidoryn/ledger.py` em `Ledger.create`; esta é a implementação única. Só cria um arquivo novo e modo sintético. Não execute SQL manualmente contra o estado histórico. `legacy.recover` valida a base sem migração de produção. A futura migração do journal canônico completo exige inventário literal e testes de equivalência, backup e autorização específica; está bloqueada. Nenhum banco preexistente é atualizado silenciosamente.

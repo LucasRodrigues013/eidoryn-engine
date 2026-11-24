@@ -1,0 +1,65 @@
+[
+  {
+    "days": 10,
+    "revisions": 3,
+    "events": 22,
+    "world_events": 10,
+    "grain_units": 10,
+    "end": {
+      "year": 843,
+      "month": "Brotar",
+      "day": 27,
+      "time": "07:20",
+      "weekday": "Alva"
+    },
+    "snapshots": 0,
+    "state_hash": "38315d735fb90b0e32ead110157c70bb1169828db72df92ba47ed20474ca9e63",
+    "journal_hash": "d6e235c9458b7b307b822bec73e2e8fc36ed3d9693fcf9ddd761ad179d164072",
+    "replay": "OK",
+    "restoration": "OK",
+    "elapsed_seconds": 0.061,
+    "official_campaign_changed": false
+  },
+  {
+    "days": 100,
+    "revisions": 21,
+    "events": 211,
+    "world_events": 100,
+    "grain_units": 100,
+    "end": {
+      "year": 843,
+      "month": "Solmaior",
+      "day": 27,
+      "time": "07:20",
+      "weekday": "Luar"
+    },
+    "snapshots": 0,
+    "state_hash": "b70dff2a96717470bed80b018046adf03a6017049f9bc1e11c9f19ddddf0da54",
+    "journal_hash": "715baeaa8cc3fba1820e7b8225c9d5a28fd6c0e9cdea238ca7d86a48568c42e7",
+    "replay": "OK",
+    "restoration": "OK",
+    "elapsed_seconds": 1.028,
+    "official_campaign_changed": false
+  },
+  {
+    "days": 350,
+    "revisions": 71,
+    "events": 736,
+    "world_events": 350,
+    "grain_units": 350,
+    "end": {
+      "year": 844,
+      "month": "Brotar",
+      "day": 2,
+      "time": "07:20",
+      "weekday": "Maré"
+    },
+    "snapshots": 2,
+    "state_hash": "9035fdd4a23305df8db09f1372a5ca68ade3210dcae69e16798008529c0a022a",
+    "journal_hash": "7d183096ac169f33e195d6e54686f627b4f43c68be5c525d759ff3a00f5fca6d",
+    "replay": "OK",
+    "restoration": "OK",
+    "elapsed_seconds": 7.828,
+    "official_campaign_changed": false
+  }
+]

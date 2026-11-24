@@ -1,0 +1,52 @@
+{
+  "project": "eidoryn",
+  "mode": "synthetic",
+  "time": 443104280,
+  "locations": {
+    "test_a": {
+      "name": "Porto de teste"
+    },
+    "test_b": {
+      "name": "Vale de teste"
+    },
+    "test_hidden": {
+      "name": "Local de teste reservado"
+    }
+  },
+  "routes": {
+    "test_road": {
+      "ends": [
+        "test_a",
+        "test_b"
+      ],
+      "km": 10,
+      "speeds": {
+        "walk": 5,
+        "horse": 10
+      },
+      "source": "fixture synthetic measured route"
+    }
+  },
+  "actors": {
+    "test_npc": {
+      "name": "Pessoa de teste",
+      "location": "test_a",
+      "personality": "reservada",
+      "voice": "direta",
+      "goals": [
+        "repair"
+      ],
+      "secrets": [
+        "segredo individual de teste"
+      ]
+    }
+  },
+  "institutions": {
+    "test_council": {
+      "name": "Conselho de teste",
+      "economy": {
+        "grain": 10
+      }
+    }
+  }
+}

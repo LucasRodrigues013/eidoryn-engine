@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "eidoryn-engine"
+version = "5.0.0rc1"
+requires-python = ">=3.10"
+dependencies = []
+[project.scripts]
+eidoryn = "eidoryn.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]

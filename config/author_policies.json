@@ -1,0 +1,18 @@
+{
+  "version": "5.0.0rc1",
+  "project": "eidoryn",
+  "scope": "candidate; does not change production",
+  "official_campaign_locked": true,
+  "sources": ["docs/00_INSTRUCOES_PROJETO_V4_6.md", "docs/01_GUIA_DIRETOR_V4_6.md", "docs/09_PADRAO_DE_APRESENTACAO_TEMPO_E_ESCOLHAS_V4_4.md", "EIDORYN_ATUALIZACAO_PROJETO_V4_2.md", "author mission 2026-11-24"],
+  "perspective": "terceira pessoa próxima; prosa PT-BR",
+  "choices": {"default": 3, "free_action": true, "when_material": true, "decisive_action_requires_real_user_message": true},
+  "skills": ["METEOR", "TIME STOP", "DRAGON LORD", "CREATION", "INFINITE TREASURY"],
+  "anti_nerf": true,
+  "observer_optional": true,
+  "no_automatic_canon": true,
+  "no_cross_project_canon": true,
+  "wiki_frozen": true,
+  "no_word_quota": true,
+  "no_background_process": true,
+  "human_literary_review_required": true
+}
