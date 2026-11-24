@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.db
+private_data/
+*.pem
+*.key
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+.DS_Store
+*.log

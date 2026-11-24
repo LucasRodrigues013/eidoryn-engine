@@ -1,0 +1,19 @@
+/opt/pyvenv/lib/python3.13/site-packages/PIL/PngImagePlugin.py:162: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f07fb1fb5b0>
+  class ChunkStream:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/PIL/PngImagePlugin.py:162: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f07fb1fb3d0>
+  class ChunkStream:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/PIL/PngImagePlugin.py:162: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f07fb1fbd30>
+  class ChunkStream:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/pyvenv/lib/python3.13/site-packages/PIL/PngImagePlugin.py:162: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f07fb1f9210>
+  class ChunkStream:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/eidoryn_engine_v4/engine/chronicle.py:292: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f07fa0505e0>
+  replay=[tuple(row) for row in m.execute(f'SELECT * FROM {t} ORDER BY 1')]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+----------------------------------------------------------------------
+Ran 58 tests in 1.662s
+
+OK

@@ -1,0 +1,2288 @@
+{
+  "version": "4.0.0",
+  "audience": "player_safe",
+  "stage": "PRE_GAME",
+  "provenance": "authoring v4",
+  "policy": "Extension, no overwrite v1/v2/v3",
+  "entities": [
+    {
+      "id": "loc_v4_laranjeiras_de_orno",
+      "kind": "location",
+      "name": "Laranjeiras de Orno",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "vila agrícola",
+        "terrain": "colina de pomar",
+        "livelihood": "marmelo, pequenas pontes",
+        "everyday_scene": "a escola abre ao som da roda d’água",
+        "local_pressure": "um novo dique encharca pomares antigos",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_canal_da_pedra_mansa",
+      "kind": "location",
+      "name": "Canal da Pedra Mansa",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "bairro fluvial",
+        "terrain": "diques de Orvald",
+        "livelihood": "barcas, reparo de eclusas",
+        "everyday_scene": "lavadeiras amarram os varais acima da cheia",
+        "local_pressure": "a eclusa rachada ameaça a farinha de três vilas",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_aldeia_dos_sinos_baixos",
+      "kind": "location",
+      "name": "Aldeia dos Sinos Baixos",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "aldeia",
+        "terrain": "bosque chuvoso",
+        "livelihood": "cerâmica e carvão limpo",
+        "everyday_scene": "os sinos anunciam pães, não cerimônias",
+        "local_pressure": "uma rota de peregrinos divide o pomar comunal",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_feno_de_miravel",
+      "kind": "location",
+      "name": "Feno de Miravel",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "aldeia de vale",
+        "terrain": "pastagens úmidas",
+        "livelihood": "queijo, feno, cavalos",
+        "everyday_scene": "mercadores pagam com trabalho na colheita",
+        "local_pressure": "tributo de dois senhorios sobre a mesma estrada",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_ribalta_do_veyra",
+      "kind": "location",
+      "name": "Ribalta do Veyra",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "cidade pequena",
+        "terrain": "curva do rio",
+        "livelihood": "madeira, barcaças e feiras",
+        "everyday_scene": "teatros improvisam apresentações sob armazéns",
+        "local_pressure": "um velho cais está sendo vendido sem consulta",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_vila_da_muralha_chuva",
+      "kind": "location",
+      "name": "Vila da Muralha Chuva",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "aldeia fortificada",
+        "terrain": "charneca oriental",
+        "livelihood": "tecido, ervas e abrigo",
+        "everyday_scene": "refugiados ensinam canções de outras regiões",
+        "local_pressure": "memorial de guerra será removido para uma estrada",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_campo_do_mel_amargo",
+      "kind": "location",
+      "name": "Campo do Mel Amargo",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "assentamento de apicultores",
+        "terrain": "prados de salgueiro",
+        "livelihood": "mel, cera e frutas",
+        "everyday_scene": "abelhas de rio anunciam o tempo",
+        "local_pressure": "uma espécie invasora reduz a florada",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_moinho_das_quatro_filhas",
+      "kind": "location",
+      "name": "Moinho das Quatro Filhas",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "vila de moinhos",
+        "terrain": "afluente rápido",
+        "livelihood": "farinha e carpintaria",
+        "everyday_scene": "quatro irmãs rivalizam pelo turno do rio",
+        "local_pressure": "credor quer barrar a água à noite",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_aurelva",
+      "kind": "location",
+      "name": "Aurelva",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "burgo de fronteira",
+        "terrain": "sopé montanhoso",
+        "livelihood": "tecidos e mapas de passagem",
+        "everyday_scene": "crianças anotam cada caravana por cor de vela",
+        "local_pressure": "mapas fiscais contradizem a fronteira local",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_praca_da_lua_seca",
+      "kind": "location",
+      "name": "Praça da Lua Seca",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "bairro da capital",
+        "terrain": "Havendre",
+        "livelihood": "estofados, espetáculos e cafés",
+        "everyday_scene": "músicos trocam versos por pratos quentes",
+        "local_pressure": "um hospital perde patrocínio nobre",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_baia_dos_tres_remendos",
+      "kind": "location",
+      "name": "Baía dos Três Remendos",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_caldria",
+        "settlement_type": "vila de estaleiro",
+        "terrain": "baía ventosa",
+        "livelihood": "velas e costuras náuticas",
+        "everyday_scene": "uma costureira é a juíza informal do cais",
+        "local_pressure": "seguros não cobrem uma leva de navios",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_farol_de_orissa",
+      "kind": "location",
+      "name": "Farol de Orissa",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_caldria",
+        "settlement_type": "fortim marítimo",
+        "terrain": "falésia de basalto",
+        "livelihood": "salvamento e faróis",
+        "everyday_scene": "lanternas são limpas duas vezes ao dia",
+        "local_pressure": "o óleo do farol foi desviado",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_enseada_azul_queimada",
+      "kind": "location",
+      "name": "Enseada Azul-Queimada",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_caldria",
+        "settlement_type": "porto pesqueiro",
+        "terrain": "costões ferruginosos",
+        "livelihood": "anchovas e algas",
+        "everyday_scene": "pescadores anunciam a maré cantando",
+        "local_pressure": "uma embarcação foi achada vazia sem sinal de luta",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_jardim_dos_mastros",
+      "kind": "location",
+      "name": "Jardim dos Mastros",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_caldria",
+        "settlement_type": "bairro costeiro",
+        "terrain": "estaleiro de Sereia Cinzenta",
+        "livelihood": "cordas e carpintaria",
+        "everyday_scene": "operários disputam receitas de sopas",
+        "local_pressure": "capitanias pressionam oficinas independentes",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_aldeia_do_vento_frio",
+      "kind": "location",
+      "name": "Aldeia do Vento Frio",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_caldria",
+        "settlement_type": "vila costeira",
+        "terrain": "restinga",
+        "livelihood": "reparação de redes e sal",
+        "everyday_scene": "idosos ensinam navegação por nuvem",
+        "local_pressure": "um banco de areia muda sem aviso",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_calheta_dos_vidreiros",
+      "kind": "location",
+      "name": "Calheta dos Vidreiros",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_caldria",
+        "settlement_type": "pequena cidade",
+        "terrain": "dunas de sílica",
+        "livelihood": "vidro, anzóis e espelhos",
+        "everyday_scene": "artistas pintam janelas para casamentos",
+        "local_pressure": "proibição religiosa de lentes astronômicas",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_monte_das_tres_velas",
+      "kind": "location",
+      "name": "Monte das Três Velas",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_caldria",
+        "settlement_type": "santuário",
+        "terrain": "promontório",
+        "livelihood": "hospedagem e cartas náuticas",
+        "everyday_scene": "uma cozinheira alimenta náufragos de graça",
+        "local_pressure": "disputa sobre quem paga o abrigo",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_ilhota_bruma_clara",
+      "kind": "location",
+      "name": "Ilhota Bruma-Clara",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_caldria",
+        "settlement_type": "ilha povoada",
+        "terrain": "baixio cercado de névoa",
+        "livelihood": "ostras e aves",
+        "everyday_scene": "crianças medem a hora pelo canto das garças",
+        "local_pressure": "tempestades cortam o abastecimento",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_arco_de_varial",
+      "kind": "location",
+      "name": "Arco de Varial",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_caldria",
+        "settlement_type": "porto fortificado",
+        "terrain": "estreito",
+        "livelihood": "pilotos e pedágios",
+        "everyday_scene": "os impostos são cantados em praça pública",
+        "local_pressure": "duas bandeiras cobram a mesma passagem",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_praia_de_polen_dourado",
+      "kind": "location",
+      "name": "Praia de Pólen Dourado",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_caldria",
+        "settlement_type": "praia rural",
+        "terrain": "dunas floridas",
+        "livelihood": "colheita de flores salinas",
+        "everyday_scene": "famílias celebram os retornos de pesca",
+        "local_pressure": "erosão ameaça os túmulos locais",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_ponte_de_musgo_ocre",
+      "kind": "location",
+      "name": "Ponte de Musgo Ocre",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_letha",
+        "settlement_type": "aldeia arborícola",
+        "terrain": "rio sob copas",
+        "livelihood": "ervas e resina",
+        "everyday_scene": "pontes são lavadas com água de nascente",
+        "local_pressure": "árvores adoecem perto de uma mina",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_ninho_das_laranjas_frias",
+      "kind": "location",
+      "name": "Ninho das Laranjas Frias",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_letha",
+        "settlement_type": "comunidade de pomar",
+        "terrain": "encosta úmida",
+        "livelihood": "frutos, tinturas e livros",
+        "everyday_scene": "crianças aprendem cores pelo amadurecimento",
+        "local_pressure": "comerciantes desejam patentear uma semente",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_raizes_de_edria",
+      "kind": "location",
+      "name": "Raízes de Edria",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_letha",
+        "settlement_type": "cidade de bosque",
+        "terrain": "carvalhos monumentais",
+        "livelihood": "ensino e arte em madeira",
+        "everyday_scene": "casamentos ocorrem em jardins abertos",
+        "local_pressure": "duas assembleias discordam sobre tutela",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_veu_de_faias",
+      "kind": "location",
+      "name": "Véu de Faias",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_letha",
+        "settlement_type": "povoado",
+        "terrain": "bosque de neblina",
+        "livelihood": "cogumelos e medicina",
+        "everyday_scene": "a feira começa depois que o orvalho seca",
+        "local_pressure": "um fungo floresce fora da estação",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_lago_sem_espelho",
+      "kind": "location",
+      "name": "Lago Sem Espelho",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_letha",
+        "settlement_type": "santuário lacustre",
+        "terrain": "lago escuro",
+        "livelihood": "pesquisa de água e navegação",
+        "everyday_scene": "peregrinos trocam cadernos na margem",
+        "local_pressure": "visitantes usam magia para capturar fauna rara",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_vila_dos_chas_amarelos",
+      "kind": "location",
+      "name": "Vila dos Chás Amarelos",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_letha",
+        "settlement_type": "aldeia rural",
+        "terrain": "jardins escalonados",
+        "livelihood": "chá, mel e tecelagem",
+        "everyday_scene": "uma feira silenciosa ocorre ao entardecer",
+        "local_pressure": "um incêndio destruiu a escola de ervas",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_casas_do_tronco_partido",
+      "kind": "location",
+      "name": "Casas do Tronco Partido",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_letha",
+        "settlement_type": "povoado reconstruído",
+        "terrain": "floresta pós-tempestade",
+        "livelihood": "cerâmica e sementes",
+        "everyday_scene": "familiares pintam a madeira resgatada",
+        "local_pressure": "recebem ordem de abandonar casas",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_varanda_da_corca",
+      "kind": "location",
+      "name": "Varanda da Corça",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_letha",
+        "settlement_type": "mercado suspenso",
+        "terrain": "copa da floresta",
+        "livelihood": "frutas, cordas e remédios",
+        "everyday_scene": "músicos afinam instrumentos com a chuva",
+        "local_pressure": "um elevador de roldana deixou de ser seguro",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_duna_verde_de_sahel",
+      "kind": "location",
+      "name": "Duna Verde de Sahel",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_letha",
+        "settlement_type": "limite de bosque",
+        "terrain": "transição árida",
+        "livelihood": "caprinos e raízes secas",
+        "everyday_scene": "viajantes contam histórias ao buscar água",
+        "local_pressure": "aldeias discordam de acesso a um poço",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_agua_de_hara",
+      "kind": "location",
+      "name": "Água de Hara",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_letha",
+        "settlement_type": "aldeia ribeirinha",
+        "terrain": "brejo de águas claras",
+        "livelihood": "barcos pequenos e peixe",
+        "everyday_scene": "cantigas são ensinadas por avós",
+        "local_pressure": "dois povos acusam os outros de poluir o rio",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_ancoradouro_do_gelo",
+      "kind": "location",
+      "name": "Ancoradouro do Gelo",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_dravun",
+        "settlement_type": "fortim de lago",
+        "terrain": "lago alpino",
+        "livelihood": "sal e gelo conservado",
+        "everyday_scene": "a feira só abre quando o lago descongela",
+        "local_pressure": "carga preciosa ficou presa na neve",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_fenda_da_cancao_baixa",
+      "kind": "location",
+      "name": "Fenda da Canção Baixa",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_dravun",
+        "settlement_type": "vila sob a rocha",
+        "terrain": "caverna ressonante",
+        "livelihood": "pedra sonora e cerâmica",
+        "everyday_scene": "trabalhadores cantam para medir rachaduras",
+        "local_pressure": "um novo som surge da mina fechada",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_bastiao_de_telkar",
+      "kind": "location",
+      "name": "Bastião de Telkar",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_dravun",
+        "settlement_type": "fortaleza",
+        "terrain": "passo nevado",
+        "livelihood": "segurança de caravanas",
+        "everyday_scene": "soldados cultivam hortas em estufa",
+        "local_pressure": "a montanha deslizou sobre uma estrada",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_terraco_das_cabras_brancas",
+      "kind": "location",
+      "name": "Terraço das Cabras Brancas",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_dravun",
+        "settlement_type": "aldeia pastoril",
+        "terrain": "penhasco gramado",
+        "livelihood": "leite, lã e queijo",
+        "everyday_scene": "crianças aprendem a distinguir avisos de avalanche",
+        "local_pressure": "matilha de grifos mudou de território",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_forja_do_rio_negro",
+      "kind": "location",
+      "name": "Forja do Rio Negro",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_dravun",
+        "settlement_type": "cidade-oficina",
+        "terrain": "canal subterrâneo",
+        "livelihood": "engrenagens e bronze",
+        "everyday_scene": "mesas coletivas aquecem por baixo",
+        "local_pressure": "um sindicato ameaça parar as bombas",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_espiral_de_sal_vermelho",
+      "kind": "location",
+      "name": "Espiral de Sal Vermelho",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_dravun",
+        "settlement_type": "entreposto",
+        "terrain": "canyon seco",
+        "livelihood": "sal de pedra e obsidiana",
+        "everyday_scene": "caravanas descansam antes do amanhecer",
+        "local_pressure": "mina contamina nascente montanha abaixo",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_mosteiro_do_ferro_terno",
+      "kind": "location",
+      "name": "Mosteiro do Ferro Terno",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_dravun",
+        "settlement_type": "mosteiro",
+        "terrain": "platô elevado",
+        "livelihood": "manuscritos e abrigo",
+        "everyday_scene": "sinos menores soam para anunciar avalanches",
+        "local_pressure": "uma escola discorda da venda de arquivo",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_ponte_dos_sete_grampos",
+      "kind": "location",
+      "name": "Ponte dos Sete Grampos",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_dravun",
+        "settlement_type": "aldeia de montanha",
+        "terrain": "abismo de pedra",
+        "livelihood": "pontes e ferragens",
+        "everyday_scene": "aprendizes substituem grampos no inverno",
+        "local_pressure": "um novo modelo de ponte falhou",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_lago_de_cobre_palido",
+      "kind": "location",
+      "name": "Lago de Cobre Pálido",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_dravun",
+        "settlement_type": "povoado",
+        "terrain": "cratera de degelo",
+        "livelihood": "pesca fria e cristais",
+        "everyday_scene": "pescadores deixam uma concha por rede",
+        "local_pressure": "um dragão pediu silêncio nas margens",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_vale_de_othir",
+      "kind": "location",
+      "name": "Vale de Othir",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_dravun",
+        "settlement_type": "cidade antiga",
+        "terrain": "vale encoberto",
+        "livelihood": "ferramentas, vinho mineral",
+        "everyday_scene": "os mercados são subterrâneos por frio",
+        "local_pressure": "um túnel histórico está sendo ocupado",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_lumestra",
+      "kind": "location",
+      "name": "Lumestra",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_novacria",
+        "settlement_type": "cidade-academia",
+        "terrain": "planície de cristais",
+        "livelihood": "ensino arcano, vitraria",
+        "everyday_scene": "alunos dividem pão com mantenedores",
+        "local_pressure": "reitoras disputam a administração da torre",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_quinta_das_agulhas",
+      "kind": "location",
+      "name": "Quinta das Agulhas",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_novacria",
+        "settlement_type": "aldeia de oficina",
+        "terrain": "colinas ferruginosas",
+        "livelihood": "agulhas encantadas e alfaiataria",
+        "everyday_scene": "operárias consertam roupas de viajantes",
+        "local_pressure": "patente proíbe técnicas antigas",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_ceramica_azul",
+      "kind": "location",
+      "name": "Cerâmica Azul",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_novacria",
+        "settlement_type": "cidade pequena",
+        "terrain": "barreiro cerúleo",
+        "livelihood": "isoladores e telhas",
+        "everyday_scene": "famílias decoram portas com mapas",
+        "local_pressure": "novos fornos elevam o preço da lenha",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_bairro_dos_vidros_partidos",
+      "kind": "location",
+      "name": "Bairro dos Vidros Partidos",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_novacria",
+        "settlement_type": "bairro urbano",
+        "terrain": "Cidade do Prisma",
+        "livelihood": "reciclagem e consertos",
+        "everyday_scene": "crianças fazem mosaicos de sobras",
+        "local_pressure": "oficinas descartam lixo no córrego",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_estacao_das_quatro_lanternas",
+      "kind": "location",
+      "name": "Estação das Quatro Lanternas",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_novacria",
+        "settlement_type": "posto de estrada",
+        "terrain": "vale de vento",
+        "livelihood": "reparo de transporte",
+        "everyday_scene": "mecânicos cantam horários de chegada",
+        "local_pressure": "um veículo arcano parou sem aviso",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_lagoa_da_pagina_clara",
+      "kind": "location",
+      "name": "Lagoa da Página Clara",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_novacria",
+        "settlement_type": "sítio de pergaminho",
+        "terrain": "charco cultivado",
+        "livelihood": "papel e tinta",
+        "everyday_scene": "bibliotecárias ensinam leitores de graça",
+        "local_pressure": "um imposto encarece a produção de livros",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_povoado_da_fenda_luminosa",
+      "kind": "location",
+      "name": "Povoado da Fenda Luminosa",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_novacria",
+        "settlement_type": "vila mineira",
+        "terrain": "pedreira brilhante",
+        "livelihood": "cristais e agricultura",
+        "everyday_scene": "rondantes inspecionam minas ao alvorecer",
+        "local_pressure": "trabalhadores adoecem por pó de minério",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_mirante_das_matematicas",
+      "kind": "location",
+      "name": "Mirante das Matemáticas",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_novacria",
+        "settlement_type": "santuário de estudo",
+        "terrain": "platô cristalino",
+        "livelihood": "astrografia",
+        "everyday_scene": "alunos medem sombras todo dia",
+        "local_pressure": "uma lei pode fechar o observatório",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_cais_de_mercurio_seco",
+      "kind": "location",
+      "name": "Cais de Mercúrio Seco",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_novacria",
+        "settlement_type": "entreposto fluvial",
+        "terrain": "rio industrial",
+        "livelihood": "caixas, cordames e remédios",
+        "everyday_scene": "motoristas recolhem acidentes em diário",
+        "local_pressure": "canal poluído interrompe pesca",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_corte_do_pendulo",
+      "kind": "location",
+      "name": "Corte do Pêndulo",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_novacria",
+        "settlement_type": "bairro administrativo",
+        "terrain": "Cidade do Prisma",
+        "livelihood": "patentes e contratos",
+        "everyday_scene": "a praça recebe manifestações semanais",
+        "local_pressure": "o Senado ameaça limitar bolsas",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_oasis_de_ehal",
+      "kind": "location",
+      "name": "Oásis de Ehal",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_namar",
+        "settlement_type": "povoado de água",
+        "terrain": "duna de sal",
+        "livelihood": "tâmaras e criação de caprinos",
+        "everyday_scene": "as fontes são contadas em público",
+        "local_pressure": "um poço antigo secou sem aviso",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_torres_do_vento_de_mir",
+      "kind": "location",
+      "name": "Torres do Vento de Mir",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_namar",
+        "settlement_type": "cidade desértica",
+        "terrain": "canyon ambarino",
+        "livelihood": "vidro térmico e navegação",
+        "everyday_scene": "as portas abrem após o crepúsculo",
+        "local_pressure": "cartas do deserto foram adulteradas",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_aldeia_da_lua_rachada",
+      "kind": "location",
+      "name": "Aldeia da Lua Rachada",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_namar",
+        "settlement_type": "acampamento fixo",
+        "terrain": "planície de sal",
+        "livelihood": "sal, tecidos e poços",
+        "everyday_scene": "viajantes deixam histórias escritas em potes",
+        "local_pressure": "soldados reclamam a terra por tratado",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_porto_dos_barcos_de_areia",
+      "kind": "location",
+      "name": "Porto dos Barcos de Areia",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_namar",
+        "settlement_type": "povoado caravaneiro",
+        "terrain": "mar seco",
+        "livelihood": "guias e madeiras",
+        "everyday_scene": "carros de vela correm com vento baixo",
+        "local_pressure": "uma rota habitual foi enterrada",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_jardins_da_sombra_de_ravia",
+      "kind": "location",
+      "name": "Jardins da Sombra de Ravia",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_namar",
+        "settlement_type": "bairro irrigado",
+        "terrain": "oásis de Ravia",
+        "livelihood": "hortas, contratos e música",
+        "everyday_scene": "mulheres medem níveis do reservatório",
+        "local_pressure": "jardins nobres consomem água demais",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_pilar_de_nesha",
+      "kind": "location",
+      "name": "Pilar de Nesha",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_namar",
+        "settlement_type": "santuário astral",
+        "terrain": "mesa de arenito",
+        "livelihood": "astronomia e peregrinação",
+        "everyday_scene": "peregrinos escrevem mapas dos sonhos",
+        "local_pressure": "um monólito emite ruído na chuva",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_pedra_dos_mil_jarros",
+      "kind": "location",
+      "name": "Pedra dos Mil Jarros",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_namar",
+        "settlement_type": "vila comercial",
+        "terrain": "vale seco",
+        "livelihood": "cerâmica e óleo",
+        "everyday_scene": "famílias guardam água em potes assinados",
+        "local_pressure": "caravana foi barrada em rota aberta",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_esquina_dos_poetas",
+      "kind": "location",
+      "name": "Esquina dos Poetas",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_namar",
+        "settlement_type": "bairro mercantil",
+        "terrain": "Ravia",
+        "livelihood": "livros e hospedagem",
+        "everyday_scene": "recitadores trocam versos por notícias",
+        "local_pressure": "um livro de cartas desapareceu",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_mata_de_elandra",
+      "kind": "location",
+      "name": "Mata de Elandra",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_namar",
+        "settlement_type": "oásis florestal",
+        "terrain": "depressão úmida",
+        "livelihood": "frutas, remédios",
+        "everyday_scene": "pássaros anunciam tempestade de areia",
+        "local_pressure": "um gado novo invade terra sagrada",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_estrada_da_areia_cantante",
+      "kind": "location",
+      "name": "Estrada da Areia Cantante",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_namar",
+        "settlement_type": "posto nômade",
+        "terrain": "dunas móveis",
+        "livelihood": "guia de viagem",
+        "everyday_scene": "a fogueira é compartilhada por estrangeiros",
+        "local_pressure": "uma tempestade revelou pedras trabalhadas",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_mosteiro_das_lentes_frias",
+      "kind": "location",
+      "name": "Mosteiro das Lentes Frias",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "settlement_type": "observatório-mosteiro",
+        "terrain": "planalto nevado",
+        "livelihood": "lentes e transcrição",
+        "everyday_scene": "vigílias se revezam ao anoitecer",
+        "local_pressure": "cartas noturnas mostram estrelas deslocadas",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_passagem_do_vigia_azul",
+      "kind": "location",
+      "name": "Passagem do Vigia Azul",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "settlement_type": "fortim de fronteira",
+        "terrain": "mesa rochosa",
+        "livelihood": "pedágio e proteção",
+        "everyday_scene": "soldados tocam flautas em noites secas",
+        "local_pressure": "um oficial proíbe água a refugiados",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_circulo_de_marmore_partido",
+      "kind": "location",
+      "name": "Círculo de Mármore Partido",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "settlement_type": "ruína habitada",
+        "terrain": "cratera de impacto",
+        "livelihood": "pedra e arquivo",
+        "everyday_scene": "pedreiros desenham inscrições antes de tocar",
+        "local_pressure": "nobres querem apropriar a escavação",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_vila_do_ceu_seco",
+      "kind": "location",
+      "name": "Vila do Céu Seco",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "settlement_type": "aldeia de planalto",
+        "terrain": "terraços de trigo",
+        "livelihood": "cereais de altitude",
+        "everyday_scene": "professores medem eclipses com alunos",
+        "local_pressure": "um coletor confiscou instrumentos",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_fenda_do_sol_baixo",
+      "kind": "location",
+      "name": "Fenda do Sol Baixo",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "settlement_type": "mineração",
+        "terrain": "abismo ambarino",
+        "livelihood": "metais e sal",
+        "everyday_scene": "trabalhadores rezam para retornar",
+        "local_pressure": "a mina revelou uma porta lacrada",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_canto_das_torres_ausentes",
+      "kind": "location",
+      "name": "Canto das Torres Ausentes",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "settlement_type": "cidade pequena",
+        "terrain": "planalto de ruínas",
+        "livelihood": "lentes e hospedagem",
+        "everyday_scene": "anciãs narram canções sobre observatórios",
+        "local_pressure": "um censo imperial omitiu o bairro pobre",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_arquivo_do_vento_curvo",
+      "kind": "location",
+      "name": "Arquivo do Vento Curvo",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "settlement_type": "biblioteca fortificada",
+        "terrain": "colina de pedra",
+        "livelihood": "arquivamento e cópias",
+        "everyday_scene": "copistas tomam sopa em silêncio",
+        "local_pressure": "dois livros iguais divergem na mesma data",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_praca_da_primeira_estrela",
+      "kind": "location",
+      "name": "Praça da Primeira Estrela",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "settlement_type": "bairro capitalino",
+        "terrain": "Vigília do Observatório",
+        "livelihood": "cerimônia, costura, mapas",
+        "everyday_scene": "astrônomos ambulantes vendem almanaques",
+        "local_pressure": "guardas prendem um cartógrafo dissidente",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_campo_da_cinza_clara",
+      "kind": "location",
+      "name": "Campo da Cinza Clara",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "settlement_type": "vila de pastores",
+        "terrain": "planície de cinza",
+        "livelihood": "lã e feno",
+        "everyday_scene": "crianças decoram portas com pó prateado",
+        "local_pressure": "um comboio militar requisita animais",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_rachadura_de_veiros",
+      "kind": "location",
+      "name": "Rachadura de Veiros",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "settlement_type": "povoado de arqueólogos",
+        "terrain": "falha geológica",
+        "livelihood": "pesquisa e cantaria",
+        "everyday_scene": "guardas estudam ventos na madrugada",
+        "local_pressure": "escavadores relatam luz sob a rocha",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_jardim_da_mare_rasa",
+      "kind": "location",
+      "name": "Jardim da Maré Rasa",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_talassar",
+        "settlement_type": "aldeia anfíbia",
+        "terrain": "laguna rasa",
+        "livelihood": "alga e peixe",
+        "everyday_scene": "o mercado abre quando a água baixa",
+        "local_pressure": "direitos de mergulho geram disputa",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_areia_das_perolas_verdes",
+      "kind": "location",
+      "name": "Areia das Pérolas Verdes",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_talassar",
+        "settlement_type": "praia povoada",
+        "terrain": "costa coralina",
+        "livelihood": "pérolas e barcos pequenos",
+        "everyday_scene": "crianças aprendem correntes com conchas",
+        "local_pressure": "caçadores de coral destroem berçário",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_farol_das_garcas_vermelhas",
+      "kind": "location",
+      "name": "Farol das Garças Vermelhas",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_talassar",
+        "settlement_type": "ilha-farol",
+        "terrain": "recife de atóis",
+        "livelihood": "navegação e salvamento",
+        "everyday_scene": "a iluminação é mantida em turnos",
+        "local_pressure": "a capitania reduziu a ração",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_mangue_da_voz_redonda",
+      "kind": "location",
+      "name": "Mangue da Voz Redonda",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_talassar",
+        "settlement_type": "aldeia costeira",
+        "terrain": "estuário",
+        "livelihood": "siriguejo, sal e barro",
+        "everyday_scene": "contadores de histórias remendam redes",
+        "local_pressure": "um estaleiro pretende dragar o canal",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_baia_das_tartarugas_cinzentas",
+      "kind": "location",
+      "name": "Baía das Tartarugas Cinzentas",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_talassar",
+        "settlement_type": "santuário",
+        "terrain": "praia de areia escura",
+        "livelihood": "pesquisa e turismo restrito",
+        "everyday_scene": "guardas registram ovos nas dunas",
+        "local_pressure": "turistas passaram a acender fogueiras",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_pedra_da_setima_onda",
+      "kind": "location",
+      "name": "Pedra da Sétima Onda",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_talassar",
+        "settlement_type": "ilha vulcânica",
+        "terrain": "lava antiga",
+        "livelihood": "pedra-pomes e cabotagem",
+        "everyday_scene": "músicos anunciam chegadas por tambor",
+        "local_pressure": "carta náutica exclui uma enseada",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_vila_das_redes_de_prata",
+      "kind": "location",
+      "name": "Vila das Redes de Prata",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_talassar",
+        "settlement_type": "aldeia de pescadores",
+        "terrain": "baía abrigada",
+        "livelihood": "peixe seco e velas",
+        "everyday_scene": "uma capitã ensina leitura a jovens",
+        "local_pressure": "um peixe desapareceu da costa",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "micro",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_estaleiro_de_muralha_salgada",
+      "kind": "location",
+      "name": "Estaleiro de Muralha Salgada",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_talassar",
+        "settlement_type": "cidade portuária",
+        "terrain": "falésia escarpada",
+        "livelihood": "conserto de navios",
+        "everyday_scene": "mestres recebem aprendizes sem sobrenome",
+        "local_pressure": "assembleia quer privatizar o dique",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_porta_das_conchas_negras",
+      "kind": "location",
+      "name": "Porta das Conchas Negras",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_talassar",
+        "settlement_type": "cidade de estacas",
+        "terrain": "recife profundo",
+        "livelihood": "cultivo marinho e comércio",
+        "everyday_scene": "o conselho vota sobre a maré noturna",
+        "local_pressure": "guerreiros estrangeiros exigem passagem",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "loc_v4_ilhota_da_cancao_curta",
+      "kind": "location",
+      "name": "Ilhota da Canção Curta",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_talassar",
+        "settlement_type": "ilhota rural",
+        "terrain": "corrente morna",
+        "livelihood": "hortas, mariscos, aves",
+        "everyday_scene": "moradores cantam nomes de barcos perdidos",
+        "local_pressure": "um artefato antigo apareceu na areia",
+        "georeference": "regional schematic; detailed position unconfirmed",
+        "scale_class": "local",
+        "provenance": "Eidoryn Atlas v4"
+      }
+    },
+    {
+      "id": "fac_v4_conselho_dos_sete_sinos",
+      "kind": "faction",
+      "name": "Conselho dos Sete Sinos",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_valemir",
+        "institution": "governa tributos comuns",
+        "public_goal": "manter negociação entre nobres e guildas",
+        "tension": "membros divergem sobre herança e reparos",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_guardioes_do_dique_veyra",
+      "kind": "faction",
+      "name": "Guardiões do Dique Veyra",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_valemir",
+        "institution": "manutenção de pontes e água",
+        "public_goal": "evitar cheia e falência de moinhos",
+        "tension": "falta pessoal treinado",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_liga_dos_estalajadeiros_livres",
+      "kind": "faction",
+      "name": "Liga dos Estalajadeiros Livres",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_valemir",
+        "institution": "hospedagem e comércio",
+        "public_goal": "reduzir pedágios duplicados",
+        "tension": "conflito entre ricos e pequenos donos",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_associacao_das_maes_do_mercado",
+      "kind": "faction",
+      "name": "Associação das Mães do Mercado",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_valemir",
+        "institution": "trabalho e cuidado",
+        "public_goal": "financiar escola e saúde",
+        "tension": "recusam ser tratadas como apêndice do conselho",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_irmandade_da_roda_amarela",
+      "kind": "faction",
+      "name": "Irmandade da Roda Amarela",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_valemir",
+        "institution": "oficinas e transportes",
+        "public_goal": "proteger ofício tradicional",
+        "tension": "uma patente de Novácria ameaça sustento",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_vigilia_das_sete_estradas",
+      "kind": "faction",
+      "name": "Vigília das Sete Estradas",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_valemir",
+        "institution": "patrulhas e socorro",
+        "public_goal": "proteger viajantes e pontes",
+        "tension": "comando militar quer cobrar por tudo",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_sindicato_dos_cais_livres",
+      "kind": "faction",
+      "name": "Sindicato dos Cais Livres",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_caldria",
+        "institution": "marinheiros e operários",
+        "public_goal": "segurança laboral",
+        "tension": "capitanias alegam crise de frete",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_cartografos_do_sal_azul",
+      "kind": "faction",
+      "name": "Cartógrafos do Sal Azul",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_caldria",
+        "institution": "mapas e faróis",
+        "public_goal": "melhorar avisos de baixios",
+        "tension": "mapas dependem de informações privadas",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_liga_do_naufragio_justo",
+      "kind": "faction",
+      "name": "Liga do Naufrágio Justo",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_caldria",
+        "institution": "direitos do mar",
+        "public_goal": "proteger sobreviventes",
+        "tension": "proprietários contestam bens recuperados",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_capitanias_do_vento_oeste",
+      "kind": "faction",
+      "name": "Capitanias do Vento Oeste",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_caldria",
+        "institution": "navegação militar e mercante",
+        "public_goal": "manter cobrança regular",
+        "tension": "uma rota secreta ameaça lucros",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_assembleia_das_raizes_claras",
+      "kind": "faction",
+      "name": "Assembleia das Raízes Claras",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_letha",
+        "institution": "autogoverno dos jardins",
+        "public_goal": "equilibrar migração e bosques",
+        "tension": "votos por idade são contestados",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_casa_das_sementes_livres",
+      "kind": "faction",
+      "name": "Casa das Sementes Livres",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_letha",
+        "institution": "agricultura e conservação",
+        "public_goal": "impedir monopólio de cultivo",
+        "tension": "plantas estão adoecendo",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_ordem_dos_caminhos_verdes",
+      "kind": "faction",
+      "name": "Ordem dos Caminhos Verdes",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_letha",
+        "institution": "guias de floresta",
+        "public_goal": "abrir passagem segura",
+        "tension": "santuários se opõem a novas pontes",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_circulo_da_madeira_de_voz",
+      "kind": "faction",
+      "name": "Círculo da Madeira de Voz",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_letha",
+        "institution": "artesãos e cantores",
+        "public_goal": "proteger técnicas",
+        "tension": "profecia popular ameaça ofício",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_guilda_dos_grampos_vivos",
+      "kind": "faction",
+      "name": "Guilda dos Grampos Vivos",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_dravun",
+        "institution": "construção subterrânea",
+        "public_goal": "restaurar pontes e minas",
+        "tension": "gases em túneis antigos",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_casa_da_brasa_comum",
+      "kind": "faction",
+      "name": "Casa da Brasa Comum",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_dravun",
+        "institution": "moradia e abrigos",
+        "public_goal": "manter aquecidas casas pobres",
+        "tension": "mercadores vendem carvão acima do preço",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_delegacao_dos_picos_livres",
+      "kind": "faction",
+      "name": "Delegação dos Picos Livres",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_dravun",
+        "institution": "diplomacia dracônica",
+        "public_goal": "rever tratados sem coerção",
+        "tension": "nem todos os dragões aceitam representar outros",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_arquivistas_da_pedra_oca",
+      "kind": "faction",
+      "name": "Arquivistas da Pedra Oca",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_dravun",
+        "institution": "memória histórica",
+        "public_goal": "preservar documentos da revolta",
+        "tension": "conselho deseja destruir provas embaraçosas",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_conselho_dos_aprendizes",
+      "kind": "faction",
+      "name": "Conselho dos Aprendizes",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_novacria",
+        "institution": "educação arcana",
+        "public_goal": "bolsas acessíveis",
+        "tension": "diretoria quer testes fechados",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_oficina_do_prisma_transparente",
+      "kind": "faction",
+      "name": "Oficina do Prisma Transparente",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_novacria",
+        "institution": "segurança e inspeção",
+        "public_goal": "auditar máquinas",
+        "tension": "financiamento privado pode corromper laudo",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_cartel_das_lentes_rubras",
+      "kind": "faction",
+      "name": "Cartel das Lentes Rubras",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_novacria",
+        "institution": "propriedade intelectual",
+        "public_goal": "manter monopólio de patente",
+        "tension": "uma invenção popular ameaça mercado",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_circulo_das_nove_janelas",
+      "kind": "faction",
+      "name": "Círculo das Nove Janelas",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_novacria",
+        "institution": "técnicas arcanas",
+        "public_goal": "ensinar e pesquisar com segurança",
+        "tension": "sinal da Janela Cega assusta alunos",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_conselho_das_cisternas",
+      "kind": "faction",
+      "name": "Conselho das Cisternas",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_namar",
+        "institution": "água e hospitalidade",
+        "public_goal": "preservar poços sem expulsão",
+        "tension": "oásis cresce mais rápido que reservas",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_assembleia_dos_caminhos_sem_cerca",
+      "kind": "faction",
+      "name": "Assembleia dos Caminhos Sem Cerca",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_namar",
+        "institution": "rotas nômades",
+        "public_goal": "defender passagem ancestral",
+        "tension": "governos tentam fixar famílias",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_observadores_da_areia_noturna",
+      "kind": "faction",
+      "name": "Observadores da Areia Noturna",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_namar",
+        "institution": "astronomia e guias",
+        "public_goal": "publicar registros do céu",
+        "tension": "dois grupos fornecem medições conflitantes",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_guardas_da_fonte_de_hamar",
+      "kind": "faction",
+      "name": "Guardas da Fonte de Hamar",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_namar",
+        "institution": "proteção de nascentes",
+        "public_goal": "coibir desvio de água",
+        "tension": "guardas são acusados de favoritismo",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_camara_dos_mapas_imperiais",
+      "kind": "faction",
+      "name": "Câmara dos Mapas Imperiais",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "institution": "astronomia estatal",
+        "public_goal": "padronizar cartas",
+        "tension": "províncias exigem fiscalização independente",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_liga_dos_escrivaes_livres",
+      "kind": "faction",
+      "name": "Liga dos Escrivães Livres",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "institution": "documentos e direitos",
+        "public_goal": "proteger registros regionais",
+        "tension": "listas censitárias omitem populações pobres",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_ordem_da_primeira_estrela",
+      "kind": "faction",
+      "name": "Ordem da Primeira Estrela",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "institution": "observatório religioso",
+        "public_goal": "interpretar o céu",
+        "tension": "não há consenso sobre uma constelação",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_defensores_da_porta_de_veiros",
+      "kind": "faction",
+      "name": "Defensores da Porta de Veiros",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "institution": "segurança arqueológica",
+        "public_goal": "conter pilhagem",
+        "tension": "soldados podem estar envolvidos",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_pacto_das_sete_mares",
+      "kind": "faction",
+      "name": "Pacto das Sete Marés",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_talassar",
+        "institution": "assembléias insulares",
+        "public_goal": "proteger canais e pesca",
+        "tension": "rotas de leviatãs atravessam acordos",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_vigias_dos_bercarios",
+      "kind": "faction",
+      "name": "Vigias dos Berçários",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_talassar",
+        "institution": "conservação marinha",
+        "public_goal": "proteger recifes",
+        "tension": "turismo traz renda e destruição",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_navegadores_do_sexto_refluxo",
+      "kind": "faction",
+      "name": "Navegadores do Sexto Refluxo",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_talassar",
+        "institution": "pilotagem oceânica",
+        "public_goal": "registrar correntes",
+        "tension": "cartas antigas contradizem novas observações",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    },
+    {
+      "id": "fac_v4_coral_das_casas_de_estaca",
+      "kind": "faction",
+      "name": "Coral das Casas de Estaca",
+      "visibility": "public",
+      "lore": {
+        "region_id": "reg_talassar",
+        "institution": "habitação costeira",
+        "public_goal": "reparar fundações",
+        "tension": "governos ignoram alagamentos",
+        "agency_rule": "Não avança sem causa, tempo ou evento registrado"
+      }
+    }
+  ],
+  "species": [
+    {
+      "id": "species_v4_salamandra_da_lanterna",
+      "name": "salamandra-da-lanterna",
+      "category": "pequena",
+      "region": "caldria",
+      "ecology": "alimenta-se de insetos sob faróis",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_gansa_de_rio",
+      "name": "gansa-de-rio",
+      "category": "comum",
+      "region": "valemir",
+      "ecology": "vive em grupos territoriais em cais",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_aranha_de_tinta",
+      "name": "aranha-de-tinta",
+      "category": "pequena",
+      "region": "novacria",
+      "ecology": "teias capturam fuligem de oficinas",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_cao_de_roda",
+      "name": "cão-de-roda",
+      "category": "comum",
+      "region": "valemir",
+      "ecology": "acompanha carroças, sem magia obrigatória",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_pisco_mare",
+      "name": "pisco-maré",
+      "category": "pequena",
+      "region": "talassar",
+      "ecology": "ave de praia que anuncia maré baixa",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_cavalo_das_dunas",
+      "name": "cavalo-das-dunas",
+      "category": "comum",
+      "region": "namar",
+      "ecology": "raça de resistência para caravanas",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_fenix_de_geada",
+      "name": "fênix-de-geada",
+      "category": "rara",
+      "region": "dravun",
+      "ecology": "migra para vales gelados; ressurreição humana não demonstrada",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_corca_da_folha_escura",
+      "name": "corça-da-folha-escura",
+      "category": "mágica",
+      "region": "letha",
+      "ecology": "herbívoro sensível a fungos do bosque",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_lebre_de_pedra",
+      "name": "lebre-de-pedra",
+      "category": "comum",
+      "region": "asterfall",
+      "ecology": "roedor de planalto e alimento de predadores",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_gato_dos_guizos",
+      "name": "gato-dos-guizos",
+      "category": "comum",
+      "region": "valemir",
+      "ecology": "espécie doméstica, caça ratos nas granjas",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_caramujo_do_vidro",
+      "name": "caramujo-do-vidro",
+      "category": "pequena",
+      "region": "talassar",
+      "ecology": "filtra algas nos recifes",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_tartaruga_de_coral",
+      "name": "tartaruga-de-coral",
+      "category": "mágica",
+      "region": "talassar",
+      "ecology": "espécie longeva que migra entre lagoas",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_morcego_dos_saloes",
+      "name": "morcego-dos-salões",
+      "category": "comum",
+      "region": "dravun",
+      "ecology": "poliniza fungos luminosos",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_andorinhao_de_cristal",
+      "name": "andorinhão-de-cristal",
+      "category": "mágica",
+      "region": "novacria",
+      "ecology": "se orienta por veios de minério",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_pavao_de_vapor",
+      "name": "pavão-de-vapor",
+      "category": "mágica",
+      "region": "novacria",
+      "ecology": "abre cauda térmica ao cortejar",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_corcel_verde_de_elya",
+      "name": "corcel-verde de Elya",
+      "category": "rara",
+      "region": "letha",
+      "ecology": "ungulado crepuscular de chifres azuis",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_serpente_da_corrente_negra",
+      "name": "serpente-da-corrente-negra",
+      "category": "mágica",
+      "region": "caldria",
+      "ecology": "peixe-serpente predador nas costas profundas",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_caranguejo_de_estaca",
+      "name": "caranguejo-de-estaca",
+      "category": "comum",
+      "region": "talassar",
+      "ecology": "escava mangues e sustenta aves",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_grifo_da_lua_palida",
+      "name": "grifo-da-lua-pálida",
+      "category": "mágica",
+      "region": "dravun",
+      "ecology": "predador de altitude; dificilmente domesticado",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_dragao_verde_do_estuario",
+      "name": "dragão-verde-do-estuário",
+      "category": "sapiente",
+      "region": "talassar",
+      "ecology": "linhagem dracônica de rios e mangues",
+      "sapience": true
+    },
+    {
+      "id": "species_v4_urso_das_brumas_frias",
+      "name": "urso-das-brumas-frias",
+      "category": "comum",
+      "region": "dravun",
+      "ecology": "onívoro sazonal; evita povoados",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_jacare_de_raiz",
+      "name": "jacaré-de-raiz",
+      "category": "comum",
+      "region": "letha",
+      "ecology": "predador de várzeas",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_manta_de_fios_azuis",
+      "name": "manta-de-fios-azuis",
+      "category": "mágica",
+      "region": "caldria",
+      "ecology": "manta migratória com descarga eletro-arcana",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_lobo_da_torre_vazia",
+      "name": "lobo-da-torre-vazia",
+      "category": "mágica",
+      "region": "asterfall",
+      "ecology": "predador de ruínas, não automaticamente hostil",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_iguana_de_polen",
+      "name": "iguana-de-pólen",
+      "category": "comum",
+      "region": "namar",
+      "ecology": "polinizadora de oásis",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_cigarra_de_sino",
+      "name": "cigarra-de-sino",
+      "category": "pequena",
+      "region": "valemir",
+      "ecology": "marca passagem de estação",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_borboleta_cobre",
+      "name": "borboleta-cobre",
+      "category": "comum",
+      "region": "letha",
+      "ecology": "polinizadora sensível a lenhagem",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_ourico_do_sal",
+      "name": "ouriço-do-sal",
+      "category": "comum",
+      "region": "caldria",
+      "ecology": "pequeno insetívoro costeiro",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_cabra_das_pedras_sopradas",
+      "name": "cabra-das-pedras-sopradas",
+      "category": "comum",
+      "region": "dravun",
+      "ecology": "herbívoro de pastos altos",
+      "sapience": false
+    },
+    {
+      "id": "species_v4_elemental_de_moinho",
+      "name": "elemental-de-moinho",
+      "category": "arcano",
+      "region": "valemir",
+      "ecology": "manifestação de vento e equipamento, possível consciência controversa",
+      "sapience": false
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "item_v4_relogio_da_mare_longa",
+      "name": "Relógio da Maré Longa",
+      "region": "talassar",
+      "class": "artefato de previsões antigas",
+      "limitation_or_context": "o mecanismo exige confirmação de observações locais",
+      "availability": "não entregue ao protagonista; descoberta exigirá fonte"
+    },
+    {
+      "id": "item_v4_livro_das_sete_redeas",
+      "name": "Livro das Sete Rédeas",
+      "region": "dravun",
+      "class": "tratado dracônico incompleto",
+      "limitation_or_context": "pode conter promessas e falsificações",
+      "availability": "não entregue ao protagonista; descoberta exigirá fonte"
+    },
+    {
+      "id": "item_v4_faca_de_pao_de_nara",
+      "name": "Faca de Pão de Nara",
+      "region": "valemir",
+      "class": "relíquia de ofício",
+      "limitation_or_context": "um objeto humilde atribuído a curandeira legendária",
+      "availability": "não entregue ao protagonista; descoberta exigirá fonte"
+    },
+    {
+      "id": "item_v4_tear_de_vozes_de_orissa",
+      "name": "Tear de Vozes de Orissa",
+      "region": "caldria",
+      "class": "técnica de registro",
+      "limitation_or_context": "preserva vozes, não consciência integral",
+      "availability": "não entregue ao protagonista; descoberta exigirá fonte"
+    },
+    {
+      "id": "item_v4_lente_do_sol_baixo",
+      "name": "Lente do Sol Baixo",
+      "region": "asterfall",
+      "class": "instrumento astronômico",
+      "limitation_or_context": "suas leituras exigem posição correta",
+      "availability": "não entregue ao protagonista; descoberta exigirá fonte"
+    },
+    {
+      "id": "item_v4_aro_do_primeiro_portal",
+      "name": "Aro do Primeiro Portal",
+      "region": "novacria",
+      "class": "ruína de âncora",
+      "limitation_or_context": "sua restauração não é simples",
+      "availability": "não entregue ao protagonista; descoberta exigirá fonte"
+    },
+    {
+      "id": "item_v4_pedra_dos_jardins_sem_inverno",
+      "name": "Pedra dos Jardins Sem Inverno",
+      "region": "letha",
+      "class": "semente arcana",
+      "limitation_or_context": "um cultivo raro pode alterar ecossistemas",
+      "availability": "não entregue ao protagonista; descoberta exigirá fonte"
+    },
+    {
+      "id": "item_v4_mapa_da_areia_que_lembra",
+      "name": "Mapa da Areia que Lembra",
+      "region": "namar",
+      "class": "artefato de orientação",
+      "limitation_or_context": "distinguir mapa de profecia",
+      "availability": "não entregue ao protagonista; descoberta exigirá fonte"
+    },
+    {
+      "id": "item_v4_sino_dos_nove_picos",
+      "name": "Sino dos Nove Picos",
+      "region": "dravun",
+      "class": "instrumento diplomático",
+      "limitation_or_context": "registro do tratado é disputado",
+      "availability": "não entregue ao protagonista; descoberta exigirá fonte"
+    },
+    {
+      "id": "item_v4_mesa_de_ceramica_de_orvald",
+      "name": "Mesa de Cerâmica de Orvald",
+      "region": "valemir",
+      "class": "memorial civil",
+      "limitation_or_context": "guarda nomes de trabalhadores que construíram a ponte",
+      "availability": "não entregue ao protagonista; descoberta exigirá fonte"
+    }
+  ],
+  "situations": [
+    {
+      "id": "situation_v4_orvald_a_agua_e_os_impostos",
+      "name": "Orvald: a água e os impostos",
+      "region_id": "reg_valemir",
+      "actors": [
+        "Guardiões do Dique Veyra",
+        "Conselho dos Sete Sinos"
+      ],
+      "central_question": "quem pagará por uma eclusa?",
+      "clue_channels": [
+        "documentos de manutenção",
+        "trabalhadores que ouviram a rachadura",
+        "cheia fora da estação"
+      ],
+      "status": "open_unresolved",
+      "advance_policy": "somente por causalidade, tempo e confirmação de evento"
+    },
+    {
+      "id": "situation_v4_maralma_a_costa_compartilhada",
+      "name": "Maralma: a costa compartilhada",
+      "region_id": "reg_talassar",
+      "actors": [
+        "Pacto das Sete Marés",
+        "Vigias dos Berçários"
+      ],
+      "central_question": "quem decide sobre acesso ao recife?",
+      "clue_channels": [
+        "mapas de pesca",
+        "ovos ameaçados",
+        "conselho dividido"
+      ],
+      "status": "open_unresolved",
+      "advance_policy": "somente por causalidade, tempo e confirmação de evento"
+    },
+    {
+      "id": "situation_v4_prisma_a_patente_e_a_fome",
+      "name": "Prisma: a patente e a fome",
+      "region_id": "reg_novacria",
+      "actors": [
+        "Conselho dos Aprendizes",
+        "Cartel das Lentes Rubras"
+      ],
+      "central_question": "uma tecnologia médica pode ser monopolizada?",
+      "clue_channels": [
+        "patente contraditória",
+        "pacientes de oficina",
+        "inventora sob pressão"
+      ],
+      "status": "open_unresolved",
+      "advance_policy": "somente por causalidade, tempo e confirmação de evento"
+    },
+    {
+      "id": "situation_v4_letha_a_arvore_habitada",
+      "name": "Letha: a árvore habitada",
+      "region_id": "reg_letha",
+      "actors": [
+        "Assembleia das Raízes Claras",
+        "Casa das Sementes Livres"
+      ],
+      "central_question": "a comunidade pode mudar sem expulsão?",
+      "clue_channels": [
+        "relatório botânico",
+        "testemunho de famílias",
+        "sinais de decomposição"
+      ],
+      "status": "open_unresolved",
+      "advance_policy": "somente por causalidade, tempo e confirmação de evento"
+    },
+    {
+      "id": "situation_v4_asterfall_duas_cartas_do_ceu",
+      "name": "Asterfall: duas cartas do céu",
+      "region_id": "reg_asterfall",
+      "actors": [
+        "Câmara dos Mapas Imperiais",
+        "Ordem da Primeira Estrela"
+      ],
+      "central_question": "os observatórios mediram o mesmo fenômeno?",
+      "clue_channels": [
+        "mapa antigo",
+        "registro imperial",
+        "céu observado"
+      ],
+      "status": "open_unresolved",
+      "advance_policy": "somente por causalidade, tempo e confirmação de evento"
+    },
+    {
+      "id": "situation_v4_dravun_o_tratado_e_os_ovos",
+      "name": "Dravun: o tratado e os ovos",
+      "region_id": "reg_dravun",
+      "actors": [
+        "Delegação dos Picos Livres",
+        "Guilda dos Grampos Vivos"
+      ],
+      "central_question": "quem deve proteger a passagem?",
+      "clue_channels": [
+        "fragmento de tratado",
+        "trilho rompido",
+        "dragão de memória parcial"
+      ],
+      "status": "open_unresolved",
+      "advance_policy": "somente por causalidade, tempo e confirmação de evento"
+    },
+    {
+      "id": "situation_v4_namar_o_poco_e_a_estrada",
+      "name": "Namar: o poço e a estrada",
+      "region_id": "reg_namar",
+      "actors": [
+        "Conselho das Cisternas",
+        "Assembleia dos Caminhos Sem Cerca"
+      ],
+      "central_question": "a água pertence a quem a cerca?",
+      "clue_channels": [
+        "censo de caravanas",
+        "testemunho nômade",
+        "medição de vazão"
+      ],
+      "status": "open_unresolved",
+      "advance_policy": "somente por causalidade, tempo e confirmação de evento"
+    },
+    {
+      "id": "situation_v4_caldria_os_navios_que_faltaram",
+      "name": "Caldria: os navios que faltaram",
+      "region_id": "reg_caldria",
+      "actors": [
+        "Sindicato dos Cais Livres",
+        "Liga do Naufrágio Justo"
+      ],
+      "central_question": "seguro foi negado por erro ou fraude?",
+      "clue_channels": [
+        "livro de embarque",
+        "barca vazia",
+        "farol sem óleo"
+      ],
+      "status": "open_unresolved",
+      "advance_policy": "somente por causalidade, tempo e confirmação de evento"
+    }
+  ],
+  "counts": {
+    "locations": 80,
+    "factions": 34,
+    "species": 30,
+    "artifacts": 10,
+    "situations": 8
+  },
+  "new_lore_files": [
+    "docs/v4/01_MANIFESTO_E_ATLAS.md",
+    "docs/v4/02_HISTORIA_MITO_E_PODERES.md",
+    "docs/v4/03_MAGIA_TORRE_E_MARAVILHAS.md",
+    "docs/v4/04_POVOS_E_COTIDIANO.md",
+    "docs/v4/05_DIRECAO_LITERARIA_E_CENAS.md",
+    "docs/v4/06_PERSONAGEM_E_INICIO.md"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schema": "eidoryn/atlas/4.6",
+  "hierarchy": [
+    {
+      "id": "Ildara",
+      "kind": "continent",
+      "parent": null,
+      "classification": "canon",
+      "source": "01_MUNDO_E_CANONE.md"
+    },
+    {
+      "id": "Valemir",
+      "kind": "region",
+      "parent": "Ildara",
+      "classification": "canon",
+      "source": "01_MUNDO_E_CANONE.md"
+    },
+    {
+      "id": "cidades_livres_orvald",
+      "name": "Cidades Livres de Orvald",
+      "kind": "jurisdiction",
+      "parent": "Valemir",
+      "classification": "canon",
+      "source": "cap001 rev001"
+    },
+    {
+      "id": "Orvald",
+      "kind": "city",
+      "parent": "cidades_livres_orvald",
+      "classification": "canon",
+      "source": "cap001 rev001"
+    },
+    {
+      "id": "loc_passagem",
+      "name": "Ponte de Orvald",
+      "kind": "site",
+      "parent": "Orvald",
+      "source": "capitulo_cap001.md / rev001",
+      "classification": "canon"
+    },
+    {
+      "id": "loc_tessa_forno",
+      "name": "Forno e cozinha de Tessa",
+      "kind": "site",
+      "parent": "Orvald",
+      "source": "capitulo_cap001.md / rev001",
+      "classification": "canon"
+    },
+    {
+      "id": "loc_dois_sinos",
+      "name": "Hospedaria dos Dois Sinos",
+      "kind": "site",
+      "parent": "Orvald",
+      "source": "capitulo_cap001.md / rev001",
+      "classification": "canon"
+    },
+    {
+      "id": "loc_patio_velas",
+      "name": "Pátio das Velas",
+      "kind": "site",
+      "parent": "Orvald",
+      "source": "capitulo_cap001.md / rev001",
+      "classification": "canon"
+    },
+    {
+      "id": "loc_praca_copas",
+      "name": "Praça das Copas",
+      "kind": "site",
+      "parent": "Orvald",
+      "source": "capitulo_cap001.md / rev001; 01_MUNDO_E_CANONE.md §Bairro inicial",
+      "classification": "canon"
+    },
+    {
+      "id": "loc_ribeira_ninhos",
+      "name": "Ribeira dos Ninhos",
+      "kind": "site",
+      "parent": "Orvald",
+      "source": "capitulo_cap001.md / rev001",
+      "classification": "canon"
+    },
+    {
+      "id": "loc_casa_letras",
+      "name": "Casa das Letras",
+      "kind": "site",
+      "parent": "Orvald",
+      "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; CAP003_DIA3_RASCUNHO_20261110.md",
+      "classification": "draft"
+    },
+    {
+      "id": "loc_oficina_roldanas",
+      "name": "Oficina das Roldanas",
+      "kind": "site",
+      "parent": "Orvald",
+      "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; CAP003_DIA3_RASCUNHO_20261110.md",
+      "classification": "draft"
+    },
+    {
+      "id": "loc_postoguarda",
+      "name": "Posto da Guarda das Pontes",
+      "kind": "site",
+      "parent": "Orvald",
+      "source": "capitulo_cap001.md / rev001; 01_MUNDO_E_CANONE.md §Bairro inicial",
+      "classification": "canon"
+    },
+    {
+      "id": "loc_horta_varzea",
+      "name": "Horta da Várzea",
+      "kind": "site",
+      "parent": "Orvald",
+      "source": "01_MUNDO_E_CANONE.md §Bairro inicial",
+      "classification": "lore"
+    },
+    {
+      "id": "loc_patio_caravanas",
+      "name": "Pátio das Caravanas",
+      "kind": "site",
+      "parent": "Orvald",
+      "source": "01_MUNDO_E_CANONE.md §Bairro inicial",
+      "classification": "lore"
+    },
+    {
+      "id": "loc_arco_antigo",
+      "name": "Arco da Ponte Antiga",
+      "kind": "site",
+      "parent": "Orvald",
+      "source": "01_MUNDO_E_CANONE.md §Bairro inicial",
+      "classification": "lore"
+    }
+  ],
+  "separate_political_authorities": [
+    "Coroa de Auren",
+    "Senhorios de Miravel"
+  ],
+  "routes": [],
+  "environment_observations": [],
+  "not_all_locations_have_distance_metrics": true,
+  "sources_note": "derived hierarchy; route times unknown; all 12 v4.5 places preserved"
+}

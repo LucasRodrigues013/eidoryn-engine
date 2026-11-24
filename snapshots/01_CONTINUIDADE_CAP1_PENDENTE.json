@@ -1,0 +1,178 @@
+{
+  "schema": "eidoryn/draft-continuity/1.0",
+  "version": "4.3.0-proposed-experience",
+  "source_id": "jornada-chat-elion-20261110",
+  "snapshot_sha256": "3f2c813e8709e0922f0fec2b58d64146f4bd261cf42b485dacb3953ba5f874b4",
+  "checkpoint_reviewed": 0,
+  "status": "CONFIRMADO_NA_CONVERSA_MAS_NAO_COMMITADO_NO_CHECKPOINT",
+  "chapter": {
+    "id": "cap001",
+    "title": "O peso do mundo",
+    "status": "IN_PROGRESS",
+    "opening": {
+      "year": 843,
+      "month": "Brotar",
+      "day": 17,
+      "time": "07:20",
+      "season": "Primavera",
+      "region": "Valemir",
+      "place": "Ponte de Orvald",
+      "continent": "Ildara"
+    },
+    "last_scene": {
+      "place": "fornos/cozinha de Tessa perto da Ponte de Orvald",
+      "time": "manha, apos 07:20 (hora final exata nao confirmada)"
+    },
+    "source_pdf_pages": [
+      8,
+      32
+    ]
+  },
+  "player_explicitly_confirmed": {
+    "name": "Elion",
+    "age": 29,
+    "height_m": 1.8,
+    "appearance": "corpo saudável/atlético, experiência de academia e militar; sem barba; corte de cabelo ainda indefinido",
+    "personality": "expressivo, brincalhão, intenso, forte senso de cuidado e justiça; inspiração pessoal em Lloyd Frontera, identidade própria",
+    "skills_or_experience": [
+      "vivência militar",
+      "camping e corrida",
+      "música profissional e conhecimento amplo de instrumentos",
+      "cultura geral e interesse nerd"
+    ],
+    "selected_skill": "CREATION",
+    "consent_to_start": true,
+    "source_pdf_page": 8
+  },
+  "demonstrated_power": {
+    "CREATION_used_on_screen": false,
+    "never_nerf": true
+  },
+  "player_expressed_choices": [
+    {
+      "id": "choice001",
+      "act": "manter CREATION em segredo inicialmente",
+      "source_pdf_pages": [
+        12,
+        14
+      ]
+    },
+    {
+      "id": "choice002",
+      "act": "abordar a mulher do forno gentilmente, pedir informações e evitar chamar atenção",
+      "source_pdf_pages": [
+        12,
+        13
+      ]
+    }
+  ],
+  "narrated_events_uncommitted": [
+    {
+      "id": "evt001",
+      "kind": "arrival",
+      "description": "Elion desperta na Ponte de Orvald e observa comércio, a guarda e o rio Veyra",
+      "source_pdf_pages": [
+        8,
+        10
+      ]
+    },
+    {
+      "id": "evt002",
+      "kind": "conversation",
+      "description": "Elion conhece Tessa Varn; ela oferece sopa e pão sem pagamento imediato",
+      "source_pdf_pages": [
+        15,
+        17
+      ]
+    },
+    {
+      "id": "evt003",
+      "kind": "learning",
+      "description": "Tessa explica Cidades Livres de Orvald, Valemir, Coroa de Auren, interesses de Miravel e direitos de travessia",
+      "source_pdf_pages": [
+        20,
+        23
+      ]
+    },
+    {
+      "id": "evt004",
+      "kind": "learning",
+      "description": "Elion ouve sobre hospedaria, trabalho, música na Praça das Copas, magia e reparos locais",
+      "source_pdf_pages": [
+        22,
+        27
+      ]
+    },
+    {
+      "id": "evt005",
+      "kind": "help",
+      "description": "Elion ajuda Tessa a lavar tigelas; ela indica hospedar-se antes das caravanas ou encontrar músicos",
+      "source_pdf_pages": [
+        28,
+        32
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "pc_elion",
+      "name": "Elion",
+      "type": "player",
+      "source": "player_explicit_confirmation",
+      "public_status": "in_cena"
+    },
+    {
+      "id": "npc_tessa",
+      "name": "Tessa Varn",
+      "type": "npc",
+      "role": "padeira e organizadora de cozinha",
+      "relationship": "primeira acolhida; simpatia recíproca inicial, sem compromisso futuro",
+      "public_status": "conhecida"
+    },
+    {
+      "id": "npc_oriana",
+      "name": "Oriana Vale",
+      "type": "npc",
+      "role": "guarda da ponte",
+      "relationship": "vista à distância; nome obtido por Tessa",
+      "public_status": "mencionada"
+    },
+    {
+      "id": "npc_rovan",
+      "name": "Rovan Hel",
+      "type": "npc",
+      "role": "capitão da guarda",
+      "relationship": "mencionado por Tessa; ainda não conhecido",
+      "public_status": "mencionado"
+    }
+  ],
+  "public_knowledge": [
+    "Ponte de Orvald é parte das Cidades Livres de Orvald em Valemir",
+    "O rio local é o Veyra",
+    "Existem disputas de tarifas entre jurisdições, não uma guerra declarada",
+    "Hospedaria dos Dois Sinos oferece possível hospedagem",
+    "Praça das Copas reúne músicos e pode oferecer trabalho",
+    "A magia convencional é usada em ferramentas e exige especialistas e manutenção",
+    "Elion entende a língua falada local, mas mecanismo ainda não explicado"
+  ],
+  "open_questions": [
+    "Quais são os próximos passos escolhidos por Elion?",
+    "Como a tradução/compreensão linguística funciona?",
+    "Quanto tempo exatamente se passou?",
+    "Haverá trabalho/hospedagem? Não presumir.",
+    "O primeiro teste de CREATION ainda não ocorreu.",
+    "Origem e detalhes da parceira citada pelo leitor não foram fixados em Eidoryn."
+  ],
+  "audit_warnings": [
+    "Arquivo 03 e checkpoint 09 ainda informam PRE_GAME: isso reflete estado nao salvo e nao deve apagar escolhas confirmadas do PDF",
+    "Nao concluir nome/idade de NPCs a partir de conhecimento do autor para a visão de Elion",
+    "Nao confundir vislumbre e rumores com testemunho direto",
+    "Novo Sistema ativo exige adendo editorial versionado, nao reinterpretacao retroativa dos eventos"
+  ],
+  "proposed_next_commit": {
+    "when": "somente EIDORYN · FECHAR CAPÍTULO com arquivo validado",
+    "target_revision": 1,
+    "must_import": "fatos confirmados de Elion e eventos narrados ate o fechamento",
+    "must_not_invent": "decisao sobre proxima rota, uso de CREATION ou hora exata, antes do leitor decidir"
+  }
+}

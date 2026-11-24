@@ -1,0 +1,103 @@
+{
+  "schema": "eidoryn/free-chat-checkpoint/1.0",
+  "world_id": "eidoryn",
+  "world_version": "4.2.0-preproduction",
+  "revision": 0,
+  "status": "PRE_GAME",
+  "committed_chapters": [],
+  "last_chapter_id": null,
+  "event_count": 0,
+  "last_event_hash": null,
+  "state": {
+    "schema": "eidoryn/free-chat-state/1.0",
+    "world_id": "eidoryn",
+    "world_version": "4.2.0-preproduction",
+    "is_authoritative_for": "player_campaign_state_mirror_of_checkpoint",
+    "status": "PRE_GAME",
+    "revision": 0,
+    "saved_chapters": 0,
+    "event_count": 0,
+    "last_event_hash": null,
+    "opening_reference": {
+      "year": 843,
+      "month": "Brotar",
+      "day": 17,
+      "time": "07:20",
+      "season": "Primavera",
+      "region": "Valemir",
+      "starting_place": "Ponte de Orvald",
+      "location_id": "loc_passagem",
+      "scene_started": false,
+      "time_advanced": false
+    },
+    "protagonist": {
+      "name": null,
+      "age": null,
+      "appearance": null,
+      "origin": null,
+      "personality": null,
+      "values": null,
+      "points": null,
+      "determinations": null,
+      "selected_skill": null,
+      "skills_allowed": [
+        "METEOR",
+        "TIME STOP",
+        "DRAGON LORD",
+        "CREATION",
+        "INFINITE TREASURY"
+      ]
+    },
+    "player_consent": {
+      "world_start": false,
+      "skill_selection_confirmed": false
+    },
+    "inventory": [],
+    "player_relationships": [],
+    "discovered_locations": [],
+    "player_knowledge": [],
+    "consequences": [],
+    "active_campaign_arcs": [],
+    "last_canon_chapter": null,
+    "storage": {
+      "strategy": "ChatGPT Project para fontes estaveis; Library EIDORYN_A_SEXTA_LEI para checkpoint e espelhos; backup local opcional",
+      "autosave_live": false,
+      "library_multi_file_atomic_commit": false,
+      "cloud_backend_online": false,
+      "github_connected_write": false,
+      "supabase_online": false,
+      "cross_chat_memory_requires_explicit_read_and_verified_write": true,
+      "checkpoint_file": "09_CHECKPOINT_CANONICO.json"
+    },
+    "do_not_auto_mutate": [
+      "character_creation",
+      "skill_selection",
+      "world_start",
+      "retroactive_facts"
+    ],
+    "comment": "Cânone v4.2 em PRE_GAME; revisão 0; personagem e poder NÃO escolhidos; calendário de Eidoryn não avança pela data real.",
+    "power_contract_version": "4.2.0",
+    "narrative_addendum_version": "4.2.0",
+    "canonical_checkpoint": "09_CHECKPOINT_CANONICO.json"
+  },
+  "chronicle_markdown": "# EIDORYN — Registro de acontecimentos canônicos\n\n## Revisão: 0 · Pré-jogo\n\n**Nenhum capítulo narrativo iniciado. Nenhuma escolha feita. Nenhum evento concluído.**\n\nA cada fechamento confirmado, adicionar aqui um registro por capítulo com: ID único, revisão anterior/nova, data e hora inicial/final, localização, decisões, fatos observados, consequências, relações alteradas, conflitos avançados, descobertas, rumores com fonte e pendências.\n\nSomente fatos confirmados pelo jogador e pelo registro são canônicos. Rascunhos e sugestões não são eventos.\n\n---\n\n## Template de evento (não preenchido)\n\n```text\n[ID do capítulo / revisão]\nData e hora em Eidoryn:\nLocal:\nCena literária arquivada:\nEscolhas decisivas do protagonista:\nAções e falas de terceiros:\nConsequências verificáveis:\nO que o protagonista sabe:\nO que continua rumor:\nAlterações de relacionamento/inventário:\nRelógios das facções afetados:\nPendências:\nHash/fonte do registro (se houver):\n```\n",
+  "static_source_hashes": {
+    "01_MUNDO_E_CANONE.md": "b2b017db44f88c279580f83dc470573c51e4a36384569fc8dd2cdee2558472e7",
+    "02_NARRACAO_E_PROTAGONISTA.md": "11eab4bb90b54542f6ac65ad62c712f5d95f0dac279c34fdd9e0bf9d69ceffeb",
+    "07_ATUALIZACAO_PROJETO_V4_2.md": "d1405010808d44f0bc5bb5c2e09945fc29c6726e6a79d3e28a127ee0080c2837",
+    "08_CONTRATO_PODERES_V4_2.json": "4eede53a7f48c33f9867d6f19be7fcf93b8a71d2fce73dfcbe602b2f55e37369"
+  },
+  "editorial_policy": {
+    "priority": [
+      "user_explicit_confirmed_choices_and_committed_campaign_facts",
+      "v4.2_addendum_and_power_contract",
+      "v4.1_world_and_narration",
+      "demonstrations_and_rumors"
+    ],
+    "keep_director_secrets_out_of_project": true,
+    "no_automatic_chapter_saving": true,
+    "checkpoint_is_primary": true
+  },
+  "commit_status": "CONFIRMED_BASELINE_LOCAL",
+  "checkpoint_sha256": "3599b4d353ec40791b818eaf4cc1cc6a28f0d419eec73742f5e617b4e0a0ec24"
+}

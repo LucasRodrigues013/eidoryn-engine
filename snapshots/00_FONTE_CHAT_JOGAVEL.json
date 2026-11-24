@@ -1,0 +1,23 @@
+{
+  "schema": "eidoryn/audit-source/1.0",
+  "source_id": "jornada-chat-elion-20261110",
+  "chat_share_url": "https://chatgpt.com/share/6af33518-9f0c-83e9-85b2-5242bb1f892d",
+  "retrieval_behavior": "referencia_manual_por_auditoria; nao_e_link_ao_vivo; nao_acessa_mensagens_novas_sem_atualizacao",
+  "chat_share_retrieval_attempt": "2026-11-10",
+  "chat_share_retrieval_status": "WEB_INACESSIVEL_NESTA_SESSAO (cache miss)",
+  "warning": "Em contas pessoais, link compartilhado e snapshot: novas mensagens exigem Atualizar link; acesso aberto a quem tiver URL.",
+  "snapshot": {
+    "file_name": "EIDORYN - A SEXTA LEI.pdf",
+    "pages": 32,
+    "sha256": "3f2c813e8709e0922f0fec2b58d64146f4bd261cf42b485dacb3953ba5f874b4",
+    "observed_as_of": "2026-11-10",
+    "chapter_last_seen": "Capítulo 1, cena após conversa e lavagem de tigelas de Tessa"
+  },
+  "canonical_checkpoint": {
+    "expected_path": "/EIDORYN_A_SEXTA_LEI/09_CHECKPOINT_CANONICO.json",
+    "last_verified_revision": 0,
+    "status": "PRE_GAME",
+    "warning": "A revisão 000 ainda não registra a criação confirmada e as cenas da conversa"
+  },
+  "policy": "Não converter fonte narrativa em capítulo salvo sem FECHAR CAPÍTULO e conferência de arquivos atualizados."
+}

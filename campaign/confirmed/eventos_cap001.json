@@ -1,0 +1,100 @@
+[
+  {
+    "id": "cap001_evt001",
+    "kind": "player_creation",
+    "description": "O leitor confirmou Elion, 29 anos, vindo da Terra, com experiências militares, talento musical, perfil expressivo e CREATION como poder inaugural, e autorizou início.",
+    "fact_class": "confirmed_choice",
+    "source": "confirmação explícita do leitor 2026-11-10; exportação PDF da origem"
+  },
+  {
+    "id": "cap001_evt002",
+    "kind": "arrival",
+    "description": "Elion chegou à Ponte de Orvald em 17 de Brotar do ano 843 às 07:20, observando a travessia e o rio Veyra.",
+    "fact_class": "observed",
+    "source": "PDF da jornada p.8-12; cap001.md"
+  },
+  {
+    "id": "cap001_evt003",
+    "kind": "concealment",
+    "description": "Elion decidiu manter CREATION em segredo enquanto aprende costumes e regras, evitando atenção de autoridades e interesses poderosos.",
+    "fact_class": "confirmed_choice",
+    "source": "instrução explícita do leitor sobre abordagem a Tessa; cap001.md"
+  },
+  {
+    "id": "cap001_evt004",
+    "kind": "Tessa",
+    "description": "Elion conheceu Tessa Varn, recebeu sopa e pão, conversou sobre Orvald, jurisdições, trabalhos, magia, hospedaria e guardas.",
+    "fact_class": "observed",
+    "source": "PDF da jornada p.13-30; cap001.md"
+  },
+  {
+    "id": "cap001_evt005",
+    "kind": "help",
+    "description": "Elion lavou utensílios na cozinha de Tessa em retribuição pela comida; Tessa recomendou a hospedaria e os músicos da praça.",
+    "fact_class": "observed",
+    "source": "PDF da jornada p.28-32; cap001.md"
+  },
+  {
+    "id": "cap001_evt006",
+    "kind": "amenities",
+    "description": "Elion utilizou as instalações sanitárias de Tessa, despediu-se e recebeu um pão para a estrada.",
+    "fact_class": "observed",
+    "source": "cena intermediária da jornada; cap001.md"
+  },
+  {
+    "id": "cap001_evt007",
+    "kind": "creation_artifact",
+    "description": "Elion criou discretamente uma mochila de viagem comum por fora e extraordinária por dentro, com armazenamento vastíssimo, recuperação por intenção, produção de itens via CREATION e acesso especial exclusivo do dono.",
+    "fact_class": "observed",
+    "source": "instrução explícita do leitor sobre mochila; narrativa intermediária; cap001.md"
+  },
+  {
+    "id": "cap001_evt008",
+    "kind": "creation_test",
+    "description": "Elion testou criação de maçã, água, corda, ferramenta e moeda local; guardou pedra e outros itens, demonstrando utilidade do armazenamento.",
+    "fact_class": "observed",
+    "source": "cena intermediária no chat da jornada; cap001.md"
+  },
+  {
+    "id": "cap001_evt009",
+    "kind": "creation_clothing",
+    "description": "Elion criou traje de viajante preto com detalhes dourados, botas e sobretudo com capuz; solicitou máxima proteção integrada ao tecido, cujo alcance ele ainda desconhece.",
+    "fact_class": "observed",
+    "source": "instrução explícita do leitor sobre traje e proteção; cap001.md"
+  },
+  {
+    "id": "cap001_evt010",
+    "kind": "observer",
+    "description": "O Observador do Limiar comentou com humor a mochila e esclareceu que ela é um objeto derivado de CREATION, não uma sexta habilidade.",
+    "fact_class": "observed",
+    "source": "cena intermediária no chat da jornada; cap001.md"
+  },
+  {
+    "id": "cap001_evt011",
+    "kind": "music",
+    "description": "Elion conheceu Malvi Copa e Soren na Praça das Copas; tocou com eles, aprendeu trechos locais e recebeu sua parcela justa de moedas de ouvintes.",
+    "fact_class": "observed",
+    "source": "ordem do leitor para seguir a música; encerramento narrado; cap001.md"
+  },
+  {
+    "id": "cap001_evt012",
+    "kind": "exploration",
+    "description": "Elion explorou o Pátio das Velas, a Ribeira dos Ninhos e arredores da Casa das Letras e Oficina das Roldanas; aprendeu orientação e costumes, sem compreender ainda perfeitamente a escrita local.",
+    "fact_class": "observed",
+    "source": "ordem do leitor para explorar e conhecer costumes; cap001.md"
+  },
+  {
+    "id": "cap001_evt013",
+    "kind": "inn",
+    "description": "Elion foi à Hospedaria dos Dois Sinos, conheceu Brena Salo, pagou uma noite num quarto simples com moedas obtidas pela música, tocou no salão e recebeu jantar como compensação combinada.",
+    "fact_class": "observed",
+    "source": "ordem do leitor para conseguir hospedagem; cap001.md"
+  },
+  {
+    "id": "cap001_evt014",
+    "kind": "day_end",
+    "description": "Elion ocupou quarto trancável na hospedaria, guardou mochila e vestes, refletiu sobre a Terra e adormeceu no fim de 17 de Brotar, encerrando o primeiro dia.",
+    "fact_class": "observed",
+    "source": "comando explícito de fechar o dia 1 e capítulo 1; cap001.md"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "schema": "eidoryn/chapter-commit-manifest/1.0",
+  "chapter_id": "cap001",
+  "revision_old": 0,
+  "revision_new": 1,
+  "base_checkpoint_logical_sha256": "3599b4d353ec40791b818eaf4cc1cc6a28f0d419eec73742f5e617b4e0a0ec24",
+  "new_checkpoint_logical_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+  "events_count": 14,
+  "last_event_hash": "78a1ab655828e14785a33f97db07357928d023b202c7c281dd5a567876d008b7",
+  "files": {
+    "09_CHECKPOINT_CANONICO.json": "40c9e8848f2d88fdcd20680cc97ee0543b6c911bad16c40395ce7228d49de206",
+    "03_ESTADO_DA_HISTORIA.json": "711c726a7c82cbd604a1de83b664eee32881f93e8da33bdb04da1f9e39b84779",
+    "04_CRONICA_DE_EVENTOS.md": "50b762eecacb2f2719dd2b379eddefe94a95b14f6463d9a162b7d65b5ac7031c",
+    "capitulo_cap001.md": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+    "eventos_cap001.json": "d518045e49a9dc12414cc6b0bb6944c7f55f7d4b64ca2b3b54af2299572d3fe8",
+    "checkpoint_rev001.json": "40c9e8848f2d88fdcd20680cc97ee0543b6c911bad16c40395ce7228d49de206"
+  },
+  "source_pdf": "09_REFERENCIAS/EIDORYN_JORNADA_PDF_2026-11-10.pdf",
+  "bridged_middle_scene": "Edição consolidada de cena narrada no chat. Não é transcrição literal integral.",
+  "closure_confirmed_by_user": true,
+  "wiki_edited": false,
+  "status": "STAGED_UNTIL_DRIVE_HEAD_COMMIT"
+}

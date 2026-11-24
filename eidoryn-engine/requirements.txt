@@ -1,0 +1,7 @@
+# Runtime validated locally except for openai SDK/network (no API key provided).
+fastapi==0.128.2
+uvicorn==0.48.0
+pydantic==2.13.5
+Pillow==12.3.0
+httpx==0.28.1
+openai>=2.0,<3.0

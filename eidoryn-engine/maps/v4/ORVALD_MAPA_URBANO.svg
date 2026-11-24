@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1150" viewBox="0 0 1700 1150">
+<rect width="1700" height="1150" fill="#dce9e9"/>
+ <defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b8d3d5"/><stop offset="1" stop-color="#e4efea"/></linearGradient><linearGradient id="land" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#e7d6b0"/><stop offset="1" stop-color="#c6bc90"/></linearGradient><pattern id="fog" patternUnits="userSpaceOnUse" width="20" height="20" patternTransform="rotate(30)"><path d="M0,0 L0,20" stroke="#6c8e99" stroke-width="3" opacity=".18"/></pattern><filter id="shadow"><feDropShadow dx="3" dy="5" stdDeviation="7" flood-color="#283d44" flood-opacity=".25"/></filter></defs>
+ <rect width="1700" height="1150" fill="url(#sea)"/>
+ <rect x="22" y="20" width="1656" height="96" rx="17" fill="#f9f7ee" stroke="#967b53" stroke-width="3" filter="url(#shadow)"/>
+ <text x="58" y="81" font-family="DejaVu Serif" font-size="37" font-weight="bold" fill="#263e45">ORVALD · A PONTE E AS DUAS MARGENS</text><text x="1645" y="77" text-anchor="end" font-family="DejaVu Sans" font-size="20" fill="#557176">Mapa local de leitura · posições relativas</text>
+ <g opacity=".2" fill="none" stroke="#ffffff" stroke-width="2"><path d="M30 148 q280 -30 540 0 t540 0 t580 0"/><path d="M30 237 q280 -30 540 0 t540 0 t580 0"/><path d="M30 326 q280 -30 540 0 t540 0 t580 0"/><path d="M30 415 q280 -30 540 0 t540 0 t580 0"/><path d="M30 504 q280 -30 540 0 t540 0 t580 0"/><path d="M30 593 q280 -30 540 0 t540 0 t580 0"/><path d="M30 682 q280 -30 540 0 t540 0 t580 0"/><path d="M30 771 q280 -30 540 0 t540 0 t580 0"/><path d="M30 860 q280 -30 540 0 t540 0 t580 0"/><path d="M30 949 q280 -30 540 0 t540 0 t580 0"/></g>
+<path d="M0 420 Q360 360 610 440 Q915 503 1140 431 Q1360 382 1700 472 L1700 658 Q1375 552 1140 620 Q901 696 610 634 Q302 568 0 603Z" fill="#669faf" stroke="#e5f0e9" stroke-width="6"/>
+<path d="M0 475 Q365 410 620 490 Q905 541 1160 497 Q1390 446 1700 530" fill="none" stroke="#b7dbdc" stroke-width="4" opacity=".65"/>
+<path d="M0 552 Q362 498 620 565 Q910 612 1157 565 Q1402 527 1700 591" fill="none" stroke="#b7dbdc" stroke-width="4" opacity=".5"/>
+<path d="M760 170 L940 170 L960 980 L751 980Z" fill="#d2b98b" stroke="#806a51" stroke-width="9"/>
+<path d="M750 470 L962 472 L961 643 L755 633Z" fill="#e7ddc6" stroke="#7e7164" stroke-width="6"/>
+<g fill="#f3ead8" stroke="#8f7a5e" stroke-width="5"><rect x="380" y="220" width="200" height="150" rx="9"/><rect x="1080" y="175" width="245" height="170" rx="9"/><rect x="1090" y="748" width="295" height="192" rx="12"/><rect x="223" y="770" width="278" height="160" rx="12"/><rect x="680" y="175" width="68" height="80" rx="6"/><rect x="950" y="197" width="78" height="82" rx="6"/></g>
+<path d="M230 730 Q500 672 733 758 M979 752 Q1170 679 1410 688" stroke="#a48b62" stroke-width="24" fill="none" stroke-linecap="round"/>
+<path d="M725 323 Q450 298 180 310 M976 320 Q1190 365 1500 330" stroke="#ad8e66" stroke-width="22" fill="none" stroke-linecap="round"/>
+<path d="M365 369 L372 412 M433 368 L448 431 M510 368 L516 431 M1142 345 L1120 432 M1245 345 L1230 425" stroke="#6d977c" stroke-width="15"/>
+
+<text x="858" y="414" font-family="DejaVu Serif" font-size="31" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">PONTE DE ORVALD</text>
+<text x="475" y="280" font-family="DejaVu Serif" font-size="23" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Mercado dos Quatro Ventos</text>
+<text x="1185" y="267" font-family="DejaVu Serif" font-size="24" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Guarnição e pedágios</text>
+<text x="1235" y="834" font-family="DejaVu Serif" font-size="27" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Rua das Oficinas</text>
+<text x="362" y="837" font-family="DejaVu Serif" font-size="27" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Bairro dos Padeiros</text>
+<text x="858" y="852" font-family="DejaVu Serif" font-size="21" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Pátio das Caravanas</text>
+<text x="147" y="560" font-family="DejaVu Serif" font-size="30" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">RIO VEYRA</text>
+<text x="1480" y="564" font-family="DejaVu Serif" font-size="30" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">RIO VEYRA</text>
+<text x="686" y="189" font-family="DejaVu Serif" font-size="18" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Arquivo</text>
+<text x="991" y="206" font-family="DejaVu Serif" font-size="18" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Capela</text>
+<text x="830" y="711" font-family="DejaVu Serif" font-size="22" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Estalagens</text>
+<text x="440" y="674" font-family="DejaVu Serif" font-size="20" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Diques e eclusas</text>
+<rect x="25" y="1046" width="1650" height="80" rx="12" fill="#f8f5e9" stroke="#917b54"/><text x="850" y="1080" font-family="DejaVu Serif" font-size="20" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">O comércio funciona cedo; a água, os trabalhadores e os guardas têm horários próprios.</text><text x="850" y="1110" font-family="DejaVu Serif" font-size="17" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Bairros são posição relativa; este mapa NÃO fixa distâncias de viagens continentais.</text>
+</svg>

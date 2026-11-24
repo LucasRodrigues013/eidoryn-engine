@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1150" viewBox="0 0 2000 1150">
+<rect width="2000" height="1150" fill="#dce9e9"/>
+ <defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b8d3d5"/><stop offset="1" stop-color="#e4efea"/></linearGradient><linearGradient id="land" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#e7d6b0"/><stop offset="1" stop-color="#c6bc90"/></linearGradient><pattern id="fog" patternUnits="userSpaceOnUse" width="20" height="20" patternTransform="rotate(30)"><path d="M0,0 L0,20" stroke="#6c8e99" stroke-width="3" opacity=".18"/></pattern><filter id="shadow"><feDropShadow dx="3" dy="5" stdDeviation="7" flood-color="#283d44" flood-opacity=".25"/></filter></defs>
+ <rect width="2000" height="1150" fill="url(#sea)"/>
+ <rect x="22" y="20" width="1956" height="96" rx="17" fill="#f9f7ee" stroke="#967b53" stroke-width="3" filter="url(#shadow)"/>
+ <text x="58" y="81" font-family="DejaVu Serif" font-size="37" font-weight="bold" fill="#263e45">EIDORYN · ATLAS DA CONCORDÂNCIA</text><text x="1945" y="77" text-anchor="end" font-family="DejaVu Sans" font-size="20" fill="#557176">Cartas públicas conhecidas · Ano 843</text>
+ <g opacity=".2" fill="none" stroke="#ffffff" stroke-width="2"><path d="M30 148 q280 -30 540 0 t540 0 t580 0"/><path d="M30 237 q280 -30 540 0 t540 0 t580 0"/><path d="M30 326 q280 -30 540 0 t540 0 t580 0"/><path d="M30 415 q280 -30 540 0 t540 0 t580 0"/><path d="M30 504 q280 -30 540 0 t540 0 t580 0"/><path d="M30 593 q280 -30 540 0 t540 0 t580 0"/><path d="M30 682 q280 -30 540 0 t540 0 t580 0"/><path d="M30 771 q280 -30 540 0 t540 0 t580 0"/><path d="M30 860 q280 -30 540 0 t540 0 t580 0"/><path d="M30 949 q280 -30 540 0 t540 0 t580 0"/></g>
+<rect x="0" y="145" width="170" height="920" fill="url(#fog)"/><rect x="1800" y="145" width="200" height="920" fill="url(#fog)"/>
+<text x="86" y="555" font-family="DejaVu Serif" font-size="95" font-style="normal" text-anchor="middle" fill="#82959a" stroke="none">?</text><text x="1907" y="555" font-family="DejaVu Serif" font-size="95" font-style="normal" text-anchor="middle" fill="#82959a" stroke="none">?</text>
+<path d="M188 353 Q224 226 362 185 Q512 139 628 202 Q732 146 870 213 Q1032 238 1085 362 Q1147 475 1090 561 Q1161 667 1059 806 Q990 934 835 955 Q728 1032 594 981 Q434 997 330 893 Q196 804 205 684 Q163 593 214 498 Q182 437 188 353Z" fill="url(#land)" stroke="#735e47" stroke-width="6" filter="url(#shadow)"/>
+ <path d="M244 525 Q355 451 432 473 Q458 585 420 714 Q358 767 255 716Z" fill="#91b4a2" opacity=".76"/>
+ <path d="M643 740 Q705 685 783 720 Q882 693 991 785 Q971 931 835 929 Q738 887 645 859Z" fill="#8cae7b" opacity=".78"/>
+ <path d="M848 225 Q1020 280 1078 419 Q1100 566 995 652 Q895 630 851 493Z" fill="#a6a699" opacity=".68"/>
+ <path d="M504 759 Q608 650 700 709 Q762 821 686 934 Q567 923 504 850Z" fill="#c9bb9a" opacity=".7"/>
+ <path d="M492 330 Q609 440 589 539 Q565 590 595 663 Q613 736 557 818" fill="none" stroke="#6eaaae" stroke-width="12" stroke-linecap="round" opacity=".78"/>
+ <path d="M622 388 Q670 449 611 517" fill="none" stroke="#6eaaae" stroke-width="7"/>
+ <path d="M1082 385 l-34 -62 -33 65 33 0z M1000 373 l-35 -65 -34 66 33 0z M940 416 l-36 -64 -38 62 35 0z M1050 447 l-32 -59 -28 60 28 0z M969 490 l-34 -60 -34 60z" fill="#e9e6dc" stroke="#777b7b" stroke-width="4"/>
+ 
+<path d="M1320 307 Q1419 198 1578 202 Q1693 225 1761 353 Q1831 475 1774 603 Q1814 717 1751 829 Q1695 955 1584 987 Q1455 955 1365 835 Q1283 741 1315 637 Q1250 532 1320 307Z" fill="#d9c9a2" stroke="#735e47" stroke-width="6" filter="url(#shadow)"/>
+ <path d="M1364 303 Q1522 232 1707 358 Q1761 475 1702 583 Q1521 626 1364 567Z" fill="#a6a39c" opacity=".63"/>
+ <path d="M1354 627 Q1481 578 1734 637 Q1733 815 1602 942 Q1449 900 1376 824Z" fill="#d7b079" opacity=".58"/>
+ <path d="M1533 605 Q1502 674 1471 723 Q1511 755 1461 828" fill="none" stroke="#6ba8ab" stroke-width="8"/>
+ <path d="M1584 365 l-39 -67 -43 72z M1645 407 l-34 -59 -31 60z" fill="#e8e5db" stroke="#7b7e80" stroke-width="4"/>
+ 
+<ellipse cx="1179" cy="841" rx="42" ry="19" transform="rotate(-24 1179 841)" fill="#dac99d" stroke="#826d56" stroke-width="3"/>
+<ellipse cx="1269" cy="906" rx="28" ry="13" transform="rotate(-24 1269 906)" fill="#dac99d" stroke="#826d56" stroke-width="3"/>
+<ellipse cx="1156" cy="974" rx="20" ry="9" transform="rotate(-24 1156 974)" fill="#dac99d" stroke="#826d56" stroke-width="3"/>
+<ellipse cx="1233" cy="1017" rx="14" ry="6" transform="rotate(-24 1233 1017)" fill="#dac99d" stroke="#826d56" stroke-width="3"/>
+<ellipse cx="1280" cy="984" rx="25" ry="12" transform="rotate(-24 1280 984)" fill="#dac99d" stroke="#826d56" stroke-width="3"/>
+<ellipse cx="1360" cy="1033" rx="20" ry="9" transform="rotate(-24 1360 1033)" fill="#dac99d" stroke="#826d56" stroke-width="3"/>
+<ellipse cx="1176" cy="1040" rx="14" ry="6" transform="rotate(-24 1176 1040)" fill="#dac99d" stroke="#826d56" stroke-width="3"/>
+<ellipse cx="1276" cy="829" rx="40" ry="18" transform="rotate(-24 1276 829)" fill="#dac99d" stroke="#826d56" stroke-width="3"/>
+<ellipse cx="1359" cy="895" rx="26" ry="12" transform="rotate(-24 1359 895)" fill="#dac99d" stroke="#826d56" stroke-width="3"/>
+<g stroke="#a27950" stroke-width="4" opacity=".72" stroke-dasharray="13 12" fill="none"><path d="M367 672 Q520 542 612 561 T816 522 Q913 491 1005 549"/><path d="M816 522 Q805 634 728 783"/><path d="M1021 549 Q1182 612 1410 647"/></g>
+<text x="615" y="255" font-family="DejaVu Serif" font-size="50" font-style="normal" text-anchor="middle" fill="#3e574d" stroke="none">ILDARA</text>
+<text x="1532" y="259" font-family="DejaVu Serif" font-size="46" font-style="normal" text-anchor="middle" fill="#4e514b" stroke="none">NÉVORA</text>
+<text x="314" y="475" font-family="DejaVu Serif" font-size="29" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Caldria</text>
+<text x="737" y="419" font-family="DejaVu Serif" font-size="35" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Valemir</text>
+<text x="954" y="303" font-family="DejaVu Serif" font-size="32" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Dravun</text>
+<text x="865" y="756" font-family="DejaVu Serif" font-size="33" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Letha</text>
+<text x="600" y="801" font-family="DejaVu Serif" font-size="28" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Novácria</text>
+<text x="1540" y="505" font-family="DejaVu Serif" font-size="33" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Asterfall</text>
+<text x="1561" y="762" font-family="DejaVu Serif" font-size="34" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Namar</text>
+<text x="1257" y="1070" font-family="DejaVu Serif" font-size="28" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">TALASSAR</text>
+<circle cx="367" cy="672" r="7" fill="#173950" stroke="white" stroke-width="3"/><text x="379" y="662" font-family="DejaVu Serif" font-size="17" font-style="normal" text-anchor="start" fill="#324a45" stroke="none">Sereia Cinzenta</text>
+<circle cx="612" cy="561" r="7" fill="#173950" stroke="white" stroke-width="3"/><text x="624" y="551" font-family="DejaVu Serif" font-size="17" font-style="normal" text-anchor="start" fill="#324a45" stroke="none">Arden</text>
+<circle cx="816" cy="522" r="7" fill="#173950" stroke="white" stroke-width="3"/><text x="828" y="512" font-family="DejaVu Serif" font-size="17" font-style="normal" text-anchor="start" fill="#324a45" stroke="none">Orvald · início</text>
+<circle cx="778" cy="425" r="7" fill="#173950" stroke="white" stroke-width="3"/><text x="790" y="415" font-family="DejaVu Serif" font-size="17" font-style="normal" text-anchor="start" fill="#324a45" stroke="none">Havendre</text>
+<circle cx="1005" cy="549" r="7" fill="#173950" stroke="white" stroke-width="3"/><text x="1017" y="539" font-family="DejaVu Serif" font-size="17" font-style="normal" text-anchor="start" fill="#324a45" stroke="none">Khazar</text>
+<circle cx="728" cy="783" r="7" fill="#173950" stroke="white" stroke-width="3"/><text x="740" y="773" font-family="DejaVu Serif" font-size="17" font-style="normal" text-anchor="start" fill="#324a45" stroke="none">Prisma</text>
+<circle cx="917" cy="857" r="7" fill="#173950" stroke="white" stroke-width="3"/><text x="929" y="847" font-family="DejaVu Serif" font-size="17" font-style="normal" text-anchor="start" fill="#324a45" stroke="none">Coroal</text>
+<circle cx="1553" cy="590" r="7" fill="#173950" stroke="white" stroke-width="3"/><text x="1565" y="580" font-family="DejaVu Serif" font-size="17" font-style="normal" text-anchor="start" fill="#324a45" stroke="none">Observatório</text>
+<circle cx="1504" cy="835" r="7" fill="#173950" stroke="white" stroke-width="3"/><text x="1516" y="825" font-family="DejaVu Serif" font-size="17" font-style="normal" text-anchor="start" fill="#324a45" stroke="none">Ravia</text>
+<circle cx="1260" cy="917" r="7" fill="#173950" stroke="white" stroke-width="3"/><text x="1272" y="907" font-family="DejaVu Serif" font-size="17" font-style="normal" text-anchor="start" fill="#324a45" stroke="none">Maralma</text>
+<g stroke="#3c5c65" stroke-width="3" fill="none"><circle cx="1870" cy="916" r="62"/><path d="M1870 840 L1870 992 M1794 916 L1946 916"/><path d="M1870 850 l-13 35 13 -10 13 10z" fill="#3c5c65"/></g><text x="1870" y="830" font-family="DejaVu Serif" font-size="23" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">N</text>
+<rect x="22" y="1087" width="1956" height="43" rx="8" fill="#f6f4e9" stroke="#a9a28f"/><text x="48" y="1114" font-family="DejaVu Serif" font-size="17" font-style="normal" text-anchor="start" fill="#324a45" stroke="none">Carta de rotas • ilhas além das cartas e oceanos extremos omitidos • desenho esquemático, não para medir distâncias</text>
+</svg>

@@ -1,0 +1,70 @@
+{
+  "schema": "eidoryn/adventure-arcs/4.6",
+  "classification": "EDITORIAL_DIRECTION_ONLY_NOT_NEW_CANON",
+  "world": "EIDORYN — A SEXTA LEI",
+  "core_promise": "Fantasia isekai épica de escolhas livres, povos e reinos extraordinários, vínculos complexos, descoberta, grandes feitos e CREATION irrestrito; nunca um simulador de exploração ou de tarefas",
+  "arcs": [
+    {
+      "id": "arc_liberdade_pertencimento", "name": "Ser livre e pertencer", "kind": "personal", "status": "emerging",
+      "source": "cap001 rev001; CAP002/CAP003/CAP004 DRAFT: hospedaria, estudo, documentos e vínculos",
+      "source_class": "draft", "motif": "Um recém-chegado capaz de criar matéria precisa escolher o que quer viver, sem dever sua existência a um roteiro",
+      "stake": "O significado de vínculos, identidade e liberdade, sem promessa de recompensa ou obrigação",
+      "involved_locations": ["loc_dois_sinos", "loc_casa_letras", "loc_passagem"],
+      "independent_actors": ["npc_brena", "npc_iria", "npc_enni", "npc_oriana"],
+      "potential_developments": ["Elion pode escolher criar raízes ou partir", "Instituições têm exigências próprias", "Relações podem amadurecer ou esfriar sem obrigação de reciprocidade"],
+      "predetermined_outcome": false, "forced_participation": false
+    },
+    {
+      "id": "arc_veyra_e_estradas", "name": "As rotas de um mundo enorme", "kind": "regional", "status": "emerging",
+      "source": "01_MUNDO_E_CANONE.md; CAP003/CAP004 DRAFT sobre rotas, Veyra, cidades, Dami e Vesla",
+      "source_class": "draft", "motif": "Fronteiras, culturas e jornadas feitas de escolhas, perigos plausíveis e maravilhas desconhecidas",
+      "stake": "Oportunidades de viajar, criar alianças e conhecer histórias que existem longe de Elion",
+      "involved_locations": ["loc_patio_caravanas", "loc_ribeira_ninhos", "loc_casa_letras", "loc_horta_varzea"],
+      "independent_actors": ["npc_dami", "npc_vesla", "npc_enni"],
+      "potential_developments": ["Explorar povoados, regiões ou continentes quando quiser", "Dami busca autonomia profissional sem depender de Elion", "Condições de rios e estradas têm consequências econômicas"],
+      "predetermined_outcome": false, "forced_participation": false
+    },
+    {
+      "id": "arc_arco_e_memoria", "name": "O que as pedras recordam", "kind": "mythic", "status": "latent",
+      "source": "01_MUNDO_E_CANONE.md § Arco Antigo; CAP004 DRAFT visita sem interpretação definitiva",
+      "source_class": "lore", "motif": "Marcas, histórias contraditórias, ruínas e a profundidade histórica de Eidoryn",
+      "stake": "Possibilidade de descobrir verdades parciais, erros de tradição e grandes histórias antigas",
+      "involved_locations": ["loc_arco_antigo", "loc_casa_letras"],
+      "independent_actors": ["npc_enni"],
+      "potential_developments": ["Investigações de origem possível, sem resposta artificial", "Debates entre estudiosos", "Elion pode jamais investigar e isso não encerra o mundo"],
+      "predetermined_outcome": false, "forced_participation": false,
+      "no_secret_solution_authored": true
+    },
+    {
+      "id": "arc_criar_e_transformar", "name": "A cidade que poderá nascer", "kind": "creative", "status": "latent",
+      "source": "Contrato CREATION v4.2; CAP003/CAP004 DRAFT: oficina, canais e direitos de água",
+      "source_class": "draft", "motif": "Criar não é só fabricar coisas; é transformar a vida das pessoas com ou sem a aprovação de todas elas",
+      "stake": "Obras, cidades, vilas, comunidades, alianças, limites sociais e consequências positivas ou controversas",
+      "involved_locations": ["loc_oficina_roldanas", "loc_horta_varzea", "loc_ribeira_ninhos"],
+      "independent_actors": ["npc_hadrik", "npc_neli", "npc_vesla"],
+      "potential_developments": ["Se Elion desejar, estudar uma obra com habitantes", "A comunidade pode discordar de suas prioridades", "CREATION não sofre imposto mágico ou cooldown arbitrário"],
+      "predetermined_outcome": false, "forced_participation": false
+    },
+    {
+      "id": "arc_musica_que_viaja", "name": "A companhia e os caminhos", "kind": "relational", "status": "emerging",
+      "source": "cap001 rev001; CAP003 DRAFT, Malvi deseja companhia e Soren é prudente",
+      "source_class": "draft", "motif": "Arte, amizade, rivalidade, escolhas econômicas, vida itinerante e personalidades distintas",
+      "stake": "Uma possível aventura artística, construída ou não com Elion",
+      "involved_locations": ["loc_praca_copas", "loc_dois_sinos"],
+      "independent_actors": ["npc_malvi", "npc_soren"],
+      "potential_developments": ["Malvi pode buscar seus próprios contratos", "Soren pode discordar da viagem", "Elion pode colaborar, ignorar, sair ou criar outra coisa"],
+      "predetermined_outcome": false, "forced_participation": false
+    },
+    {
+      "id": "arc_sexta_lei_horizonte", "name": "O horizonte da Sexta Lei", "kind": "world", "status": "latent",
+      "source": "01_MUNDO_E_CANONE.md; EIDORYN_CONTRATO_PODERES_V4_2.json; proposta editorial v4.3",
+      "source_class": "lore", "motif": "Mistérios de origem do Observador e da Sexta Lei, sem revelar respostas que não estão estabelecidas",
+      "stake": "Escala mítica a ser encontrada pelas jornadas, histórias, povos e escolhas; não uma profecia obrigatória",
+      "involved_locations": ["loc_arco_antigo", "loc_casa_letras"],
+      "independent_actors": [],
+      "potential_developments": ["Vestígios culturais fundamentados, sem inventar solução", "O Observador pode não saber e admitir limites", "Os mistérios podem permanecer além do horizonte atual"],
+      "predetermined_outcome": false, "forced_participation": false,
+      "no_secret_solution_authored": true
+    }
+  ]
+}

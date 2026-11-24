@@ -1,0 +1,107 @@
+{
+  "schema": "eidoryn/causal-index/4.6",
+  "status": "DRAFT_SUPPORTING_INDEX_NOT_CANON",
+  "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+  "events": [
+    {
+      "id": "cap004_evt001",
+      "description": "Elion acordou no quarto na manhã de 20 de Brotar; permaneceu hospedado na segunda noite da reserva semanal.",
+      "source_scene_id": "cap004_scene01",
+      "classification": "draft"
+    },
+    {
+      "id": "cap004_evt002",
+      "description": "Brena entregou comprovante escrito de estadia a partir de 17 de Brotar e de reserva paga até manhã de 26 de Brotar; deixou claro que não atesta nascimento ou procedência.",
+      "source_scene_id": "cap004_scene02",
+      "classification": "draft"
+    },
+    {
+      "id": "cap004_evt003",
+      "description": "Elion declarou extravio de documentos e procedência distante; Oriana Vale registrou declaração e dados declarados, com comprovação de hospedagem; ele recebeu via com protocolo. NÃO equivale a cidadania ou identificação universal.",
+      "source_scene_id": "cap004_scene03",
+      "classification": "draft"
+    },
+    {
+      "id": "cap004_evt004",
+      "description": "Elion observou passagem do capitão e inferiu tratar-se de Rovan Hel, sem apresentação formal. Discussão de tarifas permaneceu assunto ativo dos guardas.",
+      "source_scene_id": "cap004_scene03",
+      "classification": "draft"
+    },
+    {
+      "id": "cap004_evt005",
+      "description": "Elion caminhou pelo Pátio das Caravanas e pela saída rural de Orvald, observou ofícios de trato de animais e a paisagem do vale do rio Veyra.",
+      "source_scene_id": "cap004_scene04",
+      "classification": "draft"
+    },
+    {
+      "id": "cap004_evt006",
+      "description": "Elion conheceu Vesla Rio na Horta da Várzea e aprendeu sobre comportas, gravidade, acordos de água compartilhada, marcas de cheias e rotas rurais. Convite informal para retornar, sem emprego nem obrigação.",
+      "source_scene_id": "cap004_scene05",
+      "classification": "draft"
+    },
+    {
+      "id": "cap004_evt007",
+      "description": "Elion usou discretamente comida e água da mochila para almoçar e observou a correnteza variável do Veyra. CREATION não foi revelado.",
+      "source_scene_id": "cap004_scene06",
+      "classification": "draft"
+    },
+    {
+      "id": "cap004_evt008",
+      "description": "Elion conheceu Dami Suor, barqueira/cartógrafa aprendiz; conversaram sobre correntezas, embarcações e mapas. Ela retomou seu trabalho após o encontro.",
+      "source_scene_id": "cap004_scene06",
+      "classification": "draft"
+    },
+    {
+      "id": "cap004_evt009",
+      "description": "Elion examinou, sem tocar ou alterar, o Arco da Ponte Antiga. Ouviu de um pescador interpretações divergentes de suas marcas, sem conclusão factual definitiva.",
+      "source_scene_id": "cap004_scene07",
+      "classification": "draft"
+    },
+    {
+      "id": "cap004_evt010",
+      "description": "Elion estudou leitura de documentos com Iria Fen e reconheceu termos relevantes ao seu protocolo, incluindo diferença entre procedência declarada e comprovada.",
+      "source_scene_id": "cap004_scene08",
+      "classification": "draft"
+    },
+    {
+      "id": "cap004_evt011",
+      "description": "Elion consultou com Enni Del mapas e livros sobre Valemir, rotas, rios, Ildara, Névora, Talassar e diversidade cultural, avançando lentamente na leitura.",
+      "source_scene_id": "cap004_scene09",
+      "classification": "draft"
+    },
+    {
+      "id": "cap004_evt012",
+      "description": "Elion voltou à hospedaria, contou a Brena do protocolo e adormeceu no quarto; Dia 4 terminou às 20:47. Nenhuma escolha do Dia 5 foi executada.",
+      "source_scene_id": "cap004_scene10",
+      "classification": "draft"
+    }
+  ],
+  "documented_or_editorially_traceable_links": [
+    {
+      "cause": "cap004_evt002",
+      "effect": "cap004_evt003",
+      "rationale": "Brena wrote the lodging confirmation that supported Oriana documentation",
+      "status": "REVIEWABLE_LINK_NOT_NEW_EVENT"
+    },
+    {
+      "cause": "cap004_evt003",
+      "effect": "cap004_evt010",
+      "rationale": "Iria used the document from the guard to teach terms",
+      "status": "REVIEWABLE_LINK_NOT_NEW_EVENT"
+    },
+    {
+      "cause": "cap004_evt005",
+      "effect": "cap004_evt006",
+      "rationale": "Elion walked into the rural area and met Vesla",
+      "status": "REVIEWABLE_LINK_NOT_NEW_EVENT"
+    },
+    {
+      "cause": "cap004_evt007",
+      "effect": "cap004_evt008",
+      "rationale": "The river outing led to Dami encounter",
+      "status": "REVIEWABLE_LINK_NOT_NEW_EVENT"
+    }
+  ],
+  "unproven_future_effects": [],
+  "no_offscreen_events_committed": true
+}

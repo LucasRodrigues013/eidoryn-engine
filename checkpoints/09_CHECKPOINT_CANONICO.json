@@ -1,0 +1,373 @@
+{
+  "schema": "eidoryn/free-chat-checkpoint/1.0",
+  "world_id": "eidoryn",
+  "world_version": "4.2.0-preproduction",
+  "revision": 1,
+  "status": "ACTIVE",
+  "committed_chapters": [
+    "cap001"
+  ],
+  "last_chapter_id": "cap001",
+  "event_count": 14,
+  "last_event_hash": "78a1ab655828e14785a33f97db07357928d023b202c7c281dd5a567876d008b7",
+  "state": {
+    "schema": "eidoryn/free-chat-state/1.0",
+    "world_id": "eidoryn",
+    "world_version": "4.2.0-preproduction",
+    "is_authoritative_for": "player_campaign_state_mirror_of_checkpoint",
+    "status": "ACTIVE",
+    "revision": 1,
+    "saved_chapters": 1,
+    "event_count": 14,
+    "last_event_hash": "78a1ab655828e14785a33f97db07357928d023b202c7c281dd5a567876d008b7",
+    "opening_reference": {
+      "year": 843,
+      "month": "Brotar",
+      "day": 17,
+      "time": "07:20",
+      "season": "Primavera",
+      "region": "Valemir",
+      "starting_place": "Ponte de Orvald",
+      "location_id": "loc_passagem",
+      "scene_started": true,
+      "time_advanced": true
+    },
+    "protagonist": {
+      "name": "Elion",
+      "age": 29,
+      "appearance": "1,80m; corpo saudável, atlético e estruturado; sem barba, aparência bonita; corte de cabelo específico não definido",
+      "origin": "Terra contemporânea; viajante em Eidoryn",
+      "personality": "Expressivo, brincalhão, exuberante e forte; coração generoso; protege pessoas, coerente quando sério; inspiração temperamental em Lloyd Frontera, sem copiar identidade",
+      "values": [
+        "cuidar de pessoas acima de objetos",
+        "agir conforme a própria noção do certo",
+        "preservar liberdade e vínculos"
+      ],
+      "points": null,
+      "determinations": [
+        "aprender costumes locais",
+        "sobreviver com autonomia",
+        "ocultar CREATION até escolher quando e a quem revelá-la"
+      ],
+      "selected_skill": "CREATION",
+      "skills_allowed": [
+        "METEOR",
+        "TIME STOP",
+        "DRAGON LORD",
+        "CREATION",
+        "INFINITE TREASURY"
+      ],
+      "height_m": 1.8,
+      "experience": [
+        "treinamento e experiências militares",
+        "corrida",
+        "academia",
+        "camping",
+        "conhecimentos gerais e cultura nerd",
+        "músico profissional; conhece amplamente instrumentos e faz apresentações privadas"
+      ],
+      "relationship_history": "Referiu-se a parceira no perfil de origem, sem identidade/condição no mundo ficcional determinadas."
+    },
+    "player_consent": {
+      "world_start": true,
+      "skill_selection_confirmed": true
+    },
+    "inventory": [
+      {
+        "id": "inv_bolsa_elion",
+        "type": "creation_artifact",
+        "name": "Mochila dimensional discreta",
+        "properties": [
+          "aparência de mochila comum de lona e couro",
+          "armazenamento muito vasto",
+          "recuperação por pensamento",
+          "interface para CREATION de itens locais",
+          "acesso exclusivo a Elion",
+          "inspeção por terceiros mostra mochila comum",
+          "recuperação pelo dono concebida"
+        ],
+        "visibility": "secret",
+        "origin": "CREATION",
+        "observed_tested": [
+          "criação de objetos e guarda/retirada por intenção"
+        ],
+        "not_a_second_inaugural_skill": true
+      },
+      {
+        "id": "inv_vestuário_elion",
+        "type": "creation_artifact",
+        "name": "Conjunto de viagem preto com detalhes dourados",
+        "components": [
+          "camisa interna",
+          "túnica",
+          "calça",
+          "botas",
+          "sobretudo com capuz"
+        ],
+        "properties": [
+          "aparência discreta de viajante",
+          "conforto para movimento",
+          "defesa extraordinária desejada/materializada, grau ainda desconhecido pelo protagonista"
+        ],
+        "visibility": "public_appearance_private_power",
+        "origin": "CREATION"
+      },
+      {
+        "id": "inv_roupas_antigas",
+        "name": "Roupas da Terra originais",
+        "storage": "Mochila dimensional"
+      },
+      {
+        "id": "inv_provisoes",
+        "name": "Itens criados de teste",
+        "items": [
+          "maçã parcialmente consumida",
+          "pedra guardada",
+          "água",
+          "corda",
+          "ferramenta pequena",
+          "moeda local criada, não utilizada no comércio"
+        ],
+        "storage": "Mochila dimensional"
+      },
+      {
+        "id": "inv_moedas_ganhas",
+        "name": "Moedas locais ganhas na música",
+        "note": "Parte usada para pagar uma diária; saldo remanescente pequeno, sem valor numérico estabelecido"
+      },
+      {
+        "id": "inv_chave_hospedaria",
+        "name": "Chave de quarto da Hospedaria dos Dois Sinos",
+        "custody": "temporária, devolução ao deixar hospedaria"
+      }
+    ],
+    "player_relationships": [
+      {
+        "npc_id": "npc_tessa",
+        "name": "Tessa Varn",
+        "type": "amizade nascente",
+        "basis": "sopa e pão oferecidos, lavar tigelas, despedida amigável",
+        "known_to_pc": true
+      },
+      {
+        "npc_id": "npc_malvi_copa",
+        "name": "Malvi Copa",
+        "type": "colaboração musical inicial",
+        "basis": "tocaram em conjunto, divisão justa de gorjetas e indicação de possibilidade de hospedaria",
+        "known_to_pc": true
+      },
+      {
+        "npc_id": "npc_soren_orvald",
+        "name": "Soren",
+        "type": "conhecido musical",
+        "basis": "flautista que acompanhou Elion e Malvi na praça",
+        "known_to_pc": true
+      },
+      {
+        "npc_id": "npc_brena_salo",
+        "name": "Brena Salo",
+        "type": "hóspede/patroa ocasional",
+        "basis": "pagamento de diária, apresentação em troca de jantar, proposta de conversar sobre shows futuros sem compromisso",
+        "known_to_pc": true
+      },
+      {
+        "npc_id": "npc_oriana",
+        "name": "Oriana Vale",
+        "type": "avistada, sem relação direta",
+        "basis": "observação do posto de guarda e informação de Tessa",
+        "known_to_pc": true
+      },
+      {
+        "npc_id": "npc_rovan",
+        "name": "Rovan Hel",
+        "type": "mencionado, não conhecido",
+        "basis": "informação de Tessa",
+        "known_to_pc": true
+      }
+    ],
+    "discovered_locations": [
+      {
+        "id": "loc_passagem",
+        "name": "Ponte de Orvald",
+        "region": "Valemir",
+        "first_seen": "843-01-17"
+      },
+      {
+        "id": "loc_tessa_forno",
+        "name": "Cozinha e forno de Tessa",
+        "region": "Orvald",
+        "first_seen": "843-01-17"
+      },
+      {
+        "id": "loc_patio_velas",
+        "name": "Pátio das Velas",
+        "region": "Orvald",
+        "first_seen": "843-01-17"
+      },
+      {
+        "id": "loc_praca_copas",
+        "name": "Praça das Copas",
+        "region": "Orvald",
+        "first_seen": "843-01-17"
+      },
+      {
+        "id": "loc_ribeira_ninhos",
+        "name": "Ribeira dos Ninhos",
+        "region": "Orvald",
+        "first_seen": "843-01-17"
+      },
+      {
+        "id": "loc_dois_sinos",
+        "name": "Hospedaria dos Dois Sinos",
+        "region": "Orvald",
+        "first_seen": "843-01-17"
+      },
+      {
+        "id": "loc_casa_letras",
+        "name": "Casa das Letras",
+        "region": "Orvald",
+        "visibility": "fachada / indicação"
+      },
+      {
+        "id": "loc_oficina_roldanas",
+        "name": "Oficina das Roldanas",
+        "region": "Orvald",
+        "visibility": "fachada / exterior"
+      }
+    ],
+    "player_knowledge": [
+      {
+        "statement": "Está nas Cidades Livres de Orvald, em Valemir; o rio é o Veyra",
+        "provenance": "Tessa + observação"
+      },
+      {
+        "statement": "Compreende fala local mas ainda não domina leitura em valar e não sabe explicar a tradução",
+        "provenance": "experiência direta"
+      },
+      {
+        "statement": "Existe tensão tributária de ponte e jurisdições diferentes; não possui leitura exata das ordens",
+        "provenance": "Tessa + observação; ainda incompleto"
+      },
+      {
+        "statement": "Praça das Copas tem músicos; Casa das Letras ensina; Hospedaria dos Dois Sinos hospeda viajantes e tem apresentações",
+        "provenance": "Tessa, Malvi, exploração, Brena"
+      },
+      {
+        "statement": "Arcana cotidiana depende de práticas, materiais e manutenção; não conhece todas as regras",
+        "provenance": "Tessa + artesão da rua"
+      },
+      {
+        "statement": "Com CREATION pode materializar objetos e interfaces projetadas; mochila funciona para testes comuns",
+        "provenance": "uso próprio; Observador"
+      },
+      {
+        "statement": "Roupa foi concebida para proteção extraordinária, sem teste de resistência realizado",
+        "provenance": "intenção e criação própria; alcance desconhecido"
+      }
+    ],
+    "consequences": [
+      {
+        "id": "cons_quarto_pago",
+        "description": "Quarto simples pago por uma noite na Hospedaria dos Dois Sinos, com acesso ao banho e jantar em troca de música",
+        "duration": "noite 17-18 Brotar 843"
+      },
+      {
+        "id": "cons_primeiros_contatos",
+        "description": "Começou relações cordiais com Tessa, Malvi, Soren e Brena; nenhuma promessa duradoura"
+      },
+      {
+        "id": "cons_sigilo",
+        "description": "CREATION não foi revelado publicamente nem atribuído a Elion por testemunha"
+      }
+    ],
+    "active_campaign_arcs": [
+      {
+        "id": "arc_pertencimento_orvald",
+        "name": "Encontrar lugar e construir vínculos em Orvald",
+        "status": "aberto_sem_missão_obrigatória"
+      },
+      {
+        "id": "arc_conhecer_magia",
+        "name": "Aprender leitura, magia e costumes locais",
+        "status": "aberto"
+      },
+      {
+        "id": "arc_creation_sigilo",
+        "name": "Uso discreto e consciente da habilidade CREATION",
+        "status": "decisão_de_elion"
+      }
+    ],
+    "last_canon_chapter": "cap001",
+    "storage": {
+      "strategy": "ChatGPT Project para fontes estaveis; Library EIDORYN_A_SEXTA_LEI para checkpoint e espelhos; backup local opcional",
+      "autosave_live": false,
+      "library_multi_file_atomic_commit": false,
+      "cloud_backend_online": false,
+      "github_connected_write": false,
+      "supabase_online": false,
+      "cross_chat_memory_requires_explicit_read_and_verified_write": true,
+      "checkpoint_file": "09_CHECKPOINT_CANONICO.json"
+    },
+    "do_not_auto_mutate": [
+      "character_creation",
+      "skill_selection",
+      "world_start",
+      "retroactive_facts"
+    ],
+    "comment": "Cânone v4.2 em PRE_GAME; revisão 0; personagem e poder NÃO escolhidos; calendário de Eidoryn não avança pela data real.",
+    "power_contract_version": "4.2.0",
+    "narrative_addendum_version": "4.2.0",
+    "canonical_checkpoint": "09_CHECKPOINT_CANONICO.json",
+    "current_position": {
+      "year": 843,
+      "month": "Brotar",
+      "day": 17,
+      "time_label": "noite, dormindo",
+      "continent": "Ildara",
+      "region": "Valemir",
+      "political_authority": "Cidades Livres de Orvald",
+      "place": "Hospedaria dos Dois Sinos",
+      "sub_location": "quarto pago no andar superior"
+    },
+    "save_protocol_version": "4.4.0",
+    "current_scene": {
+      "location": "Hospedaria dos Dois Sinos, Orvald, Valemir",
+      "time_label": "17 de Brotar, ano 843 — noite, depois de adormecer (hora exata não fixada)",
+      "chapter": "cap001",
+      "date": {
+        "year": 843,
+        "month": "Brotar",
+        "day": 17,
+        "period": "noite"
+      },
+      "next_draft_day": {
+        "year": 843,
+        "month": "Brotar",
+        "day": 18,
+        "period": "manhã"
+      }
+    },
+    "editorial_runtime_version": "4.4.0"
+  },
+  "chronicle_markdown": "# EIDORYN — Registro de acontecimentos canônicos\n\n## Revisão: 0 · Pré-jogo\n\n**Nenhum capítulo narrativo iniciado. Nenhuma escolha feita. Nenhum evento concluído.**\n\nA cada fechamento confirmado, adicionar aqui um registro por capítulo com: ID único, revisão anterior/nova, data e hora inicial/final, localização, decisões, fatos observados, consequências, relações alteradas, conflitos avançados, descobertas, rumores com fonte e pendências.\n\nSomente fatos confirmados pelo jogador e pelo registro são canônicos. Rascunhos e sugestões não são eventos.\n\n---\n\n## Template de evento (não preenchido)\n\n```text\n[ID do capítulo / revisão]\nData e hora em Eidoryn:\nLocal:\nCena literária arquivada:\nEscolhas decisivas do protagonista:\nAções e falas de terceiros:\nConsequências verificáveis:\nO que o protagonista sabe:\nO que continua rumor:\nAlterações de relacionamento/inventário:\nRelógios das facções afetados:\nPendências:\nHash/fonte do registro (se houver):\n```\n\n## cap001 · Revisão 001 · O Peso do Mundo\n\n- **Início:** 843, 17 de Brotar, 07:20, Ponte de Orvald (Valemir, Ildara). **Fim:** noite do mesmo dia, Hospedaria dos Dois Sinos, Orvald. O minuto final não foi observado.\n- **Protagonista e vontade do leitor:** Elion, 29 anos, origem Terra contemporânea; CREATION escolhida e confirmada; intenção de manter o poder oculto inicialmente; decide conhecer músicos, explorar costumes e obter quarto antes de encerrar o dia.\n- **Cena literária integralizada:** `cap001.md`, edição consolidada; fonte de abertura: PDF da jornada (p. 8–32); continuação intermediária reconstituída dos diálogos no chat; fechamento da tarde/noite produzido no comando do leitor.\n- **Fatos vistos:** Elion conhece Tessa Varn e trabalha na cozinha em troca de acolhimento; usa banheiro local; cria mochila dimensional de acesso exclusivo via CREATION e traje preto/dourado com defesa excepcional não aferida; conversa com Observador; toca com Malvi Copa e Soren na Praça das Copas; observa comércio, mapas e magia cotidiana; encontra Brena Salo, paga quarto e toca no salão em troca de jantar; adormece no quarto.\n- **Locais observados:** Ponte de Orvald, padaria/cozinha de Tessa, Pátio das Velas, Praça das Copas, Ribeira dos Ninhos, entorno do posto de guarda e Casa das Letras, Hospedaria dos Dois Sinos. Oficina das Roldanas observada do exterior.\n- **Conhecimentos do personagem:** idioma oral local compreendido sem causa conhecida; leitura local ainda não dominada; noções de Orvald e Valemir, pedágios de cargas, trabalho, magia funcional, bairros, hospedagem e moedas por observação. Não sabe segredos de direção.\n- **Relações:** Tessa Varn — acolhimento e gratidão; Malvi Copa — respeito artístico inicial; Soren — colaboração musical breve; Brena Salo — relação cordial de hóspede remunerado; Oriana Vale vista à distância; Rovan Hel apenas mencionado.\n- **Inventário:** mochila dimensional criada, roupa de viajante de preto/dourado com defesa criada não medida, roupas de chegada guardadas, maçã parcialmente consumida, pedra, água, corda, ferramenta, moeda criada não utilizada, moedas legitimamente ganhas e reduzidas pelo pagamento, chave do quarto sob guarda temporária.\n- **Consequências:** noite garantida com quarto pago; contatos musicais e reputação inicial local limitada aos presentes; CREATION não exposto a testemunhas em Orvald; nenhuma dívida ou promessa de emprego duradouro.\n- **Rumores/pedidos não resolvidos:** tarifas contraditórias da ponte (Tessa e observação), farinha atrasada (Tessa), política de Auren/Miravel (explicação de Tessa), dúvidas sobre moeda criada, escrita local e alcance do vestuário.\n- **Avanço autônomo:** comércio, trabalho, música e atividades cotidianas transcorrem; nenhuma crise regional foi declarada ou resolvida sem evidência.\n- **Abertura seguinte:** 18 de Brotar de 843, pela manhã, ainda na Hospedaria dos Dois Sinos, para o rascunho de cap002; o capítulo 1 termina na noite anterior.\n",
+  "static_source_hashes": {
+    "01_MUNDO_E_CANONE.md": "b2b017db44f88c279580f83dc470573c51e4a36384569fc8dd2cdee2558472e7",
+    "02_NARRACAO_E_PROTAGONISTA.md": "11eab4bb90b54542f6ac65ad62c712f5d95f0dac279c34fdd9e0bf9d69ceffeb",
+    "07_ATUALIZACAO_PROJETO_V4_2.md": "d1405010808d44f0bc5bb5c2e09945fc29c6726e6a79d3e28a127ee0080c2837",
+    "08_CONTRATO_PODERES_V4_2.json": "4eede53a7f48c33f9867d6f19be7fcf93b8a71d2fce73dfcbe602b2f55e37369"
+  },
+  "editorial_policy": {
+    "priority": [
+      "user_explicit_confirmed_choices_and_committed_campaign_facts",
+      "v4.2_addendum_and_power_contract",
+      "v4.1_world_and_narration",
+      "demonstrations_and_rumors"
+    ],
+    "keep_director_secrets_out_of_project": true,
+    "no_automatic_chapter_saving": true,
+    "checkpoint_is_primary": true
+  },
+  "commit_status": "CANONICAL_ONLY_WHEN_HEAD_REVISION_POINTS_HERE",
+  "checkpoint_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+  "editorial_runtime_version": "4.4.0"
+}

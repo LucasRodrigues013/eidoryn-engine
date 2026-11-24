@@ -1,0 +1,1060 @@
+{
+  "schema": "eidoryn/world-registry/4.5",
+  "version": "4.5.0",
+  "world_id": "eidoryn",
+  "base_revision": 1,
+  "base_checkpoint_hash": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+  "authority": "SUPPORTING_CONTEXT_NOT_CANONICAL_CHECKPOINT",
+  "canon_last_position": {
+    "year": 843,
+    "month": "Brotar",
+    "day": 17,
+    "time_label": "noite, dormindo",
+    "continent": "Ildara",
+    "region": "Valemir",
+    "political_authority": "Cidades Livres de Orvald",
+    "place": "Hospedaria dos Dois Sinos",
+    "sub_location": "quarto pago no andar superior"
+  },
+  "last_draft_position": {
+    "chapter": "cap003",
+    "day": 19,
+    "month": "Brotar",
+    "year": 843,
+    "location_id": "loc_dois_sinos",
+    "time": "21:08",
+    "status": "DRAFT_NON_CANON"
+  },
+  "draft_sources": [
+    {
+      "chapter": "cap002",
+      "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+      "base_revision": 1,
+      "status": "DRAFT_NON_CANON"
+    },
+    {
+      "chapter": "cap003",
+      "source": "CAP003_DIA3_RASCUNHO_20261110.md",
+      "base_revision": 1,
+      "status": "DRAFT_NON_CANON"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "npc_tessa",
+      "name": "Tessa Varn",
+      "location_id": "loc_tessa_forno",
+      "role": "padeira e organizadora de cozinha",
+      "goals": [
+        "proteger os aprendizes do forno"
+      ],
+      "worries": [
+        "licença e farinha atrasada"
+      ],
+      "voice": "afeto prático e respostas rápidas; fala alto quando receosa",
+      "last_observed": "17 Brotar, acolheu Elion",
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001"
+      },
+      "visibility": "public",
+      "editorial_note": "Objetivos e preocupações são âncoras de personalidade/fonte; não inventar ação ou compromisso novo."
+    },
+    {
+      "id": "npc_brena",
+      "name": "Brena Salo",
+      "location_id": "loc_dois_sinos",
+      "role": "hospedeira",
+      "goals": [
+        "manter a hospedaria funcionando e as contas claras"
+      ],
+      "worries": [
+        "reservas de caravanas e reparos"
+      ],
+      "voice": "objetiva, fala em termos concretos, humor econômico",
+      "last_observed": "17 Brotar, vendeu quarto e combinou música",
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001"
+      },
+      "visibility": "public",
+      "editorial_note": "Objetivos e preocupações são âncoras de personalidade/fonte; não inventar ação ou compromisso novo."
+    },
+    {
+      "id": "npc_oren",
+      "name": "Oren",
+      "location_id": "loc_dois_sinos",
+      "role": "irmão de Brena, ajuda na hospedaria",
+      "goals": [
+        "executar reparos e tarefas da casa"
+      ],
+      "worries": [
+        "entrega atrasada de velas e dobradiça"
+      ],
+      "voice": "provocador familiar; não uma réplica de Brena",
+      "last_observed": "18 Brotar, reparou dobradiça",
+      "evidence": {
+        "class": "draft",
+        "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md"
+      },
+      "visibility": "public",
+      "editorial_note": "Objetivos e preocupações são âncoras de personalidade/fonte; não inventar ação ou compromisso novo."
+    },
+    {
+      "id": "npc_iria",
+      "name": "Iria Fen",
+      "location_id": "loc_casa_letras",
+      "role": "professora de leitura",
+      "goals": [
+        "ensinar leitura funcional com rigor"
+      ],
+      "worries": [
+        "alunos e pagamentos/tempo de aula"
+      ],
+      "voice": "educadora direta, observa os erros antes de ironizar",
+      "last_observed": "19 Brotar, orientou Elion na escrita",
+      "evidence": {
+        "class": "draft",
+        "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md"
+      },
+      "visibility": "public",
+      "editorial_note": "Objetivos e preocupações são âncoras de personalidade/fonte; não inventar ação ou compromisso novo."
+    },
+    {
+      "id": "npc_enni",
+      "name": "Enni Del",
+      "location_id": "loc_casa_letras",
+      "role": "escrivã e professora",
+      "goals": [
+        "manter escola e registros úteis"
+      ],
+      "worries": [
+        "documentação sem fontes e fundos de escola"
+      ],
+      "voice": "precisa, paciente apenas com perguntas honestas",
+      "last_observed": "19 Brotar, consultou atlas com Elion",
+      "evidence": {
+        "class": "draft",
+        "source": "CAP003_DIA3_RASCUNHO_20261110.md; 01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "visibility": "public",
+      "editorial_note": "Objetivos e preocupações são âncoras de personalidade/fonte; não inventar ação ou compromisso novo."
+    },
+    {
+      "id": "npc_hadrik",
+      "name": "Hadrik Tor",
+      "location_id": "loc_oficina_roldanas",
+      "role": "mestre mecânico dhorin",
+      "goals": [
+        "construir elevador de carga acessível"
+      ],
+      "worries": [
+        "segurança e materiais inadequados"
+      ],
+      "voice": "seco, técnico, ensina com demonstração, não se deslumbra",
+      "last_observed": "19 Brotar, deixou Elion ajudar sob supervisão",
+      "evidence": {
+        "class": "draft",
+        "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; 01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "visibility": "public",
+      "editorial_note": "Objetivos e preocupações são âncoras de personalidade/fonte; não inventar ação ou compromisso novo."
+    },
+    {
+      "id": "npc_neli",
+      "name": "Neli",
+      "location_id": "loc_oficina_roldanas",
+      "role": "aprendiz de oficina",
+      "goals": [
+        "aprender a ajustar mecanismos corretamente"
+      ],
+      "worries": [
+        "peças quentes, rebarbas, segurança de bancada"
+      ],
+      "voice": "franca, observadora, humor espontâneo",
+      "last_observed": "19 Brotar, trabalho com Hadrik",
+      "evidence": {
+        "class": "draft",
+        "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; CAP003_DIA3_RASCUNHO_20261110.md"
+      },
+      "visibility": "public",
+      "editorial_note": "Objetivos e preocupações são âncoras de personalidade/fonte; não inventar ação ou compromisso novo."
+    },
+    {
+      "id": "npc_malvi",
+      "name": "Malvi Copa",
+      "location_id": "loc_praca_copas",
+      "role": "musicista itinerante",
+      "goals": [
+        "fundar companhia de teatro pequena"
+      ],
+      "worries": [
+        "dinheiro, repertório e contratos de viagem"
+      ],
+      "voice": "imaginativa, rápida e crítica musical",
+      "last_observed": "19 Brotar, tocou com Elion; companhia apenas ideia",
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001; CAP003_DIA3_RASCUNHO_20261110.md"
+      },
+      "visibility": "public",
+      "editorial_note": "Objetivos e preocupações são âncoras de personalidade/fonte; não inventar ação ou compromisso novo."
+    },
+    {
+      "id": "npc_soren",
+      "name": "Soren",
+      "location_id": "loc_praca_copas",
+      "role": "flautista",
+      "goals": [
+        "tocar com qualidade e avaliar viagens com cuidado"
+      ],
+      "worries": [
+        "contratantes e compromissos prematuros"
+      ],
+      "voice": "calmo, preciso, musical e menos expansivo",
+      "last_observed": "19 Brotar, tocou na praça",
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001; CAP003_DIA3_RASCUNHO_20261110.md"
+      },
+      "visibility": "public",
+      "editorial_note": "Objetivos e preocupações são âncoras de personalidade/fonte; não inventar ação ou compromisso novo."
+    },
+    {
+      "id": "npc_oriana",
+      "name": "Oriana Vale",
+      "location_id": "loc_postoguarda",
+      "role": "guarda da travessia",
+      "goals": [
+        "proteger caravanas e evitar cobrança injusta"
+      ],
+      "worries": [
+        "ordens conflitantes"
+      ],
+      "voice": "firme, prática, escuta antes de decidir",
+      "last_observed": "19 Brotar, avistada no posto, sem conversa com Elion",
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001; 01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "visibility": "public",
+      "editorial_note": "Objetivos e preocupações são âncoras de personalidade/fonte; não inventar ação ou compromisso novo."
+    },
+    {
+      "id": "npc_rovan",
+      "name": "Rovan Hel",
+      "location_id": "loc_postoguarda",
+      "role": "capitão da guarda",
+      "goals": [
+        "evitar violência entre caravaneiros"
+      ],
+      "worries": [
+        "ordens contraditórias"
+      ],
+      "voice": "ponderado sob pressão; obedece procedimentos",
+      "last_observed": "mencionado no Dia 1; não conhecido pessoalmente",
+      "evidence": {
+        "class": "lore",
+        "source": "01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "visibility": "public",
+      "editorial_note": "Objetivos e preocupações são âncoras de personalidade/fonte; não inventar ação ou compromisso novo."
+    },
+    {
+      "id": "npc_dami",
+      "name": "Dami Suor",
+      "location_id": "loc_ribeira_ninhos",
+      "role": "barqueira e aprendiz cartógrafa",
+      "goals": [
+        "comprar barco próprio"
+      ],
+      "worries": [
+        "correntezas e riscos de navegação"
+      ],
+      "voice": "escuta o rio antes de responder",
+      "last_observed": "não encontrada por Elion",
+      "evidence": {
+        "class": "lore",
+        "source": "01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "visibility": "public",
+      "editorial_note": "Objetivos e preocupações são âncoras de personalidade/fonte; não inventar ação ou compromisso novo."
+    },
+    {
+      "id": "npc_vesla",
+      "name": "Vesla Rio",
+      "location_id": "loc_horta_varzea",
+      "role": "horticultora",
+      "goals": [
+        "proteger horta e água comum"
+      ],
+      "worries": [
+        "barragem de hortas e cheia"
+      ],
+      "voice": "direta, conhece animais de rio por pegadas",
+      "last_observed": "não encontrada por Elion",
+      "evidence": {
+        "class": "lore",
+        "source": "01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "visibility": "public",
+      "editorial_note": "Objetivos e preocupações são âncoras de personalidade/fonte; não inventar ação ou compromisso novo."
+    }
+  ],
+  "places": [
+    {
+      "id": "loc_passagem",
+      "name": "Ponte de Orvald",
+      "parent_id": "Valemir",
+      "sensory": [
+        "pedra úmida",
+        "vento do Veyra",
+        "rodas e vozes"
+      ],
+      "activities": [
+        "travessia",
+        "comércio",
+        "registro"
+      ],
+      "issues": [
+        "ordens de tarifa conflitantes"
+      ],
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "loc_tessa_forno",
+      "name": "Forno e cozinha de Tessa",
+      "parent_id": "Orvald",
+      "sensory": [
+        "pão assado",
+        "farinha",
+        "caldo quente"
+      ],
+      "activities": [
+        "pão",
+        "refeições",
+        "trabalho de aprendizes"
+      ],
+      "issues": [
+        "farinha atrasada"
+      ],
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "loc_dois_sinos",
+      "name": "Hospedaria dos Dois Sinos",
+      "parent_id": "Orvald",
+      "sensory": [
+        "merva tostada",
+        "madeira antiga",
+        "dois sinos"
+      ],
+      "activities": [
+        "hospedagem",
+        "refeições",
+        "música"
+      ],
+      "issues": [
+        "demanda das caravanas",
+        "reparos"
+      ],
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "loc_patio_velas",
+      "name": "Pátio das Velas",
+      "parent_id": "Orvald",
+      "sensory": [
+        "toldos",
+        "fruta",
+        "ferraduras"
+      ],
+      "activities": [
+        "mercado",
+        "mapas",
+        "fornecedores"
+      ],
+      "issues": [
+        "preços variáveis"
+      ],
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "loc_praca_copas",
+      "name": "Praça das Copas",
+      "parent_id": "Orvald",
+      "sensory": [
+        "árvores",
+        "coreto",
+        "cordas e flauta"
+      ],
+      "activities": [
+        "apresentações",
+        "encontros",
+        "comércio"
+      ],
+      "issues": [
+        "reunião sobre a ponte indicada na Bíblia, não ocorrida em cena"
+      ],
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001; 01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "loc_ribeira_ninhos",
+      "name": "Ribeira dos Ninhos",
+      "parent_id": "Orvald",
+      "sensory": [
+        "andorinhas",
+        "roupa estendida",
+        "água do rio"
+      ],
+      "activities": [
+        "lavadeiras",
+        "barqueiros",
+        "pesca"
+      ],
+      "issues": [
+        "nível do Veyra"
+      ],
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "loc_casa_letras",
+      "name": "Casa das Letras",
+      "parent_id": "Orvald",
+      "sensory": [
+        "cera",
+        "papel",
+        "pena sobre folha"
+      ],
+      "activities": [
+        "leitura",
+        "escrivania",
+        "mapas"
+      ],
+      "issues": [
+        "materiais e ensino"
+      ],
+      "evidence": {
+        "class": "draft",
+        "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; CAP003_DIA3_RASCUNHO_20261110.md"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "loc_oficina_roldanas",
+      "name": "Oficina das Roldanas",
+      "parent_id": "Orvald",
+      "sensory": [
+        "carvão",
+        "óleo",
+        "martelos",
+        "ferro"
+      ],
+      "activities": [
+        "reparos",
+        "guinchos",
+        "aprendizagem"
+      ],
+      "issues": [
+        "segurança de componentes"
+      ],
+      "evidence": {
+        "class": "draft",
+        "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; CAP003_DIA3_RASCUNHO_20261110.md"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "loc_postoguarda",
+      "name": "Posto da Guarda das Pontes",
+      "parent_id": "Orvald",
+      "sensory": [
+        "botas enlameadas",
+        "papéis",
+        "discussões de tarifa"
+      ],
+      "activities": [
+        "registro",
+        "guarda",
+        "travessias"
+      ],
+      "issues": [
+        "tarifas contestadas",
+        "documentos"
+      ],
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001; 01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "loc_horta_varzea",
+      "name": "Horta da Várzea",
+      "parent_id": "Orvald",
+      "sensory": [
+        "terra e hortelã",
+        "canais de irrigação"
+      ],
+      "activities": [
+        "cultivo",
+        "abastecimento"
+      ],
+      "issues": [
+        "vazante/cheia do rio e barragem"
+      ],
+      "evidence": {
+        "class": "lore",
+        "source": "01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "loc_patio_caravanas",
+      "name": "Pátio das Caravanas",
+      "parent_id": "Orvald",
+      "sensory": [
+        "palha",
+        "cavalos",
+        "madeira"
+      ],
+      "activities": [
+        "carga",
+        "estabulagem",
+        "carroças"
+      ],
+      "issues": [
+        "estrada oeste com lama"
+      ],
+      "evidence": {
+        "class": "lore",
+        "source": "01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "visibility": "public"
+    },
+    {
+      "id": "loc_arco_antigo",
+      "name": "Arco da Ponte Antiga",
+      "parent_id": "Orvald",
+      "sensory": [
+        "musgo",
+        "pedra antiga"
+      ],
+      "activities": [
+        "visita",
+        "estudos públicos"
+      ],
+      "issues": [
+        "leituras divergentes das marcas"
+      ],
+      "evidence": {
+        "class": "lore",
+        "source": "01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "visibility": "public"
+    }
+  ],
+  "threads": [
+    {
+      "id": "fio_leitura_valar",
+      "title": "Aprendizado de leitura valar",
+      "location_ids": [
+        "loc_casa_letras"
+      ],
+      "npc_ids": [
+        "npc_iria",
+        "npc_enni"
+      ],
+      "status": "in_progress",
+      "evidence": {
+        "class": "draft",
+        "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; CAP003_DIA3_RASCUNHO_20261110.md"
+      },
+      "visibility": "public",
+      "risks": "low",
+      "causal_anchor": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; CAP003_DIA3_RASCUNHO_20261110.md",
+      "possible_developments": [
+        "retomar aulas se Elion escolher",
+        "usar leitura gradualmente para contratos e mapas"
+      ],
+      "player_obligation": false,
+      "no_automatic_punishment": true
+    },
+    {
+      "id": "fio_identificacao",
+      "title": "Registro documental local",
+      "location_ids": [
+        "loc_postoguarda",
+        "loc_casa_letras",
+        "loc_dois_sinos"
+      ],
+      "npc_ids": [
+        "npc_oriana",
+        "npc_enni",
+        "npc_brena"
+      ],
+      "status": "open",
+      "evidence": {
+        "class": "draft",
+        "source": "CAP003_DIA3_RASCUNHO_20261110.md"
+      },
+      "visibility": "public",
+      "risks": "low",
+      "causal_anchor": "CAP003_DIA3_RASCUNHO_20261110.md",
+      "possible_developments": [
+        "Brena pode emitir comprovante dos dias reais de hospedagem",
+        "Elion pode escolher consultar a guarda"
+      ],
+      "player_obligation": false,
+      "no_automatic_punishment": true
+    },
+    {
+      "id": "fio_companhia_musical",
+      "title": "Companhia artística idealizada por Malvi",
+      "location_ids": [
+        "loc_praca_copas"
+      ],
+      "npc_ids": [
+        "npc_malvi",
+        "npc_soren"
+      ],
+      "status": "open",
+      "evidence": {
+        "class": "draft",
+        "source": "CAP003_DIA3_RASCUNHO_20261110.md"
+      },
+      "visibility": "public",
+      "risks": "low",
+      "causal_anchor": "CAP003_DIA3_RASCUNHO_20261110.md",
+      "possible_developments": [
+        "Malvi avalia repertório e financiamento",
+        "Elion decide se quer conhecer proposta mais a fundo"
+      ],
+      "player_obligation": false,
+      "no_automatic_punishment": true
+    },
+    {
+      "id": "fio_oficina_engenharia",
+      "title": "Ofício e infraestrutura das roldanas",
+      "location_ids": [
+        "loc_oficina_roldanas"
+      ],
+      "npc_ids": [
+        "npc_hadrik",
+        "npc_neli"
+      ],
+      "status": "open",
+      "evidence": {
+        "class": "draft",
+        "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; CAP003_DIA3_RASCUNHO_20261110.md"
+      },
+      "visibility": "public",
+      "risks": "low",
+      "causal_anchor": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; CAP003_DIA3_RASCUNHO_20261110.md",
+      "possible_developments": [
+        "trabalhos da oficina prosseguem",
+        "Elion pode aprender sem substituir artesãos"
+      ],
+      "player_obligation": false,
+      "no_automatic_punishment": true
+    },
+    {
+      "id": "fio_tarifa_ponte",
+      "title": "Tarifas contraditórias na travessia",
+      "location_ids": [
+        "loc_passagem",
+        "loc_postoguarda",
+        "loc_patio_velas"
+      ],
+      "npc_ids": [
+        "npc_oriana",
+        "npc_rovan"
+      ],
+      "status": "open",
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001; 01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "visibility": "public",
+      "risks": "moderate",
+      "causal_anchor": "capitulo_cap001.md / rev001; 01_MUNDO_E_CANONE.md §Bairro inicial",
+      "possible_developments": [
+        "reclamações e registros seguem pela burocracia",
+        "eventual mudança de ordens depende de atores e fatos"
+      ],
+      "player_obligation": false,
+      "no_automatic_punishment": true
+    },
+    {
+      "id": "fio_farinha",
+      "title": "Atraso de farinha para os fornos",
+      "location_ids": [
+        "loc_tessa_forno",
+        "loc_patio_caravanas"
+      ],
+      "npc_ids": [
+        "npc_tessa"
+      ],
+      "status": "open",
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001"
+      },
+      "visibility": "public",
+      "risks": "low",
+      "causal_anchor": "capitulo_cap001.md / rev001",
+      "possible_developments": [
+        "a entrega pode ser regularizada por fornecedores",
+        "Tessa lida com o trabalho da cozinha independentemente de Elion"
+      ],
+      "player_obligation": false,
+      "no_automatic_punishment": true
+    },
+    {
+      "id": "fio_estrada_oeste",
+      "title": "Condições da estrada oeste",
+      "location_ids": [
+        "loc_patio_caravanas",
+        "loc_oficina_roldanas"
+      ],
+      "npc_ids": [
+        "npc_hadrik"
+      ],
+      "status": "open",
+      "evidence": {
+        "class": "draft",
+        "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; CAP003_DIA3_RASCUNHO_20261110.md"
+      },
+      "visibility": "public",
+      "risks": "low",
+      "causal_anchor": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; CAP003_DIA3_RASCUNHO_20261110.md",
+      "possible_developments": [
+        "cargas e reparos continuam conforme chuva e tráfego",
+        "via alternativa envolve custos reais"
+      ],
+      "player_obligation": false,
+      "no_automatic_punishment": true
+    },
+    {
+      "id": "fio_horta",
+      "title": "Proteção de irrigação e hortas",
+      "location_ids": [
+        "loc_horta_varzea",
+        "loc_ribeira_ninhos"
+      ],
+      "npc_ids": [
+        "npc_vesla"
+      ],
+      "status": "open",
+      "evidence": {
+        "class": "lore",
+        "source": "01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "visibility": "public",
+      "risks": "low",
+      "causal_anchor": "01_MUNDO_E_CANONE.md §Bairro inicial",
+      "possible_developments": [
+        "moradores cuidam das águas",
+        "não presumir rompimento sem causa nem testemunho"
+      ],
+      "player_obligation": false,
+      "no_automatic_punishment": true
+    }
+  ],
+  "observed_environment": [
+    {
+      "id": "env_17_ponte",
+      "location_id": "loc_passagem",
+      "date": "17 Brotar 843",
+      "description": "pedra úmida e vento de rio ao chegar",
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001"
+      }
+    },
+    {
+      "id": "env_18_orvald",
+      "location_id": "loc_patio_velas",
+      "date": "18 Brotar 843",
+      "description": "movimento de comércio e discussões de tarifa",
+      "evidence": {
+        "class": "draft",
+        "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md"
+      }
+    },
+    {
+      "id": "env_19_orvald",
+      "location_id": "loc_dois_sinos",
+      "date": "19 Brotar 843",
+      "description": "garoa matinal em Orvald, chuva enfraquecendo",
+      "evidence": {
+        "class": "draft",
+        "source": "CAP003_DIA3_RASCUNHO_20261110.md"
+      }
+    }
+  ],
+  "scheduled_events": [],
+  "observer": {
+    "entity": "Observador do Limiar",
+    "uses_xp": false,
+    "mission_ledger": {
+      "missions": {}
+    },
+    "recorded_appearances": [
+      {
+        "chapter": "cap001",
+        "source": "capitulo_cap001.md / rev001",
+        "kind": "humor_orientacao",
+        "status": "canon"
+      }
+    ],
+    "policy": "offers_optional; no coercion; partial knowledge; no retcon of past silence",
+    "proposed_offers": [
+      {
+        "id": "observador_pertencimento",
+        "title": "Um lugar no mundo",
+        "kind": "main_thread",
+        "offered_by": "Observador do Limiar",
+        "trigger": "Elion tem abrigo temporário e primeiros vínculos",
+        "goal": "Explorar que tipo de vida quer construir em Eidoryn",
+        "consequences": [
+          "amizades, aprendizado, obras ou viagens, conforme as escolhas"
+        ],
+        "status": "available",
+        "source": "rev001:cap001 + decisão do jogador; PROPOSTA NÃO EXIBIDA EM CENA",
+        "evidence_class": "proposal",
+        "offered_at": "candidate-after-cap001",
+        "player_free_to_ignore": true,
+        "forced": false
+      },
+      {
+        "id": "observador_identidade",
+        "title": "Um nome diante da cidade",
+        "kind": "local_opportunity",
+        "offered_by": "Observador do Limiar",
+        "trigger": "Elion perguntou como regularizar sua identificação no Dia 3",
+        "goal": "Escolher se deseja formalizar um registro local",
+        "consequences": [
+          "documentos podem abrir portas, exigências dependem da instituição"
+        ],
+        "status": "available",
+        "source": "CAP003_DIA3_RASCUNHO_20261110.md; PROPOSTA NÃO EXIBIDA EM CENA",
+        "evidence_class": "proposal",
+        "offered_at": "candidate-after-cap003",
+        "player_free_to_ignore": true,
+        "forced": false
+      }
+    ]
+  },
+  "governance": {
+    "player_controls": "Elion choices, important actions, consent",
+    "director_controls": "NPC independent acts, environment, world developments, causal proposals",
+    "narrator_controls": "literary expression, not protagonist irreversible choices",
+    "drive_canon": "HEAD/checkpoint verified",
+    "wiki": "freeze until explicit user ATUALIZAR WIKI",
+    "no_live_simulation": true,
+    "no_xp": true,
+    "no_auto_quest": true
+  },
+  "wonders": [
+    {
+      "id": "wonder_arco",
+      "title": "Marcas do Arco Antigo",
+      "location_ids": [
+        "loc_arco_antigo"
+      ],
+      "evidence": {
+        "class": "lore",
+        "source": "01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "required_player_interest": true,
+      "visibility": "public",
+      "restriction": "leituras discordantes; não inventar resposta definitiva"
+    },
+    {
+      "id": "wonder_arcana",
+      "title": "Calor inscrito em pedra e metal",
+      "location_ids": [
+        "loc_oficina_roldanas"
+      ],
+      "evidence": {
+        "class": "draft",
+        "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md"
+      },
+      "required_player_interest": true,
+      "visibility": "public",
+      "restriction": "calor, engenharia e manutenção descritos; sem nova lei mágica"
+    },
+    {
+      "id": "wonder_atlas",
+      "title": "Continentes ainda desconhecidos por Elion",
+      "location_ids": [
+        "loc_casa_letras"
+      ],
+      "evidence": {
+        "class": "draft",
+        "source": "CAP003_DIA3_RASCUNHO_20261110.md"
+      },
+      "required_player_interest": true,
+      "visibility": "public",
+      "restriction": "mapas públicos são incompletos; viagens não se tornam teleportes"
+    },
+    {
+      "id": "wonder_rio",
+      "title": "O Veyra como ecossistema e estrada viva",
+      "location_ids": [
+        "loc_ribeira_ninhos"
+      ],
+      "evidence": {
+        "class": "lore",
+        "source": "01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "required_player_interest": true,
+      "visibility": "public",
+      "restriction": "não inventar monstro nem desastre; explorar geografia e cultura"
+    }
+  ],
+  "routine_patterns": [
+    {
+      "id": "routine_tessa_manha",
+      "actor_id": "npc_tessa",
+      "location_id": "loc_tessa_forno",
+      "start_minute": 330,
+      "end_minute": 720,
+      "activity": "organizar fornos, refeições e aprendizes",
+      "source": "01_MUNDO_E_CANONE.md §Bairro inicial; capitulo_cap001.md / rev001",
+      "evidence_class": "canon"
+    },
+    {
+      "id": "routine_brena_manha",
+      "actor_id": "npc_brena",
+      "location_id": "loc_dois_sinos",
+      "start_minute": 360,
+      "end_minute": 660,
+      "activity": "organizar hospedagem, reservas e café",
+      "source": "capitulo_cap001.md / rev001; CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+      "evidence_class": "canon"
+    },
+    {
+      "id": "routine_brena_noite",
+      "actor_id": "npc_brena",
+      "location_id": "loc_dois_sinos",
+      "start_minute": 1000,
+      "end_minute": 1390,
+      "activity": "contabilizar diárias, refeições e turnos",
+      "source": "capitulo_cap001.md / rev001; CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+      "evidence_class": "canon"
+    },
+    {
+      "id": "routine_iria_dia",
+      "actor_id": "npc_iria",
+      "location_id": "loc_casa_letras",
+      "start_minute": 520,
+      "end_minute": 1050,
+      "activity": "corrigir e ensinar leitura; atender alunos quando disponível",
+      "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; CAP003_DIA3_RASCUNHO_20261110.md",
+      "evidence_class": "draft"
+    },
+    {
+      "id": "routine_enni_dia",
+      "actor_id": "npc_enni",
+      "location_id": "loc_casa_letras",
+      "start_minute": 540,
+      "end_minute": 1020,
+      "activity": "organizar consulta de atlas, livros e formulários",
+      "source": "CAP003_DIA3_RASCUNHO_20261110.md",
+      "evidence_class": "draft"
+    },
+    {
+      "id": "routine_hadrik_dia",
+      "actor_id": "npc_hadrik",
+      "location_id": "loc_oficina_roldanas",
+      "start_minute": 480,
+      "end_minute": 1080,
+      "activity": "avaliar equipamentos e orientar aprendizes",
+      "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; 01_MUNDO_E_CANONE.md §Bairro inicial",
+      "evidence_class": "draft"
+    },
+    {
+      "id": "routine_neli_dia",
+      "actor_id": "npc_neli",
+      "location_id": "loc_oficina_roldanas",
+      "start_minute": 490,
+      "end_minute": 1030,
+      "activity": "aprender e testar ajustes de oficina",
+      "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; CAP003_DIA3_RASCUNHO_20261110.md",
+      "evidence_class": "draft"
+    }
+  ],
+  "power_traces": [
+    {
+      "id": "creation_mochila",
+      "power": "CREATION",
+      "object": "Mochila dimensional",
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001"
+      },
+      "created": true,
+      "public_exposure": false,
+      "known_witnesses": [
+        "Elion"
+      ],
+      "possible_consequences": "somente quando existir divulgação, uso ou testemunha"
+    },
+    {
+      "id": "creation_vestuario",
+      "power": "CREATION",
+      "object": "Vestuário com proteção extraordinária",
+      "evidence": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001"
+      },
+      "created": true,
+      "public_exposure": false,
+      "known_witnesses": [
+        "Elion"
+      ],
+      "possible_consequences": "a defesa é eficaz na promessa, extensão ainda não testada em cena"
+    },
+    {
+      "id": "creation_moedas_semana",
+      "power": "CREATION",
+      "object": "Moedas locais para sete noites",
+      "evidence": {
+        "class": "draft",
+        "source": "CAP003_DIA3_RASCUNHO_20261110.md"
+      },
+      "created": true,
+      "public_exposure": false,
+      "known_witnesses": [
+        "Elion"
+      ],
+      "possible_consequences": "pagamento observado por Brena, origem material não demonstrada a ela"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "policy_version": "4.2.0",
+  "mode": "OP_PODER_REAL_COM_CONSEQUENCIAS_REAIS",
+  "pre_game": {
+    "protagonist_created": false,
+    "skill_selected": null,
+    "events_committed": 0
+  },
+  "invariants": [
+    "A habilidade escolhida funciona plenamente desde a primeira manifestação.",
+    "Não impor cooldown, mana, nível, lacre, antidomínio, blindagem total ou enfraquecimento retroativo sem escolha explícita do leitor e alteração versionada do cânone.",
+    "Quando a capacidade declarada resolve um obstáculo físico, resolver o obstáculo; o desafio seguinte pode ser a reação do mundo, não a negação do feito.",
+    "Poder não substitui afeto consentido, conhecimento que não foi adquirido, legitimidade de governo ou confiança pessoal.",
+    "A ação pode ter resultados positivos, celebrações e soluções simples; não punir todo uso de poder com tragédia.",
+    "As cinco leis gerais da magia não são justificativa para negar as cinco habilidades inaugurais: elas podem ser exceções documentadas."
+  ],
+  "skills": [
+    {
+      "id": "skill_sky",
+      "name": "METEOR",
+      "guarantee": "Convoca meteoros reais e controla trajetória e impacto desde o início.",
+      "never_impose": [
+        "meteoritos falsos",
+        "escudo universal anticometa",
+        "cooldown arbitrário",
+        "mana mínima inventada"
+      ],
+      "consequences": [
+        "segurança ambiental",
+        "percepção pública",
+        "alterações na geografia quando efetivamente ocorridas"
+      ]
+    },
+    {
+      "id": "skill_gap",
+      "name": "TIME STOP",
+      "guarantee": "Suspende o tempo até o protagonista decidir libertá-lo; agência preservada.",
+      "never_impose": [
+        "tempo limite secreto",
+        "fadiga automática",
+        "inimigo imune por conveniência",
+        "custo retroativo"
+      ],
+      "consequences": [
+        "vantagem tática real",
+        "testemunhas observam apenas antes e depois",
+        "interações físicas fixadas no primeiro uso"
+      ]
+    },
+    {
+      "id": "skill_bond",
+      "name": "DRAGON LORD",
+      "guarantee": "Convoca, compreende e comanda dragões efetivamente desde o primeiro uso.",
+      "never_impose": [
+        "ser mero candidato",
+        "ordem dependente de amizade",
+        "dragão qualquer imune sem cânone anterior",
+        "teste de dignidade para ativar comando"
+      ],
+      "consequences": [
+        "dragões lembram das ordens",
+        "pactos sociais e políticos reagem",
+        "personalidade e vínculos não desaparecem"
+      ]
+    },
+    {
+      "id": "skill_matter",
+      "name": "CREATION",
+      "guarantee": "Cria matéria e objetos do nada de forma real e imediata.",
+      "never_impose": [
+        "saldo oculto de mana",
+        "criações desaparecem ao amanhecer",
+        "materiais básicos proibidos por roteiro",
+        "punição automática por toda criação"
+      ],
+      "consequences": [
+        "uso seguro de máquinas complexas pode exigir saber técnico",
+        "mercados, trabalhadores e comunidades podem reagir",
+        "obras construídas ocupam espaço e geram manutenção"
+      ]
+    },
+    {
+      "id": "skill_vault",
+      "name": "INFINITE TREASURY",
+      "guarantee": "Acesso dimensional excepcionalmente abundante a riquezas, ferramentas e artefatos, sem saldo finito inventado.",
+      "never_impose": [
+        "estoque esgota após uma cena",
+        "pedágio de resgate arbitrário",
+        "itens desaparecem por tensão forçada",
+        "tesouro comum renomeado como infinito"
+      ],
+      "consequences": [
+        "itens têm história e funcionamento",
+        "riqueza influencia preços e interesses",
+        "escolhas de uso produzem vínculos e rivalidades"
+      ]
+    }
+  ],
+  "power_truth_source": [
+    "data/policies/power_contract_v4_2.json",
+    "data/worldpack_v3.json",
+    "data/world_seed_v2.json",
+    "docs/ERRATA_PODERES_V3.md"
+  ],
+  "editorial_warning": "Regras adicionais jamais mudam retroativamente o alcance já demonstrado de um poder. Se uma ação pode funcionar, descreva seu êxito antes das consequências."
+}

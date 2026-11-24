@@ -1,0 +1,62 @@
+{
+  "schema": "eidoryn/drive-head/1.0",
+  "authority": "Google Drive canonical checkpoint",
+  "revision": 1,
+  "status": "ACTIVE",
+  "world_version": "4.2.0-preproduction",
+  "checkpoint_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+  "last_committed_chapter": "cap001",
+  "drafts_not_canon": [],
+  "drive_root_folder_id": "1TH7Csh5T1lVchmI8L61r8MQIDpjq_i3f",
+  "checkpoint_folder_id": "1bsg6l4Ekr2T7mjrKOOwtK0xh9wMmGFr1",
+  "backup_folder_id": "1V6vVEPjBgj9rWlsWMQZoS9ut1GgYv3vr",
+  "wiki_edit_policy": "EXPLICIT_USER_REQUEST_ONLY",
+  "live_runtime": false,
+  "cross_chat_autosync": false,
+  "update_order": "HEAD_LAST_AFTER_VERIFIED_UPLOADS",
+  "notes": "Capítulo 1 confirmado após leitura de volta de capítulo, eventos, backup, estado, crônica e checkpoint. Elion/CREATION ativo; fim 17 Brotar 843 à noite na Hospedaria dos Dois Sinos. Capítulo 2 ainda rascunho até próximo fechamento.",
+  "direct_files": {
+    "checkpoint": "1-k7QYuC3rg56B77D9CPQuBa7f7wRJmzr",
+    "state": "148rwkmitkEOrK-3U7muHv9VN6L-fKg7V",
+    "chronicle": "1dkshcmIynCALlz-lPXHbqLpzTROPDqTO",
+    "revision_backup": "1UTKkRe1FXX_T8e8fLx3yo34wIo71moMR",
+    "pending_cap1": "1HdDaDhCraR3kVnXhsvGHdtuuUyw4ODiZ",
+    "source_pdf": "1_hgyJs8urpaUk_zJf1hMBYmNSBOo6-nf",
+    "scene_rulebook": "1P3khXZrfejIP3ypm0WlhIMRK9ZS8csLe",
+    "project_prompt": "1AZEUhjNhS9npMb1TRWVn0II6WzvasKFY",
+    "wiki_snapshot": "1yDVd7aDt-dCnYdE31cdyM3CCAUUSsA3z",
+    "engine_release": "14aGyBl-Ur7ht--94RKQNHjDS2Q7YTP7i",
+    "test_report": "1NBoZLQvSh7DO8D99LIIGFAIJsXeXABt3",
+    "engine_manifest": "1jPiQS3dRYhSA7dCth9FSDs4aiLtBHxvO",
+    "confirmed_cap001": "1QCXDsxz3odYbFdQTn7QRidSgjoq741mw",
+    "events_cap001": "1sZUMmUAC2zJ4asYgnUIdpRxWTBN5ffiY",
+    "manifest_cap001": "1C7pfnt89hSg1tgQCeX7z1T1OnNQpSm5V"
+  },
+  "file_hashes": {
+    "checkpoint_bytes_sha256": "40c9e8848f2d88fdcd20680cc97ee0543b6c911bad16c40395ce7228d49de206",
+    "wiki_snapshot_sha256": "cbe2d3c38cd4e1aa2d75d7cc5ee3590ea5ad7bb8ee0ff8f367d1d3bef395380d",
+    "cap001_md_sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+    "cap001_events_sha256": "d518045e49a9dc12414cc6b0bb6944c7f55f7d4b64ca2b3b54af2299572d3fe8",
+    "state_bytes_sha256": "711c726a7c82cbd604a1de83b664eee32881f93e8da33bdb04da1f9e39b84779",
+    "chronicle_bytes_sha256": "50b762eecacb2f2719dd2b379eddefe94a95b14f6463d9a162b7d65b5ac7031c",
+    "backup_rev001_sha256": "40c9e8848f2d88fdcd20680cc97ee0543b6c911bad16c40395ce7228d49de206"
+  },
+  "deployment_status": "COMMITTED_VERIFIED_REV001",
+  "wiki_last_changed_by_this_release": false,
+  "engine_release_tests_passed": 89,
+  "engine_package_sha256": "b5ceb1b37069dc9d9660b3495776aaae6a65375fb15a105b73b30afa70933459",
+  "head_sha256": "eb553ecbc0f2ff1deac990cb606d19167c835c4f9e38769db1d3ae60c2e394d3",
+  "historical_draft_sources": [
+    "cap001-2026-11-10, integrado na revisão 001",
+    "09_REFERENCIAS/EIDORYN_JORNADA_PDF_2026-11-10.pdf"
+  ],
+  "save_protocol_version": "4.4.0",
+  "next_uncommitted_chapter": "cap002",
+  "last_canon_time": {
+    "year": 843,
+    "month": "Brotar",
+    "day": 17,
+    "period": "noite",
+    "place": "Hospedaria dos Dois Sinos"
+  }
+}

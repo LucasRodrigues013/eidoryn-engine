@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1150" viewBox="0 0 2000 1150">
+<rect width="2000" height="1150" fill="#dce9e9"/>
+ <defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b8d3d5"/><stop offset="1" stop-color="#e4efea"/></linearGradient><linearGradient id="land" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#e7d6b0"/><stop offset="1" stop-color="#c6bc90"/></linearGradient><pattern id="fog" patternUnits="userSpaceOnUse" width="20" height="20" patternTransform="rotate(30)"><path d="M0,0 L0,20" stroke="#6c8e99" stroke-width="3" opacity=".18"/></pattern><filter id="shadow"><feDropShadow dx="3" dy="5" stdDeviation="7" flood-color="#283d44" flood-opacity=".25"/></filter></defs>
+ <rect width="2000" height="1150" fill="url(#sea)"/>
+ <rect x="22" y="20" width="1956" height="96" rx="17" fill="#f9f7ee" stroke="#967b53" stroke-width="3" filter="url(#shadow)"/>
+ <text x="58" y="81" font-family="DejaVu Serif" font-size="37" font-weight="bold" fill="#263e45">EIDORYN · A FRONTEIRA DAS CARTAS</text><text x="1945" y="77" text-anchor="end" font-family="DejaVu Sans" font-size="20" fill="#557176">Cartografia de rumores · áreas não mapeadas</text>
+ <g opacity=".2" fill="none" stroke="#ffffff" stroke-width="2"><path d="M30 148 q280 -30 540 0 t540 0 t580 0"/><path d="M30 237 q280 -30 540 0 t540 0 t580 0"/><path d="M30 326 q280 -30 540 0 t540 0 t580 0"/><path d="M30 415 q280 -30 540 0 t540 0 t580 0"/><path d="M30 504 q280 -30 540 0 t540 0 t580 0"/><path d="M30 593 q280 -30 540 0 t540 0 t580 0"/><path d="M30 682 q280 -30 540 0 t540 0 t580 0"/><path d="M30 771 q280 -30 540 0 t540 0 t580 0"/><path d="M30 860 q280 -30 540 0 t540 0 t580 0"/><path d="M30 949 q280 -30 540 0 t540 0 t580 0"/></g>
+<rect x="0" y="144" width="1999" height="890" fill="url(#fog)"/>
+<path d="M340 354 Q430 244 600 273 Q727 206 823 315 Q899 423 856 574 Q929 654 827 780 Q660 903 459 824 Q337 732 333 614 Q270 454 340 354Z" fill="#dbc99d" stroke="#806d55" stroke-width="6" filter="url(#shadow)"/>
+<path d="M1304 358 Q1422 239 1559 329 Q1666 418 1644 617 Q1680 741 1539 833 Q1402 865 1323 733 Q1263 566 1304 358Z" fill="#d8c69c" stroke="#806d55" stroke-width="6" filter="url(#shadow)"/>
+<ellipse cx="1140" cy="843" rx="69" ry="22" fill="#dac99d" stroke="#806d55" stroke-width="4"/><ellipse cx="1214" cy="912" rx="47" ry="18" fill="#dac99d" stroke="#806d55" stroke-width="4"/>
+<path d="M700 458 Q808 567 1137 842" fill="none" stroke="#9f7f55" stroke-width="5" stroke-dasharray="16 12"/>
+<path d="M1451 618 Q1407 675 1240 895" fill="none" stroke="#9f7f55" stroke-width="5" stroke-dasharray="16 12"/>
+
+<text x="610" y="457" font-family="DejaVu Serif" font-size="54" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">ILDARA</text><text x="1467" y="496" font-family="DejaVu Serif" font-size="48" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">NÉVORA</text><text x="1196" y="986" font-family="DejaVu Serif" font-size="29" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">TALASSAR</text>
+<text x="130" y="230" font-family="DejaVu Serif" font-size="65" font-style="normal" text-anchor="middle" fill="#72949b" stroke="none">?</text>
+<text x="165" y="520" font-family="DejaVu Serif" font-size="65" font-style="normal" text-anchor="middle" fill="#72949b" stroke="none">?</text>
+<text x="176" y="840" font-family="DejaVu Serif" font-size="65" font-style="normal" text-anchor="middle" fill="#72949b" stroke="none">?</text>
+<text x="1016" y="295" font-family="DejaVu Serif" font-size="65" font-style="normal" text-anchor="middle" fill="#72949b" stroke="none">?</text>
+<text x="1000" y="565" font-family="DejaVu Serif" font-size="65" font-style="normal" text-anchor="middle" fill="#72949b" stroke="none">?</text>
+<text x="1872" y="424" font-family="DejaVu Serif" font-size="65" font-style="normal" text-anchor="middle" fill="#72949b" stroke="none">?</text>
+<text x="1790" y="848" font-family="DejaVu Serif" font-size="65" font-style="normal" text-anchor="middle" fill="#72949b" stroke="none">?</text>
+<text x="1011" y="997" font-family="DejaVu Serif" font-size="65" font-style="normal" text-anchor="middle" fill="#72949b" stroke="none">?</text>
+<rect x="416" y="949" width="1150" height="91" rx="18" fill="#f7f4e7" stroke="#a0895b" stroke-width="3"/><text x="990" y="994" font-family="DejaVu Serif" font-size="29" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Além das cartas: não existem coordenadas oficiais</text><text x="990" y="1024" font-family="DejaVu Serif" font-size="18" font-style="normal" text-anchor="middle" fill="#324a45" stroke="none">Rumores são rumores. O desconhecido não é um mapa vazado.</text>
+</svg>

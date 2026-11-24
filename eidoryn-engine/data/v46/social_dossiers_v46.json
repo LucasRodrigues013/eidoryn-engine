@@ -1,0 +1,569 @@
+{
+  "schema": "eidoryn/social-dossiers/4.6",
+  "classification": "DERIVED_NOT_CANON",
+  "base_revision": 1,
+  "draft_overlay": "cap004 only, sourced from real session continuation",
+  "npcs": [
+    {
+      "id": "npc_tessa",
+      "name": "Tessa Varn",
+      "location_context": "loc_tessa_forno",
+      "life_outside_elion": {
+        "goals": [
+          "proteger os aprendizes do forno"
+        ],
+        "concerns": [
+          "licença e farinha atrasada"
+        ],
+        "open_obligations": [],
+        "other_relationships": []
+      },
+      "voice_baseline": "afeto prático e respostas rápidas; fala alto quando receosa",
+      "personal_boundaries": [],
+      "relationship_to_elion": {
+        "type": "unformed",
+        "feelings": [
+          "unknown"
+        ],
+        "expression": "undetermined",
+        "what_npc_knows": [],
+        "what_elion_knows": [],
+        "interaction_history": []
+      },
+      "private_motives": [],
+      "source": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001"
+      },
+      "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+      "no_affinity_score": true,
+      "social_evidence_gate": {
+        "independently_chosen_emotions_required": true,
+        "NPC_may_like_dislike_envy_love_or_ignore": true,
+        "no_implied_romance_from_courtesy": true,
+        "no_affinity_number": true
+      }
+    },
+    {
+      "id": "npc_brena",
+      "name": "Brena Salo",
+      "location_context": "loc_dois_sinos",
+      "life_outside_elion": {
+        "goals": [
+          "manter a hospedaria funcionando e as contas claras"
+        ],
+        "concerns": [
+          "reservas de caravanas e reparos"
+        ],
+        "open_obligations": [],
+        "other_relationships": []
+      },
+      "voice_baseline": "objetiva, fala em termos concretos, humor econômico",
+      "personal_boundaries": [],
+      "relationship_to_elion": {
+        "type": "unformed",
+        "feelings": [
+          "unknown"
+        ],
+        "expression": "undetermined",
+        "what_npc_knows": [],
+        "what_elion_knows": [],
+        "interaction_history": []
+      },
+      "private_motives": [],
+      "source": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001"
+      },
+      "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+      "no_affinity_score": true,
+      "latest_draft_encounter": {
+        "description": "emitiu comprovante de hospedagem e viu protocolo",
+        "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+        "classification": "draft"
+      },
+      "social_evidence_gate": {
+        "independently_chosen_emotions_required": true,
+        "NPC_may_like_dislike_envy_love_or_ignore": true,
+        "no_implied_romance_from_courtesy": true,
+        "no_affinity_number": true
+      }
+    },
+    {
+      "id": "npc_oren",
+      "name": "Oren",
+      "location_context": "loc_dois_sinos",
+      "life_outside_elion": {
+        "goals": [
+          "executar reparos e tarefas da casa"
+        ],
+        "concerns": [
+          "entrega atrasada de velas e dobradiça"
+        ],
+        "open_obligations": [],
+        "other_relationships": []
+      },
+      "voice_baseline": "provocador familiar; não uma réplica de Brena",
+      "personal_boundaries": [],
+      "relationship_to_elion": {
+        "type": "unformed",
+        "feelings": [
+          "unknown"
+        ],
+        "expression": "undetermined",
+        "what_npc_knows": [],
+        "what_elion_knows": [],
+        "interaction_history": []
+      },
+      "private_motives": [],
+      "source": {
+        "class": "draft",
+        "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md"
+      },
+      "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+      "no_affinity_score": true,
+      "latest_draft_encounter": {
+        "description": "continuou reparos e interagiu na noite",
+        "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+        "classification": "draft"
+      },
+      "social_evidence_gate": {
+        "independently_chosen_emotions_required": true,
+        "NPC_may_like_dislike_envy_love_or_ignore": true,
+        "no_implied_romance_from_courtesy": true,
+        "no_affinity_number": true
+      }
+    },
+    {
+      "id": "npc_iria",
+      "name": "Iria Fen",
+      "location_context": "loc_casa_letras",
+      "life_outside_elion": {
+        "goals": [
+          "ensinar leitura funcional com rigor"
+        ],
+        "concerns": [
+          "alunos e pagamentos/tempo de aula"
+        ],
+        "open_obligations": [],
+        "other_relationships": []
+      },
+      "voice_baseline": "educadora direta, observa os erros antes de ironizar",
+      "personal_boundaries": [],
+      "relationship_to_elion": {
+        "type": "unformed",
+        "feelings": [
+          "unknown"
+        ],
+        "expression": "undetermined",
+        "what_npc_knows": [],
+        "what_elion_knows": [],
+        "interaction_history": []
+      },
+      "private_motives": [],
+      "source": {
+        "class": "draft",
+        "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md"
+      },
+      "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+      "no_affinity_score": true,
+      "latest_draft_encounter": {
+        "description": "ensinou termos no protocolo local e leitura de mapa",
+        "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+        "classification": "draft"
+      },
+      "social_evidence_gate": {
+        "independently_chosen_emotions_required": true,
+        "NPC_may_like_dislike_envy_love_or_ignore": true,
+        "no_implied_romance_from_courtesy": true,
+        "no_affinity_number": true
+      }
+    },
+    {
+      "id": "npc_enni",
+      "name": "Enni Del",
+      "location_context": "loc_casa_letras",
+      "life_outside_elion": {
+        "goals": [
+          "manter escola e registros úteis"
+        ],
+        "concerns": [
+          "documentação sem fontes e fundos de escola"
+        ],
+        "open_obligations": [],
+        "other_relationships": []
+      },
+      "voice_baseline": "precisa, paciente apenas com perguntas honestas",
+      "personal_boundaries": [],
+      "relationship_to_elion": {
+        "type": "unformed",
+        "feelings": [
+          "unknown"
+        ],
+        "expression": "undetermined",
+        "what_npc_knows": [],
+        "what_elion_knows": [],
+        "interaction_history": []
+      },
+      "private_motives": [],
+      "source": {
+        "class": "draft",
+        "source": "CAP003_DIA3_RASCUNHO_20261110.md; 01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+      "no_affinity_score": true,
+      "latest_draft_encounter": {
+        "description": "orientou consulta de mapas e leituras de geografia",
+        "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+        "classification": "draft"
+      },
+      "social_evidence_gate": {
+        "independently_chosen_emotions_required": true,
+        "NPC_may_like_dislike_envy_love_or_ignore": true,
+        "no_implied_romance_from_courtesy": true,
+        "no_affinity_number": true
+      }
+    },
+    {
+      "id": "npc_hadrik",
+      "name": "Hadrik Tor",
+      "location_context": "loc_oficina_roldanas",
+      "life_outside_elion": {
+        "goals": [
+          "construir elevador de carga acessível"
+        ],
+        "concerns": [
+          "segurança e materiais inadequados"
+        ],
+        "open_obligations": [],
+        "other_relationships": []
+      },
+      "voice_baseline": "seco, técnico, ensina com demonstração, não se deslumbra",
+      "personal_boundaries": [],
+      "relationship_to_elion": {
+        "type": "unformed",
+        "feelings": [
+          "unknown"
+        ],
+        "expression": "undetermined",
+        "what_npc_knows": [],
+        "what_elion_knows": [],
+        "interaction_history": []
+      },
+      "private_motives": [],
+      "source": {
+        "class": "draft",
+        "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; 01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+      "no_affinity_score": true,
+      "social_evidence_gate": {
+        "independently_chosen_emotions_required": true,
+        "NPC_may_like_dislike_envy_love_or_ignore": true,
+        "no_implied_romance_from_courtesy": true,
+        "no_affinity_number": true
+      }
+    },
+    {
+      "id": "npc_neli",
+      "name": "Neli",
+      "location_context": "loc_oficina_roldanas",
+      "life_outside_elion": {
+        "goals": [
+          "aprender a ajustar mecanismos corretamente"
+        ],
+        "concerns": [
+          "peças quentes, rebarbas, segurança de bancada"
+        ],
+        "open_obligations": [],
+        "other_relationships": []
+      },
+      "voice_baseline": "franca, observadora, humor espontâneo",
+      "personal_boundaries": [],
+      "relationship_to_elion": {
+        "type": "unformed",
+        "feelings": [
+          "unknown"
+        ],
+        "expression": "undetermined",
+        "what_npc_knows": [],
+        "what_elion_knows": [],
+        "interaction_history": []
+      },
+      "private_motives": [],
+      "source": {
+        "class": "draft",
+        "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; CAP003_DIA3_RASCUNHO_20261110.md"
+      },
+      "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+      "no_affinity_score": true,
+      "social_evidence_gate": {
+        "independently_chosen_emotions_required": true,
+        "NPC_may_like_dislike_envy_love_or_ignore": true,
+        "no_implied_romance_from_courtesy": true,
+        "no_affinity_number": true
+      }
+    },
+    {
+      "id": "npc_malvi",
+      "name": "Malvi Copa",
+      "location_context": "loc_praca_copas",
+      "life_outside_elion": {
+        "goals": [
+          "fundar companhia de teatro pequena"
+        ],
+        "concerns": [
+          "dinheiro, repertório e contratos de viagem"
+        ],
+        "open_obligations": [],
+        "other_relationships": []
+      },
+      "voice_baseline": "imaginativa, rápida e crítica musical",
+      "personal_boundaries": [],
+      "relationship_to_elion": {
+        "type": "unformed",
+        "feelings": [
+          "unknown"
+        ],
+        "expression": "undetermined",
+        "what_npc_knows": [],
+        "what_elion_knows": [],
+        "interaction_history": []
+      },
+      "private_motives": [],
+      "source": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001; CAP003_DIA3_RASCUNHO_20261110.md"
+      },
+      "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+      "no_affinity_score": true,
+      "social_evidence_gate": {
+        "independently_chosen_emotions_required": true,
+        "NPC_may_like_dislike_envy_love_or_ignore": true,
+        "no_implied_romance_from_courtesy": true,
+        "no_affinity_number": true
+      }
+    },
+    {
+      "id": "npc_soren",
+      "name": "Soren",
+      "location_context": "loc_praca_copas",
+      "life_outside_elion": {
+        "goals": [
+          "tocar com qualidade e avaliar viagens com cuidado"
+        ],
+        "concerns": [
+          "contratantes e compromissos prematuros"
+        ],
+        "open_obligations": [],
+        "other_relationships": []
+      },
+      "voice_baseline": "calmo, preciso, musical e menos expansivo",
+      "personal_boundaries": [],
+      "relationship_to_elion": {
+        "type": "unformed",
+        "feelings": [
+          "unknown"
+        ],
+        "expression": "undetermined",
+        "what_npc_knows": [],
+        "what_elion_knows": [],
+        "interaction_history": []
+      },
+      "private_motives": [],
+      "source": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001; CAP003_DIA3_RASCUNHO_20261110.md"
+      },
+      "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+      "no_affinity_score": true,
+      "social_evidence_gate": {
+        "independently_chosen_emotions_required": true,
+        "NPC_may_like_dislike_envy_love_or_ignore": true,
+        "no_implied_romance_from_courtesy": true,
+        "no_affinity_number": true
+      }
+    },
+    {
+      "id": "npc_oriana",
+      "name": "Oriana Vale",
+      "location_context": "loc_postoguarda",
+      "life_outside_elion": {
+        "goals": [
+          "proteger caravanas e evitar cobrança injusta"
+        ],
+        "concerns": [
+          "ordens conflitantes"
+        ],
+        "open_obligations": [],
+        "other_relationships": []
+      },
+      "voice_baseline": "firme, prática, escuta antes de decidir",
+      "personal_boundaries": [],
+      "relationship_to_elion": {
+        "type": "unformed",
+        "feelings": [
+          "unknown"
+        ],
+        "expression": "undetermined",
+        "what_npc_knows": [],
+        "what_elion_knows": [],
+        "interaction_history": []
+      },
+      "private_motives": [],
+      "source": {
+        "class": "canon",
+        "source": "capitulo_cap001.md / rev001; 01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+      "no_affinity_score": true,
+      "latest_draft_encounter": {
+        "description": "atendeu declaração e emitiu via de protocolo; primeiro encontro direto",
+        "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+        "classification": "draft"
+      },
+      "social_evidence_gate": {
+        "independently_chosen_emotions_required": true,
+        "NPC_may_like_dislike_envy_love_or_ignore": true,
+        "no_implied_romance_from_courtesy": true,
+        "no_affinity_number": true
+      }
+    },
+    {
+      "id": "npc_rovan",
+      "name": "Rovan Hel",
+      "location_context": "loc_postoguarda",
+      "life_outside_elion": {
+        "goals": [
+          "evitar violência entre caravaneiros"
+        ],
+        "concerns": [
+          "ordens contraditórias"
+        ],
+        "open_obligations": [],
+        "other_relationships": []
+      },
+      "voice_baseline": "ponderado sob pressão; obedece procedimentos",
+      "personal_boundaries": [],
+      "relationship_to_elion": {
+        "type": "unformed",
+        "feelings": [
+          "unknown"
+        ],
+        "expression": "undetermined",
+        "what_npc_knows": [],
+        "what_elion_knows": [],
+        "interaction_history": []
+      },
+      "private_motives": [],
+      "source": {
+        "class": "lore",
+        "source": "01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+      "no_affinity_score": true,
+      "latest_draft_encounter": {
+        "description": "avistado, identidade inferida por Elion; sem apresentação formal",
+        "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+        "classification": "draft"
+      },
+      "social_evidence_gate": {
+        "independently_chosen_emotions_required": true,
+        "NPC_may_like_dislike_envy_love_or_ignore": true,
+        "no_implied_romance_from_courtesy": true,
+        "no_affinity_number": true
+      }
+    },
+    {
+      "id": "npc_dami",
+      "name": "Dami Suor",
+      "location_context": "loc_ribeira_ninhos",
+      "life_outside_elion": {
+        "goals": [
+          "comprar barco próprio"
+        ],
+        "concerns": [
+          "correntezas e riscos de navegação"
+        ],
+        "open_obligations": [],
+        "other_relationships": []
+      },
+      "voice_baseline": "escuta o rio antes de responder",
+      "personal_boundaries": [],
+      "relationship_to_elion": {
+        "type": "unformed",
+        "feelings": [
+          "unknown"
+        ],
+        "expression": "undetermined",
+        "what_npc_knows": [],
+        "what_elion_knows": [],
+        "interaction_history": []
+      },
+      "private_motives": [],
+      "source": {
+        "class": "lore",
+        "source": "01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+      "no_affinity_score": true,
+      "latest_draft_encounter": {
+        "description": "primeiro encontro com Elion, explicou perigos do rio",
+        "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+        "classification": "draft"
+      },
+      "social_evidence_gate": {
+        "independently_chosen_emotions_required": true,
+        "NPC_may_like_dislike_envy_love_or_ignore": true,
+        "no_implied_romance_from_courtesy": true,
+        "no_affinity_number": true
+      }
+    },
+    {
+      "id": "npc_vesla",
+      "name": "Vesla Rio",
+      "location_context": "loc_horta_varzea",
+      "life_outside_elion": {
+        "goals": [
+          "proteger horta e água comum"
+        ],
+        "concerns": [
+          "barragem de hortas e cheia"
+        ],
+        "open_obligations": [],
+        "other_relationships": []
+      },
+      "voice_baseline": "direta, conhece animais de rio por pegadas",
+      "personal_boundaries": [],
+      "relationship_to_elion": {
+        "type": "unformed",
+        "feelings": [
+          "unknown"
+        ],
+        "expression": "undetermined",
+        "what_npc_knows": [],
+        "what_elion_knows": [],
+        "interaction_history": []
+      },
+      "private_motives": [],
+      "source": {
+        "class": "lore",
+        "source": "01_MUNDO_E_CANONE.md §Bairro inicial"
+      },
+      "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+      "no_affinity_score": true,
+      "latest_draft_encounter": {
+        "description": "primeiro encontro com Elion, explicou águas e hortas",
+        "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+        "classification": "draft"
+      },
+      "social_evidence_gate": {
+        "independently_chosen_emotions_required": true,
+        "NPC_may_like_dislike_envy_love_or_ignore": true,
+        "no_implied_romance_from_courtesy": true,
+        "no_affinity_number": true
+      }
+    }
+  ],
+  "npcs_count": 13
+}

@@ -1,0 +1,2143 @@
+{
+  "edition": "3.0.0",
+  "source": "v2.0 preservation; expansion only",
+  "scope": "world fiction facts, not player-character outcomes",
+  "additional_entities": [
+    {
+      "id": "loc_pedra_salgada",
+      "kind": "location",
+      "name": "Pedra Salgada",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "aldeia de salinas",
+        "terrain": "vale fluvial e minas superficiais",
+        "size_band": "420",
+        "daily_life": "crianças aprendem a conter a água no dique",
+        "economy": "sal de poço e pequenos hortos",
+        "open_tension": "o poço antigo secou depois de uma obra",
+        "public": true,
+        "note": "Geografia revisada em 3.1 — expansão preserva a base 2.0"
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_vilarejo_mimosas",
+      "kind": "location",
+      "name": "Vila das Mimosas",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "vila rural",
+        "terrain": "colinas de pomares",
+        "size_band": "1180",
+        "daily_life": "festa do pão e debate da escola",
+        "economy": "maçãs, farinha, apicultura",
+        "open_tension": "famílias brigam sobre a água do moinho",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_sinos_de_olmo",
+      "kind": "location",
+      "name": "Sinos de Olmo",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "vila de artesãos",
+        "terrain": "vale dos carvalhos",
+        "size_band": "880",
+        "daily_life": "relojoeiros não concordam com o horário da torre",
+        "economy": "relógios, sinos e cobre",
+        "open_tension": "o último sino toca sozinho em noites específicas",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_casas_do_lodo",
+      "kind": "location",
+      "name": "Casas do Lodo",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "comunidade ribeirinha",
+        "terrain": "várzea sazonal",
+        "size_band": "260",
+        "daily_life": "barqueiros vivem em palafitas",
+        "economy": "peixes e esteiras",
+        "open_tension": "as cheias alteram a cobrança de pedágio",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_pedra_do_pao",
+      "kind": "location",
+      "name": "Pedra do Pão",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "posto de estrada",
+        "terrain": "desfiladeiro seco",
+        "size_band": "140",
+        "daily_life": "caravanas negociam hospedagem e relatos",
+        "economy": "estábulos, forno comunal",
+        "open_tension": "duas patrulhas reivindicam jurisdição",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_miravel",
+      "kind": "location",
+      "name": "Miravel",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "cidade senhorial",
+        "terrain": "vinhedos de encostas",
+        "size_band": "23000",
+        "daily_life": "jardineiros trabalham durante bailes da corte",
+        "economy": "vinho, tecelagem e direito agrário",
+        "open_tension": "casas nobres contestam herança de irrigação",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_trevo_de_ferro",
+      "kind": "location",
+      "name": "Trevo de Ferro",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "fortaleza civil",
+        "terrain": "bifurcação fluvial",
+        "size_band": "9000",
+        "daily_life": "guardas e comerciantes dividem uma ponte estreita",
+        "economy": "ferro, fretes e alfândega",
+        "open_tension": "um novo tributo pode fechar a rota",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_porto_rima",
+      "kind": "location",
+      "name": "Porto Rima",
+      "lore": {
+        "region_id": "reg_caldria",
+        "settlement_type": "porto de pesca",
+        "terrain": "baía temperada",
+        "size_band": "6700",
+        "daily_life": "pescadores cantam os ciclos da sardinha",
+        "economy": "redes, peixe seco e sal",
+        "open_tension": "a frota está perdendo uma corrente costeira",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_farol_da_lua",
+      "kind": "location",
+      "name": "Farol da Lua Velha",
+      "lore": {
+        "region_id": "reg_caldria",
+        "settlement_type": "ilha farol",
+        "terrain": "recifes e vento oeste",
+        "size_band": "480",
+        "daily_life": "faroleiros se revezam a cada dez noites",
+        "economy": "cartas náuticas, resgate e óleo",
+        "open_tension": "uma luz não autorizada imita o farol",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_vessar",
+      "kind": "location",
+      "name": "Vessar do Vento",
+      "lore": {
+        "region_id": "reg_caldria",
+        "settlement_type": "cidade portuária",
+        "terrain": "estuário largo",
+        "size_band": "71000",
+        "daily_life": "estivadores trocam histórias em seis idiomas",
+        "economy": "estaleiros, seguros, especiarias",
+        "open_tension": "greve ameaça o contrato de proteção",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_areias_frias",
+      "kind": "location",
+      "name": "Areias Frias",
+      "lore": {
+        "region_id": "reg_caldria",
+        "settlement_type": "vila praiana",
+        "terrain": "praias extensas",
+        "size_band": "2200",
+        "daily_life": "famílias recolhem conchas após maré baixa",
+        "economy": "vidro marinho e hospedarias",
+        "open_tension": "erosão força mudança de casas",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_prisma_norte",
+      "kind": "location",
+      "name": "Arcos de Níquel",
+      "lore": {
+        "region_id": "reg_novacria",
+        "settlement_type": "distrito fabril",
+        "terrain": "terraços secos",
+        "size_band": "39000",
+        "daily_life": "aprendizes disputam refeições baratas",
+        "economy": "bonde arcano e fabricação de peças",
+        "open_tension": "um sindicato exige freios mais seguros",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_campo_vidro",
+      "kind": "location",
+      "name": "Campo de Vidro",
+      "lore": {
+        "region_id": "reg_novacria",
+        "settlement_type": "povoado de pesquisa",
+        "terrain": "planície cristalina",
+        "size_band": "950",
+        "daily_life": "bibliotecários catalogam ecos em cristais",
+        "economy": "observação mineral e cerâmica",
+        "open_tension": "mineração ameaça um habitat raro",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_casa_nuvem",
+      "kind": "location",
+      "name": "Casa da Nuvem",
+      "lore": {
+        "region_id": "reg_novacria",
+        "settlement_type": "academia de serra",
+        "terrain": "montanhas baixas",
+        "size_band": "4800",
+        "daily_life": "estudantes dormem perto de observatórios",
+        "economy": "magitecnologia e balões",
+        "open_tension": "o conselho quer censurar pesquisa atmosférica",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_raiz_quieta",
+      "kind": "location",
+      "name": "Raiz Quieta",
+      "lore": {
+        "region_id": "reg_letha",
+        "settlement_type": "aldeia de bosque",
+        "terrain": "floresta úmida",
+        "size_band": "660",
+        "daily_life": "toda criança aprende o nome de cinco árvores",
+        "economy": "remédios, madeira caída e mel",
+        "open_tension": "voto divide a aldeia sobre abrir uma estrada",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_passo_dos_cogumelos",
+      "kind": "location",
+      "name": "Passo dos Cogumelos",
+      "lore": {
+        "region_id": "reg_letha",
+        "settlement_type": "mercado feérico",
+        "terrain": "trilhas de musgo",
+        "size_band": "390",
+        "daily_life": "feéricos e comerciantes humanos discutem medidas",
+        "economy": "fungos, pigmentos e canções",
+        "open_tension": "uma tradição proíbe contratos no crepúsculo",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_raiz_espelhada",
+      "kind": "location",
+      "name": "Raiz Espelhada",
+      "lore": {
+        "region_id": "reg_letha",
+        "settlement_type": "cidade suspensa",
+        "terrain": "dossel florestal",
+        "size_band": "18200",
+        "daily_life": "pontes de madeira viva precisam de cuidado",
+        "economy": "jardins, tecidos e escolas de canto",
+        "open_tension": "o rio mudou de curso sem aviso",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_casca_dourada",
+      "kind": "location",
+      "name": "Casca Dourada",
+      "lore": {
+        "region_id": "reg_letha",
+        "settlement_type": "santuário",
+        "terrain": "árvores petrificadas",
+        "size_band": "820",
+        "daily_life": "peregrinos ajudam no viveiro comum",
+        "economy": "sementes e arquivos",
+        "open_tension": "duas congregações disputam um relicário",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_passo_rubro",
+      "kind": "location",
+      "name": "Passo Rubro",
+      "lore": {
+        "region_id": "reg_dravun",
+        "settlement_type": "povoado de montanha",
+        "terrain": "estrada de cânion",
+        "size_band": "1450",
+        "daily_life": "mulas e cabras dividem o mercado",
+        "economy": "pedra, lã e ferragens",
+        "open_tension": "neve bloqueou a única passagem segura",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_ferro_cantante",
+      "kind": "location",
+      "name": "Ferro Cantante",
+      "lore": {
+        "region_id": "reg_dravun",
+        "settlement_type": "cidade subterrânea",
+        "terrain": "caverna geotérmica",
+        "size_band": "26000",
+        "daily_life": "artesãos usam cantos para manter turnos de forja",
+        "economy": "ligas, engenharia e água quente",
+        "open_tension": "mineiros querem proteção contra gases",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_sombra_do_pico",
+      "kind": "location",
+      "name": "Sombra do Pico",
+      "lore": {
+        "region_id": "reg_dravun",
+        "settlement_type": "santuário de dragões",
+        "terrain": "crista nevada",
+        "size_band": "170",
+        "daily_life": "vigias contam nuvens mais que moedas",
+        "economy": "vigilância e mediação",
+        "open_tension": "humanos querem abrir um túnel não autorizado",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_portal_kyra",
+      "kind": "location",
+      "name": "Portal de Kyra",
+      "lore": {
+        "region_id": "reg_dravun",
+        "settlement_type": "fortaleza de fronteira",
+        "terrain": "escarpa",
+        "size_band": "6200",
+        "daily_life": "mensageiros cruzam salas aquecidas",
+        "economy": "tributação de passagem e transporte",
+        "open_tension": "um antigo tratado tem duas traduções",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_sete_poços",
+      "kind": "location",
+      "name": "Sete Poços de Ravia",
+      "lore": {
+        "region_id": "reg_namar",
+        "settlement_type": "distrito urbano",
+        "terrain": "oásis",
+        "size_band": "32000",
+        "daily_life": "astrônomos dividem água com jardineiros",
+        "economy": "tecidos, vidro, irrigação",
+        "open_tension": "uma fonte é reivindicada por peregrinos",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_safira_de_areia",
+      "kind": "location",
+      "name": "Safira de Areia",
+      "lore": {
+        "region_id": "reg_namar",
+        "settlement_type": "cidade de caravanserais",
+        "terrain": "deserto de cascalho",
+        "size_band": "11600",
+        "daily_life": "a feira começa ao anoitecer",
+        "economy": "mapas, tapetes e sal",
+        "open_tension": "um corredor comercial ficou perigoso",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_areia_das_vozes",
+      "kind": "location",
+      "name": "Areia das Vozes",
+      "lore": {
+        "region_id": "reg_namar",
+        "settlement_type": "povoado nômade sazonal",
+        "terrain": "dunas móveis",
+        "size_band": "780",
+        "daily_life": "famílias seguem poços em ciclos",
+        "economy": "pastagens e astronomia oral",
+        "open_tension": "o governo quer fixar moradias",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_porto_pedra_luz",
+      "kind": "location",
+      "name": "Porto da Pedra-Luz",
+      "lore": {
+        "region_id": "reg_namar",
+        "settlement_type": "porto desértico",
+        "terrain": "mar interno",
+        "size_band": "9400",
+        "daily_life": "marinheiros lavam os mastros após poeira",
+        "economy": "sal gema e navegação de lago",
+        "open_tension": "a água do mar interno está recuando",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_observatorio_pedra",
+      "kind": "location",
+      "name": "Pedra dos Cometas",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "settlement_type": "cidade de observatórios",
+        "terrain": "planalto frio",
+        "size_band": "20400",
+        "daily_life": "crianças medem sombras para as aulas",
+        "economy": "óptica, lentes e registros",
+        "open_tension": "uma previsão astronômica foi apagada",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_guarida_cinza",
+      "kind": "location",
+      "name": "Guarida Cinza",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "settlement_type": "fortim imperial",
+        "terrain": "fronteira de planalto",
+        "size_band": "7600",
+        "daily_life": "recrutas dividem pão com refugiados",
+        "economy": "ferraria e cobrança de estrada",
+        "open_tension": "ordens do império colidem com uma promessa",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_aurora_fendida",
+      "kind": "location",
+      "name": "Aurora Fendida",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "settlement_type": "aldeia de ruínas",
+        "terrain": "cratera antiga",
+        "size_band": "680",
+        "daily_life": "pedreiros recuperam pedras sem retirar inscrições",
+        "economy": "restauração, grãos e pastoreio",
+        "open_tension": "pesquisadores querem levar fragmentos",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_ponta_carmim",
+      "kind": "location",
+      "name": "Ponta Carmim",
+      "lore": {
+        "region_id": "reg_talassar",
+        "settlement_type": "vila costeira",
+        "terrain": "mangue e praia coralina",
+        "size_band": "1700",
+        "daily_life": "criadores de marisco conhecem as marés",
+        "economy": "pérolas, peixes e madeira de barco",
+        "open_tension": "um recife foi interditado por acordo",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_coral_novo",
+      "kind": "location",
+      "name": "Coral Novo",
+      "lore": {
+        "region_id": "reg_talassar",
+        "settlement_type": "cidade sobre estacas",
+        "terrain": "laguna",
+        "size_band": "14800",
+        "daily_life": "mercados começam na vazante",
+        "economy": "sal, alga medicinal e transporte",
+        "open_tension": "duas marés disputam canais navegáveis",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_ilhas_do_murmurio",
+      "kind": "location",
+      "name": "Ilhas do Murmúrio",
+      "lore": {
+        "region_id": "reg_talassar",
+        "settlement_type": "arquipélago habitado",
+        "terrain": "ilhas vulcânicas",
+        "size_band": "9300",
+        "daily_life": "músicos usam tambores para anunciar barcos",
+        "economy": "pedra-pomes, cacau e pesca",
+        "open_tension": "uma ilha declara autonomia da liga",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_ilha_olhos",
+      "kind": "location",
+      "name": "Ilha dos Olhos de Âmbar",
+      "lore": {
+        "region_id": "reg_talassar",
+        "settlement_type": "ilha sagrada",
+        "terrain": "farol de coral negro",
+        "size_band": "240",
+        "daily_life": "zeladores cuidam de criadouros de aves",
+        "economy": "observação e cuidado ambiental",
+        "open_tension": "visitantes furtam fragmentos de conchas",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_porto_serena",
+      "kind": "location",
+      "name": "Porto Serena",
+      "lore": {
+        "region_id": "reg_talassar",
+        "settlement_type": "cidade-porto",
+        "terrain": "baía profunda",
+        "size_band": "54000",
+        "daily_life": "jornaleiros anunciam partidas de navios",
+        "economy": "comércio de longo curso e academia naval",
+        "open_tension": "armadores pressionam o conselho por privilégios",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_bosque_sem_nome",
+      "kind": "location",
+      "name": "Bosque Sem Nome",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "reserva antiga",
+        "terrain": "mata sob neblina",
+        "size_band": "60",
+        "daily_life": "guardas florestais visitam uma cabana de pesquisa",
+        "economy": "ervas e ecologia",
+        "open_tension": "pessoas relatam vozes sem fontes verificadas",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_caminho_fagulhas",
+      "kind": "location",
+      "name": "Caminho das Fagulhas",
+      "lore": {
+        "region_id": "reg_novacria",
+        "settlement_type": "estrada industrial",
+        "terrain": "colinas ferruginosas",
+        "size_band": "180",
+        "daily_life": "mecânicos atendem viajantes",
+        "economy": "reparo de motores",
+        "open_tension": "uma carga experimental caiu de um comboio",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "fac_mesa_de_orvald",
+      "kind": "faction",
+      "name": "Mesa das Cinco Estradas",
+      "lore": {
+        "region_id": "reg_valemir",
+        "purpose": "representar caravanas e agricultores locais",
+        "public_agenda": "negociar direitos de ponte sem uma guerra de tarifas",
+        "governance": "cadeiras indicadas por guildas; sem monarca",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_guarda_das_pontes",
+      "kind": "faction",
+      "name": "Guarda das Pontes",
+      "lore": {
+        "region_id": "reg_valemir",
+        "purpose": "proteger a travessia e arrecadar tributos legais",
+        "public_agenda": "resolver ordens sobrepostas sem violência",
+        "governance": "capitães locais respondem a conselhos e coroas",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_guilda_dos_paes",
+      "kind": "faction",
+      "name": "Confraria do Pão Quente",
+      "lore": {
+        "region_id": "reg_valemir",
+        "purpose": "manter fornos, grãos e ajuda mútua",
+        "public_agenda": "abrir forno comunal na estação chuvosa",
+        "governance": "mestres padeiros eleitos",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_liga_sal_vela",
+      "kind": "faction",
+      "name": "Liga do Sal e da Vela",
+      "lore": {
+        "region_id": "reg_caldria",
+        "purpose": "segurar e proteger comércio marítimo",
+        "public_agenda": "dominar o novo corredor comercial",
+        "governance": "aliança de armadores e cidades",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_assembleia_portos",
+      "kind": "faction",
+      "name": "Assembleia das Cidades Abertas",
+      "lore": {
+        "region_id": "reg_caldria",
+        "purpose": "manter portos acessíveis",
+        "public_agenda": "reduzir pedágios de navios menores",
+        "governance": "delegados portuários",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_faroleiros_cinzentos",
+      "kind": "faction",
+      "name": "Irmandade dos Faroleiros Cinzentos",
+      "lore": {
+        "region_id": "reg_caldria",
+        "purpose": "salvar vidas e manter cartas de farol",
+        "public_agenda": "expor luzes falsas que desviam barcos",
+        "governance": "faroleiros veteranos",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_academia_prisma",
+      "kind": "faction",
+      "name": "Universidade das Três Refrações",
+      "lore": {
+        "region_id": "reg_novacria",
+        "purpose": "ensinar pesquisa arcana",
+        "public_agenda": "conquistar autonomia acadêmica",
+        "governance": "reitor eleito e conselhos de professores",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_oficio_bondes",
+      "kind": "faction",
+      "name": "Ofício dos Bondes Livres",
+      "lore": {
+        "region_id": "reg_novacria",
+        "purpose": "segurança dos transportes",
+        "public_agenda": "aprovar descansos e revisões",
+        "governance": "associação de trabalhadores",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_conclave_alturas",
+      "kind": "faction",
+      "name": "Conclave das Alturas",
+      "lore": {
+        "region_id": "reg_dravun",
+        "purpose": "preservar acordos entre dragões e reinos",
+        "public_agenda": "renovar cláusulas antes de novas minas",
+        "governance": "emissários de comunidades e linhagens dracônicas",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_conselho_forjas",
+      "kind": "faction",
+      "name": "Conselho das Mil Forjas",
+      "lore": {
+        "region_id": "reg_dravun",
+        "purpose": "unificar normas de segurança",
+        "public_agenda": "financiar ventilação das galerias",
+        "governance": "mestres de ofício",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_assembleia_jardins",
+      "kind": "faction",
+      "name": "Assembleia dos Jardins",
+      "lore": {
+        "region_id": "reg_letha",
+        "purpose": "garantir direitos de rios e bosques",
+        "public_agenda": "construir consenso sobre rotas humanas",
+        "governance": "representantes de cidades florestais",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_vigias_raiz",
+      "kind": "faction",
+      "name": "Vigias da Raiz",
+      "lore": {
+        "region_id": "reg_letha",
+        "purpose": "defender bosques antigos",
+        "public_agenda": "rastrear extração não autorizada",
+        "governance": "guardas comunitários",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_cartografos_aurora",
+      "kind": "faction",
+      "name": "Cartógrafos da Aurora",
+      "lore": {
+        "region_id": "reg_namar",
+        "purpose": "registrar céu e deserto",
+        "public_agenda": "reconciliar cartas estelares discordantes",
+        "governance": "pesquisadores de oásis",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_caminho_sete_fontes",
+      "kind": "faction",
+      "name": "Aliança das Sete Fontes",
+      "lore": {
+        "region_id": "reg_namar",
+        "purpose": "manter aquedutos e hospedar caravanas",
+        "public_agenda": "distribuir água com justiça",
+        "governance": "conselhos de cisternas",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_vigias_asterfall",
+      "kind": "faction",
+      "name": "Círculo de Asterfall",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "purpose": "proteger observatórios e achados",
+        "public_agenda": "investigar catálogo astronômico mutilado",
+        "governance": "bibliotecários e guardiões",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_admin_vespera",
+      "kind": "faction",
+      "name": "Casa Imperial de Vespera",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "purpose": "administrar províncias de forma desigual",
+        "public_agenda": "evitar deserções na fronteira",
+        "governance": "magistrados e funcionários",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_pacto_sete_mares",
+      "kind": "faction",
+      "name": "Pacto das Sete Marés",
+      "lore": {
+        "region_id": "reg_talassar",
+        "purpose": "negociar direitos de pesca",
+        "public_agenda": "renovar as zonas marítimas protegidas",
+        "governance": "assembleias de ilhas",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_conselho_leviatas",
+      "kind": "faction",
+      "name": "Guardadores das Correntes",
+      "lore": {
+        "region_id": "reg_talassar",
+        "purpose": "observar migração de leviatãs",
+        "public_agenda": "evitar colisões com navios",
+        "governance": "navegadores, biólogos e clãs anfíbios",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_coro_do_veu",
+      "kind": "faction",
+      "name": "Coro do Véu Silencioso",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "purpose": "interpretar religiosamente a Ruptura",
+        "public_agenda": "proteger manuscritos de profanação",
+        "governance": "células religiosas divergentes",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "fac_bolsa_do_sol",
+      "kind": "faction",
+      "name": "Bolsa do Sol Nascente",
+      "lore": {
+        "region_id": "reg_caldria",
+        "purpose": "financiar rotas arriscadas",
+        "public_agenda": "comprar mapa exclusivo do novo estreito",
+        "governance": "bancos e agentes comerciais",
+        "relationships": "provisórias; depende de testemunhos e tratados"
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "loc_jardim_dos_cometas",
+      "kind": "location",
+      "name": "Jardim dos Cometas",
+      "lore": {
+        "region_id": "reg_asterfall",
+        "settlement_type": "parque de observação",
+        "terrain": "ruína e crateras antigas",
+        "size_band": "santuário público",
+        "daily_life": "peregrinos cuidam das trilhas",
+        "economy": "lentes e artefatos de pedra",
+        "open_tension": "uma inscrição desapareceu",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_catedral_aguas",
+      "kind": "location",
+      "name": "Catedral das Águas Azuis",
+      "lore": {
+        "region_id": "reg_talassar",
+        "settlement_type": "recife habitado",
+        "terrain": "arcos de coral",
+        "size_band": "santuário submarino",
+        "daily_life": "cuidadores alimentam peixes",
+        "economy": "mosaicos, algas e pérolas",
+        "open_tension": "atividades turísticas ameaçam ovos",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_arco_primeiro",
+      "kind": "location",
+      "name": "Primeiro Arco das Marés",
+      "lore": {
+        "region_id": "reg_caldria",
+        "settlement_type": "monumento portuário",
+        "terrain": "falésia costeira",
+        "size_band": "ruína antiga",
+        "daily_life": "navegadores usam como referência",
+        "economy": "pilotos marítimos",
+        "open_tension": "uma marca de pedra contradiz cartas",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_colosso_raiz",
+      "kind": "location",
+      "name": "Colosso da Raiz",
+      "lore": {
+        "region_id": "reg_letha",
+        "settlement_type": "árvore-monumento",
+        "terrain": "floresta profunda",
+        "size_band": "santuário natural",
+        "daily_life": "comunidade protege seus frutos",
+        "economy": "cultivo e peregrinação",
+        "open_tension": "uma praga desconhecida aparece",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_lago_estrelas",
+      "kind": "location",
+      "name": "Lago das Estrelas Presas",
+      "lore": {
+        "region_id": "reg_namar",
+        "settlement_type": "lago de cratera",
+        "terrain": "areia escura",
+        "size_band": "sítio natural",
+        "daily_life": "viajantes cantam durante vigílias",
+        "economy": "observação do céu",
+        "open_tension": "água reflete constelações incompletas",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_escada_trovao",
+      "kind": "location",
+      "name": "Escada do Trovão",
+      "lore": {
+        "region_id": "reg_dravun",
+        "settlement_type": "estrada sobre penhasco",
+        "terrain": "montanha alpina",
+        "size_band": "passagem monumental",
+        "daily_life": "guardas de cordas auxiliam caravanas",
+        "economy": "transporte e reparos",
+        "open_tension": "ventos tornaram pontes instáveis",
+        "public": true
+      },
+      "state": {
+        "status": "habitada"
+      }
+    },
+    {
+      "id": "loc_orvald_patio_velas",
+      "kind": "location",
+      "name": "Pátio das Velas",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "mercado coberto",
+        "district": "Ponte de Orvald",
+        "terrain": "cidade ribeirinha",
+        "size_band": "micro-local",
+        "daily_life": "cheiro de café escuro, ferraduras e fruta",
+        "economy": "pano, especiarias e avisos de caravanas",
+        "open_tension": "as taxas de banca mudaram nesta semana",
+        "public": true
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "loc_orvald_dois_sinos",
+      "kind": "location",
+      "name": "Hospedaria dos Dois Sinos",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "albergue de dois andares",
+        "district": "Ponte de Orvald",
+        "terrain": "cidade ribeirinha",
+        "size_band": "micro-local",
+        "daily_life": "forno de manhã, alojamento simples e músicos de passagem",
+        "economy": "quartos e refeições",
+        "open_tension": "hospedeiros acolhem gente sem documentos",
+        "public": true
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "loc_orvald_tres_fornos",
+      "kind": "location",
+      "name": "Padaria dos Três Fornos",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "padaria e cozinha comunitária",
+        "district": "Ponte de Orvald",
+        "terrain": "cidade ribeirinha",
+        "size_band": "micro-local",
+        "daily_life": "padeiros começam antes do amanhecer",
+        "economy": "pão, mel e sopa",
+        "open_tension": "uma entrega de farinha não chegou",
+        "public": true
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "loc_orvald_ribeira",
+      "kind": "location",
+      "name": "Ribeira dos Ninhos",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "cais de pesca e lavadeiras",
+        "district": "Ponte de Orvald",
+        "terrain": "cidade ribeirinha",
+        "size_band": "micro-local",
+        "daily_life": "andorinhas e roupa estendida",
+        "economy": "peixe e transporte de rio",
+        "open_tension": "a maré fluvial eleva a água perto das casas",
+        "public": true
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "loc_orvald_oficina_roldanas",
+      "kind": "location",
+      "name": "Oficina das Roldanas",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "oficina de reparos",
+        "district": "Ponte de Orvald",
+        "terrain": "cidade ribeirinha",
+        "size_band": "micro-local",
+        "daily_life": "martelos tocam ritmos diferentes",
+        "economy": "consertos de carroças e elevadores",
+        "open_tension": "uma ponte de apoio pede revisão",
+        "public": true
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "loc_orvald_guarda_pontes",
+      "kind": "location",
+      "name": "Posto da Guarda das Pontes",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "guarnição e registro",
+        "district": "Ponte de Orvald",
+        "terrain": "cidade ribeirinha",
+        "size_band": "micro-local",
+        "daily_life": "guardas revezam turnos e ajudam com animais perdidos",
+        "economy": "segurança e autorizações",
+        "open_tension": "duas ordens de tarifa entraram em conflito",
+        "public": true
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "loc_orvald_casa_letras",
+      "kind": "location",
+      "name": "Casa das Letras",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "escola e escrivania",
+        "district": "Ponte de Orvald",
+        "terrain": "cidade ribeirinha",
+        "size_band": "micro-local",
+        "daily_life": "crianças aprendem nomes e mapas",
+        "economy": "ensino, registros de nascimento e cartas",
+        "open_tension": "escola pede doações para livros",
+        "public": true
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "loc_orvald_banhos_ladrilhos",
+      "kind": "location",
+      "name": "Banhos dos Ladrilhos",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "casa de banho pública",
+        "district": "Ponte de Orvald",
+        "terrain": "cidade ribeirinha",
+        "size_band": "micro-local",
+        "daily_life": "vapor, conversas e cuidados",
+        "economy": "banhos e cuidados locais",
+        "open_tension": "um canal de água quente está danificado",
+        "public": true
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "loc_orvald_caravanas",
+      "kind": "location",
+      "name": "Pátio das Caravanas",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "estábulo e galpão",
+        "district": "Ponte de Orvald",
+        "terrain": "cidade ribeirinha",
+        "size_band": "micro-local",
+        "daily_life": "cavalos e carroças de diversas regiões",
+        "economy": "forragem, guarda de volumes",
+        "open_tension": "a estrada para o oeste tem lama",
+        "public": true
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "loc_orvald_horta_varzea",
+      "kind": "location",
+      "name": "Horta da Várzea",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "campo irrigado",
+        "district": "Ponte de Orvald",
+        "terrain": "cidade ribeirinha",
+        "size_band": "micro-local",
+        "daily_life": "cheiro de terra e hortelã",
+        "economy": "hortaliças e verduras",
+        "open_tension": "o rio ameaça a barragem de hortas",
+        "public": true
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "loc_orvald_praca_copas",
+      "kind": "location",
+      "name": "Praça das Copas",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "praça e coreto",
+        "district": "Ponte de Orvald",
+        "terrain": "cidade ribeirinha",
+        "size_band": "micro-local",
+        "daily_life": "músicos, comerciantes e passeios",
+        "economy": "vendas, arte e encontros",
+        "open_tension": "está marcada reunião sobre a ponte",
+        "public": true
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "loc_orvald_ponte_antiga",
+      "kind": "location",
+      "name": "Arco da Ponte Antiga",
+      "lore": {
+        "region_id": "reg_valemir",
+        "settlement_type": "monumento histórico",
+        "district": "Ponte de Orvald",
+        "terrain": "cidade ribeirinha",
+        "size_band": "micro-local",
+        "daily_life": "pedra coberta de musgo sob o arco",
+        "economy": "passeio público e estudos",
+        "open_tension": "marcas do arco têm leituras discordantes",
+        "public": true
+      },
+      "state": {
+        "status": "operante"
+      }
+    },
+    {
+      "id": "npc_tessa_varn",
+      "kind": "npc",
+      "name": "Tessa Varn",
+      "lore": {
+        "age_at_843": 35,
+        "role": "padeira e organizadora de cozinha",
+        "appearance": "cabelos castanhos presos em lenço vermelho; avental coberto de farinha",
+        "public_goal": "proteger os aprendizes do forno",
+        "contradiction": "fala alto quando tenta esconder medo de perder a licença",
+        "signature_behavior": "oferece sopa antes de perguntar por pagamento",
+        "region_id": "reg_valemir",
+        "possible_thread": "conhece duas versões das taxas de trigo",
+        "relationship_to_protagonist": "não existente antes do encontro"
+      },
+      "state": {
+        "location": "loc_orvald_tres_fornos",
+        "status": "vivo",
+        "occupation": "padeira e organizadora de cozinha"
+      }
+    },
+    {
+      "id": "npc_rovan_hel",
+      "kind": "npc",
+      "name": "Rovan Hel",
+      "lore": {
+        "age_at_843": 42,
+        "role": "capitão de guarda",
+        "appearance": "olhos cansados e uniforme remendado",
+        "public_goal": "evitar violência entre caravaneiros",
+        "contradiction": "tem dificuldade de contrariar ordens formais",
+        "signature_behavior": "ajuda idosos a atravessar a ponte",
+        "region_id": "reg_valemir",
+        "possible_thread": "leu as duas ordens contraditórias",
+        "relationship_to_protagonist": "não existente antes do encontro"
+      },
+      "state": {
+        "location": "loc_orvald_guarda_pontes",
+        "status": "vivo",
+        "occupation": "capitão de guarda"
+      }
+    },
+    {
+      "id": "npc_dami_suor",
+      "kind": "npc",
+      "name": "Dami Suor",
+      "lore": {
+        "age_at_843": 19,
+        "role": "barqueira e aprendiz de cartógrafa",
+        "appearance": "tranças curtas e casaco de tecido encerado",
+        "public_goal": "comprar barco próprio",
+        "contradiction": "se arrisca demais em correnteza",
+        "signature_behavior": "escuta o rio antes de responder",
+        "region_id": "reg_valemir",
+        "possible_thread": "viu uma embarcação estrangeira à noite",
+        "relationship_to_protagonist": "não existente antes do encontro"
+      },
+      "state": {
+        "location": "loc_orvald_ribeira",
+        "status": "vivo",
+        "occupation": "barqueira e aprendiz de cartógrafa"
+      }
+    },
+    {
+      "id": "npc_enni_del",
+      "kind": "npc",
+      "name": "Enni Del",
+      "lore": {
+        "age_at_843": 67,
+        "role": "escrivã e professora",
+        "appearance": "óculos de cobre e dedos manchados de tinta",
+        "public_goal": "manter a escola aberta para todas as crianças",
+        "contradiction": "não tolera promessas vazias",
+        "signature_behavior": "guarda cartas de viajantes",
+        "region_id": "reg_valemir",
+        "possible_thread": "conhece genealogias locais incompletas",
+        "relationship_to_protagonist": "não existente antes do encontro"
+      },
+      "state": {
+        "location": "loc_orvald_casa_letras",
+        "status": "vivo",
+        "occupation": "escrivã e professora"
+      }
+    },
+    {
+      "id": "npc_hadrik_tor",
+      "kind": "npc",
+      "name": "Hadrik Tor",
+      "lore": {
+        "age_at_843": 53,
+        "role": "mestre mecânico dhorin",
+        "appearance": "barba entrelaçada e mão esquerda enfaixada",
+        "public_goal": "construir elevador de carga acessível",
+        "contradiction": "teimosia sobre materiais antigos",
+        "signature_behavior": "ensina jovens sem cobrar",
+        "region_id": "reg_valemir",
+        "possible_thread": "um componente da ponte sumiu",
+        "relationship_to_protagonist": "não existente antes do encontro"
+      },
+      "state": {
+        "location": "loc_orvald_oficina_roldanas",
+        "status": "vivo",
+        "occupation": "mestre mecânico dhorin"
+      }
+    },
+    {
+      "id": "npc_malvi_copa",
+      "kind": "npc",
+      "name": "Malvi Copa",
+      "lore": {
+        "age_at_843": 24,
+        "role": "musicista itinerante",
+        "appearance": "capa azul e alaúde de oito cordas",
+        "public_goal": "fundar um pequeno grupo teatral",
+        "contradiction": "finge despreocupação diante de dívidas",
+        "signature_behavior": "comenta política através de canções",
+        "region_id": "reg_valemir",
+        "possible_thread": "um público desconhecido reconheceu sua música",
+        "relationship_to_protagonist": "não existente antes do encontro"
+      },
+      "state": {
+        "location": "loc_orvald_praca_copas",
+        "status": "vivo",
+        "occupation": "musicista itinerante"
+      }
+    },
+    {
+      "id": "npc_oskar_mer",
+      "kind": "npc",
+      "name": "Oskar Mer",
+      "lore": {
+        "age_at_843": 49,
+        "role": "comerciante de carga",
+        "appearance": "manchas de sal no casaco e bigode claro",
+        "public_goal": "manter caravana coesa sem prejudicar trabalhadores",
+        "contradiction": "desconfia de novidades mágicas",
+        "signature_behavior": "aceita negociar preços e horários",
+        "region_id": "reg_valemir",
+        "possible_thread": "um de seus carregadores não chegou",
+        "relationship_to_protagonist": "não existente antes do encontro"
+      },
+      "state": {
+        "location": "loc_orvald_caravanas",
+        "status": "vivo",
+        "occupation": "comerciante de carga"
+      }
+    },
+    {
+      "id": "npc_vesla_rio",
+      "kind": "npc",
+      "name": "Vesla Rio",
+      "lore": {
+        "age_at_843": 31,
+        "role": "horticultora de família ribeirinha",
+        "appearance": "pulseiras de fibra verde e botas molhadas",
+        "public_goal": "proteger a horta e a água comum",
+        "contradiction": "não gosta de aristocratas, mesmo os gentis",
+        "signature_behavior": "reconhece animais de rio por pegadas",
+        "region_id": "reg_valemir",
+        "possible_thread": "a barragem foi reforçada fora do horário",
+        "relationship_to_protagonist": "não existente antes do encontro"
+      },
+      "state": {
+        "location": "loc_orvald_horta_varzea",
+        "status": "vivo",
+        "occupation": "horticultora de família ribeirinha"
+      }
+    },
+    {
+      "id": "npc_linara_veyo",
+      "kind": "npc",
+      "name": "Linara Veyo",
+      "lore": {
+        "age_at_843": 38,
+        "role": "navegadora de Talassar",
+        "appearance": "pele queimada de sol e tatuagens de maré",
+        "public_goal": "abrir rota segura entre ilhas pequenas",
+        "contradiction": "confunde independência com isolamento",
+        "signature_behavior": "salva náufragos independentemente da bandeira",
+        "region_id": "reg_talassar",
+        "possible_thread": "possui carta com uma corrente ausente dos mapas públicos",
+        "relationship_to_protagonist": "não existente antes do encontro"
+      },
+      "state": {
+        "location": "loc_porto_serena",
+        "status": "vivo",
+        "occupation": "navegadora de Talassar"
+      }
+    },
+    {
+      "id": "npc_dhorum_res",
+      "kind": "npc",
+      "name": "Dhorum Res",
+      "lore": {
+        "age_at_843": 77,
+        "role": "mestre dos tubos de ventilação",
+        "appearance": "cabelo grisalho e prótese de metal trabalhado",
+        "public_goal": "garantir ar limpo para mineiros",
+        "contradiction": "orgulho o impede de admitir erros",
+        "signature_behavior": "ouve aprendizes com paciência",
+        "region_id": "reg_dravun",
+        "possible_thread": "padrão de gases desafia cálculo conhecido",
+        "relationship_to_protagonist": "não existente antes do encontro"
+      },
+      "state": {
+        "location": "loc_ferro_cantante",
+        "status": "vivo",
+        "occupation": "mestre dos tubos de ventilação"
+      }
+    },
+    {
+      "id": "npc_variel_myr",
+      "kind": "npc",
+      "name": "Variel Myr",
+      "lore": {
+        "age_at_843": 112,
+        "role": "mediadora entre assembleias do bosque",
+        "appearance": "vestes de fibra e olhos âmbar",
+        "public_goal": "assegurar a passagem de pessoas sem cortar raízes",
+        "contradiction": "tende a adiar decisões difíceis",
+        "signature_behavior": "chama pelo nome o que plantou",
+        "region_id": "reg_letha",
+        "possible_thread": "um juramento de passagem foi mal traduzido",
+        "relationship_to_protagonist": "não existente antes do encontro"
+      },
+      "state": {
+        "location": "loc_raiz_espelhada",
+        "status": "vivo",
+        "occupation": "mediadora entre assembleias do bosque"
+      }
+    },
+    {
+      "id": "npc_samira_eshal",
+      "kind": "npc",
+      "name": "Samira Eshal",
+      "lore": {
+        "age_at_843": 46,
+        "role": "astrônoma e arquivista de Namar",
+        "appearance": "círculos de tinta no antebraço e manto leve",
+        "public_goal": "reconstruir cartas do céu perdidas",
+        "contradiction": "esconde o próprio cansaço",
+        "signature_behavior": "ensina navegação a crianças",
+        "region_id": "reg_namar",
+        "possible_thread": "um registro do ano 771 foi modificado",
+        "relationship_to_protagonist": "não existente antes do encontro"
+      },
+      "state": {
+        "location": "loc_sete_poços",
+        "status": "vivo",
+        "occupation": "astrônoma e arquivista de Namar"
+      }
+    }
+  ],
+  "polities": [
+    {
+      "name": "Auren",
+      "region_id": "reg_valemir",
+      "form": "coroa constitucional de cidades e senhorios",
+      "ruler_or_council": "Rainha Elys IV",
+      "center": "capital Havendre",
+      "conflict": "direito de estrada, impostos e sucessão"
+    },
+    {
+      "name": "Miravel",
+      "region_id": "reg_valemir",
+      "form": "confederação de senhorios",
+      "ruler_or_council": "Conselho das Vinhas",
+      "center": "cidade de Miravel",
+      "conflict": "herança de águas e legitimidade feudal"
+    },
+    {
+      "name": "Liga Caldrina",
+      "region_id": "reg_caldria",
+      "form": "liga marítima de cidades",
+      "ruler_or_council": "Assembleia das Capitanias",
+      "center": "Porto da Sereia Cinzenta",
+      "conflict": "direito marítimo, seguros e disputas alfandegárias"
+    },
+    {
+      "name": "Cidades dos Jardins",
+      "region_id": "reg_letha",
+      "form": "assembleias comunais heterogêneas",
+      "ruler_or_council": "Arquidruidesa Irwen Thal, uma das porta-vozes",
+      "center": "Coroal",
+      "conflict": "pactos florestais e pluralidade étnica"
+    },
+    {
+      "name": "Conclave de Dravun",
+      "region_id": "reg_dravun",
+      "form": "aliança entre reinos forjadores e linhagens de dragões",
+      "ruler_or_council": "Rei Vaelor e delegados",
+      "center": "Khazar das Mil Forjas",
+      "conflict": "túneis, minas e tratados de passagem"
+    },
+    {
+      "name": "Cidades do Prisma",
+      "region_id": "reg_novacria",
+      "form": "federação de cidades academias",
+      "ruler_or_council": "Senado Cívico",
+      "center": "Cidade do Prisma",
+      "conflict": "patentes, trabalho e soberania energética"
+    },
+    {
+      "name": "Sete Fontes",
+      "region_id": "reg_namar",
+      "form": "confederação de oásis",
+      "ruler_or_council": "Conselho das Cisternas",
+      "center": "Ravia",
+      "conflict": "águas e hospitalidade"
+    },
+    {
+      "name": "Império de Vespera",
+      "region_id": "reg_asterfall",
+      "form": "império de províncias de fronteira",
+      "ruler_or_council": "Imperatriz Vespera IX",
+      "center": "Vigília do Observatório",
+      "conflict": "integração desigual e astronomia militar"
+    },
+    {
+      "name": "Pacto das Sete Marés",
+      "region_id": "reg_talassar",
+      "form": "confederação insular plural",
+      "ruler_or_council": "Assembleia das Marés",
+      "center": "Maralma",
+      "conflict": "pesca, proteção marinha e pirataria política"
+    }
+  ],
+  "cultures": [
+    {
+      "id": "lang_valar",
+      "name": "Valar",
+      "region": "Valemir",
+      "linguistic_note": "fala comercial flexiva; escrita em caracteres de ponte",
+      "custom": "juramentos escritos e feiras abertas",
+      "festival": "Brotar: Festa do Primeiro Pão"
+    },
+    {
+      "id": "lang_caldrino",
+      "name": "Caldrino",
+      "region": "Caldria",
+      "linguistic_note": "língua costeira tonal; grafia de velas",
+      "custom": "direito de abrigo a náufragos",
+      "festival": "Marés-Altas: Semana dos Faróis"
+    },
+    {
+      "id": "lang_elyriano",
+      "name": "Elyriano",
+      "region": "Letha",
+      "linguistic_note": "famílias de dialetos cantados, sem idioma único",
+      "custom": "memória botânica e acordos de rio",
+      "festival": "Florália: Dança das Sementes"
+    },
+    {
+      "id": "lang_dhorin",
+      "name": "Dhorin",
+      "region": "Dravun",
+      "linguistic_note": "consoantes longas e escrita de entalhe",
+      "custom": "nomes de forja e hospitalidade de inverno",
+      "festival": "Geada: Vigília das Brasas"
+    },
+    {
+      "id": "lang_prismal",
+      "name": "Prismal",
+      "region": "Novácria",
+      "linguistic_note": "koiné acadêmica escrita em linhas modulares",
+      "custom": "escolas públicas e debate técnico",
+      "festival": "Céu-Claro: Feira das Oficinas"
+    },
+    {
+      "id": "lang_namarita",
+      "name": "Namarita",
+      "region": "Namar",
+      "linguistic_note": "língua de caravanas com poesia de direção",
+      "custom": "responsabilidade pelas fontes",
+      "festival": "Dourafogo: Noite das Sete Lanternas"
+    },
+    {
+      "id": "lang_vesperiano",
+      "name": "Vesperiano",
+      "region": "Asterfall",
+      "linguistic_note": "língua burocrática e muitas variedades provinciais",
+      "custom": "juramentos militares em conflito com leis locais",
+      "festival": "Névoas: Dia dos Ausentes"
+    },
+    {
+      "id": "lang_thalasso",
+      "name": "Thalasso",
+      "region": "Talassar",
+      "linguistic_note": "família de dialetos insulares, sinais de mergulho",
+      "custom": "gestos marítimos e direito de recife",
+      "festival": "Solmaior: Canto das Correntes"
+    },
+    {
+      "id": "lang_comum",
+      "name": "Comum Mercante",
+      "region": "suprarregional",
+      "linguistic_note": "língua franca imperfeita; usada em portos e mercados",
+      "custom": "não substitui línguas locais",
+      "festival": "Sem festa universal"
+    }
+  ],
+  "fauna": [
+    {
+      "name": "andorinhas-de-ponte",
+      "type": "comum",
+      "habitat": "Valemir",
+      "ecology": "aves migratórias em ninhos sob arcos",
+      "role": "reduzem insetos; anunciam chuva"
+    },
+    {
+      "name": "cabra-da-geada",
+      "type": "comum",
+      "habitat": "Dravun",
+      "ecology": "herbívoro da montanha",
+      "role": "lã, leite, migração sazonal"
+    },
+    {
+      "name": "lobo-de-bruma",
+      "type": "mágico",
+      "habitat": "Letha",
+      "ecology": "predador territorial que faz neblina condensar",
+      "role": "raramente ataca humanos; evita grandes fogos"
+    },
+    {
+      "name": "cervo-de-estilhaço",
+      "type": "mágico",
+      "habitat": "Novácria",
+      "ecology": "herbívoro de chifres cristalinos",
+      "role": "indicador de mineração excessiva"
+    },
+    {
+      "name": "corre-marés",
+      "type": "comum",
+      "habitat": "Talassar",
+      "ecology": "peixe saltador de manguezal",
+      "role": "importante para aves e pesca comunitária"
+    },
+    {
+      "name": "sereia-vela",
+      "type": "sapiente",
+      "habitat": "Talassar",
+      "ecology": "povo aquático de cidades e aldeias",
+      "role": "identidades, direitos e línguas próprias; não são fauna"
+    },
+    {
+      "name": "leviatã-de-sete-correntes",
+      "type": "mítico",
+      "habitat": "Mar de Talassar",
+      "ecology": "megafauna marinha migratória",
+      "role": "rotas antigas alteram navegação"
+    },
+    {
+      "name": "manta-de-trovão",
+      "type": "mágico",
+      "habitat": "Caldria",
+      "ecology": "manta oceânica de descargas fracas",
+      "role": "comportamento ligado a frentes frias"
+    },
+    {
+      "name": "raposa-dos-sinos",
+      "type": "comum",
+      "habitat": "Valemir",
+      "ecology": "pequeno onívoro urbano",
+      "role": "come restos e sementes"
+    },
+    {
+      "name": "besouro-candeeiro",
+      "type": "mágico",
+      "habitat": "Letha",
+      "ecology": "inseto bioluminescente",
+      "role": "polinização e iluminação de trilhas"
+    },
+    {
+      "name": "quilhon-das-dunas",
+      "type": "mágico",
+      "habitat": "Namar",
+      "ecology": "réptil de carapaça oca",
+      "role": "armazena ar fresco e dispersa sementes"
+    },
+    {
+      "name": "dragões-antigos",
+      "type": "sapiente",
+      "habitat": "Dravun e grandes rotas",
+      "ecology": "linhagens livres, longevas e não idênticas",
+      "role": "negociam território, cultura e política"
+    },
+    {
+      "name": "golem-de-limo",
+      "type": "mágico",
+      "habitat": "Valemir",
+      "ecology": "organismo de lama encantada",
+      "role": "filtra água em rios antigos"
+    },
+    {
+      "name": "serpente-de-vidro",
+      "type": "mágico",
+      "habitat": "Asterfall",
+      "ecology": "réptil translúcido de cratera",
+      "role": "fragiliza estradas após chuva"
+    },
+    {
+      "name": "cavalo-de-carga",
+      "type": "comum",
+      "habitat": "todos os continentes",
+      "ecology": "domesticado em variedades locais",
+      "role": "locomoção e agricultura"
+    },
+    {
+      "name": "borboleta-nácar",
+      "type": "comum",
+      "habitat": "Letha",
+      "ecology": "polinizador de mata úmida",
+      "role": "sensível a fungicidas"
+    },
+    {
+      "name": "mantícora-da-ferrugem",
+      "type": "mágico",
+      "habitat": "Dravun",
+      "ecology": "grande predador de rocha",
+      "role": "caça ungulados, evita rotas movimentadas"
+    },
+    {
+      "name": "bacalhau-selvagem",
+      "type": "comum",
+      "habitat": "Caldria",
+      "ecology": "peixe oceânico de águas frias",
+      "role": "base da alimentação costeira"
+    },
+    {
+      "name": "grifo-do-alto",
+      "type": "mágico",
+      "habitat": "Dravun",
+      "ecology": "ave territorial de penhasco",
+      "role": "não é montaria domesticada por padrão"
+    }
+  ],
+  "magic_disciplines": [
+    {
+      "id": "tecelagem_elemental",
+      "name": "Manipulação Elemental",
+      "effect": "água, calor, vento e minerais",
+      "limitation": "requer meio de ação e causa efeitos físicos observáveis",
+      "civil_use": "engenharia civil e agricultura"
+    },
+    {
+      "id": "encantaria",
+      "name": "Encantaria de Matéria",
+      "effect": "objetos que conservam função arcana",
+      "limitation": "material e inscrição devem ser compatíveis",
+      "civil_use": "artesanato e saúde"
+    },
+    {
+      "id": "vinculurgia",
+      "name": "Vinculurgia",
+      "effect": "juramentos e compromissos verificáveis",
+      "limitation": "pacto não pode apagar consentimento nem personalidade",
+      "civil_use": "direito civil e diplomacia"
+    },
+    {
+      "id": "cartomancia",
+      "name": "Cartomancia de Rastro",
+      "effect": "leitura de vestígios",
+      "limitation": "um rastro prova presença, não intenção",
+      "civil_use": "investigação e arqueologia"
+    },
+    {
+      "id": "navegacao_astral",
+      "name": "Navegação Astral",
+      "effect": "balizas, mapas e correntes celestes",
+      "limitation": "não revela local sem referência",
+      "civil_use": "exploração, meteorologia"
+    },
+    {
+      "id": "alquimia_viva",
+      "name": "Alquimia Viva",
+      "effect": "fermentos, metais, sementes e remédios",
+      "limitation": "depende de insumos e experiência",
+      "civil_use": "alimentação e medicina"
+    },
+    {
+      "id": "geometria_ancora",
+      "name": "Geometria de Âncoras",
+      "effect": "portais e transmissão",
+      "limitation": "só liga pontos preparados e registrados",
+      "civil_use": "comunicação e viagem"
+    },
+    {
+      "id": "arte_dos_nomes",
+      "name": "Arte dos Nomes",
+      "effect": "significado ritual de identificação",
+      "limitation": "nome não confere direito automático de posse",
+      "civil_use": "memória histórica"
+    },
+    {
+      "id": "resonancia",
+      "name": "Resonância",
+      "effect": "música, som e padrões",
+      "limitation": "não cria obediência involuntária universal",
+      "civil_use": "cerimônias e construção"
+    },
+    {
+      "id": "restauracao",
+      "name": "Restauração",
+      "effect": "limpeza, cicatrização e reparação",
+      "limitation": "não reverte morte indiscriminadamente",
+      "civil_use": "cuidados e arquitetura"
+    }
+  ],
+  "celestial": {
+    "star": "Ael",
+    "day_minutes": 1440,
+    "season_caveat": "estação calculada por calendário civil; hemisférios, altitudes e oceanos mudam clima local",
+    "moons": [
+      {
+        "name": "Elya",
+        "period_days": 29,
+        "appearance": "prateada e ampla",
+        "tide_role": "principal oscilação mareal"
+      },
+      {
+        "name": "Varek",
+        "period_days": 47,
+        "appearance": "âmbar e menor",
+        "tide_role": "modulador dos extremos"
+      }
+    ],
+    "tides": {
+      "base_tidal_period_hours": 12.4,
+      "strength": "varia por porto, fase das luas e ventos",
+      "rule": "não inventar altura exata sem carta mareal local ou evento canônico",
+      "phase_reference": "primeira fase cheia das luas não fixada como fato; maré de abertura tem valor indicativo, não medição"
+    },
+    "seas": [
+      "Mar de Arvéria",
+      "Golfo das Sete Marés",
+      "Mar do Sal de Prata",
+      "Estreito de Lyrath",
+      "Mar Interior de Ravia",
+      "Corrente dos Leviatãs",
+      "Mar das Duas Luas"
+    ]
+  },
+  "living_world": {
+    "currencies": [
+      {
+        "region": "Valemir",
+        "currency": "marco de Auren",
+        "use": "cobre e prata regionais"
+      },
+      {
+        "region": "Caldria",
+        "currency": "coroa de sal",
+        "use": "crédito mercantil e moedas"
+      },
+      {
+        "region": "Talassar",
+        "currency": "pérola-conta",
+        "use": "contabilidade e troca, não pérola universal"
+      }
+    ],
+    "institutions": [
+      "casamentos civis e religiosos distintos",
+      "escolas primárias com grandes desigualdades",
+      "sindicatos de porto e forja",
+      "hospitais de restauração limitados por mão de obra",
+      "tribunais, arquivos, alfândegas, casas de banho, teatros e cozinhas"
+    ],
+    "common_senses": [
+      "cheiros de pão e madeira molhada",
+      "ruídos de rua e trabalho",
+      "moda regional e clima",
+      "crenças contraditórias sobre deuses",
+      "animais comuns e infâncias possíveis"
+    ]
+  },
+  "story_axes": [
+    {
+      "id": "axis_home",
+      "theme": "pertencimento",
+      "questions": [
+        "Em que lugar a pessoa decide ficar?",
+        "Que relações tornam um lugar lar?"
+      ]
+    },
+    {
+      "id": "axis_power",
+      "theme": "poder e liberdade",
+      "questions": [
+        "O poder traz direito de governar?",
+        "Como o mundo reage a uma força sem precedente?"
+      ]
+    },
+    {
+      "id": "axis_legacy",
+      "theme": "legado",
+      "questions": [
+        "Quem se beneficia das criações?",
+        "Que obras sobrevivem à partida do protagonista?"
+      ]
+    },
+    {
+      "id": "axis_mystery",
+      "theme": "Sexta Lei",
+      "questions": [
+        "O que pode ser conhecido?",
+        "Quem lucra com a versão dominante da história?"
+      ]
+    }
+  ],
+  "mysteries": [
+    {
+      "id": "myst_sexta",
+      "name": "A Sexta Lei",
+      "status": "unresolved",
+      "clues": [
+        "inscrições contraditórias em Asterfall",
+        "magias que atravessam tratados sem rastro",
+        "citações truncadas nos arquivos de Namar"
+      ],
+      "no_fixed_answer": true
+    },
+    {
+      "id": "myst_ruptura",
+      "name": "A Grande Ruptura",
+      "status": "unresolved",
+      "clues": [
+        "pó vitrificado em um antigo lago",
+        "observações perdidas em documentos de Ravia",
+        "linhagens de dragões em desacordo"
+      ],
+      "no_fixed_answer": true
+    },
+    {
+      "id": "myst_sistema",
+      "name": "Origem do Observador",
+      "status": "unresolved",
+      "clues": [
+        "não há inventário público do Sistema",
+        "as cinco escolhas têm propriedades excepcionais",
+        "alguns textos citam um sexto intervalo sem definição"
+      ],
+      "no_fixed_answer": true
+    },
+    {
+      "id": "myst_guardi",
+      "name": "Os Sete Guardiões",
+      "status": "contested",
+      "clues": [
+        "cantos de comunidades marinhas",
+        "pedras de passagem com sete formas",
+        "relatos de viajantes sem prova"
+      ],
+      "no_fixed_answer": true
+    }
+  ],
+  "opening": {
+    "season": "Primavera",
+    "absolute_day": 16,
+    "minute": 440,
+    "location_id": "loc_passagem",
+    "status": "PRE_GAME",
+    "initial_choice_count": 5,
+    "starting_neighborhood": "Ponte de Orvald — Pátio das Velas, Ribeira dos Ninhos, Guarda e padarias"
+  },
+  "image_policy": {
+    "use": "original anime fantasy concept art on meaningful discovery and location changes",
+    "max_frequency": "one image per significant visual milestone unless user asks",
+    "never": "generate an established proprietary character or reproduce copyrighted artwork",
+    "canonical_status": "visual illustration; no new facts unless written to database"
+  },
+  "additional_clocks": [
+    {
+      "id": "clock_tarifas",
+      "name": "Crise de tarifas da Ponte de Orvald",
+      "owner": "fac_guarda_das_pontes",
+      "total": 8,
+      "visibility": "public",
+      "trigger": "movimentação de caravanas e decisões de fiscais"
+    },
+    {
+      "id": "clock_forno",
+      "name": "Fundo comunitário do Primeiro Pão",
+      "owner": "fac_guilda_dos_paes",
+      "total": 6,
+      "visibility": "public",
+      "trigger": "colheitas, doações e decisões da confraria"
+    },
+    {
+      "id": "clock_farol",
+      "name": "Investigar luzes falsas na costa",
+      "owner": "fac_faroleiros_cinzentos",
+      "total": 10,
+      "visibility": "rumor",
+      "trigger": "evidência náutica e alerta de naufrágios"
+    },
+    {
+      "id": "clock_bondes",
+      "name": "Conquista de segurança dos bondes",
+      "owner": "fac_oficio_bondes",
+      "total": 8,
+      "visibility": "public",
+      "trigger": "negociação sindical e acidentes verificados"
+    },
+    {
+      "id": "clock_picos",
+      "name": "Renegociação dos Tratados dos Picos",
+      "owner": "fac_conclave_alturas",
+      "total": 12,
+      "visibility": "public",
+      "trigger": "reuniões, mensagens e concessões"
+    },
+    {
+      "id": "clock_bosque",
+      "name": "Votação sobre a estrada da Floresta",
+      "owner": "fac_assembleia_jardins",
+      "total": 8,
+      "visibility": "public",
+      "trigger": "assembleias e estudos ambientais"
+    },
+    {
+      "id": "clock_mapas",
+      "name": "Cartas estelares corrigidas",
+      "owner": "fac_cartografos_aurora",
+      "total": 9,
+      "visibility": "rumor",
+      "trigger": "observações confirmadas e comparação de arquivos"
+    },
+    {
+      "id": "clock_vespera",
+      "name": "Estabilização da fronteira de Vespera",
+      "owner": "fac_admin_vespera",
+      "total": 12,
+      "visibility": "rumor",
+      "trigger": "ordens do império e resposta de províncias"
+    },
+    {
+      "id": "clock_leviatas",
+      "name": "Pacto de proteção dos leviatãs",
+      "owner": "fac_conselho_leviatas",
+      "total": 10,
+      "visibility": "public",
+      "trigger": "mapas migratórios e assembleias de pesca"
+    },
+    {
+      "id": "clock_portos",
+      "name": "Conflito de acesso aos portos",
+      "owner": "fac_assembleia_portos",
+      "total": 10,
+      "visibility": "public",
+      "trigger": "tarifas, naufrágios, eleições e tratados"
+    }
+  ]
+}

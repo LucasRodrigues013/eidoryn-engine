@@ -1,0 +1,145 @@
+{
+  "version": "2.0.0",
+  "projection": "schematic-nonmetric",
+  "canvas": [
+    1400,
+    820
+  ],
+  "disclaimer": "Pontos no desenho não determinam distâncias. Rotas e km são parâmetros ficcionais do cânone sujeito a deslocamento explicitamente registrado; mapas de terras desconhecidas não serão preenchidos sem exploração.",
+  "points": {
+    "loc_passagem": {
+      "x": 563,
+      "y": 352,
+      "region_id": "reg_valemir"
+    },
+    "loc_haven": {
+      "x": 538,
+      "y": 295,
+      "region_id": "reg_valemir"
+    },
+    "loc_arden": {
+      "x": 452,
+      "y": 365,
+      "region_id": "reg_valemir"
+    },
+    "loc_sereia": {
+      "x": 304,
+      "y": 438,
+      "region_id": "reg_caldria"
+    },
+    "loc_prisma": {
+      "x": 451,
+      "y": 604,
+      "region_id": "reg_novacria"
+    },
+    "loc_coroal": {
+      "x": 650,
+      "y": 548,
+      "region_id": "reg_letha"
+    },
+    "loc_khazar": {
+      "x": 718,
+      "y": 365,
+      "region_id": "reg_dravun"
+    },
+    "loc_ravia": {
+      "x": 1102,
+      "y": 525,
+      "region_id": "reg_namar"
+    },
+    "loc_vigia": {
+      "x": 1119,
+      "y": 310,
+      "region_id": "reg_asterfall"
+    },
+    "loc_maralma": {
+      "x": 858,
+      "y": 674,
+      "region_id": "reg_talassar"
+    },
+    "loc_mercado_ventos": {
+      "x": 550,
+      "y": 363,
+      "region_id": "reg_valemir"
+    },
+    "loc_lago_sono": {
+      "x": 590,
+      "y": 380,
+      "region_id": "reg_valemir"
+    },
+    "loc_vigia_sul": {
+      "x": 624,
+      "y": 335,
+      "region_id": "reg_valemir"
+    },
+    "loc_ponte_aurora": {
+      "x": 492,
+      "y": 373,
+      "region_id": "reg_valemir"
+    }
+  },
+  "routes": [
+    {
+      "from": "loc_passagem",
+      "to": "loc_haven",
+      "road_km": 310,
+      "type": "estrada real"
+    },
+    {
+      "from": "loc_passagem",
+      "to": "loc_arden",
+      "road_km": 160,
+      "type": "estrada do oeste"
+    },
+    {
+      "from": "loc_passagem",
+      "to": "loc_mercado_ventos",
+      "road_km": 35,
+      "type": "estrada local"
+    },
+    {
+      "from": "loc_passagem",
+      "to": "loc_vigia_sul",
+      "road_km": 190,
+      "type": "estrada militar"
+    },
+    {
+      "from": "loc_passagem",
+      "to": "loc_lago_sono",
+      "road_km": 75,
+      "type": "trilha florestal"
+    },
+    {
+      "from": "loc_passagem",
+      "to": "loc_ponte_aurora",
+      "road_km": 95,
+      "type": "estrada de pedra"
+    },
+    {
+      "from": "loc_arden",
+      "to": "loc_sereia",
+      "road_km": 540,
+      "type": "estrada costeira"
+    },
+    {
+      "from": "loc_passagem",
+      "to": "loc_khazar",
+      "road_km": 610,
+      "type": "estrada de altitude"
+    }
+  ],
+  "normal_travel_km_per_day": {
+    "walk": [
+      20,
+      35
+    ],
+    "caravan": [
+      18,
+      30
+    ],
+    "horse_sustained": [
+      35,
+      60
+    ]
+  }
+}

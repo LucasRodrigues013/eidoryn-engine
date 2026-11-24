@@ -1,0 +1,24 @@
+{
+  "release": "4.1.0-preproduction",
+  "date": "2026-11-10",
+  "world": "EIDORYN",
+  "entity_count": 306,
+  "faction_clocks": 16,
+  "choices": 5,
+  "campaign_started": false,
+  "saved_turn_count": 0,
+  "cloud_online": false,
+  "github_published": false,
+  "supabase_project_created": false,
+  "tests_result": "60/60 local tests passed",
+  "character_creation": "USER_ONLY_PENDING",
+  "identity_selected": false,
+  "initial_skill_selected": false,
+  "notes": [
+    "GitHub repo access blocked by missing app installation/permission",
+    "Supabase organization visible, no project exists",
+    "SQLite offline runtime only; production PostgreSQL adapter remains to be built",
+    "No reliable automatic ChatGPT turn saving without a connected write-capable interface"
+  ],
+  "test_count": 60
+}

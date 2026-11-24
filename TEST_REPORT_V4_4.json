@@ -1,0 +1,12 @@
+{
+  "suite": "v4.2 engine + v4.4 world, chapter and session persistence",
+  "tested": "2026-11-10",
+  "command": "PYTHONPATH=\"$PWD:$PWD/engine\" pytest -q",
+  "tests_passed": 89,
+  "tests_failed": 0,
+  "notes": [
+    "No ChatGPT/Drive runtime hooks in Python local engine",
+    "No background processing",
+    "Current story still pre-game revision 000 pending chapter close"
+  ]
+}

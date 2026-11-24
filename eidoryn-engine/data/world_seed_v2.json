@@ -1,0 +1,828 @@
+{
+  "version": "2.0.0",
+  "name": "EIDORYN: A SEXTA LEI",
+  "world_premise": "Uma realidade de alta fantasia viva, plural e colossal; cinco leis conhecidas e uma Sexta Lei misteriosa. Um viajante da Terra chega com uma entre cinco faculdades extraordinárias. Não é RPG numérico: é história contínua e responsiva com mundo independente, relações, consequências e agência total.",
+  "world_start": {
+    "status": "PRE_GAME",
+    "calendar": "Ciclo das Marés 365 dias; ano 843 da Concordância; inicial 17 de Brotar, 07:20, Primavera",
+    "start_location": "loc_passagem",
+    "player_skill": "unselected",
+    "player_name": "unselected"
+  },
+  "principles": [
+    "Personagens não são fantoches",
+    "Mundo reage à escala dos poderes sem nerf arbitrário",
+    "Jogador controla escolhas e falas do protagonista",
+    "Narrador controla todo o resto de forma causal",
+    "Não iniciar história antes de aprovar ficha e parâmetros",
+    "Segredos permanecem não revelados até eventos justificados"
+  ],
+  "entities": [
+    {
+      "id": "law_return",
+      "kind": "law",
+      "name": "Lei do Retorno",
+      "lore": {
+        "summary": "A energia transita, muda de forma e deixa resíduos; nada feito com magia é isento de circulação.",
+        "immutable": true
+      },
+      "state": {}
+    },
+    {
+      "id": "law_trace",
+      "kind": "law",
+      "name": "Lei do Vestígio",
+      "lore": {
+        "summary": "Grandes ações gravam traços no mundo: ecos, materiais, testemunhos ou distorções.",
+        "immutable": true
+      },
+      "state": {}
+    },
+    {
+      "id": "law_border",
+      "kind": "law",
+      "name": "Lei da Fronteira",
+      "lore": {
+        "summary": "Passagens entre domínios requerem pontos de ancoragem, não necessariamente sacrifício.",
+        "immutable": true
+      },
+      "state": {}
+    },
+    {
+      "id": "law_bond",
+      "kind": "law",
+      "name": "Lei do Vínculo",
+      "lore": {
+        "summary": "Juramentos verdadeiros têm consequências observáveis, mas pessoas não podem ser reduzidas a números.",
+        "immutable": true
+      },
+      "state": {}
+    },
+    {
+      "id": "law_limit",
+      "kind": "law",
+      "name": "Lei do Limite",
+      "lore": {
+        "summary": "A escala de um efeito altera o ambiente, a política e a sociedade; não neutraliza arbitrariamente poderes.",
+        "immutable": true
+      },
+      "state": {}
+    },
+    {
+      "id": "reg_valemir",
+      "kind": "region",
+      "name": "Reinos de Valemir",
+      "lore": {
+        "summary": "Coroas rivais em planícies férteis; estradas, mercados e juramentos militares sustentam uma paz nervosa.",
+        "climate": "temperado"
+      },
+      "state": {}
+    },
+    {
+      "id": "reg_caldria",
+      "kind": "region",
+      "name": "Costa de Caldria",
+      "lore": {
+        "summary": "Cidades portuárias independentes com faróis arcanos, navegação e comércio marítimo.",
+        "climate": "litoral"
+      },
+      "state": {}
+    },
+    {
+      "id": "reg_letha",
+      "kind": "region",
+      "name": "Véus de Letha",
+      "lore": {
+        "summary": "Selvas antigas, bosques-labirinto, pactos de caminho e povos longevos.",
+        "climate": "floresta"
+      },
+      "state": {}
+    },
+    {
+      "id": "reg_dravun",
+      "kind": "region",
+      "name": "Cordilheiras de Dravun",
+      "lore": {
+        "summary": "Altas montanhas e cidades escavadas onde dragões são diplomatas, predadores ou vizinhos.",
+        "climate": "montanhas"
+      },
+      "state": {}
+    },
+    {
+      "id": "reg_novacria",
+      "kind": "region",
+      "name": "Novácria",
+      "lore": {
+        "summary": "Liga de oficinas, universidades e tecnoarcanistas; inovação convivendo com conflito social.",
+        "climate": "urbano"
+      },
+      "state": {}
+    },
+    {
+      "id": "reg_namar",
+      "kind": "region",
+      "name": "Deserto de Namar",
+      "lore": {
+        "summary": "Caravanas, cidades-oásis e arquivos de areia; tecnologia hidráulica e astronomia.",
+        "climate": "árido"
+      },
+      "state": {}
+    },
+    {
+      "id": "reg_talassar",
+      "kind": "region",
+      "name": "Arquipélago de Talassar",
+      "lore": {
+        "summary": "Ilhas, pactos navais, pesca, corsários e cidades semi-submersas.",
+        "climate": "arquipélago"
+      },
+      "state": {}
+    },
+    {
+      "id": "reg_asterfall",
+      "kind": "region",
+      "name": "Cicatriz de Asterfall",
+      "lore": {
+        "summary": "Território interditado por ruínas de um evento celeste cuja cronologia é disputada.",
+        "climate": "anomalia"
+      },
+      "state": {}
+    },
+    {
+      "id": "reg_veil",
+      "kind": "region",
+      "name": "Terras Além do Véu",
+      "lore": {
+        "summary": "Região pouco mapeada que não pertence ao vazio: culturas e rotas ainda desconhecidas.",
+        "climate": "desconhecido"
+      },
+      "state": {}
+    },
+    {
+      "id": "loc_sereia",
+      "kind": "location",
+      "name": "Porto da Sereia Cinzenta",
+      "lore": {
+        "summary": "Cais comercial, cafés, hospedarias e um observatório portuário; rumores viajam mais depressa que navios.",
+        "region_id": "reg_caldria"
+      },
+      "state": {}
+    },
+    {
+      "id": "loc_prisma",
+      "kind": "location",
+      "name": "Cidade do Prisma",
+      "lore": {
+        "summary": "Capital acadêmica de Novácria, iluminada por linhas de energia e bondes de cristal.",
+        "region_id": "reg_novacria"
+      },
+      "state": {}
+    },
+    {
+      "id": "loc_arden",
+      "kind": "location",
+      "name": "Arden",
+      "lore": {
+        "summary": "Cidade amuralhada de Valemir, famosa por eleições das guildas e torneios civilizados.",
+        "region_id": "reg_valemir"
+      },
+      "state": {}
+    },
+    {
+      "id": "loc_raiz",
+      "kind": "location",
+      "name": "Jardim das Raízes",
+      "lore": {
+        "summary": "Enclave de Letha onde viajantes precisam aprender regras de hospitalidade.",
+        "region_id": "reg_letha"
+      },
+      "state": {}
+    },
+    {
+      "id": "loc_fornalha",
+      "kind": "location",
+      "name": "Fornalha de Karûn",
+      "lore": {
+        "summary": "Oficinas nas montanhas, mestres artífices e um conselho de famílias de mineração.",
+        "region_id": "reg_dravun"
+      },
+      "state": {}
+    },
+    {
+      "id": "loc_ravia",
+      "kind": "location",
+      "name": "Ravia das Sete Fontes",
+      "lore": {
+        "summary": "Centro caravanista em Namar, com bibliotecas e astrônomos.",
+        "region_id": "reg_namar"
+      },
+      "state": {}
+    },
+    {
+      "id": "loc_maralma",
+      "kind": "location",
+      "name": "Maralma",
+      "lore": {
+        "summary": "Cidade insular construída sobre terraços e pontes; repartição de águas e tribunais de navegação.",
+        "region_id": "reg_talassar"
+      },
+      "state": {}
+    },
+    {
+      "id": "loc_vigia",
+      "kind": "location",
+      "name": "Observatório de Asterfall",
+      "lore": {
+        "summary": "Posto de pesquisadores na fronteira da Cicatriz; atividades interrompidas após luzes estranhas.",
+        "region_id": "reg_asterfall"
+      },
+      "state": {}
+    },
+    {
+      "id": "loc_passagem",
+      "kind": "location",
+      "name": "Ponte de Orvald",
+      "lore": {
+        "summary": "Travessia entre Valemir e Caldria; casa de alfândega e albergues.",
+        "region_id": "reg_valemir"
+      },
+      "state": {}
+    },
+    {
+      "id": "loc_alvor",
+      "kind": "location",
+      "name": "Bosque da Alvorada Quietude",
+      "lore": {
+        "summary": "Santuário de Letha onde os pássaros repetem vozes de viajantes.",
+        "region_id": "reg_letha"
+      },
+      "state": {}
+    },
+    {
+      "id": "loc_miragem",
+      "kind": "location",
+      "name": "Aldeia de Miragem",
+      "lore": {
+        "summary": "Vila de mercado nômade cuja posição varia sazonalmente, não magicamente por padrão.",
+        "region_id": "reg_namar"
+      },
+      "state": {}
+    },
+    {
+      "id": "loc_bastiao",
+      "kind": "location",
+      "name": "Bastião das Brumas",
+      "lore": {
+        "summary": "Farol-fortaleza na costa de Caldria que controla um estreito vital.",
+        "region_id": "reg_caldria"
+      },
+      "state": {}
+    },
+    {
+      "id": "fac_atlas",
+      "kind": "faction",
+      "name": "Colégio do Atlas Vivo",
+      "lore": {
+        "summary": "Cartógrafos independentes que defendem conhecimento público e mapas atualizados.",
+        "stance": "neutral"
+      },
+      "state": {}
+    },
+    {
+      "id": "fac_council",
+      "kind": "faction",
+      "name": "Conselho das Coroas Livres",
+      "lore": {
+        "summary": "Aliança instável de nobres de Valemir; mais diplomática que homogênea.",
+        "stance": "contested"
+      },
+      "state": {}
+    },
+    {
+      "id": "fac_salt",
+      "kind": "faction",
+      "name": "Liga do Sal e da Vela",
+      "lore": {
+        "summary": "Associação de portos e navegantes de Caldria; protege comércio, cobra tarifas e negocia rotas.",
+        "stance": "pragmatic"
+      },
+      "state": {}
+    },
+    {
+      "id": "fac_ember",
+      "kind": "faction",
+      "name": "Círculo da Brasa Azul",
+      "lore": {
+        "summary": "Tecnoarcanistas de Novácria que pesquisam fontes de energia e autômatos.",
+        "stance": "curious"
+      },
+      "state": {}
+    },
+    {
+      "id": "fac_bough",
+      "kind": "faction",
+      "name": "Guardiões do Ramo",
+      "lore": {
+        "summary": "Defensores de Letha; negociam acesso, não obedecem a monarquia alguma.",
+        "stance": "protective"
+      },
+      "state": {}
+    },
+    {
+      "id": "fac_wyrm",
+      "kind": "faction",
+      "name": "Conclave das Alturas",
+      "lore": {
+        "summary": "Acordo frágil entre famílias dracônicas e cidades nas montanhas.",
+        "stance": "distant"
+      },
+      "state": {}
+    },
+    {
+      "id": "fac_watch",
+      "kind": "faction",
+      "name": "Vigília dos Vestígios",
+      "lore": {
+        "summary": "Investigadores das anomalias que buscam respostas sobre a natureza das cinco leis.",
+        "stance": "secretive"
+      },
+      "state": {}
+    },
+    {
+      "id": "fac_tide",
+      "kind": "faction",
+      "name": "Pacto das Sete Marés",
+      "lore": {
+        "summary": "Coalizão insular de cidades de Talassar, com assembleias e milícias costeiras.",
+        "stance": "diverse"
+      },
+      "state": {}
+    },
+    {
+      "id": "people_human",
+      "kind": "people",
+      "name": "Humanos",
+      "lore": {
+        "summary": "Povos com culturas distintas em todos os continentes, sem unidade moral ou política."
+      },
+      "state": {}
+    },
+    {
+      "id": "people_elyr",
+      "kind": "people",
+      "name": "Elyrianos",
+      "lore": {
+        "summary": "Povos de vidas longas, concentrados em Letha e diásporas urbanas, com forte tradição oral."
+      },
+      "state": {}
+    },
+    {
+      "id": "people_dhor",
+      "kind": "people",
+      "name": "Dhorin",
+      "lore": {
+        "summary": "Povos de montanha com tradição em metalurgia, música de pedra e contratos comunitários."
+      },
+      "state": {}
+    },
+    {
+      "id": "people_vesh",
+      "kind": "people",
+      "name": "Veshari",
+      "lore": {
+        "summary": "Habitantes anfíbios de litorais e arquipélagos; estruturas familiares e comércio marítimo variados."
+      },
+      "state": {}
+    },
+    {
+      "id": "people_kor",
+      "kind": "people",
+      "name": "Koranos",
+      "lore": {
+        "summary": "Clãs de planícies e fortalezas conhecidos por canto, agricultura e disputas intelectuais."
+      },
+      "state": {}
+    },
+    {
+      "id": "people_dragon",
+      "kind": "people",
+      "name": "Dragões",
+      "lore": {
+        "summary": "Seres sapientes e longevos; indivíduos, culturas e interesses incompatíveis entre si."
+      },
+      "state": {}
+    },
+    {
+      "id": "people_mixed",
+      "kind": "people",
+      "name": "Linhas mistas",
+      "lore": {
+        "summary": "Descendências e comunidades interculturais; não possuem atributos morais predeterminados."
+      },
+      "state": {}
+    },
+    {
+      "id": "npc_seris",
+      "kind": "npc",
+      "name": "Seris Veylan",
+      "lore": {
+        "summary": "Cartógrafa itinerante, mordaz e observadora; rejeita promessas vagas; procura a irmã desaparecida.",
+        "faction_id": "fac_atlas",
+        "autonomy": "independent",
+        "knowledge": "limited_to_experience"
+      },
+      "state": {
+        "location": "loc_sereia",
+        "goal": "encontrar a irmã sem comprometer colegas",
+        "status": "active",
+        "intent": "seguir metas próprias"
+      }
+    },
+    {
+      "id": "npc_maera",
+      "kind": "npc",
+      "name": "Maera Dalen",
+      "lore": {
+        "summary": "Historiadora de voz baixa e raciocínio rápido; suspeita de narrativas oficiais.",
+        "faction_id": "fac_watch",
+        "autonomy": "independent",
+        "knowledge": "limited_to_experience"
+      },
+      "state": {
+        "location": "loc_prisma",
+        "goal": "provar falsificação em um arquivo antigo",
+        "status": "active",
+        "intent": "seguir metas próprias"
+      }
+    },
+    {
+      "id": "npc_oren",
+      "kind": "npc",
+      "name": "Oren Voss",
+      "lore": {
+        "summary": "Capitão mercante que valoriza tripulação acima de lucro; humor grosseiro e empatia rara.",
+        "faction_id": "fac_salt",
+        "autonomy": "independent",
+        "knowledge": "limited_to_experience"
+      },
+      "state": {
+        "location": "loc_sereia",
+        "goal": "salvar sua rota do bloqueio comercial",
+        "status": "active",
+        "intent": "seguir metas próprias"
+      }
+    },
+    {
+      "id": "npc_rinna",
+      "kind": "npc",
+      "name": "Rinna Quill",
+      "lore": {
+        "summary": "Aprendiz de artífice que improvisa demais e odeia ser tratada como criança.",
+        "faction_id": "fac_ember",
+        "autonomy": "independent",
+        "knowledge": "limited_to_experience"
+      },
+      "state": {
+        "location": "loc_prisma",
+        "goal": "construir uma invenção que seja realmente útil",
+        "status": "active",
+        "intent": "seguir metas próprias"
+      }
+    },
+    {
+      "id": "npc_talem",
+      "kind": "npc",
+      "name": "Talem Oris",
+      "lore": {
+        "summary": "Guardião profissional de pontes, amigo de comerciantes; conflito com ordens superiores.",
+        "faction_id": "fac_council",
+        "autonomy": "independent",
+        "knowledge": "limited_to_experience"
+      },
+      "state": {
+        "location": "loc_passagem",
+        "goal": "defender a ponte sem virar instrumento político",
+        "status": "active",
+        "intent": "seguir metas próprias"
+      }
+    },
+    {
+      "id": "npc_ysara",
+      "kind": "npc",
+      "name": "Ysara Thenn",
+      "lore": {
+        "summary": "Alquimista dhorin que cobra preços honestos e guarda segredos comerciais.",
+        "faction_id": "fac_ember",
+        "autonomy": "independent",
+        "knowledge": "limited_to_experience"
+      },
+      "state": {
+        "location": "loc_fornalha",
+        "goal": "abrir uma escola para aprendizes sem patrocínio nobre",
+        "status": "active",
+        "intent": "seguir metas próprias"
+      }
+    },
+    {
+      "id": "npc_eren",
+      "kind": "npc",
+      "name": "Eren Solvak",
+      "lore": {
+        "summary": "Herdeiro lateral de Valemir que prefere a pesquisa à corte; muito ruim em mentir.",
+        "faction_id": "fac_council",
+        "autonomy": "independent",
+        "knowledge": "limited_to_experience"
+      },
+      "state": {
+        "location": "loc_arden",
+        "goal": "desatar uma crise de sucessão sem guerra",
+        "status": "active",
+        "intent": "seguir metas próprias"
+      }
+    },
+    {
+      "id": "npc_bersa",
+      "kind": "npc",
+      "name": "Bersa Moln",
+      "lore": {
+        "summary": "Mestre de engenharia paciente com máquinas e impaciente com vaidades.",
+        "faction_id": "fac_ember",
+        "autonomy": "independent",
+        "knowledge": "limited_to_experience"
+      },
+      "state": {
+        "location": "loc_fornalha",
+        "goal": "tornar a energia arcana acessível a aldeias",
+        "status": "active",
+        "intent": "seguir metas próprias"
+      }
+    },
+    {
+      "id": "npc_zirel",
+      "kind": "npc",
+      "name": "Zirel Kes",
+      "lore": {
+        "summary": "Emissária veshari persuasiva, aliada de causas concretas, não de salvadores.",
+        "faction_id": "fac_tide",
+        "autonomy": "independent",
+        "knowledge": "limited_to_experience"
+      },
+      "state": {
+        "location": "loc_maralma",
+        "goal": "manter os tratados de pesca e circulação",
+        "status": "active",
+        "intent": "seguir metas próprias"
+      }
+    },
+    {
+      "id": "npc_nayren",
+      "kind": "npc",
+      "name": "Nayren Vahl",
+      "lore": {
+        "summary": "Acompanhante de dragões idosos; pragmática, bem-humorada e discretamente solitária.",
+        "faction_id": "fac_wyrm",
+        "autonomy": "independent",
+        "knowledge": "limited_to_experience"
+      },
+      "state": {
+        "location": "loc_fornalha",
+        "goal": "evitar um rompimento no Conclave",
+        "status": "active",
+        "intent": "seguir metas próprias"
+      }
+    },
+    {
+      "id": "npc_avel",
+      "kind": "npc",
+      "name": "Avel Dour",
+      "lore": {
+        "summary": "Proprietário de estalagem com rede de informações, mas nunca trabalha de graça.",
+        "faction_id": "fac_salt",
+        "autonomy": "independent",
+        "knowledge": "limited_to_experience"
+      },
+      "state": {
+        "location": "loc_sereia",
+        "goal": "manter a família segura e prosperar",
+        "status": "active",
+        "intent": "seguir metas próprias"
+      }
+    },
+    {
+      "id": "npc_samira",
+      "kind": "npc",
+      "name": "Samira Uhn",
+      "lore": {
+        "summary": "Astrônoma de Namar; curiosidade feroz por mapas estelares antigos.",
+        "faction_id": "fac_atlas",
+        "autonomy": "independent",
+        "knowledge": "limited_to_experience"
+      },
+      "state": {
+        "location": "loc_ravia",
+        "goal": "decifrar registros anteriores à Cicatriz",
+        "status": "active",
+        "intent": "seguir metas próprias"
+      }
+    },
+    {
+      "id": "npc_ithen",
+      "kind": "npc",
+      "name": "Ithen Ro",
+      "lore": {
+        "summary": "Representante dos Guardiões, rigoroso com limites e surpreendentemente generoso com visitantes honestos.",
+        "faction_id": "fac_bough",
+        "autonomy": "independent",
+        "knowledge": "limited_to_experience"
+      },
+      "state": {
+        "location": "loc_raiz",
+        "goal": "preservar as rotas de Letha",
+        "status": "active",
+        "intent": "seguir metas próprias"
+      }
+    },
+    {
+      "id": "npc_calva",
+      "kind": "npc",
+      "name": "Calva Mire",
+      "lore": {
+        "summary": "Magistrada do porto; civilista, adversária de corrupção e de soluções violentas fáceis.",
+        "faction_id": "fac_salt",
+        "autonomy": "independent",
+        "knowledge": "limited_to_experience"
+      },
+      "state": {
+        "location": "loc_sereia",
+        "goal": "reduzir extorsão nas docas",
+        "status": "active",
+        "intent": "seguir metas próprias"
+      }
+    },
+    {
+      "id": "npc_vek",
+      "kind": "npc",
+      "name": "Vek Torren",
+      "lore": {
+        "summary": "Piloto corano com dívidas e um histórico de resgates; pode ser aliado ou rival.",
+        "faction_id": "fac_tide",
+        "autonomy": "independent",
+        "knowledge": "limited_to_experience"
+      },
+      "state": {
+        "location": "loc_maralma",
+        "goal": "recuperar sua reputação com sua tripulação",
+        "status": "active",
+        "intent": "seguir metas próprias"
+      }
+    },
+    {
+      "id": "npc_lysena",
+      "kind": "npc",
+      "name": "Lysena Rook",
+      "lore": {
+        "summary": "Música itinerante que coleciona canções e memórias que não lhe pertencem.",
+        "faction_id": "fac_atlas",
+        "autonomy": "independent",
+        "knowledge": "limited_to_experience"
+      },
+      "state": {
+        "location": "loc_arden",
+        "goal": "encontrar o paradeiro de uma composição proibida",
+        "status": "active",
+        "intent": "seguir metas próprias"
+      }
+    },
+    {
+      "id": "artifact_lens",
+      "kind": "item",
+      "name": "Lente do Atlas",
+      "lore": {
+        "summary": "Instrumento de cartografia que capta rotas possíveis, não destinos garantidos.",
+        "owned_by": null,
+        "availability": "not_player_owned"
+      },
+      "state": {}
+    },
+    {
+      "id": "artifact_mirror",
+      "kind": "item",
+      "name": "Espelho dos Ecos",
+      "lore": {
+        "summary": "Relíquia que armazena fragmentos de experiências sem garantir fidelidade total.",
+        "owned_by": null,
+        "availability": "not_player_owned"
+      },
+      "state": {}
+    },
+    {
+      "id": "artifact_heart",
+      "kind": "item",
+      "name": "Núcleo de Âmbar",
+      "lore": {
+        "summary": "Fonte de energia cobiçada por pesquisadores; origem não demonstrada.",
+        "owned_by": null,
+        "availability": "not_player_owned"
+      },
+      "state": {}
+    },
+    {
+      "id": "artifact_key",
+      "kind": "item",
+      "name": "Chave do Sexto Sino",
+      "lore": {
+        "summary": "Objeto cuja própria existência é disputada; mistério não resolvido.",
+        "owned_by": null,
+        "availability": "not_player_owned"
+      },
+      "state": {}
+    },
+    {
+      "id": "skill_matter",
+      "kind": "skill",
+      "name": "CREATION — Gênese",
+      "lore": {
+        "summary": "Criar matéria e objetos a partir do nada, e depois aprender a moldar ou alterar o que já existe. O poder funciona desde o início; o domínio da complexidade amadurece com informação, intenção e experimentação. Nunca vira ilimitado em conhecimento automaticamente.",
+        "domain": "creation",
+        "exclusive_at_start": true,
+        "unselected": true
+      },
+      "state": {}
+    },
+    {
+      "id": "skill_gap",
+      "kind": "skill",
+      "name": "TIME STOP — Intervalo Soberano",
+      "lore": {
+        "summary": "Suspender o tempo em um domínio escolhido e liberá-lo à vontade. Não há cooldown arbitrário. Alvos, consciência e efeitos externos obedecem regras de interação fixadas no primeiro uso e registradas; paradoxos não são resolvidos por conveniência do narrador.",
+        "domain": "time",
+        "exclusive_at_start": true,
+        "unselected": true
+      },
+      "state": {}
+    },
+    {
+      "id": "skill_sky",
+      "kind": "skill",
+      "name": "METEOR — Queda Celeste",
+      "lore": {
+        "summary": "Convocar meteoros e controlar a intensidade e o vetor do impacto, desde demonstrações pequenas até feitos colossais. O poder não é limitado por falta de mana inventada; consequências físicas e políticas são reais.",
+        "domain": "cosmic",
+        "exclusive_at_start": true,
+        "unselected": true
+      },
+      "state": {}
+    },
+    {
+      "id": "skill_bond",
+      "kind": "skill",
+      "name": "DRAGON LORD — Voz Soberana",
+      "lore": {
+        "summary": "Compreender a língua dracônica, convocar dragões e dar ordens efetivas desde o início. Dragões mantêm sua identidade, sua memória e as reações às ordens, mas o comando não depende de amizade, prova ou pacto prévio.",
+        "domain": "dragon",
+        "exclusive_at_start": true,
+        "unselected": true
+      },
+      "state": {}
+    },
+    {
+      "id": "skill_vault",
+      "kind": "skill",
+      "name": "INFINITE TREASURY — Tesouro Infinito",
+      "lore": {
+        "summary": "Acessar um arsenal dimensional vastíssimo de armas, ferramentas, riquezas e maravilhas. É poderoso desde o princípio; nem todo objeto aparece acompanhado da sua história, instruções de uso ou lealdade de terceiros.",
+        "domain": "inventory",
+        "exclusive_at_start": true,
+        "unselected": true
+      },
+      "state": {}
+    }
+  ],
+  "relationships": [
+    [
+      "npc_seris",
+      "npc_maera",
+      12
+    ],
+    [
+      "npc_oren",
+      "npc_avel",
+      31
+    ],
+    [
+      "npc_rinna",
+      "npc_bersa",
+      28
+    ],
+    [
+      "npc_zirel",
+      "npc_vek",
+      -8
+    ],
+    [
+      "npc_eren",
+      "npc_talem",
+      14
+    ]
+  ]
+}

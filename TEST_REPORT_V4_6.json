@@ -1,0 +1,18 @@
+{
+  "schema": "eidoryn/engine-test-report/4.6",
+  "version": "4.6.0",
+  "tests_run": 203,
+  "tests_passed": 203,
+  "tests_failed": 0,
+  "run_command": "PYTHONPATH=engine python -m unittest discover -s tests -q",
+  "cli_probe": "PASS: reads checkpoint rev001, cap002/003/004 byte hashes, preps cap005 read-only",
+  "historical_chapters_preserved": true,
+  "wiki_edited": false,
+  "canonical_revision": 1,
+  "last_narrated_day": 20,
+  "last_narrated_time": "20:47",
+  "cap005_narrated": false,
+  "motor_not_autonomously_running": true,
+  "legacy_warnings": "ResourceWarning for pre-existing SQLite connections (not fixed in this release)",
+  "source_status": "derived context from canon and original drafts, no story retcon"
+}

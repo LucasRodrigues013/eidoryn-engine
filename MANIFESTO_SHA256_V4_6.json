@@ -1,0 +1,919 @@
+{
+  "schema": "eidoryn/manifest/4.6",
+  "generated_date": "2026-11-10",
+  "purpose": "editorial upgrade not a canon promotion",
+  "files": [
+    {
+      "path": "EIDORYN_ATUALIZACAO_PROJETO_V4_2.md",
+      "bytes": 4613,
+      "sha256": "d1405010808d44f0bc5bb5c2e09945fc29c6726e6a79d3e28a127ee0080c2837"
+    },
+    {
+      "path": "MANIFESTO_SHA256_V4_4.json",
+      "bytes": 15121,
+      "sha256": "002654cabb7e4c427b7958c64733e2ee93a47caa73cdcb0631dc6c3a1cae4c29"
+    },
+    {
+      "path": "MANIFESTO_SHA256_V4_5.json",
+      "bytes": 17710,
+      "sha256": "797b18ae34321134a2ae3392654f42768bcd86dd25f5d96d071c37bcf4a0ce85"
+    },
+    {
+      "path": "README_V4_4.md",
+      "bytes": 1733,
+      "sha256": "ffd3eb0565fafc8c52eedb17a1fb2feb2dc822d4d3f4bce7b928c1b3d53218b9"
+    },
+    {
+      "path": "README_V4_5.md",
+      "bytes": 3995,
+      "sha256": "d8226ab330eea7ecf343ef14347f29a39132c49137788495f057e60981aa019f"
+    },
+    {
+      "path": "README_V4_6.md",
+      "bytes": 1781,
+      "sha256": "382222175c140c767fbcf30681be9f168304686bbc3d807005bc39736f5ee33c"
+    },
+    {
+      "path": "TEST_REPORT_V4_4.json",
+      "bytes": 383,
+      "sha256": "6675232d9fdd2f478b8ac2ae6301514d7c2419a457abd3be5469de78cca4bd0c"
+    },
+    {
+      "path": "TEST_REPORT_V4_5.json",
+      "bytes": 503,
+      "sha256": "37f71915e4a73c95b7a2f2395910610d05def7ee6cc545c5e32c414ea1fdfafe"
+    },
+    {
+      "path": "TEST_REPORT_V4_6.json",
+      "bytes": 725,
+      "sha256": "1379ed859415e39b2e3158a18072c164201a94453e3c2ff07a797b403a85c963"
+    },
+    {
+      "path": "campaign/confirmed/capitulo_cap001.md",
+      "bytes": 48026,
+      "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63"
+    },
+    {
+      "path": "campaign/confirmed/eventos_cap001.json",
+      "bytes": 4755,
+      "sha256": "d518045e49a9dc12414cc6b0bb6944c7f55f7d4b64ca2b3b54af2299572d3fe8"
+    },
+    {
+      "path": "campaign/confirmed/manifesto_cap001_rev001.json",
+      "bytes": 1340,
+      "sha256": "0ed89ec8114911496ece2439993941cf0312ddc6a172c50efa4b1ba84d935fa3"
+    },
+    {
+      "path": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+      "bytes": 29444,
+      "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c"
+    },
+    {
+      "path": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+      "bytes": 33109,
+      "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7"
+    },
+    {
+      "path": "checkpoints/03_ESTADO_DA_HISTORIA.json",
+      "bytes": 10851,
+      "sha256": "711c726a7c82cbd604a1de83b664eee32881f93e8da33bdb04da1f9e39b84779"
+    },
+    {
+      "path": "checkpoints/04_CRONICA_DE_EVENTOS.md",
+      "bytes": 4045,
+      "sha256": "50b762eecacb2f2719dd2b379eddefe94a95b14f6463d9a162b7d65b5ac7031c"
+    },
+    {
+      "path": "checkpoints/09_CHECKPOINT_CANONICO.json",
+      "bytes": 17000,
+      "sha256": "40c9e8848f2d88fdcd20680cc97ee0543b6c911bad16c40395ce7228d49de206"
+    },
+    {
+      "path": "checkpoints/HEAD.json",
+      "bytes": 3193,
+      "sha256": "6cbd3ac91743adbecfb8204dc862a663b4ff207c67315a292fdbdd1c8dd8289e"
+    },
+    {
+      "path": "checkpoints/checkpoint_rev000.json",
+      "bytes": 4483,
+      "sha256": "ace6d1f0dec17b7e05afc46be72314556864d01688caea75ffd2a43ba56039f1"
+    },
+    {
+      "path": "checkpoints/checkpoint_rev001.json",
+      "bytes": 17000,
+      "sha256": "40c9e8848f2d88fdcd20680cc97ee0543b6c911bad16c40395ce7228d49de206"
+    },
+    {
+      "path": "docs/00_INSTRUCOES_PROJETO_V4_6.md",
+      "bytes": 7232,
+      "sha256": "a71268b8881545290dac7cc3d5ecdb563bc3c183cb6071a9fdbae9fbb608f2fa"
+    },
+    {
+      "path": "docs/00_REPOSITORIO.md",
+      "bytes": 977,
+      "sha256": "be89d826f0376d2c4abb98785251cd7dc1d121970bc7e556468ec916e3b5bc98"
+    },
+    {
+      "path": "docs/01_GUIA_DIRETOR_V4_6.md",
+      "bytes": 5438,
+      "sha256": "a74c6e4c1515c22b24f335a92fe0ad6b6a44fb1dc1ede26b2c2920131b452543"
+    },
+    {
+      "path": "docs/01_INSTRUCOES_DO_PROJETO_V4_4.md",
+      "bytes": 5484,
+      "sha256": "cfc4e9cea4f6aa561eab0c0eb4eb7d5f33ea81e7373d2f75a1894cd0bf954905"
+    },
+    {
+      "path": "docs/01_INSTRUCOES_PROJETO_V4_5.md",
+      "bytes": 4960,
+      "sha256": "cd49aea505ee2a87b5ccf249d02380917ab08b0fe27faba80931e8e9bc9c9604"
+    },
+    {
+      "path": "docs/02_ESTRUTURA_MUNDO_MISSOES_CONSTRUCOES.md",
+      "bytes": 3832,
+      "sha256": "e86dd8a75db518cf596ee5374bad0b1422c316e7dbfa9864a06c25ca4cf656ad"
+    },
+    {
+      "path": "docs/02_FICHAS_MUNDO_CAUSALIDADE_V4_6.md",
+      "bytes": 3373,
+      "sha256": "071ef5950b9c2eb86a5edc222664980b4d807e54edff291422213c512875fee9"
+    },
+    {
+      "path": "docs/02_PROTOCOLO_DRIVE_E_SALVAMENTO.md",
+      "bytes": 4191,
+      "sha256": "4494caaf0cdef439c8b17356647cf4785ebf64c181981926207fc2fd024f9dcc"
+    },
+    {
+      "path": "docs/03_COMANDO_CHAT_JOGAVEL.md",
+      "bytes": 1620,
+      "sha256": "ca93e60d35f30d2e9eb3d5358391c2f75d8e571dc57b9f3dd73524cda1f970b4"
+    },
+    {
+      "path": "docs/03_COMANDO_CHAT_JOGAVEL_V4_6.md",
+      "bytes": 2006,
+      "sha256": "f2f81cf4d4a516028e4b9bbdacfb95615940b1fb063ef137be16f9c42c1b5a5b"
+    },
+    {
+      "path": "docs/03_COMANDO_JOGAVEL_V4_5.md",
+      "bytes": 1489,
+      "sha256": "7b75232d403c57818755827bd73c334075e0894a8b4eaae1ecedbe9ac0e779e7"
+    },
+    {
+      "path": "docs/04_COMANDO_CHAT_AUDITOR.md",
+      "bytes": 1009,
+      "sha256": "99d80fbf2c3625a128dd51ac81b0097e9ebd652f1c459a5a28dd9dea1e275fb2"
+    },
+    {
+      "path": "docs/04_COMANDO_QA_V4_5.md",
+      "bytes": 583,
+      "sha256": "3b7977c250b413f350abe903ad6f92ada528e62919235c804c0065f0acd7b112"
+    },
+    {
+      "path": "docs/04_COMANDO_QA_V4_6.md",
+      "bytes": 1234,
+      "sha256": "579d27352e68c568905fc562294bbbde34c6438397ffb64cd5a4a1bab5b09004"
+    },
+    {
+      "path": "docs/05_INDICE_RASCUNHOS_V4_5.json",
+      "bytes": 2308,
+      "sha256": "8e4861a48164583d4dc83b6020e6b61b4021a1ab0c42b5ceb99dcb79686ab8da"
+    },
+    {
+      "path": "docs/05_OOC_REFERENCIA_E_VIDEO.md",
+      "bytes": 1669,
+      "sha256": "cd4ea45129e8466a7c84b2dd71c1ed7a11a667c937822ac8872298fc3e588b94"
+    },
+    {
+      "path": "docs/05_RELEASE_NOTES_V4_6.md",
+      "bytes": 1982,
+      "sha256": "94876a903f16a11be01dfd7079d4caf1ecaba713990959f180a95b1d9756e033"
+    },
+    {
+      "path": "docs/06_WIKI_CONGELAMENTO.md",
+      "bytes": 870,
+      "sha256": "d1ff4d2de60a1d6d647f39cc4be0cfac187f870f911b8075feddc8fec2a1a15a"
+    },
+    {
+      "path": "docs/07_SISTEMA_E_MISSOES_GUIA.md",
+      "bytes": 2198,
+      "sha256": "3cffb24675277e12e53f3fce561ec028c5122be95a0e7e4f0ddf2e63813c63dc"
+    },
+    {
+      "path": "docs/08_COMANDOS_RAPIDOS.md",
+      "bytes": 1108,
+      "sha256": "bf91d808f83067263d861d8eeabbb7c7ff5768c6f0f557ae2cef3c856959c149"
+    },
+    {
+      "path": "docs/09_PADRAO_DE_APRESENTACAO_TEMPO_E_ESCOLHAS_V4_4.md",
+      "bytes": 7780,
+      "sha256": "00d4df74619c71cbfb2072fcd8afe8dc4c08e46753e4b8ba7f7b1b429f3a896c"
+    },
+    {
+      "path": "eidoryn-engine/.env.example",
+      "bytes": 393,
+      "sha256": "64bb757a55714321dd499873674941cd2b867c6b61fa21ce3f25db9a8f6b41dd"
+    },
+    {
+      "path": "eidoryn-engine/.github/workflows/continuity.yml",
+      "bytes": 416,
+      "sha256": "252c8469934e801b088a486a5af1495161ae268af6c0f448440448b01f7399d8"
+    },
+    {
+      "path": "eidoryn-engine/.gitignore",
+      "bytes": 124,
+      "sha256": "6480554b13cd2ea5774a00d5ff185dd61a38aaf5c0139d2bd8e354d10e2867f4"
+    },
+    {
+      "path": "eidoryn-engine/CHANGELOG_V4_2.md",
+      "bytes": 2340,
+      "sha256": "eec493e54a3a36753538331235648ae93263bfff8723e0a88a1cb8cea1a41712"
+    },
+    {
+      "path": "eidoryn-engine/DEPLOY_READINESS.md",
+      "bytes": 2704,
+      "sha256": "6d19b6cedada77d5876fd3eba1a21d2c774a7ccd26c03e0ca4f1da2942b50397"
+    },
+    {
+      "path": "eidoryn-engine/README.md",
+      "bytes": 7738,
+      "sha256": "be9f45d73ed0d58bb3db7feffc53819896a5c0680d781a0a896680436d9694a6"
+    },
+    {
+      "path": "eidoryn-engine/RELEASE_STATUS.json",
+      "bytes": 794,
+      "sha256": "357b83189451f75e31360d5150f45bf70200773416a2b7b0d2abc7891d7aa624"
+    },
+    {
+      "path": "eidoryn-engine/TEST_RESULT.txt",
+      "bytes": 1378,
+      "sha256": "91e74af6ca9909ee9041ad3abfc26a04c31603b9e50b89d73a63bc7f02f57979"
+    },
+    {
+      "path": "eidoryn-engine/app/index.html",
+      "bytes": 8703,
+      "sha256": "f1554eb654ea68371c674b13e564ebf8e5f98b3352398b9f7df08eabb9d43296"
+    },
+    {
+      "path": "eidoryn-engine/app/media.py",
+      "bytes": 3060,
+      "sha256": "ff2f0dea1bc3b90668e9e4b1a337668ce183c8765e162c22cc03cc40496a92dc"
+    },
+    {
+      "path": "eidoryn-engine/app/server.py",
+      "bytes": 4025,
+      "sha256": "30b93c9a841f6fe99202357f9f6b24c93387db95dff671bf4c0041017648d140"
+    },
+    {
+      "path": "eidoryn-engine/app/static/ATLAS_PUBLICO_843.png",
+      "bytes": 378652,
+      "sha256": "178e6133dde18a157ecd606cd1f1668da9cca0933b2f0f5f681b9345bb9827f5"
+    },
+    {
+      "path": "eidoryn-engine/app/static/CONCEPT_EIDORYN.webp",
+      "bytes": 532890,
+      "sha256": "2a3d8687dafc1d53b68793637645b0e4121859b2210700bdff13d2c5e6e2f344"
+    },
+    {
+      "path": "eidoryn-engine/app/static/EIDORYN_ATLAS_CONHECIDO.png",
+      "bytes": 178182,
+      "sha256": "bf285b58ceda8139b752afa79fc23b1d66c46374ac4a33823f3c67f98e089458"
+    },
+    {
+      "path": "eidoryn-engine/app/static/FRONTEIRAS_NAO_CARTOGRAFADAS.png",
+      "bytes": 292278,
+      "sha256": "93acb54559699026e71f7ade558eef140e79731c48c909571b276b0ed18de2fe"
+    },
+    {
+      "path": "eidoryn-engine/app/static/ORVALD_MAPA_URBANO.png",
+      "bytes": 161804,
+      "sha256": "379ffb0bb252a799648ac12b8135dc8c6d4b1ae341da38e7fb44d5d58263b418"
+    },
+    {
+      "path": "eidoryn-engine/app/static/ORVALD_REGIAO_INICIAL.png",
+      "bytes": 162343,
+      "sha256": "dd726ad592ca466b1cdfbad859481a3b1b680415bb50735fd2255d24bffa5f23"
+    },
+    {
+      "path": "eidoryn-engine/app/static/index.html",
+      "bytes": 10688,
+      "sha256": "90518b997fbdfee091ed625eb5206610777a66c7ace6dbc5da4a6b492f2fd313"
+    },
+    {
+      "path": "eidoryn-engine/campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+      "bytes": 29444,
+      "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c"
+    },
+    {
+      "path": "eidoryn-engine/campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+      "bytes": 33109,
+      "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7"
+    },
+    {
+      "path": "eidoryn-engine/campaign/drafts/CAP004_DIA4_CONTINUIDADE_V4_5.json",
+      "bytes": 14461,
+      "sha256": "4579b17b958df6d8a0487404ac3ec9dfcf0ef0e1fac119d71b3f619642699605"
+    },
+    {
+      "path": "eidoryn-engine/campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+      "bytes": 39689,
+      "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f"
+    },
+    {
+      "path": "eidoryn-engine/data/cartography_v2.json",
+      "bytes": 2852,
+      "sha256": "996e1e9458c9636548ca7343fddb2842da99a03ec1aeb29bec1026a0050746b9"
+    },
+    {
+      "path": "eidoryn-engine/data/fronts_v3.json",
+      "bytes": 3493,
+      "sha256": "e985a7a048e1efd93e653d2ca6966f58986e56a48c7c90ef69a28170ed3c2a7a"
+    },
+    {
+      "path": "eidoryn-engine/data/policies/power_contract_v4_2.json",
+      "bytes": 4158,
+      "sha256": "4eede53a7f48c33f9867d6f19be7fcf93b8a71d2fce73dfcbe602b2f55e37369"
+    },
+    {
+      "path": "eidoryn-engine/data/v4/world_extension_v4.json",
+      "bytes": 81082,
+      "sha256": "8abc3bef7f78a90b4be7284a8c14e6f5126d4f006631a1e932f8eb30fd40007b"
+    },
+    {
+      "path": "eidoryn-engine/data/v45/world_registry.json",
+      "bytes": 31417,
+      "sha256": "3d46c045d27338b5fa56548379bf1ab51ef1cb2fa16a97bb45372d4d22d25779"
+    },
+    {
+      "path": "eidoryn-engine/data/v46/adventure_arcs.json",
+      "bytes": 5800,
+      "sha256": "b6f352c76b20a6fb59efae17a71f302b0ac6aa34a17954daab0c62ccdc9babfd"
+    },
+    {
+      "path": "eidoryn-engine/data/v46/causal_index_cap004_v46.json",
+      "bytes": 4734,
+      "sha256": "2a68c9ce8b1369421c5e2a5290458e7bae3fd9b8f5bb8a5c6b14e88007d2ef4d"
+    },
+    {
+      "path": "eidoryn-engine/data/v46/regional_atlas_v46.json",
+      "bytes": 3746,
+      "sha256": "5a6b0c0b24053f30d10e07dd8b4b928c65408cbeab67d451e4648fae46675846"
+    },
+    {
+      "path": "eidoryn-engine/data/v46/social_dossiers_v46.json",
+      "bytes": 17717,
+      "sha256": "de5e4faecdcba03a8ab8c72760e33b75bf29ecae8fe7190af653c3c086cf93ba"
+    },
+    {
+      "path": "eidoryn-engine/data/world_extension_v3.json",
+      "bytes": 67981,
+      "sha256": "e19ba42b7efa540c6ba25239546e2006a818e55be5501f822b83dd00d3365eb6"
+    },
+    {
+      "path": "eidoryn-engine/data/world_seed_v1.json",
+      "bytes": 23947,
+      "sha256": "4d80b97a9a525a0356779c69fed578f84f3e16c53cf134d118ca4af10f1b8ae0"
+    },
+    {
+      "path": "eidoryn-engine/data/world_seed_v2.json",
+      "bytes": 24815,
+      "sha256": "63e4af58406af23bf3132469ded96ef15a8e091ebf988bf90591fa3e5fe9f71f"
+    },
+    {
+      "path": "eidoryn-engine/data/worldpack_v2.json",
+      "bytes": 27211,
+      "sha256": "b0aa54c279c1c125229cd194aeda748d62f094267e147f1ebf18f6b64edef92a"
+    },
+    {
+      "path": "eidoryn-engine/data/worldpack_v3.json",
+      "bytes": 27284,
+      "sha256": "835f3f26ae6ee1a913fcc76a303da9c41dc48c479c684b22d4fe04a1940334cc"
+    },
+    {
+      "path": "eidoryn-engine/director/ENVELOPES_NAO_EXPLORADOS.json",
+      "bytes": 2585,
+      "sha256": "b54d4fd161cd7c7152527f292f2bdbd72e13f622f93fb88bcf32199b0782193f"
+    },
+    {
+      "path": "eidoryn-engine/docs/ARQUITETURA_DE_MEMORIA_E_PUBLICACAO_V3.md",
+      "bytes": 5504,
+      "sha256": "8002c5e6fc0f1e1137ccc61f70ae034dfc73508f61d6f04f512cd72fd2fe47c5"
+    },
+    {
+      "path": "eidoryn-engine/docs/ARQUITETURA_V3_E_SALVAMENTO.md",
+      "bytes": 4177,
+      "sha256": "4737dd38b9472900034b7ccb7d95ea1fbd747f1dfc5f1f259a97646deab9b8ca"
+    },
+    {
+      "path": "eidoryn-engine/docs/ATLAS_E_DESLOCAMENTOS.md",
+      "bytes": 2494,
+      "sha256": "817433091cc4160024404f464b8411f8a7cc5c771737251619f662b24057e327"
+    },
+    {
+      "path": "eidoryn-engine/docs/ATLAS_SOCIAL_E_MARES_V3.md",
+      "bytes": 3883,
+      "sha256": "1ef62590813d786a633cbaf32304737dbb01ffd3b7c40c1eda14db714e2b9527"
+    },
+    {
+      "path": "eidoryn-engine/docs/AUDITORIA_5W2H_GATES_V3.md",
+      "bytes": 4373,
+      "sha256": "09ca92691e1c53cdc84c47b1ded5a9f59e52bdf0dddb466bda7b2e7bd39b3fcf"
+    },
+    {
+      "path": "eidoryn-engine/docs/BIBLIA_DO_MUNDO_V2.md",
+      "bytes": 17193,
+      "sha256": "fa72538ce7f8fb892d3f627a231341aed543b41a4075912969905e2b587f225c"
+    },
+    {
+      "path": "eidoryn-engine/docs/COMANDOS_E_PERSISTENCIA.md",
+      "bytes": 4738,
+      "sha256": "3e7c6d34d2357cc996682e4e5b9b27db728b50078c15e5056d6bf2158a0a09ad"
+    },
+    {
+      "path": "eidoryn-engine/docs/CONTRATO_NARRATIVO_V2.md",
+      "bytes": 5580,
+      "sha256": "9c6dce8c10c5d9d58be4ce454e37c89e4570fbcd6d865d76c1c09b5fcbe1dd79"
+    },
+    {
+      "path": "eidoryn-engine/docs/CONTRATO_NARRATIVO_V3.md",
+      "bytes": 6111,
+      "sha256": "1f542bea6aa70f83430c51cb2195fcca93a0d8ff2bf0f2b2623fb4ed7bfb8425"
+    },
+    {
+      "path": "eidoryn-engine/docs/CRITICA_E_QUALIDADE_5W2H_V3.md",
+      "bytes": 3276,
+      "sha256": "f069aa20a5360090a46f4af9b566975963e13dd2ebb931efa6852bf22f845807"
+    },
+    {
+      "path": "eidoryn-engine/docs/ENCICLOPEDIA_V3.md",
+      "bytes": 31103,
+      "sha256": "4bed89b35231d8ad3f80c3a200c7c045c7e1bf25cf777ac29cc609db3651003d"
+    },
+    {
+      "path": "eidoryn-engine/docs/ENREDO_VIVO_E_DIRETRIZES.md",
+      "bytes": 4856,
+      "sha256": "ecb95fa6c49c3e971f731f4dcb5d74668de487a1e6e7e51b82d6e5d994996446"
+    },
+    {
+      "path": "eidoryn-engine/docs/ERRATA_PODERES_V3.md",
+      "bytes": 1435,
+      "sha256": "2636b6cb3f234ecf3e092392f0c1b85ce343c846da7f88c859e29ef9e4562a5b"
+    },
+    {
+      "path": "eidoryn-engine/docs/ESTILO_DE_NARRACAO_E_IMAGENS.md",
+      "bytes": 3202,
+      "sha256": "55d24f7e922bcc6de8246dc1f07c46cd9bede4d63ff5191247df3e356faf3020"
+    },
+    {
+      "path": "eidoryn-engine/docs/FICHAS_CANONICAS.md",
+      "bytes": 9128,
+      "sha256": "6bcc3d81f57bbc4aa76bcd1305973ae420a01b5da6193ccca03a588a45f4d72b"
+    },
+    {
+      "path": "eidoryn-engine/docs/IMAGENS_E_DIRECAO_DE_ARTE_V3.md",
+      "bytes": 2783,
+      "sha256": "bfb8250205f80370255251dd00b563458423e7e73d07fd9ca8010376d4748fc9"
+    },
+    {
+      "path": "eidoryn-engine/docs/MUNDO_VIVO_FACCOES_E_ENCRUZILHADAS_V3.md",
+      "bytes": 3358,
+      "sha256": "6b011ef6eb0297a3aaa392750488ca8b145a83753a72dec10b737cb374a1bc6b"
+    },
+    {
+      "path": "eidoryn-engine/docs/PAINEL_DAS_CINCO_ESCOLHAS.md",
+      "bytes": 1717,
+      "sha256": "7601095c27c339bada4ba95eb88352f1ae534b9bff5bd6fc056185b8fed55491"
+    },
+    {
+      "path": "eidoryn-engine/docs/PLANO_5W2H_E_AUDITORIA.md",
+      "bytes": 6706,
+      "sha256": "e5d5cd3fa07d5ffd98fcdd8abc6e79a97ee5c6347c96f8dfceb876daf5a7a4f2"
+    },
+    {
+      "path": "eidoryn-engine/docs/PROMPT_MESTRE_E_COMANDOS.md",
+      "bytes": 3774,
+      "sha256": "c26b1a2c688f62fba98ce0391c6a720acbb8911ed6a7cf051384b1012f12c50d"
+    },
+    {
+      "path": "eidoryn-engine/docs/PROMPT_MESTRE_V3.md",
+      "bytes": 3450,
+      "sha256": "14b4a53a451c2d1ba228c53dbb8c77949b960cf08dc9abc2edbaba0e895d7bd4"
+    },
+    {
+      "path": "eidoryn-engine/docs/PROTAGONISTA_E_FICHAS_V3.md",
+      "bytes": 2383,
+      "sha256": "c49d1ef732245957dcd4778f21620a73936fb751554c3b35a072051c4ac34c46"
+    },
+    {
+      "path": "eidoryn-engine/docs/PROTOCOLO_CHATGPT_E_GITHUB.md",
+      "bytes": 2856,
+      "sha256": "335563abcbc62aa27ecbd81c5a7256bd9b96327e617817f1bad30603c23e6be6"
+    },
+    {
+      "path": "eidoryn-engine/docs/PUBLICACAO_GITHUB_MANUAL.md",
+      "bytes": 1944,
+      "sha256": "8375a9f8ebeb28ab79053d146dd1b8cbeee1639cabfa85d61415df919366290f"
+    },
+    {
+      "path": "eidoryn-engine/docs/v4/01_MANIFESTO_E_ATLAS.md",
+      "bytes": 9138,
+      "sha256": "43fd3864bba50f5eec1414b8b7b7d35b0cad1162d6094bc622dac310a75d9c35"
+    },
+    {
+      "path": "eidoryn-engine/docs/v4/02_HISTORIA_MITO_E_PODERES.md",
+      "bytes": 9767,
+      "sha256": "5c0a025a063d3c33458260763ae1a08e6f20b5f9f210e065222304806942d87b"
+    },
+    {
+      "path": "eidoryn-engine/docs/v4/03_MAGIA_TORRE_E_MARAVILHAS.md",
+      "bytes": 9866,
+      "sha256": "9cfaf88f89f47ada3b514f6a68de66605d7861f90860945e8c52cf5c440a94ef"
+    },
+    {
+      "path": "eidoryn-engine/docs/v4/04_POVOS_E_COTIDIANO.md",
+      "bytes": 7608,
+      "sha256": "af8a6bbb863ee0f086b85445362f39e06845e90b1b58839694666ee1fe99d93a"
+    },
+    {
+      "path": "eidoryn-engine/docs/v4/05_DIRECAO_LITERARIA_E_CENAS.md",
+      "bytes": 10901,
+      "sha256": "9bb45f5b3f2006a1ae1659b90351412b5539eba3b5a8cde0adbc5f24d541774d"
+    },
+    {
+      "path": "eidoryn-engine/docs/v4/06_PERSONAGEM_E_INICIO.md",
+      "bytes": 5735,
+      "sha256": "de8029bd854264ef2098c3511eb0789d718178074e326d9955828eb8c03862f1"
+    },
+    {
+      "path": "eidoryn-engine/docs/v4/07_PROMPT_MESTRE_V4.md",
+      "bytes": 4991,
+      "sha256": "205c1485242ed72f7d29afaa7255c1b92046d194195416d1adf0efd61227c32d"
+    },
+    {
+      "path": "eidoryn-engine/docs/v4/08_ARQUITETURA_AUDITORIA_5W2H.md",
+      "bytes": 5617,
+      "sha256": "7092774377bbb5f2671ae6e408d8be4d6d2faea19dc3cd78489d86ec0bade580"
+    },
+    {
+      "path": "eidoryn-engine/docs/v4/09_DIRECAO_LITERARIA_OP_V4_2.md",
+      "bytes": 10794,
+      "sha256": "d5a52797018a5ada8dcc482172f6becddf899a4323683801c93d2b7e74e3c24e"
+    },
+    {
+      "path": "eidoryn-engine/docs/v4/10_AUDITORIA_CRONICAS_METODO_V4_2.md",
+      "bytes": 5038,
+      "sha256": "21a3eb7af8596c791a7adcbf05a51b37d14db1f6fe0fbd1c35b2c929572db149"
+    },
+    {
+      "path": "eidoryn-engine/docs/v4/11_EXPERIENCIA_MUNDO_VIVO_V4_4.md",
+      "bytes": 6325,
+      "sha256": "9d375a6e1948a07b4ec2bc2e15626c8e49491366b7b94f515e0a1f4d91ae2f17"
+    },
+    {
+      "path": "eidoryn-engine/docs/v4/12_DIRETOR_CENTRAL_V4_5.md",
+      "bytes": 6274,
+      "sha256": "994828f91508ebdb90ec06f9548310a4e8ab0ece5070fdca8e8862b08ab73fc3"
+    },
+    {
+      "path": "eidoryn-engine/docs/v4/13_DIRETOR_DE_AVENTURA_EPICA_V4_6.md",
+      "bytes": 5438,
+      "sha256": "a74c6e4c1515c22b24f335a92fe0ad6b6a44fb1dc1ede26b2c2920131b452543"
+    },
+    {
+      "path": "eidoryn-engine/engine/adventure_arcs_v46.py",
+      "bytes": 3182,
+      "sha256": "628a31c20fe43d9ec930da313366ca5960e9ca9acce5547198ab3d66d23665aa"
+    },
+    {
+      "path": "eidoryn-engine/engine/causal_director_v46.py",
+      "bytes": 6965,
+      "sha256": "be72d0d63ab155ad43c5527a70ed80a42e9b9f18320b0f9f798ccd28ea2f17d6"
+    },
+    {
+      "path": "eidoryn-engine/engine/chronicle.py",
+      "bytes": 29685,
+      "sha256": "a87651f5bebb1f1381cb22b8a5037d64390a2d7052982b075088bf63fa98de42"
+    },
+    {
+      "path": "eidoryn-engine/engine/construction_v45.py",
+      "bytes": 2973,
+      "sha256": "f00b6260f5c57947ed4328f0c39b6256a487f79d2153850f2717e2f0b7f70ad1"
+    },
+    {
+      "path": "eidoryn-engine/engine/continuity.py",
+      "bytes": 6394,
+      "sha256": "df1e4b5a3338b3c84aaa35a3c91794ea10d0fbde9e63ab33d4c322a27a21ccbd"
+    },
+    {
+      "path": "eidoryn-engine/engine/director.py",
+      "bytes": 10916,
+      "sha256": "dedeb75ea6b5fa1a872092e2ef2b4be5e467330a3912ae16674525f0428c0b92"
+    },
+    {
+      "path": "eidoryn-engine/engine/epic_memory_v46.py",
+      "bytes": 6435,
+      "sha256": "18c80e8cb7c63cbc08706fb162254da9a75f9d6b44dd6fd278276956d22db271"
+    },
+    {
+      "path": "eidoryn-engine/engine/epic_observer_v46.py",
+      "bytes": 3451,
+      "sha256": "f1422944cdd1f476416eb40f87ea778f16d94509a2cdbbc00af594991ec16107"
+    },
+    {
+      "path": "eidoryn-engine/engine/epic_scene_v46.py",
+      "bytes": 9006,
+      "sha256": "00d897a1bf9807238fe7dd19bd90c9564423ebb1bab7ec06bcfc6881e30f0fd8"
+    },
+    {
+      "path": "eidoryn-engine/engine/experience_v44.py",
+      "bytes": 5733,
+      "sha256": "4315932e5afa2617e1e17636dab9e21395083e2dd0a775eb2b7a3966315730bc"
+    },
+    {
+      "path": "eidoryn-engine/engine/independent_world_v46.py",
+      "bytes": 2911,
+      "sha256": "246a006b6d13b8180b5d57936a17d02406c87cbc7259c9ad0ac9ef3779caeae8"
+    },
+    {
+      "path": "eidoryn-engine/engine/literary_audit.py",
+      "bytes": 3926,
+      "sha256": "092dce2501d6b8a121420fffc42b382fb433dbb22469816abd4095d00acef9cb"
+    },
+    {
+      "path": "eidoryn-engine/engine/observer_v45.py",
+      "bytes": 4554,
+      "sha256": "e6efe9200e7360c2bde6247845c32905fa1103b596285e03c9c9ae7976cc0a14"
+    },
+    {
+      "path": "eidoryn-engine/engine/persistence_bridge_v44.py",
+      "bytes": 11391,
+      "sha256": "37781cb079e188ee3101c695e2222cc2b49d207886182ae9c0c92ade7889d360"
+    },
+    {
+      "path": "eidoryn-engine/engine/realm_atlas_v46.py",
+      "bytes": 3985,
+      "sha256": "382897f646b1f73e7803cfa7173754f09f8d95ff32d3f5de3b4065ffacd9c638"
+    },
+    {
+      "path": "eidoryn-engine/engine/runner.py",
+      "bytes": 15381,
+      "sha256": "26666c4323c1e54c4d86fca25a098df0c4b2a0977dd5f8c2c4422dbb2c4945a2"
+    },
+    {
+      "path": "eidoryn-engine/engine/safecommit.py",
+      "bytes": 1676,
+      "sha256": "bd378f889d6fefa2edee035f5771de52a2833d5bced4ec42fa21429e865a7934"
+    },
+    {
+      "path": "eidoryn-engine/engine/social_lives_v46.py",
+      "bytes": 5778,
+      "sha256": "c7d5ee45365f557a54ab7ef1a37fcacc83a75a2acfbc273a57c8affd0f1fdb2b"
+    },
+    {
+      "path": "eidoryn-engine/engine/travel.py",
+      "bytes": 2625,
+      "sha256": "45d8017663b9c1a99196b7a8a5fbd822918c0766955936cd7b08322a675b68f2"
+    },
+    {
+      "path": "eidoryn-engine/engine/world_director_v45.py",
+      "bytes": 14654,
+      "sha256": "2e00bc54aedea14ab654b493783841610ff04c6daf3d9605c394bef625419987"
+    },
+    {
+      "path": "eidoryn-engine/engine/worldpulse.py",
+      "bytes": 5047,
+      "sha256": "7d84cf499d9b2cd5862b2711dc51c1d7abd889720146f11c7637de3d250b6177"
+    },
+    {
+      "path": "eidoryn-engine/integrations/local_api.py",
+      "bytes": 2388,
+      "sha256": "154f1d08e3e6c4e896e2c96184b3e4eeceb1968aaea9baddb98d59e2ad6e159a"
+    },
+    {
+      "path": "eidoryn-engine/legacy_v1/BIBLIA_DO_MUNDO_V1.md",
+      "bytes": 18112,
+      "sha256": "efea7b69add0c963df8769d73cd06d3d58d602a1d1bcdb2bf178107dfb86eea6"
+    },
+    {
+      "path": "eidoryn-engine/legacy_v1/eidoryn_v1.py",
+      "bytes": 21099,
+      "sha256": "f61f658fb87b24b37c67232102cc6703e9bf09ce2e843a2759741d1a68fa4ff4"
+    },
+    {
+      "path": "eidoryn-engine/legacy_v1/postgres_v1.sql",
+      "bytes": 7708,
+      "sha256": "4efc512aac17c3d0b78853ed6f657d9c43649660a250e64c8aa60890036f386a"
+    },
+    {
+      "path": "eidoryn-engine/maps/CONCEPT_EIDORYN.jpg",
+      "bytes": 619211,
+      "sha256": "add6b7c87c72925f87053bb575375dbb73128604d9119e965fe384a6e114a20c"
+    },
+    {
+      "path": "eidoryn-engine/maps/EIDORYN_ATLAS_CONHECIDO.png",
+      "bytes": 178182,
+      "sha256": "bf285b58ceda8139b752afa79fc23b1d66c46374ac4a33823f3c67f98e089458"
+    },
+    {
+      "path": "eidoryn-engine/maps/EIDORYN_ATLAS_CONHECIDO.svg",
+      "bytes": 11342,
+      "sha256": "fda8217ef605695e134b76222d14e1abec8ed97cc1bf52b33ee13a44c8c84ad6"
+    },
+    {
+      "path": "eidoryn-engine/maps/ORVALD_BAIRROS.png",
+      "bytes": 126237,
+      "sha256": "2bcf558cba749878ffdb7eb328bf647ff0ed64bd322228ef60d3c8b111f78057"
+    },
+    {
+      "path": "eidoryn-engine/maps/ORVALD_REGIAO_INICIAL.png",
+      "bytes": 162343,
+      "sha256": "dd726ad592ca466b1cdfbad859481a3b1b680415bb50735fd2255d24bffa5f23"
+    },
+    {
+      "path": "eidoryn-engine/maps/ORVALD_REGIAO_INICIAL.svg",
+      "bytes": 7282,
+      "sha256": "18f4831776c1553bb5f287401ef2a84863f78312543e5a41183d4bba9fe9aa5e"
+    },
+    {
+      "path": "eidoryn-engine/maps/v4/ATLAS_PUBLICO_843.png",
+      "bytes": 374537,
+      "sha256": "d97b1b8d4dff24ed51c0432ec3eee27a7609fad88e2687abd801a5de225579ae"
+    },
+    {
+      "path": "eidoryn-engine/maps/v4/ATLAS_PUBLICO_843.svg",
+      "bytes": 9927,
+      "sha256": "12ba1d587b4b8d2c96eb733064b453c4013671a0c61db9807924b8ea49542549"
+    },
+    {
+      "path": "eidoryn-engine/maps/v4/FRONTEIRAS_NAO_CARTOGRAFADAS.png",
+      "bytes": 286466,
+      "sha256": "beff04dfd47d9aecd1c575f538c01ef857683c5f1d9a3414839001855112e3ed"
+    },
+    {
+      "path": "eidoryn-engine/maps/v4/FRONTEIRAS_NAO_CARTOGRAFADAS.svg",
+      "bytes": 4726,
+      "sha256": "32319d46359c165142ad59ed91943555ff7b74025f6750fff9e87792c273ed1e"
+    },
+    {
+      "path": "eidoryn-engine/maps/v4/ORVALD_MAPA_URBANO.png",
+      "bytes": 165812,
+      "sha256": "53ddfeecdee0392818a1175c21a8d8021c3f1d5b5ec4dd2cd64c3b5082b85150"
+    },
+    {
+      "path": "eidoryn-engine/maps/v4/ORVALD_MAPA_URBANO.svg",
+      "bytes": 5634,
+      "sha256": "ff354b5da7103b3f321c1e61ec0565ec100864fafe4e44b3d253f977bbabdf46"
+    },
+    {
+      "path": "eidoryn-engine/requirements.txt",
+      "bytes": 177,
+      "sha256": "94764d6d5f6f58b99788e402f36742108a7d0f06dde3f61a42fdcb016c074d8a"
+    },
+    {
+      "path": "eidoryn-engine/scripts/audit_editorial.py",
+      "bytes": 795,
+      "sha256": "d95d4ac51001dcee6ea86cfc6455de8cc4e3a67bc1bfba9042a705f333b0aec8"
+    },
+    {
+      "path": "eidoryn-engine/scripts/bootstrap.py",
+      "bytes": 556,
+      "sha256": "9ea62fa43e042b9b0941cce6ee99f00a4160fa749bd0c5c854b0f897a3ce8bae"
+    },
+    {
+      "path": "eidoryn-engine/scripts/make_maps.py",
+      "bytes": 9593,
+      "sha256": "397b5ebc405b4f7af103b7f55ecc19aecb9c7dba532a2b9c5c2e86060767bc47"
+    },
+    {
+      "path": "eidoryn-engine/scripts/paint_orvald.py",
+      "bytes": 3745,
+      "sha256": "79110144793f61d3ec7d3d3bf218ba3d4399202d995b6d1bac19740058eb038f"
+    },
+    {
+      "path": "eidoryn-engine/scripts/rebuild_seed_and_pack.py",
+      "bytes": 22241,
+      "sha256": "970711110fb178101b0ac121d7275e03028038a0c62b1941acf3d47dc984c755"
+    },
+    {
+      "path": "eidoryn-engine/scripts/upgrade_catalog_v4.py",
+      "bytes": 2619,
+      "sha256": "0d4497fb23ab70d5146fc3f56b4a20f0ec39fb2983aeb90d970c462a4b80abfd"
+    },
+    {
+      "path": "eidoryn-engine/scripts/v45_scene_console.py",
+      "bytes": 1755,
+      "sha256": "2472500b00898f0d05973a49d31b164953edcced1575bc0d0192481c4ca9f188"
+    },
+    {
+      "path": "eidoryn-engine/scripts/v46_epic_scene.py",
+      "bytes": 1143,
+      "sha256": "c864f315b7f2cec2820aee3286262e319e2ba9d9fc975e386fb605d34d7c5ae7"
+    },
+    {
+      "path": "eidoryn-engine/sql/010_backend_postgres_design.sql",
+      "bytes": 6178,
+      "sha256": "f35a12206b195ae1dde99cfbcfd2c73af7d739036e8cc14b334da38d0e26c06a"
+    },
+    {
+      "path": "eidoryn-engine/sql/020_cloud_v3.sql",
+      "bytes": 5486,
+      "sha256": "b431fe6cd6142b2d6eeeeb4df7d4dc7acaf350dadf9a71d53af364bd4f7b2075"
+    },
+    {
+      "path": "eidoryn-engine/test_report_v4.txt",
+      "bytes": 1378,
+      "sha256": "9941f064815bed63d452703100de04207a5d8e99ba84c9624a9dd1c315156041"
+    },
+    {
+      "path": "eidoryn-engine/tests/test_adventure_arcs_v46.py",
+      "bytes": 1860,
+      "sha256": "a43f5459d74b0b750bb29b128a806447e270c65910f704bd9a76cb7d379a9018"
+    },
+    {
+      "path": "eidoryn-engine/tests/test_api_and_media.py",
+      "bytes": 3677,
+      "sha256": "7b0619e3fe03832b2fc901013d175b27df172468b0c63bcb3da0098857c288be"
+    },
+    {
+      "path": "eidoryn-engine/tests/test_character_creation_rights.py",
+      "bytes": 1199,
+      "sha256": "8ae05194d3ed80625bbb7896b6fbb65b9c270df77b2133d2a1420150c1d7d63e"
+    },
+    {
+      "path": "eidoryn-engine/tests/test_editorial_v42.py",
+      "bytes": 3471,
+      "sha256": "1af5bd9b62e5d8f134d75518b76a842a7f6113c1a68040cd0127a4b747793811"
+    },
+    {
+      "path": "eidoryn-engine/tests/test_epic_v46.py",
+      "bytes": 14183,
+      "sha256": "dee87b354a6785d976711f511f911bb07d2d3f30790103894dc5580171ea7e8e"
+    },
+    {
+      "path": "eidoryn-engine/tests/test_experience_v44.py",
+      "bytes": 2326,
+      "sha256": "42dfa8119eefe0c67f7c122e83802411dd967d653a2cebfb544fa79d89c4690e"
+    },
+    {
+      "path": "eidoryn-engine/tests/test_persistence_bridge_v44.py",
+      "bytes": 3769,
+      "sha256": "d1b5e50f693de3060fc4956462f848f3ac06ab1ed09365425be2a4abe6507d73"
+    },
+    {
+      "path": "eidoryn-engine/tests/test_v2.py",
+      "bytes": 6637,
+      "sha256": "c480ce830781b42bf5327703e76ebcc4163c82f634a15702c0a455efecb0ee29"
+    },
+    {
+      "path": "eidoryn-engine/tests/test_v3.py",
+      "bytes": 6440,
+      "sha256": "dd2e72a233f4eb08e7da3acc36e24fa312ce073e3299cdf5b3bee3a1397fa858"
+    },
+    {
+      "path": "eidoryn-engine/tests/test_v4.py",
+      "bytes": 4985,
+      "sha256": "5305e39fb1270dd03f65e3c7ac1f383b54c5b398d1600f49052a9ab181388549"
+    },
+    {
+      "path": "eidoryn-engine/tests/test_world_director_v45.py",
+      "bytes": 11259,
+      "sha256": "811b7084915a639c69fa7a07fb2dac1a219a1a9e923ce848d044233e11427751"
+    },
+    {
+      "path": "snapshots/00_FONTE_CHAT_JOGAVEL.json",
+      "bytes": 1243,
+      "sha256": "41822392a2224e48bf1c1c1eea9458eaf84d7f07d05192a50226b3798dab0fe4"
+    },
+    {
+      "path": "snapshots/01_CONTINUIDADE_CAP1_PENDENTE.json",
+      "bytes": 5759,
+      "sha256": "172c9aa961f534d96e16b075146f298d8a8f04648c6e010a44b010b6da132f5a"
+    },
+    {
+      "path": "snapshots/EIDORYN - A SEXTA LEI.pdf",
+      "bytes": 1935416,
+      "sha256": "3f2c813e8709e0922f0fec2b58d64146f4bd261cf42b485dacb3953ba5f874b4"
+    },
+    {
+      "path": "snapshots/EIDORYN_WIKI_ATLAS_VIVO_V4_3.html",
+      "bytes": 1188525,
+      "sha256": "cbe2d3c38cd4e1aa2d75d7cc5ee3590ea5ad7bb8ee0ff8f367d1d3bef395380d"
+    }
+  ],
+  "count": 179,
+  "source_integrity": {
+    "checkpoint_revision": 1,
+    "confirmed_chapter": "cap001",
+    "draft_chapters": [
+      "cap002",
+      "cap003",
+      "cap004"
+    ],
+    "last_narrated_day": 20,
+    "wiki_untouched": true
+  },
+  "limits": [
+    "no server or ChatGPT automatic hook",
+    "Drive writes must be verified",
+    "no guarantees from local tests alone"
+  ]
+}

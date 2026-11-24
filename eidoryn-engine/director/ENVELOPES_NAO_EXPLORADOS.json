@@ -1,0 +1,71 @@
+{
+  "version": "4.0.0",
+  "audience": "director_only",
+  "public_loading_forbidden": true,
+  "unknown_regional_envelopes": [
+    {
+      "id": "secret_aru",
+      "internal_name": "Aruun do Horizonte Baixo",
+      "nature": "massas terrestres adicionais não mapeadas",
+      "status": "hypothesis_not_confirmed",
+      "reveal_gate": "duas fontes náuticas independentes mais navegação ou observação direta",
+      "conceal": "não exibir nome nem coordenadas em mapas públicos"
+    },
+    {
+      "id": "secret_nhal",
+      "internal_name": "Nhal-Deir",
+      "nature": "complexos subterrâneos pré-Concordância",
+      "status": "unlocated",
+      "reveal_gate": "reconciliação de 3 testemunhos e uma escavação",
+      "conceal": "não afirmar ser civilização única"
+    },
+    {
+      "id": "secret_esc",
+      "internal_name": "Escalden",
+      "nature": "costa além de corrente gelada",
+      "status": "unverified",
+      "reveal_gate": "cartografia oceânica sazonal",
+      "conceal": "não revelar silhueta geográfica"
+    },
+    {
+      "id": "secret_ouro",
+      "internal_name": "Arquipélago dos Dias Quietos",
+      "nature": "relatos contraditórios de ilhas ausentes",
+      "status": "rumor",
+      "reveal_gate": "testemunho técnico independente e desembarque",
+      "conceal": "evitar teleporte ou ilha conveniência"
+    },
+    {
+      "id": "secret_mirror",
+      "internal_name": "Cidades de Vidro Baixo",
+      "nature": "rede de sítios arqueológicos desconexos",
+      "status": "partly_known",
+      "reveal_gate": "arqueologia, língua e função demonstrada",
+      "conceal": "não inventar império high-tech universal"
+    },
+    {
+      "id": "secret_under",
+      "internal_name": "Mares Sob a Pedra",
+      "nature": "possibilidade de oceano subterrâneo",
+      "status": "unconfirmed",
+      "reveal_gate": "hidrologia e descoberta física",
+      "conceal": "não transformar em reino já conhecido"
+    },
+    {
+      "id": "secret_sixth",
+      "internal_name": "A Sexta Lei",
+      "nature": "controvérsia metafísica de várias hipóteses",
+      "status": "unsolved",
+      "reveal_gate": "repetição de fenômenos, contraprovas, decisão editorial explícita",
+      "conceal": "nunca declarar protagonista escolhido do destino"
+    }
+  ],
+  "reveal_rules": [
+    "manter 3 pistas de natureza distinta",
+    "separar hipótese de fato",
+    "fixar solução antes de pistas finais irreversíveis",
+    "registrar revisões",
+    "nenhum vazamento a player context",
+    "sem revelar localidades sem jornada causal"
+  ]
+}

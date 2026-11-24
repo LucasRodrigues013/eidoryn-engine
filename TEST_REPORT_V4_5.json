@@ -1,0 +1,12 @@
+{
+  "schema": "eidoryn/engine-test-report/4.5",
+  "version": "4.5.0",
+  "tests_run": 133,
+  "tests_passed": 133,
+  "tests_failed": 0,
+  "duration_seconds": 3.038,
+  "run_mode": "python -m unittest discover -s tests -q",
+  "cli_probe": "PASS: reads rev001 and prepares cap003 without writes",
+  "warning": "Legacy ResourceWarning for unclosed sqlite connections; does not invalidate tests but should be fixed.",
+  "runtime_notes": "Local Python only. No active hosted simulator or ChatGPT event hook."
+}

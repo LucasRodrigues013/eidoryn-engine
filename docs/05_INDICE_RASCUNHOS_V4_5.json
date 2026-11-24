@@ -1,0 +1,61 @@
+{
+  "schema": "eidoryn/drafts-index/1.0",
+  "basis": "GOOGLE_DRIVE_DIRECT_FILES_2026-11-10",
+  "canon_revision": 1,
+  "checkpoint_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+  "status": "DRAFT_INDEX_ONLY_NO_CANON_ADVANCEMENT",
+  "source": "captured confirmed Drive folder contents and original bytes; FECHAR SESSÃO cap004 com readback e checksum verificados",
+  "drafts": [
+    {
+      "id": "cap002",
+      "chapter": "cap002",
+      "day": 18,
+      "month": "Brotar",
+      "year": 843,
+      "base_revision": 1,
+      "status": "DRAFT_NON_CANON",
+      "file_name": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+      "file_id": "1hFJTxUH4RazecX9ApVeJkScsjqHUDvmA",
+      "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "end_scene": "18 Brotar 843 à noite, Hospedaria dos Dois Sinos, adormece"
+    },
+    {
+      "id": "cap003",
+      "chapter": "cap003",
+      "day": 19,
+      "month": "Brotar",
+      "year": 843,
+      "base_revision": 1,
+      "status": "DRAFT_NON_CANON",
+      "file_name": "CAP003_DIA3_RASCUNHO_20261110.md",
+      "file_id": "152By-r_Ucv__g8kKl1hAphkLXLQdZ9x8",
+      "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "end_scene": "19 Brotar 843 após 21h08, quarto da Hospedaria dos Dois Sinos"
+    },
+    {
+      "id": "cap004",
+      "chapter": "cap004",
+      "day": 20,
+      "month": "Brotar",
+      "year": 843,
+      "base_revision": 1,
+      "status": "DRAFT_NON_CANON",
+      "file_name": "CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+      "file_id": "1CJWtKL5-Ms7yQO6TRJ3W8A5l0PPbQRXC",
+      "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "continuity_file_name": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+      "continuity_file_id": "1qzvP3Ov5lUy5D7YenwRle1EQOcvBFtw6",
+      "continuity_sha256": "4579b17b958df6d8a0487404ac3ec9dfcf0ef0e1fac119d71b3f619642699605",
+      "end_scene": "20 Brotar 843 20:47, Hospedaria dos Dois Sinos, quarto superior, Elion adormeceu",
+      "next_paths_status": "UNSELECTED_PRESERVED_IN_SNAPSHOT"
+    }
+  ],
+  "latest_narrated_scene_id": "cap004",
+  "next_canon_close_sequence": [
+    "cap002",
+    "cap003",
+    "cap004"
+  ],
+  "head_field_drafts_not_canon_is_stale": true,
+  "wiki_edited": false
+}
