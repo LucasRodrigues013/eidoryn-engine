@@ -1,0 +1,52 @@
+----------------------------------------------------------------------
+Ran 203 tests in 2.266s
+
+OK
+UNCLOSED ALLOCATION
+  File "/usr/lib/python3.13/unittest/suite.py", line 122, in run
+    test(result)
+  File "/usr/lib/python3.13/unittest/suite.py", line 84, in __call__
+    return self.run(*args, **kwds)
+  File "/usr/lib/python3.13/unittest/suite.py", line 122, in run
+    test(result)
+  File "/usr/lib/python3.13/unittest/suite.py", line 84, in __call__
+    return self.run(*args, **kwds)
+  File "/usr/lib/python3.13/unittest/suite.py", line 122, in run
+    test(result)
+  File "/usr/lib/python3.13/unittest/case.py", line 707, in __call__
+    return self.run(*args, **kwds)
+  File "/usr/lib/python3.13/unittest/case.py", line 651, in run
+    self._callTestMethod(testMethod)
+  File "/usr/lib/python3.13/unittest/case.py", line 606, in _callTestMethod
+    if method() is not None:
+  File "/mnt/data/rc2_legacy_hotfix/eidoryn-engine/tests/test_v4.py", line 50, in test_catalog_upgrade_preserves_chain
+    res=upgrade(self.db)
+  File "/mnt/data/rc2_legacy_hotfix/eidoryn-engine/scripts/upgrade_catalog_v4.py", line 28, in upgrade
+    with sqlite3.connect(str(db)) as c:
+  File "<stdin>", line 11, in connect
+  File "<stdin>", line 5, in __init__
+
+UNCLOSED ALLOCATION
+  File "/usr/lib/python3.13/unittest/suite.py", line 122, in run
+    test(result)
+  File "/usr/lib/python3.13/unittest/suite.py", line 84, in __call__
+    return self.run(*args, **kwds)
+  File "/usr/lib/python3.13/unittest/suite.py", line 122, in run
+    test(result)
+  File "/usr/lib/python3.13/unittest/suite.py", line 84, in __call__
+    return self.run(*args, **kwds)
+  File "/usr/lib/python3.13/unittest/suite.py", line 122, in run
+    test(result)
+  File "/usr/lib/python3.13/unittest/case.py", line 707, in __call__
+    return self.run(*args, **kwds)
+  File "/usr/lib/python3.13/unittest/case.py", line 651, in run
+    self._callTestMethod(testMethod)
+  File "/usr/lib/python3.13/unittest/case.py", line 606, in _callTestMethod
+    if method() is not None:
+  File "/mnt/data/rc2_legacy_hotfix/eidoryn-engine/tests/test_v4.py", line 50, in test_catalog_upgrade_preserves_chain
+    res=upgrade(self.db)
+  File "/mnt/data/rc2_legacy_hotfix/eidoryn-engine/scripts/upgrade_catalog_v4.py", line 29, in upgrade
+    with sqlite3.connect(str(back)) as b:c.backup(b)
+  File "<stdin>", line 11, in connect
+  File "<stdin>", line 5, in __init__
+

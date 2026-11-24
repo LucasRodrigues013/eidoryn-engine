@@ -23,7 +23,7 @@ def fact(s,p,ev):
     s['facts'][i]={**deepcopy(p),'at':ev['at'],'source':ev['id']}
 
 def learn(s,p,ev):
-    exact_keys(p,('knower','fact','channel','classification','confidence'),('from_actor',))
+    exact_keys(p,('knower','fact','channel','classification','confidence'),('from_actor','delivery'))
     who=p['knower']; f=s['facts'].get(p['fact']); require(who in s['actors'] and f is not None,'Conhecimento sem referência')
     require(p['classification'] in KINDS-{'truth','secret'} and p['confidence'] in ('low','medium','high'),'Epistemologia inválida')
     if p['channel']=='witness':
@@ -32,6 +32,13 @@ def learn(s,p,ev):
     elif p['channel']=='report':
         sender=p.get('from_actor'); require(sender in s['actors'] and sender!=who and p['fact'] in s['knowledge'].get(sender,{}),'Canal sem transmissor que saiba')
         require(p['classification'] not in ('observation',),'Relato não equivale a observação')
+        origin=s['actors'][sender].get('location');dest=s['actors'][who].get('location')
+        if origin!=dest:
+            from .chronos import route_minutes
+            from .core import integer
+            delivery=p.get('delivery');exact_keys(delivery,('route','means','depart'))
+            route=s['routes'].get(delivery['route']);require(route and set(route['ends'])=={origin,dest},'Relato sem rota comprovada')
+            depart=integer(delivery['depart']);require(depart>=s['knowledge'][sender][p['fact']]['at'] and ev['at']-depart>=route_minutes(route,delivery['means']),'Notícia antes de tempo viável')
     else: require(False,'Canal não comprovado')
     require(f['audience']!=['director'],'Vazamento de direção')
     require(ev['at']>=f['at'],'Conhecimento anterior ao fato')

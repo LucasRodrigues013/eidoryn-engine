@@ -17,3 +17,13 @@ Crie `lab.sqlite` com `init-synthetic lab.sqlite fixtures/synthetic.json`. `inte
 
 ## GitHub e custos
 Não tornar público. Não dar permissão de escrita a jobs. Não executar processos permanentes. O pacote não contém workflow automático v5. A eventual CI manual deve instalar as dependências legadas apenas se necessário; validar com a franquia real do plano antes de ativar. Nenhuma API paga é necessária para o runtime novo. GitHub privado é versionamento de código/backup, não prova de gravação de cada turno. Para cada gravação externa futura: verificar HEAD remoto, revisão/hash, gravar todos os objetos, ler de volta, avançar HEAD por último, ler HEAD novamente. Se falhar: **PERSISTÊNCIA EXTERNA PENDENTE**; preservar pacote recuperável. Não usar ChatGPT como daemon.
+
+## RC2 — operação incremental
+
+A branch candidata não ativa a campanha. Após `resume` e `audit` do banco de laboratório, use `python -m eidoryn direct lab.sqlite request.json`. Exemplo de envelope (somente em fixture sintética já iniciada no local indicado):
+```json
+{"intent":"Descansar","location":"test_a","storylets":[{"id":"pause","kind":"rest","location":"test_a","actors":[],"known_facts":[],"threads":[],"pitch":"Uma pausa à margem","consequences":["repouso"],"priority":2,"intent_tags":["descansar"]}],"recent":["conversation"],"limit":4}
+```
+`opponent_plans` opcional: mapa de IDs de NPCs para estratégias (campos `id,goal,location,requires,known_facts,duration,risk,urgency,action`). Todas são propostas privadas, com `basis` HEAD e `recorded_intent_ref`. Não confundir texto de intenção da consulta com escolha autenticada. `schedule` aceita `requires` (IDs de agendas existentes), `duration` em minutos, `known_facts` (IDs existentes). `learn` remoto aceita `delivery:{route,means,depart}` e valida distância/tempo. Não inventar rotas ou comunicação mágica ausente. As durações de agenda são declarativas, não simulação física completa.
+
+Verificar `git apply --check patches/legacy-sqlite-close.patch` na raiz; aplicar somente em cópia descartável (não na distribuição congelada). Rodar suíte legada com `PYTHONPATH=engine:. python -W always::ResourceWarning -m unittest discover -s tests -q`. O patch corrige conexões, não migra dados. Para rollback, voltar à branch RC1 e ao backup RC1, sem force-push ou downgrade destrutivo. O journal mantém versão de formato anterior; bancos RC2 com campos novos não são garantia de compatibilidade reversa. Não mudar MOTOR_ATIVO, HEAD, wiki ou rascunhos. Gates em `docs/audits/HOMOLOGACAO_RC2.md`.

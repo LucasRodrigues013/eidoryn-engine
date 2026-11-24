@@ -37,5 +37,20 @@ def literary_review(prose):
     flags=[]
     if re.search(r'(?i)\b(?:hash SHA|checkpoint|rollback|schema JSON|estado canônico|gate técnico)\b',prose):flags.append('Possível exposição de bastidores')
     if len(lines)>=8 and sum(len(l.split())<=5 for l in lines)/len(lines)>.7:flags.append('Cadência fragmentada; revisar')
-    if re.search(r'(?i)\bCREATION\b.{0,65}\b(?:acabou a mana|entrou em cooldown|ficou sem mana)\b',prose):flags.append('Possível nerf na prosa; leitura obrigatória')
+    if re.search(r'(?is)\b(?:CREATION|METEOR|TIME STOP|DRAGON LORD|INFINITE TREASURY)\b.{0,90}\b(?:acabou a mana|entrou em cooldown|ficou sem mana|teste de dignidade|só funciona se.{0,30}amizade|estoque esgotou|tempo limite secreto)\b',prose):flags.append('Possível nerf na prosa; leitura obrigatória')
     return {'words':len(words),'flags':flags,'grade':None,'human_review_required':True}
+
+
+def voice_probe(lines, cues):
+    """Blinded, lexical diagnostic only; unknown/ambiguous lines are not forced into a voice."""
+    require(isinstance(lines,list) and isinstance(cues,dict) and bool(cues),'Amostra de voz inválida')
+    for actor,terms in cues.items():
+        ident(actor);require(isinstance(terms,list) and bool(terms),'Marcadores de voz ausentes')
+        for term in terms:nonempty(term)
+    predictions=[]
+    for line in lines:
+        nonempty(line);tokens=set(re.findall(r'\w+',line.casefold()))
+        scores={a:sum(t.casefold() in tokens for t in set(terms)) for a,terms in cues.items()}
+        top=max(scores.values());winners=[a for a,n in scores.items() if n==top and n>0]
+        predictions.append(winners[0] if len(winners)==1 else None)
+    return {'predictions':predictions,'advisory_only':True,'human_review_required':True}

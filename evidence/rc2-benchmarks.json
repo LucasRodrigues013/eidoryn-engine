@@ -1,0 +1,90 @@
+[
+  {
+    "days": 30,
+    "seed": 17,
+    "revisions": 7,
+    "events": 64,
+    "world_events": 30,
+    "grain_units": 47,
+    "end": {
+      "year": 843,
+      "month": "Céu-Claro",
+      "day": 17,
+      "time": "07:20",
+      "weekday": "Raiz"
+    },
+    "snapshots": 0,
+    "state_hash": "87c585ed8f5561a5bcdebf4016ca7be2fd505656987a24ee737599f9834a44c2",
+    "journal_hash": "4bac9e327233ed3f0a1885a2a375f02154d0390f707805ae8c5406e0b19679b5",
+    "replay": "OK",
+    "restoration": "OK",
+    "elapsed_seconds": 0.115,
+    "official_campaign_changed": false
+  },
+  {
+    "days": 100,
+    "seed": 37,
+    "revisions": 21,
+    "events": 211,
+    "world_events": 100,
+    "grain_units": 130,
+    "end": {
+      "year": 843,
+      "month": "Solmaior",
+      "day": 27,
+      "time": "07:20",
+      "weekday": "Raiz"
+    },
+    "snapshots": 0,
+    "state_hash": "c65e5c14d0e9e86e50abf6df08f3636709ef116cbab98ce7b49347a3e31bbc3f",
+    "journal_hash": "642d81b25147be7f7756f6177f68b2828869c29ed558e1d4498b06924fbf6466",
+    "replay": "OK",
+    "restoration": "OK",
+    "elapsed_seconds": 0.59,
+    "official_campaign_changed": false
+  },
+  {
+    "days": 365,
+    "seed": 71,
+    "revisions": 75,
+    "events": 768,
+    "world_events": 365,
+    "grain_units": 548,
+    "end": {
+      "year": 844,
+      "month": "Brotar",
+      "day": 17,
+      "time": "07:20",
+      "weekday": "Vento"
+    },
+    "snapshots": 3,
+    "state_hash": "638e53b7cba516dda46468e98622ca84e77fbfb04e11557bd415c1360e9935eb",
+    "journal_hash": "57735566a5fc3d9dc025bc5ebe5163c24c0dd08ff5fe49013d53d8ca68f4db16",
+    "replay": "OK",
+    "restoration": "OK",
+    "elapsed_seconds": 9.472,
+    "official_campaign_changed": false
+  },
+  {
+    "days": 365,
+    "seed": 99,
+    "revisions": 75,
+    "events": 768,
+    "world_events": 365,
+    "grain_units": 551,
+    "end": {
+      "year": 844,
+      "month": "Brotar",
+      "day": 17,
+      "time": "07:20",
+      "weekday": "Vento"
+    },
+    "snapshots": 3,
+    "state_hash": "393ba99b975c3fd91b2143520fbb6c2d205c421ce22b6b7034b1cdb3cd161576",
+    "journal_hash": "0624d4ecb62490fce938d26d2148d448d3d600742d302edd8309507d617ce21b",
+    "replay": "OK",
+    "restoration": "OK",
+    "elapsed_seconds": 9.536,
+    "official_campaign_changed": false
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "engine_active": "4.6.0",
+  "revision": 1,
+  "drafts": [
+    {
+      "id": "cap002",
+      "path": "eidoryn-engine/campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+      "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "classification": "RASCUNHO",
+      "end_scene": "18 Brotar 843 à noite, Hospedaria dos Dois Sinos, adormece"
+    },
+    {
+      "id": "cap003",
+      "path": "eidoryn-engine/campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+      "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "classification": "RASCUNHO",
+      "end_scene": "19 Brotar 843 após 21h08, quarto da Hospedaria dos Dois Sinos"
+    },
+    {
+      "id": "cap004",
+      "path": "eidoryn-engine/campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+      "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "classification": "RASCUNHO",
+      "end_scene": "20 Brotar 843 20:47, Hospedaria dos Dois Sinos, quarto superior, Elion adormeceu"
+    }
+  ],
+  "manifest_verified": 179,
+  "entities": 306,
+  "power_names": [
+    "METEOR",
+    "TIME STOP",
+    "DRAGON LORD",
+    "CREATION",
+    "INFINITE TREASURY"
+  ],
+  "dossiers": 13,
+  "with_voice": 13,
+  "with_goals": 13,
+  "dossier_source_counts": {
+    "canon": 5,
+    "draft": 5,
+    "lore": 3
+  },
+  "drive_file_hashes": {
+    "HEAD.json": "6cbd3ac91743adbecfb8204dc862a663b4ff207c67315a292fdbdd1c8dd8289e",
+    "MOTOR_ATIVO.json": "45501c80cd0be7f9080ca7f1e87f3d032f09755aa7b63b2e7f239c6b27c41bab",
+    "09_CHECKPOINT_CANONICO.json": "40c9e8848f2d88fdcd20680cc97ee0543b6c911bad16c40395ce7228d49de206",
+    "05_INDICE_RASCUNHOS_V4_5.json": "8e4861a48164583d4dc83b6020e6b61b4021a1ab0c42b5ceb99dcb79686ab8da"
+  },
+  "no_canon_write": true
+}
