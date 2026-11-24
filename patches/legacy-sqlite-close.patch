@@ -1,0 +1,142 @@
+--- a/eidoryn-engine/engine/chronicle.py
++++ b/eidoryn-engine/engine/chronicle.py
+@@ -6,7 +6,7 @@
+ from __future__ import annotations
+ import argparse, hashlib, json, sqlite3, uuid
+ from datetime import datetime, timezone
+-from contextlib import contextmanager
++from contextlib import contextmanager, closing
+ from pathlib import Path
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+@@ -263,35 +263,36 @@
+ def replay_verify(db):
+     """Replay full events into in-memory clone; compare projections. No writes to main DB."""
+     raw=json.loads(SEED.read_text(encoding='utf-8'));pack=json.loads(PACK.read_text(encoding='utf-8'))
+-    c=connect(db);m=sqlite3.connect(':memory:');m.row_factory=sqlite3.Row;schema(m)
+-    with m:
+-        for e in raw['entities']:
+-            m.execute('INSERT INTO entities VALUES(?,?,?,?)',(e['id'],e['kind'],e['name'],compact(e.get('lore',{}))))
+-            for k,v in e.get('state',{}).items():m.execute('INSERT INTO state VALUES(?,?,?)',(e['id'],k,compact(v)))
+-        for a,b,r in raw['relationships']:
+-            a,b=sorted((a,b));m.execute('INSERT INTO relations VALUES(?,?,?,?,?,?)',(a,b,int(r),0,0,0))
+-        for e in pack['additional_entities']:
+-            m.execute('INSERT INTO entities VALUES(?,?,?,?)',(e['id'],e['kind'],e['name'],compact(e['lore'])))
+-            for k,v in e.get('state',{}).items():m.execute('INSERT INTO state VALUES(?,?,?)',(e['id'],k,compact(v)))
+-        extension=json.loads(EXTENSION.read_text(encoding='utf-8'))
+-        for e in extension['additional_entities']:
+-            m.execute('INSERT INTO entities VALUES(?,?,?,?)',(e['id'],e['kind'],e['name'],compact(e.get('lore',{}))))
+-            for k,v in e.get('state',{}).items():m.execute('INSERT INTO state VALUES(?,?,?)',(e['id'],k,compact(v)))
+-        # Extension v4 is append-only. Earlier canonical IDs are never replaced.
+-        addon=json.loads(EXTENSION_V4.read_text(encoding='utf-8'))
+-        for e in addon['entities']:
+-            m.execute('INSERT INTO entities VALUES(?,?,?,?)',(e['id'],e['kind'],e['name'],compact(e['lore'])))
+-        for x in pack['clocks']:
+-            m.execute('INSERT INTO clocks VALUES(?,?,?,?,?,?,?,?)',(x['id'],x['name'],x['owner'],0,x['total'],x['rate'],x['visibility'],0))
+-        for x in extension['additional_clocks']:
+-            m.execute('INSERT INTO clocks VALUES(?,?,?,?,?,?,?,?)',(x['id'],x['name'],x['owner'],0,x['total'],0,x['visibility'],0))
+-        for r in c.execute('SELECT * FROM events ORDER BY seq'):
+-            apply(m,r['kind'],json.loads(r['payload']))
+-        for t in ('entities','state','relations','inventory','knowledge','clocks','promises'):
+-            source=[tuple(row) for row in c.execute(f'SELECT * FROM {t} ORDER BY 1')]
+-            replay=[tuple(row) for row in m.execute(f'SELECT * FROM {t} ORDER BY 1')]
+-            if source!=replay:raise RuleError('Projeção difere do replay: '+t)
+-    c.close();m.close();result=verify(db);result['projection_replay_verified']=True;return result
++    with closing(connect(db)) as c, closing(sqlite3.connect(':memory:')) as m:
++        m.row_factory=sqlite3.Row;schema(m)
++        with m:
++            for e in raw['entities']:
++                m.execute('INSERT INTO entities VALUES(?,?,?,?)',(e['id'],e['kind'],e['name'],compact(e.get('lore',{}))))
++                for k,v in e.get('state',{}).items():m.execute('INSERT INTO state VALUES(?,?,?)',(e['id'],k,compact(v)))
++            for a,b,r in raw['relationships']:
++                a,b=sorted((a,b));m.execute('INSERT INTO relations VALUES(?,?,?,?,?,?)',(a,b,int(r),0,0,0))
++            for e in pack['additional_entities']:
++                m.execute('INSERT INTO entities VALUES(?,?,?,?)',(e['id'],e['kind'],e['name'],compact(e['lore'])))
++                for k,v in e.get('state',{}).items():m.execute('INSERT INTO state VALUES(?,?,?)',(e['id'],k,compact(v)))
++            extension=json.loads(EXTENSION.read_text(encoding='utf-8'))
++            for e in extension['additional_entities']:
++                m.execute('INSERT INTO entities VALUES(?,?,?,?)',(e['id'],e['kind'],e['name'],compact(e.get('lore',{}))))
++                for k,v in e.get('state',{}).items():m.execute('INSERT INTO state VALUES(?,?,?)',(e['id'],k,compact(v)))
++            # Extension v4 is append-only. Earlier canonical IDs are never replaced.
++            addon=json.loads(EXTENSION_V4.read_text(encoding='utf-8'))
++            for e in addon['entities']:
++                m.execute('INSERT INTO entities VALUES(?,?,?,?)',(e['id'],e['kind'],e['name'],compact(e['lore'])))
++            for x in pack['clocks']:
++                m.execute('INSERT INTO clocks VALUES(?,?,?,?,?,?,?,?)',(x['id'],x['name'],x['owner'],0,x['total'],x['rate'],x['visibility'],0))
++            for x in extension['additional_clocks']:
++                m.execute('INSERT INTO clocks VALUES(?,?,?,?,?,?,?,?)',(x['id'],x['name'],x['owner'],0,x['total'],0,x['visibility'],0))
++            for r in c.execute('SELECT * FROM events ORDER BY seq'):
++                apply(m,r['kind'],json.loads(r['payload']))
++            for t in ('entities','state','relations','inventory','knowledge','clocks','promises'):
++                source=[tuple(row) for row in c.execute(f'SELECT * FROM {t} ORDER BY 1')]
++                replay=[tuple(row) for row in m.execute(f'SELECT * FROM {t} ORDER BY 1')]
++                if source!=replay:raise RuleError('Projeção difere do replay: '+t)
++    result=verify(db);result['projection_replay_verified']=True;return result
+ 
+ def calendar_display(day,minute):
+     """Calendário civil exato: 12 meses de 30 dias + 5 Dias do Véu.
+@@ -401,7 +402,7 @@
+         elif args.action=='context':out=scene_context(args.db,args.source or '',args.viewer)
+         elif args.action=='audit':out=audit_pack()
+         elif args.action=='calendar':
+-            with connect(args.db) as c:out=calendar_display(int(get(c,'day')),int(get(c,'minute')))
++            with db_session(args.db) as c:out=calendar_display(int(get(c,'day')),int(get(c,'minute')))
+         elif args.action=='export':out=export(args.db)
+         print(json.dumps(out,ensure_ascii=False,indent=2))
+     except (RuleError,sqlite3.Error,ValueError,FileNotFoundError) as ex:pa.error(str(ex))
+--- a/eidoryn-engine/app/server.py
++++ b/eidoryn-engine/app/server.py
+@@ -11,7 +11,7 @@
+ from pydantic import BaseModel,Field
+ ROOT=Path(__file__).resolve().parents[1]
+ sys.path.insert(0,str(ROOT/'engine'))
+-from chronicle import info,RuleError,verify,connect
++from chronicle import info,RuleError,verify,db_session
+ from continuity import scene_bundle,find_lore
+ from director import generate_and_commit
+ from media import render_saved_scene
+@@ -51,7 +51,7 @@
+ 
+ @app.get('/v1/turns/{turn_id}',dependencies=[Depends(auth)])
+ def get_turn(turn_id:str):
+-    with connect(DB) as c:
++    with db_session(DB) as c:
+         r=c.execute('SELECT id,revision,day,minute,location,text,created_at FROM turns WHERE id=?',(turn_id,)).fetchone()
+     if r is None:raise HTTPException(404,'No saved turn with this ID')
+     return dict(r)
+--- a/eidoryn-engine/app/media.py
++++ b/eidoryn-engine/app/media.py
+@@ -7,10 +7,10 @@
+ import base64,hashlib,io,json,os,re,sqlite3,tempfile
+ from pathlib import Path
+ from PIL import Image
+-from chronicle import connect, RuleError
++from chronicle import db_session, RuleError
+ 
+ def saved_prompt(db,turn_id):
+-    with connect(db) as c:
++    with db_session(db) as c:
+         row=c.execute('''SELECT e.payload FROM events e JOIN turns t ON t.id=e.turn_id
+                WHERE t.id=? AND e.kind='chronicle' ORDER BY e.seq DESC LIMIT 1''',(turn_id,)).fetchone()
+     if not row:raise RuleError('Cena não existe ou ainda não foi confirmada no banco')
+--- a/eidoryn-engine/scripts/upgrade_catalog_v4.py
++++ b/eidoryn-engine/scripts/upgrade_catalog_v4.py
+@@ -6,6 +6,7 @@
+ from __future__ import annotations
+ import sys,sqlite3,json,hashlib,datetime
+ from pathlib import Path
++from contextlib import closing
+ ROOT=Path(__file__).resolve().parents[1]
+ sys.path.insert(0,str(ROOT/'engine'))
+ import chronicle as C
+@@ -25,8 +26,8 @@
+    return {'already_current':True,'edition':'4.0.0','entities_new':0,'revision':rev,'backup':None}
+  stamp=datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+  back=db.with_name(db.name+'.before-v4-'+stamp+'.sqlite3')
+- with sqlite3.connect(str(db)) as c:
+-  with sqlite3.connect(str(back)) as b:c.backup(b)
++ with closing(sqlite3.connect(str(db))) as c:
++  with closing(sqlite3.connect(str(back))) as b:c.backup(b)
+  c=C.connect(db)
+  try:
+   c.execute('BEGIN IMMEDIATE')

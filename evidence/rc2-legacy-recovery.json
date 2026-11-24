@@ -1,0 +1,33 @@
+{
+  "schema": "eidoryn/legacy-recovery/5",
+  "official_campaign_locked": true,
+  "manifest_verified": 179,
+  "entity_count": 306,
+  "drafts": [
+    {
+      "id": "cap002",
+      "path": "eidoryn-engine/campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+      "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "classification": "RASCUNHO",
+      "end_scene": "18 Brotar 843 à noite, Hospedaria dos Dois Sinos, adormece"
+    },
+    {
+      "id": "cap003",
+      "path": "eidoryn-engine/campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+      "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "classification": "RASCUNHO",
+      "end_scene": "19 Brotar 843 após 21h08, quarto da Hospedaria dos Dois Sinos"
+    },
+    {
+      "id": "cap004",
+      "path": "eidoryn-engine/campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+      "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "classification": "RASCUNHO",
+      "end_scene": "20 Brotar 843 20:47, Hospedaria dos Dois Sinos, quarto superior, Elion adormeceu"
+    }
+  ],
+  "not_promoted": true,
+  "external_persistence": "PENDENTE",
+  "revision": 1,
+  "last_committed": "cap001"
+}

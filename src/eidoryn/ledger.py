@@ -58,7 +58,7 @@ class Ledger:
         return h,s
     def head(self):
         with self.connection() as c:
-            h,s=self._head(c);return {'project':PROJECT,'engine':VERSION,'mode':'synthetic','revision':h['rev'],'hash':h['hash'],'state_hash':h['state_hash'],'status':s['status'],'time':s['time']}
+            h,s=self._head(c);return {'project':PROJECT,'engine':RELEASE,'mode':'synthetic','revision':h['rev'],'hash':h['hash'],'state_hash':h['state_hash'],'status':s['status'],'time':s['time']}
     def state(self):
         with self.connection() as c:return self._head(c)[1]
     def record_initial_intent(self,intent):
@@ -141,7 +141,9 @@ class Ledger:
             c.execute('BEGIN');h,s=self._head(c);r=c.execute('SELECT payload FROM journal ORDER BY seq DESC LIMIT 1').fetchone();p=load(r[0]) if r else None
             last=None
             if p:
-                row=c.execute('SELECT payload,hash FROM drafts WHERE id=?',(p['draft_id'],)).fetchone();last=load(row['payload']);require(digest(last)==row['hash']==p['draft_hash'] and digest(p)==h['hash'],'Fonte quente divergente')
+                row=c.execute('SELECT payload,hash FROM drafts WHERE id=?',(p['draft_id'],)).fetchone();last=load(row['payload']);require(digest(last)==row['hash']==p['draft_hash'] and digest(p)==h['hash'] and p['state_hash']==h['state_hash'] and p['seq']==h['rev'],'Fonte quente divergente')
+            else:
+                g=c.execute('SELECT seed,hash FROM genesis').fetchone();require(h['rev']==0 and h['hash']==ZERO and g and digest(load(g['seed']))==g['hash'] and initial(load(g['seed']))==s,'Genesis/HEAD divergente')
             pending=[{'id':x['id'],'hash':x['hash'],'revision':x['rev'],'classification':'RASCUNHO'} for x in c.execute('SELECT id,hash,rev FROM drafts WHERE rev=? AND id NOT IN(SELECT draft_id FROM journal) AND id NOT IN(SELECT draft_id FROM dispositions) ORDER BY id',(h['rev'],))]
             recent=[{'revision':x['seq'],'draft_id':x['draft_id'],'hash':x['hash']} for x in c.execute('SELECT seq,draft_id,hash FROM journal ORDER BY seq DESC LIMIT 5')]
             hits=[]
@@ -149,12 +151,15 @@ class Ledger:
                 nonempty(query)
                 # Literal narrative only; no search over director events or metadata.
                 # Exact substring query deliberately preserves partial-word behavior.
-                for x in c.execute('SELECT j.seq,d.payload FROM journal j JOIN drafts d ON d.id=j.draft_id JOIN literal_search l ON l.rowid=j.seq WHERE instr(lower(l.prose),lower(?))>0 ORDER BY j.seq DESC',(query,)) if query.isascii() else c.execute('SELECT j.seq,d.payload FROM journal j JOIN drafts d ON d.id=j.draft_id JOIN literal_search l ON l.rowid=j.seq ORDER BY j.seq DESC'):
-                    d=load(x['payload']);idx=d['prose'].casefold().find(query.casefold())
+                for x in c.execute('SELECT j.seq,d.payload,d.hash AS draft_hash,j.payload AS journal_payload,j.hash AS journal_hash,l.prose AS indexed FROM journal j JOIN drafts d ON d.id=j.draft_id JOIN literal_search l ON l.rowid=j.seq WHERE instr(lower(l.prose),lower(?))>0 ORDER BY j.seq DESC',(query,)) if query.isascii() else c.execute('SELECT j.seq,d.payload,d.hash AS draft_hash,j.payload AS journal_payload,j.hash AS journal_hash,l.prose AS indexed FROM journal j JOIN drafts d ON d.id=j.draft_id JOIN literal_search l ON l.rowid=j.seq ORDER BY j.seq DESC'):
+                    d=load(x['payload']);jp=load(x['journal_payload']);require(digest(d)==x['draft_hash']==jp['draft_hash'] and digest(jp)==x['journal_hash'] and d['prose']==x['indexed'],'Fonte fria divergente');idx=d['prose'].casefold().find(query.casefold())
                     if idx>=0:hits.append({'revision':x['seq'],'draft':d['id'],'excerpt':d['prose'][max(0,idx-100):idx+len(query)+150]})
                     if len(hits)>=5:break
             return {'schema':'eidoryn/resume/5','authority':'local synthetic journal','head':{'revision':h['rev'],'hash':h['hash'],'state_hash':h['state_hash']},'hot':{'state':s if director else player_view(s),'last_literal':last['prose'] if last else None,'last_choice':p['choice'] if p else None,'next_intent':self._intent(c,h['rev']),'pending_drafts':pending},'warm':recent,'cold':hits,'official_campaign_locked':True}
     def plan_world(self,target):return propose(self.state(),target)
+    def direct(self,**kwargs):
+        from .direction import prepare
+        r=self.resume(director=True);packet=prepare(r['hot']['state'],**kwargs);packet['basis']=r['head'];packet['recorded_intent_ref']=(r['hot']['next_intent'] or {}).get('id');return packet
     def backup(self,destination):
         dest=Path(destination);fd=os.open(dest,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600);os.close(fd)
         try:

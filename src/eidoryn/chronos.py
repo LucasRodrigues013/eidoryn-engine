@@ -13,7 +13,7 @@ def encode(year,month,day,hour=0,minute=0):
 
 def decode(t):
     require(type(t) is int,'Minuto inválido'); d,minute=divmod(t,DAY); y,day=divmod(d,365); m,day=divmod(day,30)
-    return {'year':y,'month':MONTHS[m],'day':day+1,'time':f'{minute//60:02d}:{minute%60:02d}','weekday':WEEK[d%7]}
+    return {'year':y,'month':MONTHS[m],'day':day+1,'time':f'{minute//60:02d}:{minute%60:02d}','weekday':WEEK[(d-843*365)%7]}
 
 def route_minutes(route, means):
     # Route-specific evidence and speeds, not global guesses.

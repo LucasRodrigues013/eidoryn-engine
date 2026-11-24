@@ -1,0 +1,20 @@
+{
+  "rc1": {
+    "revision": 3,
+    "hash": "5d2ee256eb170237294296d17ff41eb830d9cfb050329fce7fb1031547168f27",
+    "state_hash": "f9746983e32ee469efef4833ff6ced68ea30a76786930011c498a1c5c91744ab",
+    "events": 1,
+    "snapshots": 0,
+    "replay": "OK"
+  },
+  "rc2": {
+    "revision": 3,
+    "hash": "5d2ee256eb170237294296d17ff41eb830d9cfb050329fce7fb1031547168f27",
+    "state_hash": "f9746983e32ee469efef4833ff6ced68ea30a76786930011c498a1c5c91744ab",
+    "events": 1,
+    "snapshots": 0,
+    "replay": "OK"
+  },
+  "identical": true,
+  "resume_revision": 3
+}

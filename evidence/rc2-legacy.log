@@ -1,0 +1,23 @@
+/usr/lib/python3.13/enum.py:251: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f54b1c4c220>
+  def __set_name__(self, enum_class, member_name):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/enum.py:251: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f54b13a36a0>
+  def __set_name__(self, enum_class, member_name):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/enum.py:251: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f54b13a3c40>
+  def __set_name__(self, enum_class, member_name):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/enum.py:251: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f54b13a3880>
+  def __set_name__(self, enum_class, member_name):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/rc2/eidoryn-engine/engine/chronicle.py:292: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f54b13f8040>
+  replay=[tuple(row) for row in m.execute(f'SELECT * FROM {t} ORDER BY 1')]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+----------------------------------------------------------------------
+Ran 203 tests in 2.338s
+
+OK
+<sys>:0: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f54b28a2e30>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<sys>:0: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f54b28a25c0>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback

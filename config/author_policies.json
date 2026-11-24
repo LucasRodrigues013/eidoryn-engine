@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0rc1",
+  "version": "5.0.0rc2",
   "project": "eidoryn",
   "scope": "candidate; does not change production",
   "official_campaign_locked": true,

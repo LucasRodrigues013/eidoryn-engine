@@ -9,7 +9,7 @@ def read(p):return json.loads(Path(p).read_text(encoding='utf-8'))
 def main(argv=None):
     p=argparse.ArgumentParser(prog='eidoryn');sub=p.add_subparsers(dest='command',required=True)
     x=sub.add_parser('recover-legacy');x.add_argument('root');x.add_argument('--summary',action='store_true')
-    for name,args in {'init-synthetic':['db','seed'],'intent':['db','file'],'archive':['db','file'],'promote':['db','draft','choice','review'],'head':['db'],'audit':['db'],'resume':['db'],'backup':['db','destination'],'plan-world':['db','target'],'dispose':['db','draft','classification','source','reason']}.items():
+    for name,args in {'init-synthetic':['db','seed'],'intent':['db','file'],'archive':['db','file'],'promote':['db','draft','choice','review'],'head':['db'],'audit':['db'],'resume':['db'],'backup':['db','destination'],'plan-world':['db','target'],'direct':['db','file'],'dispose':['db','draft','classification','source','reason']}.items():
         x=sub.add_parser(name)
         for a in args:x.add_argument(a)
         if name=='resume':x.add_argument('--director',action='store_true');x.add_argument('--query')
@@ -29,6 +29,7 @@ def main(argv=None):
             elif a.command=='resume':result=l.resume(director=a.director,query=a.query)
             elif a.command=='backup':result=l.backup(a.destination)
             elif a.command=='plan-world':result=l.plan_world(int(a.target))
+            elif a.command=='direct':result=l.direct(**read(a.file))
             elif a.command=='dispose':l.dispose(a.draft,a.classification,a.source,a.reason);result={'status':a.classification,'head':l.head()}
         print(json.dumps(result,ensure_ascii=False,indent=2));return 0
     except (ValueError,RuleError,OSError,KeyError) as e:print(f'BLOQUEADO: {e}',file=sys.stderr);return 1
