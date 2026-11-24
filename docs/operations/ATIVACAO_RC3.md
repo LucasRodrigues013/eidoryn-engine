@@ -1,0 +1,9 @@
+# RC3 — operação híbrida aprovada pelo autor
+
+Aprovação literal na mensagem atual: "Novo motor aprovado. Corrigir as pendências." Regra nova: quatro alternativas reais, com benefícios e riscos próprios e atratividade comparável; ação livre separada. Revisão estrutural não certifica equilíbrio literário. O operador registra origem e texto literal disponível, sem fabricar autenticação de identidade. Escolha de retomada não ratifica capítulos anteriores.
+
+A autoridade narrativa permanece Drive HEAD/checkpoint. A RC3 é motor editorial aprovado; SQLite permanece laboratório, sem migração destrutiva. `resume-drive` valida espelho de arquivos reais recuperados por conector e preserva integralmente o checkpoint, sem converter o estado para outro formato. Não é migração de escrita do ledger oficial. O fluxo manual usa o conector para leitura, arquivamento, readback e atualização HEAD por último. A recuperação exige fontes atuais; não usar os snapshots históricos do repositório como HEAD vivo. O patch de SQLite legado continua disponível e deve ser aplicado apenas em cópia de execução; não alterar os arquivos congelados. Sem CI automática ou APIs pagas.
+
+Rollback: restaurar os bytes de MOTOR_ATIVO e HEAD pré-instalação a partir do backup verificado, somente após checar que nenhuma revisão ou novo rascunho foi produzido desde a instalação. Se houver evolução narrativa, restaurar somente política/código sem apagar a continuidade. Branches anteriores permanecem disponíveis.
+
+Pendências: integração automática ChatGPT→Python, autenticação de mensagens por plataforma, migração semântica integral do histórico para ledger, transação remota multi-arquivo/CAS e homologação literária longitudinal. Não declarar esses itens concluídos. Não exigir os itens automáticos para a operação editorial manual aprovada. Novos rascunhos no SQLite CLI exigem quatro opções com gain/risk ou zero; o replay aceita três legadas.

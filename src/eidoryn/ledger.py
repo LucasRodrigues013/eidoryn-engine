@@ -7,7 +7,7 @@ from pathlib import Path
 import sqlite3, os, json
 from .core import *
 from .domain import initial,apply
-from .story import validate_options,choose,literary_review
+from .story import validate_options,validate_new_options,choose,literary_review
 from .context import player_view
 from .world import propose
 
@@ -77,7 +77,7 @@ class Ledger:
             return None
         r=c.execute('SELECT payload FROM journal WHERE seq=?',(rev,)).fetchone();require(r is not None,'Journal incompleto');return load(r['payload'])['next_intent']
     def _validate_draft(self,d,s,intent):
-        exact_keys(d,('id','project','base_revision','base_hash','prose','events','options','classification','intent_ref'),('director_prose',));ident(d['id']);require(d['project']==PROJECT and d['classification']=='RASCUNHO','Projeto ou classificação inválida');integer(d['base_revision']);nonempty(d['prose']);require(len(d['prose'])<=2000000,'Texto fora do limite');validate_options(d['options']);require(d['intent_ref']==(intent['id'] if intent else None),'Intenção não corresponde à escolha anterior');
+        exact_keys(d,('id','project','base_revision','base_hash','prose','events','options','classification','intent_ref'),('director_prose','choice_policy'));ident(d['id']);require(d['project']==PROJECT and d['classification']=='RASCUNHO','Projeto ou classificação inválida');integer(d['base_revision']);nonempty(d['prose']);require(len(d['prose'])<=2000000,'Texto fora do limite');(validate_new_options if d.get('choice_policy')=='four-balanced-v1' else validate_options)(d['options']);require(d['intent_ref']==(intent['id'] if intent else None),'Intenção não corresponde à escolha anterior');
         require(isinstance(d.get('director_prose',''),str),'Fonte reservada inválida');return apply(s,d['events'],d['prose'],intent,d.get('director_prose',''))
     def archive(self,d):
         with self.write() as c:

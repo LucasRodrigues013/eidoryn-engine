@@ -18,11 +18,22 @@ def thread(s,p,ev):
     s['threads'][i]={**deepcopy(p),'source':ev['id'],'at':ev['at']}
 
 def validate_options(options):
-    require(isinstance(options,list) and len(options) in (0,3),'Padrão: zero ou três alternativas + ação livre')
+    require(isinstance(options,list) and len(options) in (0,3,4),'Padrão: zero ou quatro alternativas; três só para replay legado')
     for o in options:
-        exact_keys(o,('id','intent','consequence')); ident(o['id']);nonempty(o['intent']);nonempty(o['consequence'])
+        exact_keys(o,('id','intent','consequence'),('gain','risk'));  ident(o['id']);nonempty(o['intent']);nonempty(o['consequence'])
     require(len({o['id'] for o in options})==len(options) and all(o['id'] not in ('free','continue') for o in options),'Opção duplicada/reservada')
     require(len({o['intent'].strip().casefold() for o in options})==len(options) and len({o['consequence'].strip().casefold() for o in options})==len(options),'Alternativas indistintas')
+
+def validate_new_options(options):
+    """Four substantive routes, no preferred route, plus separate free action."""
+    validate_options(options)
+    require(len(options) in (0,4),'Nova bifurcação exige quatro alternativas')
+    for o in options:
+        exact_keys(o,('id','intent','consequence','gain','risk'))
+        nonempty(o['gain']);nonempty(o['risk'])
+    for field in ('gain','risk'):
+        require(len({o[field].strip().casefold() for o in options})==len(options),'Benefícios ou riscos indistintos')
+    return {'structural':'OK','semantic_balance':'REVISÃO EDITORIAL NECESSÁRIA','ranking':None}
 
 def choose(draft,choice):
     exact_keys(choice,('id','source','literal','option','approve'),('free_text',))

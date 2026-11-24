@@ -5,7 +5,7 @@ class Conflict(RuleError): pass
 class IntegrityError(RuleError): pass
 PROJECT='eidoryn'
 VERSION='5.0.0rc1'  # journal format remains unchanged
-RELEASE='5.0.0rc2'
+RELEASE='5.0.0rc3'
 ZERO='0'*64
 
 def require(condition, message):

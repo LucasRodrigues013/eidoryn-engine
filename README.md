@@ -1,10 +1,10 @@
 # EIDORYN ENGINE 5.0 — Living World Architecture
-**5.0.0rc2 · candidata de engenharia · campanha oficial BLOQUEADA.**
+**5.0.0rc3 · operação editorial aprovada · SQLite oficial bloqueado.**
 
 Distribuição evolutiva: os 180 arquivos da distribuição v4.6 permanecem byte a byte. O manifesto legado confere 179 arquivos (não inclui a si próprio). O motor novo está em `src/eidoryn`; o motor original, incluindo atlas, 306 entidades, interface, integrações, regras, dados e testes, permanece em `eidoryn-engine/`. A versão 5 não altera a revisão 001 nem promove cap002–004.
 
 ## Evolução RC2
-Direção por storylets, estratégias de NPC com recursos/objetivos/conhecimento, correções de projeção, calendário e agenda. Veja [auditoria RC2](docs/audits/HOMOLOGACAO_RC2.md), [avaliação e amostras](docs/audits/QUALIDADE_RC2.md). O patch SQLite legado está em `patches/legacy-sqlite-close.patch`: usar somente em cópia, sem modificar patrimônio congelado. O motor editorial ativo permanece v4.6.0.
+Direção por storylets, estratégias de NPC com recursos/objetivos/conhecimento, correções de projeção, calendário e agenda. Veja [auditoria RC2](docs/audits/HOMOLOGACAO_RC2.md), [avaliação e amostras](docs/audits/QUALIDADE_RC2.md). O patch SQLite legado está em `patches/legacy-sqlite-close.patch`: usar somente em cópia, sem modificar patrimônio congelado. RC3: operação editorial híbrida; consultar MOTOR_ATIVO vivo no Drive.
 
 ## Executar sem dependências novas
 Python 3.10+ com SQLite. Da raiz, em Bash:
@@ -28,3 +28,6 @@ No PowerShell, use `$env:PYTHONPATH="src"`. Escolha caminhos novos para evitar s
 - [Evidências](evidence/) e [políticas](config/author_policies.json)
 
 **Atenção:** arquivo narrativo privado. Não publicar o repositório. O runtime novo aceita somente modo `synthetic`. `recover-legacy` é leitura, não migração canônica. Não há integração automática entre conversas do ChatGPT e este processo Python; não alegue persistência em nuvem sem readback. Sem merge definitivo da candidata.
+
+## RC3
+Quatro escolhas substantivas e ação livre. `python -m eidoryn resume-drive PASTA --literal` confere fontes do Drive recuperadas pelo operador. [Ativação e limites](docs/operations/ATIVACAO_RC3.md).
