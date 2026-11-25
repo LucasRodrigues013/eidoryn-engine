@@ -1,0 +1,13 @@
+{
+  "schema": "eidoryn/round-request/1.0",
+  "chapter": "cap025",
+  "expected_head_sha256": "f6ae6179404ee75b2345b1ffed90933139808597361edc7c990b919bcbe7d48f",
+  "choice": {
+    "literal": "Vamos de escolha 1, ele tambem irá observar a cidade, e todos os dados, e ver se consegue fazer uma nova evolução do anel, que ninguem alem dele iria saber, mas deixaria o anel agora de um modo autonomo onde ele capta as informações em volta de elion o tempo todo, dados, locais, onde passou como e oque, de forma que ele poderia relembrar no futuro e isso ajudar ele na historia. Com isso teriamos varias aplicações possiveis para essa evolução tambem, e vamos acompanhando a ate ver onde ele iria ficar agora em um lugar totalmente fora do seu conhecimento.",
+    "source": "Mensagem real do jogador nesta conversa; ID de plataforma não exposto; captura por operador.",
+    "receipt_type": "OPERATOR_CAPTURE_ONLY",
+    "menu_sha256": "8ed325574f89cba0ff7482e9b419c6eb91340124897aa8f329b87b824038b61f",
+    "option": "free",
+    "intent": "Vamos de escolha 1, ele tambem irá observar a cidade, e todos os dados, e ver se consegue fazer uma nova evolução do anel, que ninguem alem dele iria saber, mas deixaria o anel agora de um modo autonomo onde ele capta as informações em volta de elion o tempo todo, dados, locais, onde passou como e oque, de forma que ele poderia relembrar no futuro e isso ajudar ele na historia. Com isso teriamos varias aplicações possiveis para essa evolução tambem, e vamos acompanhando a ate ver onde ele iria ficar agora em um lugar totalmente fora do seu conhecimento."
+  }
+}
