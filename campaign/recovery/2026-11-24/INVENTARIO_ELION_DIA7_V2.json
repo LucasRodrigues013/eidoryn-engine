@@ -1,0 +1,755 @@
+{
+  "schema": "eidoryn/inventory-reconciliation/2.0",
+  "status": "ACTIVE_AUTHOR_REQUESTED_RECOVERED_FACTS_WITH_ROUTE_CONFLICT",
+  "date": "23 de Brotar de 843, manhã, dia 7",
+  "base_revision": 1,
+  "base_head_sha256": "de1cd464096d80cec6764f9aaaab7d529d82e697dd8ef3206f48552543b474fd",
+  "basis_chapter": "cap017",
+  "user_request": "Antes de avançar, reveja o arsenal e itens que Elion fez na estalagem e quais estão com ele na mochila e monte sua bagagem que tem e oque temos ? Vamos lembrar isso e o dia que foi feito",
+  "sources": [
+    {
+      "chapter": "cap001",
+      "name": "capitulo_cap001.md",
+      "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63"
+    },
+    {
+      "chapter": "cap002",
+      "name": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+      "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c"
+    },
+    {
+      "chapter": "cap003",
+      "name": "CAP003_DIA3_RASCUNHO_20261110.md",
+      "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7"
+    },
+    {
+      "chapter": "cap004",
+      "name": "CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+      "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f"
+    },
+    {
+      "chapter": "cap005",
+      "name": "CAP005_RASCUNHO_INTEGRAL.md",
+      "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0"
+    },
+    {
+      "chapter": "cap006",
+      "name": "CAP006_RASCUNHO.md",
+      "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9"
+    },
+    {
+      "chapter": "cap007",
+      "name": "CAP007_RASCUNHO.md",
+      "sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f"
+    },
+    {
+      "chapter": "cap008",
+      "name": "CAP008_RASCUNHO.md",
+      "sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb"
+    },
+    {
+      "chapter": "cap009",
+      "name": "CAP009_RASCUNHO.md",
+      "sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0"
+    },
+    {
+      "chapter": "cap010",
+      "name": "CAP010_RASCUNHO.md",
+      "sha256": "2699445c14bb4bd4d2688c304987fe55d4619958a8a322dac0f15a545bc55dd5"
+    },
+    {
+      "chapter": "cap011",
+      "name": "CAP011_RASCUNHO.md",
+      "sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c"
+    },
+    {
+      "chapter": "cap012",
+      "name": "CAP012_RASCUNHO.md",
+      "sha256": "3724da6df8b943ae16d5088c587757df412ca971d437f4b3f0293e8a59d4558c"
+    },
+    {
+      "chapter": "cap013",
+      "name": "CAP013_RASCUNHO.md",
+      "sha256": "d2c1eb19a59b5cb99ee225871a8e2ddcb0faf88a081e63b34f2cd55b022755a7"
+    },
+    {
+      "chapter": "cap014",
+      "name": "CAP014_RASCUNHO.md",
+      "sha256": "d36c3ac0332c4a176871485c5eca985ee8c18a45817cc39ecf6900294a682ea4"
+    },
+    {
+      "chapter": "cap015",
+      "name": "CAP015_RASCUNHO.md",
+      "sha256": "ef8c95828cfbdb48cb73152c2cb957dd038c21c5669abcdb6ab72bb707dd1e12"
+    },
+    {
+      "chapter": "cap016",
+      "name": "CAP016_RASCUNHO.md",
+      "sha256": "15a9da5600ad2b9f051a64d1d18cf8fe02fcdea343b4ec57b010dbdda2ac6fdd"
+    },
+    {
+      "chapter": "cap017",
+      "name": "CAP017_RASCUNHO.md",
+      "sha256": "b3cb86edd8943584a01156d2677c400f3bdee33e1687522bd31c537b2d081990"
+    }
+  ],
+  "items": [
+    {
+      "id": "mochila",
+      "name": "Mochila dimensional",
+      "category": "artefato",
+      "fictional_date": "17 Brotar 843, dia 1",
+      "origin": "CREATION; atrás de depósito em Orvald",
+      "last_known_location": "com Elion",
+      "status": "posse_confirmada",
+      "sources": "cap001, cap017",
+      "notes": "Lona encerada escura/couro; espaço vasto, acesso exclusivo, recuperação por intenção, aparência normal em inspeção; interface local de CREATION, não segundo poder."
+    },
+    {
+      "id": "armadura",
+      "name": "Conjunto negro/dourado — Armadura da Vontade",
+      "category": "arsenal",
+      "fictional_date": "17 Brotar 843, dia 1; complementos 21 Brotar 08h51; aperfeiçoamento original 22 Brotar 07h29 (data histórica; local cronológico em conflito)",
+      "origin": "CREATION; atrás de depósito",
+      "last_known_location": "com Elion; posição exata ao acordar não narrada",
+      "status": "posse_confirmada",
+      "sources": "cap001, cap014, cap017; fonte V4.6 L2124–2170, L3800–3903, L4441–4769",
+      "notes": "Mesmo conjunto, não substituição. Integração de inscrições internas douradas e peças complementares; amplifica força, velocidade, percepção/reflexos, agilidade, equilíbrio e controle fino; proteção física e arcana, intercepta/absorve/redireciona esforços. Aperfeiçoamento de sustentação e neutralização/distribuição de esforços externos no teste 13h16 original. Preservar feitos originais como capacidades, não impor nerf; máximos não medidos. Local e encaixe temporal dos testes D6 pendentes. Cap014 impacto e perda momentânea de ar são fatos narrados do ramo ativo, não prova de fraqueza permanente; não inventar explicação retroativa."
+    },
+    {
+      "id": "espada",
+      "name": "Espada negra e bainha",
+      "category": "arsenal",
+      "fictional_date": "22 Brotar 843, dia 6, após 15h19 antes 16h02",
+      "origin": "CREATION; trilha para posto",
+      "last_known_location": "mochila",
+      "status": "guardado_confirmado",
+      "sources": "cap013, cap014, cap017",
+      "notes": "Dois gumes, guarda/detalhes dourados, cortou granito e bronze; intacta."
+    },
+    {
+      "id": "katana",
+      "name": "Uchigatana sem nome e bainha",
+      "category": "arsenal",
+      "fictional_date": "21 Brotar 843, dia 5, 08h26",
+      "origin": "CREATION; quarto superior dos Dois Sinos",
+      "last_known_location": "mochila",
+      "status": "guardado_confirmado",
+      "sources": "Fonte V4.6 L1926–2071; cap016–017",
+      "notes": "Mesma katana recuperada no cap016; bainha negra com ondas discretas, guarda simples, punho escuro, lâmina curva de brilho profundo e fio excepcional, equilíbrio extraordinário, preservação e resistência mágicas, bloco denso cortado sem marca; bronze cortado no cap017. Não atribuir nome nem classificação comparativa sem evidência."
+    },
+    {
+      "id": "escudo",
+      "name": "Escudo resistente de aço leve",
+      "category": "arsenal",
+      "fictional_date": "22 Brotar, dia 6, após 14h17",
+      "origin": "CREATION; passagem da antiga vigia",
+      "last_known_location": "mochila",
+      "status": "guardado_confirmado",
+      "sources": "cap011, cap013",
+      "notes": "Empunhadura firme; conteve ataque de lobo."
+    },
+    {
+      "id": "bastao",
+      "name": "Bastão de combate reforçado",
+      "category": "arsenal",
+      "fictional_date": "22 Brotar, dia 6, após 14h17",
+      "origin": "CREATION; passagem da antiga vigia",
+      "last_known_location": "mochila",
+      "status": "guardado_confirmado",
+      "sources": "cap011, cap013",
+      "notes": "Usado para repelir lobos."
+    },
+    {
+      "id": "barraca",
+      "name": "Barraca compacta",
+      "category": "camping",
+      "fictional_date": "21 Brotar, dia 5, fim de tarde/noite",
+      "origin": "CREATION; pouso comum de Cevada Alta",
+      "last_known_location": "mochila",
+      "status": "guardado_confirmado",
+      "sources": "cap007",
+      "notes": "Guardado na manhã de 22 Brotar; não há perda narrada."
+    },
+    {
+      "id": "isolante",
+      "name": "Isolante",
+      "category": "camping",
+      "fictional_date": "21 Brotar, dia 5, fim de tarde/noite",
+      "origin": "CREATION; pouso comum de Cevada Alta",
+      "last_known_location": "mochila",
+      "status": "guardado_confirmado",
+      "sources": "cap007",
+      "notes": "Guardado na manhã de 22 Brotar; não há perda narrada."
+    },
+    {
+      "id": "manta",
+      "name": "Manta de primavera",
+      "category": "camping",
+      "fictional_date": "21 Brotar, dia 5, fim de tarde/noite",
+      "origin": "CREATION; pouso comum de Cevada Alta",
+      "last_known_location": "mochila",
+      "status": "guardado_confirmado",
+      "sources": "cap007",
+      "notes": "Guardado na manhã de 22 Brotar; não há perda narrada."
+    },
+    {
+      "id": "roupas_terra",
+      "name": "Roupas originais da Terra",
+      "category": "pessoal",
+      "fictional_date": "17 Brotar, dia 1 (chegada/guarda)",
+      "origin": "trazidas da Terra; não criadas",
+      "last_known_location": "mochila",
+      "status": "guardado_confirmado",
+      "sources": "cap001, checkpoint rev001",
+      "notes": "Não inventar componentes; sem descarte narrado."
+    },
+    {
+      "id": "pedra",
+      "name": "Pedra de teste",
+      "category": "teste",
+      "fictional_date": "17 Brotar, dia 1",
+      "origin": "teste de armazenamento; origem específica não narrada",
+      "last_known_location": "mochila (último registro)",
+      "status": "retido_sem_baixa",
+      "sources": "cap001, checkpoint rev001",
+      "notes": "Guardada; retirada e guarda testadas."
+    },
+    {
+      "id": "ferramenta",
+      "name": "Pequena ferramenta",
+      "category": "ferramenta",
+      "fictional_date": "17 Brotar, dia 1",
+      "origin": "teste inicial CREATION/armazenamento",
+      "last_known_location": "mochila (último registro)",
+      "status": "retido_sem_baixa",
+      "sources": "cap001, checkpoint rev001",
+      "notes": "Tipo não especificado."
+    },
+    {
+      "id": "corda",
+      "name": "Corda de teste",
+      "category": "ferramenta",
+      "fictional_date": "17 Brotar, dia 1",
+      "origin": "teste inicial CREATION/armazenamento",
+      "last_known_location": "último uso: carroça na antiga vigia",
+      "status": "destino_pendente",
+      "sources": "cap001, cap011",
+      "notes": "Usada para estabilizar carroça no dia 6; não narrada recolha; não declarar perda. Existem também cordas adicionais criadas 21 Brotar 08h51; não confundir com a corda usada no resgate."
+    },
+    {
+      "id": "alavanca",
+      "name": "Pequena alavanca metálica",
+      "category": "ferramenta",
+      "fictional_date": "22 Brotar, dia 6, após 14h17",
+      "origin": "CREATION; resgate de Liora",
+      "last_known_location": "último uso: carroça",
+      "status": "destino_pendente",
+      "sources": "cap011, cap017 continuidade",
+      "notes": "Recolha não narrada."
+    },
+    {
+      "id": "escada",
+      "name": "Escada portátil resistente",
+      "category": "ferramenta",
+      "fictional_date": "22 Brotar, dia 6, após 16h21",
+      "origin": "CREATION; torre do posto",
+      "last_known_location": "último uso: torre do posto",
+      "status": "destino_pendente",
+      "sources": "cap015",
+      "notes": "Não há confirmação de guarda, entrega ou abandono."
+    },
+    {
+      "id": "maca",
+      "name": "Maçã de teste",
+      "category": "consumivel",
+      "fictional_date": "17 Brotar, dia 1",
+      "origin": "CREATION",
+      "last_known_location": "mochila (último registro no dia 1)",
+      "status": "parcialmente_consumido_saldo_incerto",
+      "sources": "cap001, checkpoint rev001",
+      "notes": "Mordida, não afirmar restante comestível atualmente."
+    },
+    {
+      "id": "agua",
+      "name": "Água e provisões",
+      "category": "consumivel",
+      "fictional_date": "desde 17 Brotar; pão criado 18 Brotar",
+      "origin": "teste inicial e CREATION; retiradas posteriores da mochila",
+      "last_known_location": "mochila, saldo desconhecido",
+      "status": "consumo_sem_contagem",
+      "sources": "cap001, cap002, cap004, cap006, cap009, cap012",
+      "notes": "Água bebida/oferecida; pão/alimento consumido/partilhado; sem estoque numérico, recipientes não definidos."
+    },
+    {
+      "id": "moeda_teste",
+      "name": "Moeda local experimental",
+      "category": "dinheiro",
+      "fictional_date": "17 Brotar, dia 1",
+      "origin": "CREATION",
+      "last_known_location": "mochila, separada no dia 1",
+      "status": "retido_sem_baixa",
+      "sources": "cap001, checkpoint rev001",
+      "notes": "Não utilizada em comércio na última confirmação; destino específico posterior não narrado."
+    },
+    {
+      "id": "bolsa",
+      "name": "Bolsa de couro castanho com cordão",
+      "category": "dinheiro",
+      "fictional_date": "19 Brotar, dia 3, 07h06",
+      "origin": "CREATION; quarto da Hospedaria dos Dois Sinos",
+      "last_known_location": "bolso interno do sobretudo (última localização explícita)",
+      "status": "retido_sem_baixa",
+      "sources": "cap003",
+      "notes": "Moedas suficientes para sete noites+café e reserva; parte gasta; saldo desconhecido."
+    },
+    {
+      "id": "moedas",
+      "name": "Moedas locais ganhas na música e criadas",
+      "category": "dinheiro",
+      "fictional_date": "ganhas 17 e 19 Brotar; criação 19 Brotar",
+      "origin": "ganhos musicais e CREATION, distinguir origens",
+      "last_known_location": "com Elion; saldo/local exato não confirmado",
+      "status": "saldo_incerto",
+      "sources": "cap001, cap002, cap003",
+      "notes": "Diárias, cordão, taxa de mesa e manual registrados; nenhuma quantidade numérica atribuída."
+    },
+    {
+      "id": "chave",
+      "name": "Chave do quarto",
+      "category": "documento",
+      "fictional_date": "17 Brotar, dia 1",
+      "origin": "custódia temporária Brena",
+      "last_known_location": "com Elion, retida no snapshot",
+      "status": "posse_confirmada",
+      "sources": "checkpoint rev001, cap003, cap017 continuidade",
+      "notes": "Devolução ao encerrar estadia; reserva até manhã de 26 Brotar."
+    },
+    {
+      "id": "cordao",
+      "name": "Tira de cordão da chave",
+      "category": "pessoal",
+      "fictional_date": "18 Brotar, dia 2",
+      "origin": "comprada com moeda ganha na música",
+      "last_known_location": "com Elion por continuidade, posição não fixada",
+      "status": "retido_sem_baixa",
+      "sources": "cap002",
+      "notes": "Não confundir com corda de resgate."
+    },
+    {
+      "id": "cartao",
+      "name": "Cartão de exercícios de valar",
+      "category": "estudo",
+      "fictional_date": "18 Brotar, dia 2",
+      "origin": "Iria Fen; recebido na Casa das Letras",
+      "last_known_location": "mochila, última guarda explícita dia 2; usado dia 3",
+      "status": "retido_sem_baixa",
+      "sources": "cap002, cap003",
+      "notes": "Não consta descarte."
+    },
+    {
+      "id": "manual",
+      "name": "Manual introdutório de valar usado",
+      "category": "estudo",
+      "fictional_date": "19 Brotar, dia 3",
+      "origin": "comprado na Casa das Letras",
+      "last_known_location": "com Elion, retido no snapshot",
+      "status": "posse_confirmada",
+      "sources": "cap003, cap004, cap017 continuidade",
+      "notes": "Volume regional não foi emprestado. Fluência funcional em leitura/escrita restaurada pelo anel em 21 Brotar, 07h24; manual continua como fonte."
+    },
+    {
+      "id": "mapas",
+      "name": "Esboço de Orvald e cópia parcial do mapa público",
+      "category": "estudo",
+      "fictional_date": "19 Brotar, dia 3",
+      "origin": "copiados com autorização de Enni",
+      "last_known_location": "com Elion, retidos no snapshot",
+      "status": "posse_confirmada",
+      "sources": "cap003, cap017 continuidade",
+      "notes": "Não são atlas regional completo."
+    },
+    {
+      "id": "anotacoes",
+      "name": "Apontamentos e sequência de leitura",
+      "category": "estudo",
+      "fictional_date": "20 Brotar, dia 4",
+      "origin": "copiados na Casa das Letras",
+      "last_known_location": "com Elion por continuidade; posição não confirmada",
+      "status": "retido_sem_baixa",
+      "sources": "cap004",
+      "notes": "Incluem títulos indicados por Enni; sem caderno/pena próprios confirmados."
+    },
+    {
+      "id": "mapa_pessoal",
+      "name": "Mapa pessoal de viagem",
+      "category": "estudo",
+      "fictional_date": "21 Brotar, dia 5; ampliado dia 6",
+      "origin": "desenhado pelo próprio Elion",
+      "last_known_location": "mochila (última guarda dia 6)",
+      "status": "guardado_confirmado",
+      "sources": "cap006, cap007, cap008, cap009, cap010",
+      "notes": "Orvald–Cevada Alta, trilhas e referências; distinguir relatos e trajetos comprovados."
+    },
+    {
+      "id": "recibo",
+      "name": "Tira de comprovante de reserva",
+      "category": "documento",
+      "fictional_date": "19 Brotar, dia 3, após 07h48",
+      "origin": "Brena",
+      "last_known_location": "com Elion por continuidade",
+      "status": "retido_sem_baixa",
+      "sources": "cap003",
+      "notes": "Sete noites 19–25; saída manhã 26; não identificação."
+    },
+    {
+      "id": "atestado",
+      "name": "Comprovante de hospedagem assinado",
+      "category": "documento",
+      "fictional_date": "20 Brotar, dia 4, manhã",
+      "origin": "Brena",
+      "last_known_location": "com Elion; guardado junto ao protocolo dia 5",
+      "status": "posse_confirmada",
+      "sources": "cap004, cap005, cap017 continuidade",
+      "notes": "Atesta hospedagem desde 17 e reserva até 26."
+    },
+    {
+      "id": "protocolo",
+      "name": "Via de protocolo da guarda",
+      "category": "documento",
+      "fictional_date": "20 Brotar, dia 4, manhã",
+      "origin": "Oriana Vale",
+      "last_known_location": "com Elion; guardado com comprovante dia 5",
+      "status": "posse_confirmada",
+      "sources": "cap004, cap005, cap017 continuidade",
+      "notes": "Declaração de extravio registrada; não cidadania/identidade universal."
+    },
+    {
+      "id": "anel_aprendizado",
+      "name": "Anel de Aprendizado Inteligente",
+      "category": "artefato",
+      "fictional_date": "21 Brotar 843, dia 5 07h24",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "indicador de Elion (último registro original); posse restaurada",
+      "status": "posse_confirmada",
+      "sources": "Fonte V4.6 L1574–1789, L5385–5391",
+      "notes": "Grafite, filamento prateado. Examina fontes por toque/intenção, organiza dados, ensina e integra à memória; conexão desligável, conhecimento retido, sem fadiga/custo observado. Não inventa dados, não altera personalidade, não decide, não é pessoa/segundo poder; fontes podem estar erradas."
+    },
+    {
+      "id": "esferas_teste",
+      "name": "Três esferas de teste",
+      "category": "teste",
+      "fictional_date": "21 Brotar 843, dia 5 08h03",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "recolhidos; armazenamento exato não descrito",
+      "status": "retido_sem_baixa",
+      "sources": "Fonte V4.6 L1807–1916",
+      "notes": "Cristal translúcido, flexível, mecanismo de engrenagens microscópicas funcionais."
+    },
+    {
+      "id": "condutores_teste",
+      "name": "Duas esferas condutoras",
+      "category": "teste",
+      "fictional_date": "21 Brotar 843, dia 5 08h03",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "recolhidos; armazenamento exato não descrito",
+      "status": "retido_sem_baixa",
+      "sources": "Fonte V4.6 L1807–1916",
+      "notes": "Teste de arco elétrico; fenômeno dissipado, objetos recolhidos."
+    },
+    {
+      "id": "planta",
+      "name": "Planta viva e vaso com terra fértil",
+      "category": "biologia",
+      "fictional_date": "21 Brotar 843, dia 5 08h03",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "junto à janela do quarto dos Dois Sinos",
+      "status": "localizacao_ultima_confirmada",
+      "sources": "Fonte V4.6 L1828–1878, L3353–3355, L3565–3569",
+      "notes": "Semente viva germinada; não é criatura consciente. Saudável no último registro original; não está na mochila."
+    },
+    {
+      "id": "irrigacao",
+      "name": "Sistema fechado de irrigação da planta",
+      "category": "artefato",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "vaso no quarto dos Dois Sinos",
+      "status": "localizacao_ultima_confirmada",
+      "sources": "Fonte V4.6 L2172–2188",
+      "notes": "Funcionou; não recolhido."
+    },
+    {
+      "id": "bloco_katana",
+      "name": "Bloco denso seccionado no teste da uchigatana",
+      "category": "teste",
+      "fictional_date": "21 Brotar 843, dia 5 08h26",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "quarto; destino não narrado",
+      "status": "destino_pendente",
+      "sources": "Fonte V4.6 L2027–2049",
+      "notes": "Duas partes; não presumir material ou recolha."
+    },
+    {
+      "id": "recipientes",
+      "name": "Recipientes resistentes de conservação",
+      "category": "sobrevivencia",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "mochila; retenção por continuidade, sem baixa",
+      "status": "guardado_confirmado",
+      "sources": "Fonte V4.6 L2098–2120",
+      "notes": "Água limpa e alimentos."
+    },
+    {
+      "id": "filtro",
+      "name": "Filtro portátil",
+      "category": "sobrevivencia",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "mochila; retenção por continuidade, sem baixa",
+      "status": "guardado_confirmado",
+      "sources": "Fonte V4.6 L2098–2120",
+      "notes": "Componentes inspecionáveis/substituíveis."
+    },
+    {
+      "id": "lona",
+      "name": "Lona impermeável ultraleve",
+      "category": "sobrevivencia",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "mochila; retenção por continuidade, sem baixa",
+      "status": "guardado_confirmado",
+      "sources": "Fonte V4.6 L2098–2120",
+      "notes": "Abrigo e proteção."
+    },
+    {
+      "id": "cordas_adicionais",
+      "name": "Cordas adicionais",
+      "category": "sobrevivencia",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "mochila; retenção por continuidade, sem baixa",
+      "status": "guardado_confirmado",
+      "sources": "Fonte V4.6 L2098–2120",
+      "notes": "Quantidade não fixada."
+    },
+    {
+      "id": "ferramentas_corte",
+      "name": "Ferramentas de corte comuns",
+      "category": "sobrevivencia",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "mochila; retenção por continuidade, sem baixa",
+      "status": "guardado_confirmado",
+      "sources": "Fonte V4.6 L2098–2120",
+      "notes": "Tipos e quantidades não fixados."
+    },
+    {
+      "id": "socorros",
+      "name": "Material de primeiros socorros",
+      "category": "sobrevivencia",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "mochila; retenção por continuidade, sem baixa",
+      "status": "guardado_confirmado",
+      "sources": "Fonte V4.6 L2098–2120",
+      "notes": "Composição não enumerada."
+    },
+    {
+      "id": "cozinha",
+      "name": "Recipientes de cozinha",
+      "category": "sobrevivencia",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "mochila; retenção por continuidade, sem baixa",
+      "status": "guardado_confirmado",
+      "sources": "Fonte V4.6 L2098–2120",
+      "notes": "Tipos não enumerados."
+    },
+    {
+      "id": "roupas_climas",
+      "name": "Roupas para diferentes climas",
+      "category": "sobrevivencia",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "mochila; retenção por continuidade, sem baixa",
+      "status": "guardado_confirmado",
+      "sources": "Fonte V4.6 L2098–2120",
+      "notes": "Não confundir com armadura original."
+    },
+    {
+      "id": "lanterna",
+      "name": "Lanterna encantada",
+      "category": "sobrevivencia",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "mochila; retenção por continuidade, sem baixa",
+      "status": "guardado_confirmado",
+      "sources": "Fonte V4.6 L2098–2120",
+      "notes": "Luz ajustável por intenção."
+    },
+    {
+      "id": "orientacao",
+      "name": "Instrumento de orientação",
+      "category": "sobrevivencia",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "mochila; retenção por continuidade, sem baixa",
+      "status": "guardado_confirmado",
+      "sources": "Fonte V4.6 L2098–2120",
+      "notes": "Registra direções e referências verificadas/conhecidas, posição relativa; não revela rotas desconhecidas."
+    },
+    {
+      "id": "bracadeiras",
+      "name": "Braçadeiras / protetores de antebraço",
+      "category": "arsenal",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "com Elion; peças menores sob roupa, maiores na mochila no último registro original",
+      "status": "posse_confirmada",
+      "sources": "Fonte V4.6 L2124–2170, L3621–3635, L3895–3901",
+      "notes": "Metal escuro, articulações precisas; peça testada sem arranhão. Integradas à Armadura da Vontade; não duplicar o conjunto."
+    },
+    {
+      "id": "grevas",
+      "name": "Grevas",
+      "category": "arsenal",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "com Elion; peças menores sob roupa, maiores na mochila no último registro original",
+      "status": "posse_confirmada",
+      "sources": "Fonte V4.6 L2124–2170, L3621–3635, L3895–3901",
+      "notes": "Peças complementares. Integradas à Armadura da Vontade; não duplicar o conjunto."
+    },
+    {
+      "id": "ombros",
+      "name": "Proteções de ombro",
+      "category": "arsenal",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "com Elion; peças menores sob roupa, maiores na mochila no último registro original",
+      "status": "posse_confirmada",
+      "sources": "Fonte V4.6 L2124–2170, L3621–3635, L3895–3901",
+      "notes": "Peças complementares. Integradas à Armadura da Vontade; não duplicar o conjunto."
+    },
+    {
+      "id": "luvas",
+      "name": "Luvas reforçadas",
+      "category": "arsenal",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "com Elion; peças menores sob roupa, maiores na mochila no último registro original",
+      "status": "posse_confirmada",
+      "sources": "Fonte V4.6 L2124–2170, L3621–3635, L3895–3901",
+      "notes": "Peças complementares. Integradas à Armadura da Vontade; não duplicar o conjunto."
+    },
+    {
+      "id": "colar",
+      "name": "Colar de defesa",
+      "category": "arsenal",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "com Elion; peças menores sob roupa, maiores na mochila no último registro original",
+      "status": "posse_confirmada",
+      "sources": "Fonte V4.6 L2124–2170, L3621–3635, L3895–3901",
+      "notes": "Usável sob roupa. Integradas à Armadura da Vontade; não duplicar o conjunto."
+    },
+    {
+      "id": "teste_placa",
+      "name": "Bloco de teste e projétil metálico",
+      "category": "teste",
+      "fictional_date": "21 Brotar 843, dia 5 08h51",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "destino individual não narrado",
+      "status": "destino_pendente",
+      "sources": "Fonte V4.6 L2146–2158",
+      "notes": "Teste privado de proteção."
+    },
+    {
+      "id": "pena",
+      "name": "Pena de escrita comprada",
+      "category": "pessoal",
+      "fictional_date": "até 21 Brotar 843, dia 5 07h24",
+      "origin": "compra; data exata não fixada",
+      "last_known_location": "com material de escrita (inferência)",
+      "status": "retido_sem_baixa",
+      "sources": "Fonte V4.6 L1685–1695",
+      "notes": "Folha limpa usada no teste; quantidade restante desconhecida."
+    },
+    {
+      "id": "ceramica_cantaria",
+      "name": "Peça de cerâmica de ressonância",
+      "category": "estudo",
+      "fictional_date": "21 Brotar 843, dia 5 13h12",
+      "origin": "origem não especificada",
+      "last_known_location": "recolhida após teste; propriedade/guarda não explicitadas",
+      "status": "destino_pendente",
+      "sources": "Fonte V4.6 L2794–2825",
+      "notes": "Não confundir com foco de Isera; vibração e halo por Cantaria Fônica."
+    },
+    {
+      "id": "ensaios_runicos",
+      "name": "Placas, contatos, fonte arcana, cristal, esfera e peças articuladas de ensaio",
+      "category": "teste",
+      "fictional_date": "22 Brotar 843, dia 6 07h03 (cronologia original)",
+      "origin": "CREATION; quarto dos Dois Sinos",
+      "last_known_location": "último registro original: materiais de teste; destino individual não fixado",
+      "status": "retido_sem_baixa",
+      "sources": "Fonte V4.6 L3683–3748",
+      "notes": "Condução, ancoragem, distribuição de esforços e ressonância; criação e experimentação recuperadas, local exato no ramo ativo pendente."
+    },
+    {
+      "id": "ensaios_clareira",
+      "name": "Massas de pedra, dispositivo mecânico, suportes, barreiras e materiais de ensaio",
+      "category": "teste",
+      "fictional_date": "22 Brotar 843, dia 6 13h16–14h02 (cronologia original)",
+      "origin": "CREATION; clareira do Veyra na versão original",
+      "last_known_location": "guardados ao fim dos testes na fonte original; posição no ramo ativo pendente",
+      "status": "ramo_historico_pendente",
+      "sources": "Fonte V4.6 L4474–4554, L4632–4740",
+      "notes": "Terreno restaurado; sem quantidades/peso definidos; não duplicar recursos sem confirmação."
+    },
+    {
+      "id": "pao_tessa",
+      "name": "Pão pago a Tessa",
+      "category": "consumivel",
+      "fictional_date": "22 Brotar 843, dia 6 09h06 (rota original)",
+      "origin": "comprado",
+      "last_known_location": "mochila no ramo original; consumo/ocorrência na rota ativa pendentes",
+      "status": "ramo_historico_pendente",
+      "sources": "Fonte V4.6 L4127–4163",
+      "notes": "Sem saldo presumido."
+    },
+    {
+      "id": "chave_tres_moinhos",
+      "name": "Chave da casa de hóspedes de Três Moinhos",
+      "category": "documento",
+      "fictional_date": "22 Brotar 843, dia 6 21h16 (rota original)",
+      "origin": "hospedagem paga",
+      "last_known_location": "Três Moinhos na rota histórica, não na mochila ativa",
+      "status": "ramo_historico_pendente",
+      "sources": "Fonte V4.6 L5372–5391",
+      "notes": "Não coexistir com alojamento no posto sem ponte cronológica aprovada."
+    }
+  ],
+  "exclusions": [
+    "Alaúdes e flauta de terceiros: usados, não adquiridos.",
+    "Cunha e placa verde: evidências observadas no posto, não saqueadas.",
+    "Foco de cerâmica: pertence a Isera.",
+    "Agulha grossa e capa impermeável: preços consultados, não compradas.",
+    "Melva, queijo e pão oferecidos: consumo/saldo não registrado, não assumir estoque.",
+    "Efeitos de chama azul, luz fria, ar e arco elétrico dissipados: capacidades demonstradas, não itens armazenados.",
+    "Três Moinhos: chave e pão do ramo original não presumidos no ramo ativo.",
+    "Nenhuma aquisição de instrumento musical próprio comprovada."
+  ],
+  "policy": "Conservar itens anteriores sem inventar quantidades, perda, recolha ou criação; distinguir criação, aquisição, guarda, consumo, empréstimo e destino pendente. Consultar inventário em cada retomada e registrar alterações futuras com data e fonte. Não avançar história ou alterar escolha, capítulos ou revisão. Fonte recuperada prevalece sobre omissões de resumos. Não fundir rotas incompatíveis; distinguir posse, fato compatível e ramo histórico pendente.",
+  "source_recovery": {
+    "filename": "EIDORYN_CONVERSA_COMPLETA_E_CONTINUIDADE_V4_6.txt",
+    "sha256": "27ef4aeccd82199e6e413c9a222802256a3d6ff85341769ab5c64af7d4036800",
+    "bytes": 706931,
+    "lines": 15274,
+    "provenance": "Exportação composta fornecida pelo autor; capítulos 1–3 anexos recuperados, 4 rascunho verificado, 5–6 transcrição pública; não é exportação nativa integral. A fonte contém versão divergente dos dias 5–6."
+  },
+  "previous_inventory_sha256": "61861b6e9eb3fe99558c614e54cd5bfece99a0dfaa652bd9041bbf82847a28a2"
+}
