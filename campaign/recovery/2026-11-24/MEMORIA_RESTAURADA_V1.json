@@ -1,0 +1,147 @@
+{
+  "schema": "eidoryn/recovery-addendum/1.0",
+  "status": "ACTIVE_AUTHOR_AUTHORIZED_FACT_RECOVERY_ROUTE_CONFLICT_OPEN",
+  "source": {
+    "filename": "EIDORYN_CONVERSA_COMPLETA_E_CONTINUIDADE_V4_6.txt",
+    "sha256": "27ef4aeccd82199e6e413c9a222802256a3d6ff85341769ab5c64af7d4036800",
+    "bytes": 706931,
+    "lines": 15274,
+    "provenance": "Exportação composta fornecida pelo autor; capítulos 1–3 anexos recuperados, 4 rascunho verificado, 5–6 transcrição pública; não é exportação nativa integral. A fonte contém versão divergente dos dias 5–6."
+  },
+  "base_head_sha256": "de1cd464096d80cec6764f9aaaab7d529d82e697dd8ef3206f48552543b474fd",
+  "base_revision": 1,
+  "active_cursor": {
+    "scene_id": "cap017_scene01",
+    "title": "O homem diante da correnteza",
+    "fictional_date": "23 de Brotar de 843",
+    "local_time": "manhã; hora não fixada",
+    "location": "Posto de vigia dos canais, Valemir, Ildara",
+    "protagonist_state": "Acordou no alojamento do posto, armas guardadas na mochila, Darel resgatado, mecanismo interditado; Neren informou chegada de carta e relato de estrada aberta a pé; carta não lida.",
+    "next_scene_not_started": true
+  },
+  "scope": "Restaurar fatos compatíveis e direção literária, preservar integralmente rascunhos e checkpoint transacional; nenhum capítulo novo narrado. O pedido autoriza atualizar cânone factual, não resolve duas cronologias incompatíveis. Não promover os capítulos inteiros até conciliação.",
+  "canon_facts": [
+    {
+      "date": "21 Brotar 843, dia 5 07h24",
+      "fact": "Anel de aprendizado, leitura/escrita valar funcional; memória retém fontes e contradições, aprendizagem acelerada por toque/intenção; sem onisciência, novo poder ou custo inventado.",
+      "ref": "L1574–1789"
+    },
+    {
+      "date": "21 Brotar 843, dia 5 08h03",
+      "fact": "CREATION criou materiais simples/compostos/mecanismo funcional e uma planta genuinamente viva; não testou animal ou consciência. Criou chama azul quente, luz sem calor, corrente de ar e arco elétrico, dissipados. São efeitos de CREATION, não domínio de Elementaria.",
+      "ref": "L1807–1916"
+    },
+    {
+      "date": "21 Brotar 843, dia 5 08h26",
+      "fact": "Uchigatana criada na hospedaria, sem nome, propriedades mágicas de preservação e resistência; fio excepcional; mesma katana cap016, distinta da espada negra cap013.",
+      "ref": "L1926–2071"
+    },
+    {
+      "date": "21 Brotar 843, dia 5 08h51",
+      "fact": "Equipamentos de sobrevivência, orientação e lanterna, complementos defensivos; planta e irrigação deixadas no quarto.",
+      "ref": "L2079–2236"
+    },
+    {
+      "date": "21 Brotar 843, dia 5 13h12 na fonte original",
+      "fact": "Conhecimento das cinco leis e tradições; Cantaria Fônica elementar executada com vibração e halo em cerâmica. Elion NÃO é analfabeto; domínio funcional de valar e memória dos conteúdos públicos estudados; conhecimento não equivale a experiência ou verdade.",
+      "ref": "L2691–2850; L3304–3328"
+    },
+    {
+      "date": "21 Brotar 843, dia 5 tarde na fonte original",
+      "fact": "História das Cidades Livres, geografia de Valemir, Letha, escolas de Novácria, urbanismo, engenharia, povos e cultura, debates Sexta Lei (sem resposta definitiva); sonho voluntário de fundar cidade no futuro, sem fundação executada.",
+      "ref": "L2617–2687; L2856–3328"
+    },
+    {
+      "date": "22 Brotar 843, dia 6 07h03–07h29 na fonte original",
+      "fact": "Conhecimentos rúnicos e Armadura da Vontade: integra conjunto original e complementos, força/velocidade/agilidade/reflexos/percepção/equilíbrio, controle fino, resistência física/arcana e redirecionamento; runas internas douradas. Preservar capacidade sem nerfs; data/local do aperfeiçoamento no ramo ativo em aberto.",
+      "ref": "L3683–3903"
+    },
+    {
+      "date": "22 Brotar 843, dia 6 13h16–14h02 na fonte original",
+      "fact": "Testes exitosos de levantar grandes blocos, velocidade, saltos, mudança de direção, delicadeza, distribuição/neutralização de esforço no solo, barreira próxima ao corpo e proteção contra impactos, corte, perfuração, calor e efeito arcano; máximos não medidos. Registre como capacidade restaurada; realização geográfica dos testes pertence à rota histórica.",
+      "ref": "L4441–4769"
+    }
+  ],
+  "knowledge": {
+    "valar": "fluência funcional, leitura/escrita, documentos, ambiguidade, expressões antigas por contexto; textos desconhecidos não garantidos",
+    "magic": "Cantaria Fônica elementar demonstrada; compreensão teórica de Retorno, Forma, Vínculo, Testemunho, Limite; condução, ancoragem, ressonância, distribuição de forças; não domina todas as artes nem Teurgia de Guarda",
+    "sources": "acervo público permitido, compêndio de história das Cidades Livres, geografia Valemir, tradições Letha, Novácria, arquitetura urbana e debates sobre Sexta Lei; fontes restritas não tocadas",
+    "creation": "efeitos e artefatos são aplicações de CREATION, não poderes inaugurais adicionais; semente viva demonstrada, animais/consciência não testados"
+  },
+  "characters": {
+    "Laira Senn": {
+      "description": "cartógrafa elyriana alta, esguia, cabelo claro em trança com couro verde, orelhas alongadas, pele dourada, cicatriz sobrancelha esquerda, olhos verdes, botas com barro, voz clara; trabalha com medições e fontes datadas, conhece Dami, cobra trabalho",
+      "source": "L2856–3011",
+      "status": "encontro original D5 14h46 preservado; encaixe temporal pendente"
+    },
+    "Selka Nár": {
+      "description": "transportadora ferina, alta, forte, olhos dourados, orelhas felinas com tufos, pelagem escura junto rosto, cauda curta, colete de couro camisa verde, cicatriz antebraço, voz grave; fretes, pragmática; grata pelo resgate, não conhece origem CREATION",
+      "source": "L4320–4437; L4775–5132",
+      "status": "rota histórica, não contato ativo confirmado"
+    },
+    "Barek Dol": {
+      "description": "dhorin meia-idade, baixo, largo, barba castanho-avermelhada rente, marca nariz, avental couro camisa azul, responsável Terceiro Moinho; explica condução, retorno, desgaste; convite informal fora da manhã seguinte",
+      "source": "L5237–5368",
+      "status": "rota histórica, não contato ativo confirmado"
+    },
+    "Tarvek": {
+      "description": "jovem dhorin na biblioteca, repreendido por transportar tábuas com uma mão ocupada",
+      "source": "L2553–2559",
+      "status": "preservado como observação original, não relação estabelecida"
+    }
+  },
+  "route_conflicts": [
+    {
+      "id": "R1",
+      "active": "21 Brotar 10h40 saída solo Orvald; 17h46 Cevada Alta; acampamento",
+      "original": "21 Brotar 10h37–18h36 biblioteca; 20h54 quarto Orvald",
+      "decision": "Preservar ambas; manhã até 09h19 compatível, estudos do restante dia como conhecimento recuperado; horários/lugar posteriores não mesclar sem autorização."
+    },
+    {
+      "id": "R2",
+      "active": "22 Brotar Cevada Alta, Serah, Borun, lobos, Cael/Liora, posto, golem, Neren e Darel",
+      "original": "22 Brotar 06h42–11h34 Orvald, visitas Tessa/Hadrik, Selka, clareira, lombo-de-xisto, Três Moinhos",
+      "decision": "Poderes e saber recuperados; encontros, rotas, horários, pagamentos e testemunhas exclusivos do ramo original preservados sem afirmar que ocorreram no ramo ativo."
+    },
+    {
+      "id": "R3",
+      "active": "23 Brotar manhã posto dos canais, carta não lida, menu cap017",
+      "original": "22 Brotar 21h16 casa de hóspedes Três Moinhos, menu dia 7 diferente",
+      "decision": "Manter cursor e menu cap017 intactos; menu histórico não selecionado nem executado."
+    },
+    {
+      "id": "R4",
+      "active": "cap014 golem lança Elion e perde ar; dificuldade de leitura em cap017",
+      "original": "Armadura da Vontade protege/controle extraordinário; valar funcional desde dia5",
+      "decision": "Registrar contradição de descrição, preservar prosa existente como arquivo, não inventar desligamento, custo, falha ou perda de memória. Aplicar capacidade restaurada prospectivamente; não confundir ler valar com decifrar runas desconhecidas."
+    }
+  ],
+  "editorial_rules": [
+    "Restaurar prosa de romance épico isekai em terceira pessoa próxima, PT-BR, cenas completas com estímulo sensorial, diálogos extensos com vozes próprias, humor espontâneo, pensamentos nerd/militar/músico, relações e consequências; não narrar como relatório.",
+    "Apresentar título de cena primeiro, imediatamente abaixo data com mês por nome, ano, horário de referência, lugar hierárquico e dia; ritmo orgânico; capítulos de tamanho intermediário com avanço material, cenas significativas desenvolvidas; dias completos quando natural, sem quota.",
+    "Descrever pessoas adultas e povos por presença física observável, voz, gesto, profissão, vestes, beleza quando relevante à perspectiva, sem romance automático; NPCs continuam seus trabalhos e objetivos fora da cena.",
+    "Exploração, magia real, ciência arcana, combate cinematográfico e aura de protagonista por ação e postura; preservar adendo 1.4, sem nerfs, sem confundir CREATION com técnicas locais. Mostrar competência real do anel e armadura.",
+    "Quatro escolhas concretas equilibradas + ação livre separada, permitir sequência múltipla autorizada; ganhos/riscos não garantidos, sem duração provável; menu apenas decisão relevante.",
+    "Antes de narrar, ler HEAD, motor, fonte recuperada, inventário V2, memória de personagens/conhecimento, cursor, histórico literal e conflitos; se divergência, não sobrescrever nem fundir; registrar alterações com fonte e data."
+  ],
+  "long_term_goal": "Viajar, compreender Eidoryn, magia, culturas e pessoas, e talvez fundar uma cidade livre após aventuras, sem promessa de execução.",
+  "observer": "Privado, comentários irônicos e epistemológicos; não concede missões compulsórias, não sabe tudo; preservar conhecimento e segredo CREATION.",
+  "source_excerpts": [
+    {
+      "file": "CAP005_V4_6_FONTE_RECUPERADA.md",
+      "sha256": "61fc39caeedc9acdd4589c98c5e7b3cce65f90443c020b43f8bb5c4d537ac0d9"
+    },
+    {
+      "file": "CAP006_V4_6_FONTE_RECUPERADA.md",
+      "sha256": "b15a05a267c26408d766219dbcc0610f71740b4f04184d47d8ad2921a4178d5e"
+    }
+  ],
+  "inventory_sha256": "a15f10baa077dc65c66ec2e04e9081119890e0b0ab043faa425f515270d5228b",
+  "preserve": {
+    "checkpoint_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+    "draft_index_sha256": "b40dd8fbd378e09cac32c118e99f62d2c6658f6a7669670c7b9ca3f90edefd95",
+    "continuity_sha256": "680bee4032bd3a9fee3583813412548a62946e6d47a779ff50d5fef7de561cd9",
+    "menu_sha256": "7c843eb5d736cf59e7b52b914e16719b3b04168568530d3ff4c181175861870b",
+    "editorial_1_4": "05af190b723a0ed923ce101b42fa6f3e695caf5bbd6cf207206cfb2bdc0b6b93"
+  }
+}
