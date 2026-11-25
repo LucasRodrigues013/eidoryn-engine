@@ -1,0 +1,13 @@
+{
+  "schema": "eidoryn/round-request/1.0",
+  "chapter": "cap032",
+  "expected_head_sha256": "74c30513715f7f4612e3555a1ab58fcac520d523ec8be5558b1834fe6d16c78d",
+  "choice": {
+    "literal": "Vamos ter um episodio grande agora, faça o estudo dos berçario e do local, opção 2, veja o ambiente, monte a barraca ali, estude e ganhe o conhecimento possivel, e apos isso, vamos para opção 1, ele vai aceitar o legado de vaeloryn, e cuidar bem, e quebrar a cabeça pensando em como cuidar, na incubadora a forma, proteção e o tesouro dessa dungeon era um tanto diferente do normal.",
+    "source": "Mensagem real do jogador nesta conversa; ação livre composta das opções 2 e 1 e instruções adicionais; captura por operador.",
+    "receipt_type": "OPERATOR_CAPTURE_ONLY",
+    "menu_sha256": "6ef2afe582c2e024a48a2eb5cc95f31fb14cbacfe80bba74cd4c22ea9a00231b",
+    "option": "free",
+    "intent": "Vamos ter um episodio grande agora, faça o estudo dos berçario e do local, opção 2, veja o ambiente, monte a barraca ali, estude e ganhe o conhecimento possivel, e apos isso, vamos para opção 1, ele vai aceitar o legado de vaeloryn, e cuidar bem, e quebrar a cabeça pensando em como cuidar, na incubadora a forma, proteção e o tesouro dessa dungeon era um tanto diferente do normal."
+  }
+}
