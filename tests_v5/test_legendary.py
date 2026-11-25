@@ -131,3 +131,10 @@ class LegendaryTests(unittest.TestCase):
         self.assertEqual(self.apply()['setups']['old_promise']['status'],'paid_off')
     def test_state_forgery(self):
         self.s['snapshot']['runtime_state']={'legendary':{'company':{'fake':{}}}};self.blocked()
+
+    def test_companion_same_evidence(self):
+        self.adult_profile()
+        self.add('company','join_dami',person='Dami Suor',status='joined',goal='barco',boundary='livre',mutual_agreement=True,npc_agreement=self.quote,player_agreement=self.quote,authorization=self.s['choice']['literal']);self.blocked()
+    def test_romance_same_evidence(self):
+        self.adult_profile();self.interest();self.courtship()
+        x=self.s['audit']['legendary']['records'][-1];x['player_consent']=x['npc_consent'];self.blocked()

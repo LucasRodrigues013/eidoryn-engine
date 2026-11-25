@@ -1,7 +1,7 @@
 name: EIDORYN | Homologar Legendary Fantasy Experience 1.7.0
 on:
   push:
-    branches: ['release/legendary-experience-1.7.0']
+    branches: ['release/legendary-experience-1.7.0-final']
 permissions:
   contents: write
 jobs:
@@ -26,10 +26,21 @@ jobs:
           python -m eidoryn.runtime process
           python -m eidoryn.runtime verify
           git diff --exit-code -- campaign/drafts campaign/confirmed checkpoints snapshots campaign/inbox campaign/receipts campaign/requests campaign/preparations
+      - name: Verify actual autosave staging with empty optional directories
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import subprocess
+          text=Path('.github/workflows/eidoryn-autosave.yml').read_text()
+          block=text.split('          git add -- campaign/current/HEAD.json')[1].split('          if git diff --cached --quiet')[0]
+          script='git add -- campaign/current/HEAD.json'+block
+          subprocess.run(['bash','-e','-c',script],check=True)
+          assert not subprocess.check_output(['git','diff','--cached','--name-only','--','campaign/drafts','campaign/receipts','campaign/preparations'])
+          PY
       - name: Publish verified candidate
         run: |
           git add -- campaign/current/HEAD.json campaign/current/MOTOR_ATIVO.json campaign/current/RESUME.json
           git config user.name 'eidoryn-release[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'release: activate Legendary Fantasy Experience 1.7.0'
-          git push origin HEAD:refs/heads/release/legendary-experience-1.7.0
+          git push origin HEAD:refs/heads/release/legendary-experience-1.7.0-final

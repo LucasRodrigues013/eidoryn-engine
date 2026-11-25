@@ -104,7 +104,8 @@ def validate(root,h,old,s,submission,runtime_state,prep):
             nonempty(x.get('goal'));nonempty(x.get('boundary'))
             if status=='joined':
                 authorized(x);require(x.get('mutual_agreement') is True,'Companhia sem acordo mútuo')
-                q.evidence(prose,x.get('npc_agreement'));q.evidence(prose,x.get('player_agreement'))
+                require(n in st['profiles'],'Companheiro recorrente exige perfil de apresentação')
+                a=q.evidence(prose,x.get('npc_agreement'));b=q.evidence(prose,x.get('player_agreement'));require(a!=b,'Acordos devem mostrar as duas iniciativas')
             st['company'][n]={'name':names[n],'status':status,'goal':x['goal'],'boundary':x['boundary'],'chapter':ch,'record':i}
         elif kind=='romance':
             n=person(x);stage=x.get('stage');require(stage in ROMANCE_STAGES,'Vínculo inválido')
@@ -122,7 +123,7 @@ def validate(root,h,old,s,submission,runtime_state,prep):
             else:
                 require(before in ({'interest','courtship'} if stage=='courtship' else {'courtship','partnership'} if stage=='partnership' else {'courtship','partnership','intimacy'}),'Progressão romântica sem construção anterior')
                 authorized(x);require(x.get('mutual_consent') is True,'Romance sem reciprocidade')
-                q.evidence(prose,x.get('npc_consent'));q.evidence(prose,x.get('player_consent'))
+                a=q.evidence(prose,x.get('npc_consent'));b=q.evidence(prose,x.get('player_consent'));require(a!=b,'Consentimento exige evidências distintas das duas pessoas')
                 if stage=='intimacy':require(x.get('non_graphic') is True,'Intimidade deve ser não gráfica')
                 others={k for k,v in st['romance'].items() if k!=n and v['stage'] in ('courtship','partnership','intimacy')}
                 if others:
@@ -180,7 +181,7 @@ def activate(root,baseline=None):
     for path in (r.REQUEST,r.PREP,g.INBOX):
         require(not list((root/path).glob('cap*.json')),'Migração exige rodada limpa')
     h=deepcopy(before);h['sources']['editorial_1_6_2']=h['sources']['editorial'];h['sources']['editorial']=g.ref(root,POLICY)
-    allowed={'runtime_runtime_module','runtime_store_module','runtime_instructions'}
+    allowed={'runtime_runtime_module','runtime_store_module','runtime_instructions','runtime_workflow'}
     for k,v in before['sources'].items():
         if k in allowed:h['sources'][k]=g.ref(root,v['path'])
         else:g.read_ref(root,v)

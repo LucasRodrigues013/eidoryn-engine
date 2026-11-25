@@ -17,3 +17,5 @@ Além de todos os campos 1.6.2, audit.editorial_version=1.7.0 e audit.legendary=
 Runtime deriva estado em runtime_state.legendary. Copiar estado anterior intacto, nunca editá-lo. Registros têm IDs e vínculos, não provam semântica. Revisor confronta fonte, consentimento, conteúdo da expedição e evidência com prosa. Narrador não alega nota automática, não publica segredos. A política de 18+ é maturidade literária, não autorização para erotismo gráfico. Nenhuma geração automática ou chat hook. 
 ## Aceite
 Reproduzir regressões 1.6.2, testar preparação/revisões, companhia legítima, romance adulto recíproco, idade ambígua/menor, invasão de agência, invenção, plano dungeon, payoff, reputação e estado imutável. Testes em cópias descartáveis. Preservar prosa, cânone, menu e cursor. 
+
+Acordo e consentimento exigem evidências distintas de cada pessoa; companhia recorrente precisa de perfil de apresentação. O autosave tolera diretórios opcionais ainda inexistentes e valida staging vazio antes de homologar.

@@ -49,7 +49,10 @@ jobs:
           python -m eidoryn.github_store verify
       - name: Publicar transação Git (sem force push)
         run: |
-          git add -- campaign/current/HEAD.json campaign/current/RESUME.json campaign/drafts campaign/receipts campaign/preparations
+          git add -- campaign/current/HEAD.json campaign/current/RESUME.json campaign/drafts
+          for dir in campaign/receipts campaign/preparations; do
+            if [ -d "$dir" ] || [ -n "$(git ls-files -- "$dir")" ]; then git add -A -- "$dir"; fi
+          done
           if git diff --cached --quiet; then echo 'Nenhuma entrada pendente'; exit 0; fi
           git config user.name 'eidoryn-autosave[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
