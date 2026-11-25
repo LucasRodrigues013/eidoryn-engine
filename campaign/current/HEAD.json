@@ -2,8 +2,8 @@
   "schema": "eidoryn/github-head/1.0",
   "authority": "github:LucasRodrigues013/eidoryn-engine@main",
   "world_version": "4.2.0-preproduction",
-  "engine_version": "5.0.0rc3+recovery-v1+github-store.2+editorial.1.6",
-  "editorial_version": "1.6",
+  "engine_version": "5.0.0rc3+recovery-v1+github-store.3+editorial.1.6.1",
+  "editorial_version": "1.6.1",
   "revision": 1,
   "checkpoint_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
   "last_committed_chapter": "cap001",
@@ -92,8 +92,8 @@
       "sha256": "9d375a6e1948a07b4ec2bc2e15626c8e49491366b7b94f515e0a1f4d91ae2f17"
     },
     "editorial": {
-      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_6.json",
-      "sha256": "36d51807442bfaa8a673dc261e060a82446f42933cbec1db2bdeaad1c4f43af8"
+      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_6_1.json",
+      "sha256": "9a2ae4f2ae007465b43020a860b3a5d943e146bfed3752aa34cf74a2932ba054"
     },
     "editorial_1_4": {
       "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_4.json",
@@ -150,6 +150,26 @@
     "excellence_operations": {
       "path": "docs/operations/EXCELENCIA_1_6.md",
       "sha256": "15cc2cb857a7ff3135daaaa3981e9d002daf516f414773ea24a95ff16d895a7a"
+    },
+    "editorial_1_6": {
+      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_6.json",
+      "sha256": "36d51807442bfaa8a673dc261e060a82446f42933cbec1db2bdeaad1c4f43af8"
+    },
+    "epic_architecture": {
+      "path": "campaign/editorial/ARQUITETURA_EPICA_1_6_1.json",
+      "sha256": "45ea36772b2fe4b9054dde129983039c798b3ed37a93f8e0ce0bbadf7d383474"
+    },
+    "guardian_code": {
+      "path": "src/eidoryn/guardian.py",
+      "sha256": "bb51dd6f2badd630e34b301c8c5a07b8a8c1847a78fd6486e1fd2e8e28dfb3f3"
+    },
+    "guardian_operations": {
+      "path": "docs/operations/EPOPEIA_1_6_1.md",
+      "sha256": "09aa593d2adb9da78966ebface406d4133145a17fcebeaec8f1142df55f2591e"
+    },
+    "world_fronts": {
+      "path": "eidoryn-engine/data/fronts_v3.json",
+      "sha256": "e985a7a048e1efd93e653d2ca6966f58986e56a48c7c90ef69a28170ed3c2a7a"
     }
   },
   "resume_cursor": {
@@ -191,11 +211,16 @@
   },
   "wiki_policy": "frozen unless explicit request",
   "autosave": "submission-triggered; no spontaneous chat access",
-  "previous_head_sha256": "79a66e60b1865ba6fc18656c38860b32d094e47fe6983ca0978cd94d8836e559",
+  "previous_head_sha256": "f7b2dd88efb26faf045cf12b8d991444ecaf2595a408a39cb40d077f8b75d8c2",
   "editorial_activation": {
     "chapter_after": "cap024",
     "first_complete_day": 9,
     "canon_advanced": false
   },
-  "head_sha256": "f7b2dd88efb26faf045cf12b8d991444ecaf2595a408a39cb40d077f8b75d8c2"
+  "guardian_activation": {
+    "chapter_after": "cap024",
+    "day": 8,
+    "canon_advanced": false
+  },
+  "head_sha256": "dcbb50e74cfe1bee3f86c69b28de2910ecf85e77da313abcc5af10d48287f1b7"
 }
