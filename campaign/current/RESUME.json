@@ -1,6 +1,6 @@
 {
   "schema": "eidoryn/github-resume/1.0",
-  "head_sha256": "4f7374734598d92cc6478a2a6978a318ca972188710618ce5cf62f282b3dfc34",
+  "head_sha256": "c1d1480cb47a301c44b3b35ecfcbbdec1cee324b7c82063ef82d6430182499ea",
   "authority": "github:LucasRodrigues013/eidoryn-engine@main",
   "canonical_revision": 1,
   "last_confirmed": "cap001",
@@ -2256,7 +2256,7 @@
     "previous_inventory_sha256": "61861b6e9eb3fe99558c614e54cd5bfece99a0dfaa652bd9041bbf82847a28a2"
   },
   "editorial": {
-    "version": "1.6.1",
+    "version": "1.6.2",
     "status": "AUTHOR_APPROVED_PROSPECTIVE_EPIC_AND_CONTINUITY",
     "base_engine": "5.0.0rc3",
     "author_feedback_literal": "Avançou pouco na história, precisamos de mais capítulos, não tão longos e nem tão curtos. Além disso, o design precisa melhorar e ser um padrão igual apresentou antes. Bem feito. Avalie isso, coloque no head pra seguirmos melhorando. Faça isso após isso continue.",
@@ -2297,12 +2297,14 @@
       "Frentes autônomas revisadas por tempo ficcional, não por relógio real; movimento exige causa e registro, pode estagnar, retroceder ou concluir sem Elion. Segredo do diretor não vira conhecimento do protagonista. NPCs podem unir-se ou partir por vontade própria.",
       "Não reescrever eventos, locais, inventário histórico, atributos ou pendências sem recibo; saldo global desconhecido não é número; registrar entradas e saídas conhecidas, inclusive saques, custódia, criação, perdas e devoluções. Não substituir validação semântica por uma declaração.",
       "Revisar os sete componentes com evidência literal e avaliação individual; bloquear sinal de nerf, exigir revisão da prosa. Registrar escolha, oportunidades alternativas, transformação e consequências sem convergência obrigatória. Evitar prosa negativa explicando regras: mostrá-las em ação e subtexto.",
-      "Preparar oito envelopes de aventuras (dungeons, exploração marítima, torneios, batalhas, maravilhamento e grandes acontecimentos) com origem, acesso, geografia, risco, recompensas, perdas possíveis e múltiplas soluções; sete regiões-sombra existentes continuam privadas. Fixar fatos específicos e tesouros antes da revelação; nunca impor encontro ou recompensa. Validar calendário, janela de episódio e data de inventário; não perder campos de continuidade."
+      "Preparar oito envelopes de aventuras (dungeons, exploração marítima, torneios, batalhas, maravilhamento e grandes acontecimentos) com origem, acesso, geografia, risco, recompensas, perdas possíveis e múltiplas soluções; sete regiões-sombra existentes continuam privadas. Fixar fatos específicos e tesouros antes da revelação; nunca impor encontro ou recompensa. Validar calendário, janela de episódio e data de inventário; não perder campos de continuidade.",
+      "Cada rodada real exige solicitação vinculada ao HEAD e menu, preparação calculada e persistida antes da geração, prosa e auditoria vinculadas à mesma escolha, validação e recibo Git. O narrador executa a geração e a revisão semântica; nenhum chat hook ou API de geração é presumido.",
+      "Reutilizar projeções dos motores de domínio sem segundo ledger; evidência para cada conhecimento, evento, local, viagem, economia e ação tipada; agenda e conflitos com recursos e causas; preservar cinco poderes. O runtime impede bypass estrutural, mas não certifica autenticidade de mensagens ou verdade semântica."
     ],
     "current_player_intent": "Viajar sozinho, aprender caminhos, aventurar-se e conhecer o mundo.",
     "review": "Avaliar a cada rodada avanço material, ritmo, legibilidade, continuidade, escolhas não executadas e integridade; ajustes incrementais.",
     "previous_head_sha256": "60d6bc5fc0908493c101a4d5cb24a59020d705f9e384a2f635b93bf39c902a89",
-    "scope": "Aditivo prospectivo a partir do próximo capítulo autorizado. Preservar todas as diretrizes 1.6 e anteriores, com proteção de continuidade e arquitetura épica; não constitui fato, missão aceita ou promoção de cânone.",
+    "scope": "Integração prospectiva, preservando 1.6.1 e regras anteriores. Não avança campanha nem promove cânone.",
     "last_application": {
       "chapter": "cap024",
       "status": "PROSPECTIVA_SEM_ESCOLHA_NARRATIVA",
@@ -2516,7 +2518,8 @@
     "author_feedback_1_6_1": "Corrigir as dez vulnerabilidades e evoluir a arquitetura de tramas e acontecimentos independentes; ampliar trama principal e secundárias, antagonistas, companheiros, grandes batalhas, descobertas, itens, baús, missões, lugares, dungeons, conquistas e perdas; aprimorar quatro camadas e preservar liberdade.",
     "architecture_path": "campaign/editorial/ARQUITETURA_EPICA_1_6_1.json",
     "continuity_policy": "Recibos de mudança com antes/depois, evidência literal e razão; memórias cumulativas; valores históricos indeterminados permanecem indeterminados; ledger prospectivo; sete revisões com evidência; nerf sinalizado exige revisão do texto, não autoatestado.",
-    "world_policy": "Frentes existentes e canais. Revisar frentes pelo tempo ficcional; avanço somente com causa, ator, registro e visibilidade; resultados não automáticos. Horizonte central revisto em cada rodada, sem exigir progresso diário ou missão obrigatória."
+    "world_policy": "Frentes existentes e canais. Revisar frentes pelo tempo ficcional; avanço somente com causa, ator, registro e visibilidade; resultados não automáticos. Horizonte central revisto em cada rodada, sem exigir progresso diário ou missão obrigatória.",
+    "author_feedback_1_6_2": "Implementar Unified Narrative Runtime, consolidar arquitetura, corrigir nove lacunas, recuperar, verificar, preparar, gerar, auditar, liberar e entregar em conjunto."
   },
   "power_contract": {
     "policy_version": "4.2.0",
@@ -2730,8 +2733,8 @@
       "sha256": "9d375a6e1948a07b4ec2bc2e15626c8e49491366b7b94f515e0a1f4d91ae2f17"
     },
     "editorial": {
-      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_6_1.json",
-      "sha256": "ce5f9c4d1d0fcbf322f3539c52bcd970731e32ad8fe33c9e6c71ea74b10804d7"
+      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_6_2.json",
+      "sha256": "18943e541c0e1bf803fd2a2ef5a1e4345bfbbd9a14569c16ae5c0099c941dde5"
     },
     "editorial_1_4": {
       "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_4.json",
@@ -2812,6 +2815,78 @@
     "unexplored_envelopes": {
       "path": "eidoryn-engine/director/ENVELOPES_NAO_EXPLORADOS.json",
       "sha256": "b54d4fd161cd7c7152527f292f2bdbd72e13f622f93fb88bcf32199b0782193f"
+    },
+    "editorial_1_6_1": {
+      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_6_1.json",
+      "sha256": "ce5f9c4d1d0fcbf322f3539c52bcd970731e32ad8fe33c9e6c71ea74b10804d7"
+    },
+    "runtime_runtime_module": {
+      "path": "src/eidoryn/runtime.py",
+      "sha256": "9ce92d84c4b3696534c941df1b91a2b76ea2f986899ac7e96d5d99347e757dec"
+    },
+    "runtime_store_module": {
+      "path": "src/eidoryn/github_store.py",
+      "sha256": "0ade702a2f3957885def22a134dcfd7275ba933a96947ba52368dc33738360e6"
+    },
+    "runtime_editorial_module": {
+      "path": "src/eidoryn/excellence.py",
+      "sha256": "aaeb7db522c2c3233f464e75f1aad31bf9e237afb0d6b7ab7348fc5905d6039a"
+    },
+    "runtime_guardian_module": {
+      "path": "src/eidoryn/guardian.py",
+      "sha256": "d54acdfe0fb5297a2033602f242acd45482b060ee92410b8a6b81636f2d71b1b"
+    },
+    "runtime_calendar_module": {
+      "path": "src/eidoryn/chronos.py",
+      "sha256": "d70c456b44d764b71b119d6f5dc6d881de6990d9da09d803cb67faa2c7ebe402"
+    },
+    "runtime_character_module": {
+      "path": "src/eidoryn/characters.py",
+      "sha256": "d34d0e1ebc282280b3925703c9f7f1dbd701b571be45e8674e47c271a46680c2"
+    },
+    "runtime_world_module": {
+      "path": "src/eidoryn/world.py",
+      "sha256": "66808f0b52da4d2975eafd4d9b9ad6ed888f5baa6f3086cb812d8faf5efef6f7"
+    },
+    "runtime_arcane_module": {
+      "path": "src/eidoryn/arcane.py",
+      "sha256": "2530a16b2541204720dc99cd04cb1b44c0cbb51071fcd65e2764777a3b1f382c"
+    },
+    "runtime_conflict_module": {
+      "path": "src/eidoryn/conflict.py",
+      "sha256": "f948cb0c7c9f8858993ac2f12032f026fc482e1248f4f7b8e95fbe866f72c581"
+    },
+    "runtime_direction_module": {
+      "path": "src/eidoryn/direction.py",
+      "sha256": "0ca750a61e9b0b3dd89fa483a13e63beac4b084892cc31d46e7b5dc47999635d"
+    },
+    "runtime_context_module": {
+      "path": "src/eidoryn/context.py",
+      "sha256": "98b7e6487887c2135117c6467e3c3379fb968185d0d0c0e59f4b7a3ee6ca8aef"
+    },
+    "runtime_domain_module": {
+      "path": "src/eidoryn/domain.py",
+      "sha256": "d400485c4da0379f2778a2c9b173b45b5cd1b221e6482fc52b70202570c9a36e"
+    },
+    "runtime_story_module": {
+      "path": "src/eidoryn/story.py",
+      "sha256": "11fc353d588530fd463228ba4aac75ef6d2b02095f3e8beb7174c55b1c6b55b6"
+    },
+    "runtime_operations": {
+      "path": "docs/operations/UNIFIED_RUNTIME_1_6_2.md",
+      "sha256": "babd9d5bc370ad3203ce0087204141b2c67985b23fe1d1c311aed7b770b61a87"
+    },
+    "runtime_workflow": {
+      "path": ".github/workflows/eidoryn-autosave.yml",
+      "sha256": "8a3a05dbcc34f8154558dfcef4d6e270c805deb1303e455cd3dfaaf7a595a02f"
+    },
+    "runtime_instructions": {
+      "path": "AGENTS.md",
+      "sha256": "089222401600fe7db8b606fd3e507dddff6e8f06d3a90445d1a671cde2171320"
+    },
+    "runtime_schema": {
+      "path": "schemas/runtime-round.example.json",
+      "sha256": "740426060639fab6227ca0d08a7f0de495bf4fae07e18d5955fe5c30b762f148"
     }
   },
   "storage_rule": "GitHub only; snapshot narrado não ratifica cânone. Não execute menu sem escolha.",
@@ -6190,5 +6265,45 @@
       "policy": "Conservar proveniência. Registros sociais/lore e ramos históricos não provam contato, posse, visita ou conhecimento. Estado ativo e recuperação compatível prevalecem sobre resumo antigo; contradições permanecem explícitas."
     },
     "note": "Nenhuma oportunidade ou relógio é evento ocorrido. Prosa só apresenta o que Elion pode perceber; segredos e dossiês ficam fora do texto."
+  },
+  "runtime": {
+    "steps": [
+      "recover",
+      "verify",
+      "intent",
+      "context",
+      "world",
+      "characters",
+      "arcane",
+      "conflict",
+      "adventure",
+      "editorial",
+      "prepare",
+      "generate_operator",
+      "audit",
+      "validate",
+      "persist",
+      "readback"
+    ],
+    "state": {
+      "schema": "eidoryn/runtime-state/1.0",
+      "event_ids": [],
+      "fingerprints": [],
+      "facts": {},
+      "knowledge": {},
+      "relations": {},
+      "powers": {},
+      "agenda": {},
+      "world_history": [],
+      "conflicts": {},
+      "routes": {},
+      "known_item_deltas": {},
+      "expeditions": {},
+      "through_chapter": "cap024"
+    },
+    "request_path": "campaign/requests/",
+    "preparation_path": "campaign/preparations/",
+    "generation": "OPERATOR_ONLY",
+    "mandatory_preparation": true
   }
 }
