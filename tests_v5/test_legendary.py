@@ -138,3 +138,11 @@ class LegendaryTests(unittest.TestCase):
     def test_romance_same_evidence(self):
         self.adult_profile();self.interest();self.courtship()
         x=self.s['audit']['legendary']['records'][-1];x['player_consent']=x['npc_consent'];self.blocked()
+
+    def test_restore_known_contact_without_reintroduction(self):
+        p=g.packet(self.root)
+        names={q.norm(x['name']) for x in self.old['characters']}
+        restored=next((x for x in p['canonical_context']['player_relationships'] if q.norm(x['name']) not in names),None)
+        self.assertIsNotNone(restored)
+        self.s['snapshot']['characters'].append(dict(name=restored['name'],role=restored['type'],notable_change='Registro restaurado do checkpoint, sem reencontro.'))
+        self.assertEqual(self.apply()['profiles'],{})

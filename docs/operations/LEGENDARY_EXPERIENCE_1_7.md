@@ -19,3 +19,5 @@ Runtime deriva estado em runtime_state.legendary. Copiar estado anterior intacto
 Reproduzir regressões 1.6.2, testar preparação/revisões, companhia legítima, romance adulto recíproco, idade ambígua/menor, invasão de agência, invenção, plano dungeon, payoff, reputação e estado imutável. Testes em cópias descartáveis. Preservar prosa, cânone, menu e cursor. 
 
 Acordo e consentimento exigem evidências distintas de cada pessoa; companhia recorrente precisa de perfil de apresentação. O autosave tolera diretórios opcionais ainda inexistentes e valida staging vazio antes de homologar.
+
+Restaurar contato já confirmado do checkpoint em snapshot incremental não é nova apresentação nem reencontro; não fabricar descrição ou encontro para completar ficha.

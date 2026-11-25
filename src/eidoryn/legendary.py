@@ -68,6 +68,9 @@ def validate(root,h,old,s,submission,runtime_state,prep):
     records=extra['records'];require(isinstance(records,list),'Registros lendários ausentes')
     rt.unique_records(runtime_state,'legendary',records)
     names=active_names(old,s,p);new_names={q.norm(x['name']) for x in s['characters']}-{q.norm(x['name']) for x in old['characters']}
+    # Restoring already confirmed contacts to an incremental snapshot is not a new introduction.
+    previously_known={q.norm(x['name']) for x in p['director']['unified_memory']['people'] if x['active_contact_record']}
+    new_names-=previously_known
     previous_ids={x['id'] for x in st['history']};plans_by_id={x['id']:x for x in prep['brief']['legendary']['expedition_plans']}
     typed_actions={x['id']:x for x in audit['runtime']['domain_actions']}
     big=audit['guardian']['big_events'];linked=set();profiled=set()

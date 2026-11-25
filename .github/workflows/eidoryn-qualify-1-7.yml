@@ -1,7 +1,7 @@
 name: EIDORYN | Homologar Legendary Fantasy Experience 1.7.0
 on:
   push:
-    branches: ['release/legendary-experience-1.7.0-final']
+    branches: ['release/legendary-experience-1.7.0-verified']
 permissions:
   contents: write
 jobs:
@@ -43,4 +43,4 @@ jobs:
           git config user.name 'eidoryn-release[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'release: activate Legendary Fantasy Experience 1.7.0'
-          git push origin HEAD:refs/heads/release/legendary-experience-1.7.0-final
+          git push origin HEAD:refs/heads/release/legendary-experience-1.7.0-verified
