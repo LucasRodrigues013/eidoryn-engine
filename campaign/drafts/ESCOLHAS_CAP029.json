@@ -1,0 +1,36 @@
+{
+  "status": "PROPOSTA_NAO_SELECIONADA",
+  "selected": null,
+  "free_action": true,
+  "options": [
+    {
+      "id": "expedicao_levada",
+      "intent": "Autorizar a expedição à antiga levada: retornar à plataforma, verificar o acesso com os responsáveis e investigar a abertura lateral e os mecanismos com os Olhos do Criador, entrando e explorando se houver condições e autorização apropriadas.",
+      "gain": "Descobrir o que a construção antiga preserva e vivenciar uma aventura completa usando os novos artefatos.",
+      "risk": "Acesso e estabilidade desconhecidos, mecanismos antigos e possíveis perigos ainda não identificados.",
+      "consequence": "Exploração efetiva se viável, com descobertas e consequências conforme ações, sem recompensas garantidas."
+    },
+    {
+      "id": "estudo_barek",
+      "intent": "Retornar a Barek e consultar os registros de manutenção sobre a inscrição, a antiga levada e as peças do posto dos canais.",
+      "gain": "Aprofundar engenharia e história regional, esclarecer possíveis funções da estrutura e avançar na investigação.",
+      "risk": "Artífice ocupado ou documentação insuficiente.",
+      "consequence": "Conhecimento técnico e possíveis novos vínculos, sem entrada em ruínas."
+    },
+    {
+      "id": "orvald_retorno",
+      "intent": "Organizar retorno a Orvald, verificar a situação da reserva e reencontrar contatos anteriores, usando os equipamentos de viagem.",
+      "gain": "Retomar relações, estudos, música e base anterior.",
+      "risk": "Prazo previsto da reserva termina nesta manhã; duração da viagem e novo pouso incertos.",
+      "consequence": "Planejamento e viagem conforme condições, sem renovação automática."
+    },
+    {
+      "id": "novas_estradas",
+      "intent": "Consultar transportadores e escolher posteriormente uma nova rota entre Poço da Gansa, Vale do Salgueiro e Pedra Salgada.",
+      "gain": "Conhecer novos ambientes, oportunidades e pessoas, aproveitando a autonomia do refúgio.",
+      "risk": "Rotas, horários e condições ainda precisam ser confirmados.",
+      "consequence": "Preparar nova etapa sem impor destino ou contratar passagem automaticamente."
+    }
+  ],
+  "basis_sha256": "923de773856ba95a053f7b873ffa0669dd70f1cfa806c9ee4e4353fa665db913"
+}

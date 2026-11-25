@@ -34,7 +34,8 @@
     "cap025",
     "cap026",
     "cap027",
-    "cap028"
+    "cap028",
+    "cap029"
   ],
   "canonical": {
     "checkpoint": {
@@ -274,32 +275,32 @@
   },
   "resume_cursor": {
     "classification": "DRAFT_NON_CANON",
-    "chapter": "cap028",
+    "chapter": "cap029",
     "last_scene": {
-      "scene_id": "cap028_scene05",
-      "title": "A praça ao fim da tarde",
-      "fictional_date": "25 de Brotar de 843",
-      "local_time": "16:55",
-      "location": "Praça das Comportas, Três Moinhos, Valemir, Ildara",
-      "protagonist_state": "Saudável, equipamentos preservados; orientação de Talia paga com quatro moedas locais, visita exterior à levada concluída e retorno à praça; mapa atualizado, inscrição e hipótese de indicador de nível registradas; companhia temporária encerrada; pouso e próximo destino indefinidos.",
+      "scene_id": "cap029_scene06",
+      "title": "Pronto para viajar",
+      "fictional_date": "26 de Brotar de 843",
+      "local_time": "07:15",
+      "location": "Recanto de acampamento da margem alta, Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Saudável, descansado e alimentado; Olhos do Criador equipados e integrados ao anel, Refúgio do Viajante recolhido na mochila, barraca anterior e todos os equipamentos preservados; criação e testes em privacidade, sem pagamento nesta rodada; próxima direção não escolhida; antiga levada exterior conhecida e abertura lateral marcada para eventual investigação; nenhuma expedição iniciada; prazo previsto de Orvald termina nesta manhã, sem renovação confirmada.",
       "next_scene_not_started": true
     },
     "next_choice": null,
     "prose": {
-      "path": "campaign/drafts/CAP028_RASCUNHO.md",
-      "sha256": "445c790a9a7d6030d986a1515be1f3779f69185c648f64dad0eff3e7b5057ec5"
+      "path": "campaign/drafts/CAP029_RASCUNHO.md",
+      "sha256": "923de773856ba95a053f7b873ffa0669dd70f1cfa806c9ee4e4353fa665db913"
     },
     "continuity": {
-      "path": "campaign/drafts/CAP028_CONTINUIDADE.json",
-      "sha256": "b34f0378d7f871aacb7f7f35e715192a6ae7ccc28b2c2ce61df65f64fbf41738"
+      "path": "campaign/drafts/CAP029_CONTINUIDADE.json",
+      "sha256": "58e8016658c0366fefbb2b722ace5116944a083f8c98f43df82f43a9f5f51041"
     },
     "menu": {
-      "path": "campaign/drafts/ESCOLHAS_CAP028.json",
-      "sha256": "f7bbe853f99a265775d549c9070977f622c3b7f099ede20f1e8be08a5c2fb568"
+      "path": "campaign/drafts/ESCOLHAS_CAP029.json",
+      "sha256": "070dfea273d5ba00ddde7e5c3983f448c7f3cc9727bd6d5d6ac35cf1c5cdb9b9"
     },
     "index": {
-      "path": "campaign/drafts/INDICE_CAP028.json",
-      "sha256": "f813090ce4c9a54280300bb0f1bbe96346911f39feaa46aa231bd4d17ab3dcad"
+      "path": "campaign/drafts/INDICE_CAP029.json",
+      "sha256": "5a427d6748b18a0c4134d604185496374af1e26440e87e3b766657e49834bd9d"
     }
   },
   "migration": {
@@ -311,7 +312,7 @@
   },
   "wiki_policy": "frozen unless explicit request",
   "autosave": "submission-triggered; no spontaneous chat access",
-  "previous_head_sha256": "4161e256682069efc178c8888cc2a53be575da97a8ea895824d722af3c536864",
+  "previous_head_sha256": "41b04c77f52132e4b70ab18821c15915b17c4732273d144f03fe0bd483beafdb",
   "editorial_activation": {
     "chapter_after": "cap024",
     "first_complete_day": 9,
@@ -336,5 +337,5 @@
     "previous_head_sha256": "48e5b2002d488bf73b843b29b2d5ea817aa0366b5be3a61f8b2d350cec54ddfd",
     "canon_advanced": false
   },
-  "head_sha256": "41b04c77f52132e4b70ab18821c15915b17c4732273d144f03fe0bd483beafdb"
+  "head_sha256": "cc7f8cd7e8788500ff0e59c4d36fc87f0b4aa24a0437a3719fab910ce6dd388d"
 }

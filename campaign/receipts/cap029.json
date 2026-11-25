@@ -1,0 +1,70 @@
+{
+  "runtime_request_sha256": "9a8cd850c9116153d212a842c959f36b52ee120b3c1504735bc2839ad0598ab7",
+  "runtime_preparation_record_sha256": "c01fbf2d633049a77018b0c941dc17ecb99524a2b8d2ca19a0484c5750869e50",
+  "runtime_execution": {
+    "preparation_sha256": "0bd00618c72d39310788dd6332bd2e666341ce3f53703c3c423fc15a56f0f43e",
+    "request_sha256": "9a8cd850c9116153d212a842c959f36b52ee120b3c1504735bc2839ad0598ab7",
+    "preparation_record_sha256": "c01fbf2d633049a77018b0c941dc17ecb99524a2b8d2ca19a0484c5750869e50",
+    "validated_steps": [
+      "recover",
+      "verify",
+      "intent",
+      "context",
+      "world",
+      "characters",
+      "arcane",
+      "conflict",
+      "adventure",
+      "editorial",
+      "prepare",
+      "generate_operator",
+      "audit",
+      "validate"
+    ],
+    "semantic_review": "OPERATOR_ATTESTATION_NOT_INDEPENDENT",
+    "prose_sha256": "923de773856ba95a053f7b873ffa0669dd70f1cfa806c9ee4e4353fa665db913"
+  },
+  "status": "VALIDATED_FOR_GIT_COMMIT",
+  "chapter": "cap029",
+  "submission_sha256": "28a487a3dbb4796c7205ad55d7bf0f4e46e1cf1d966083d9d96d62539c8cbea5",
+  "previous_head_sha256": "41b04c77f52132e4b70ab18821c15915b17c4732273d144f03fe0bd483beafdb",
+  "head_sha256": "cc7f8cd7e8788500ff0e59c4d36fc87f0b4aa24a0437a3719fab910ce6dd388d",
+  "canon_advanced": false,
+  "files": {
+    "classification": "DRAFT_NON_CANON",
+    "chapter": "cap029",
+    "last_scene": {
+      "scene_id": "cap029_scene06",
+      "title": "Pronto para viajar",
+      "fictional_date": "26 de Brotar de 843",
+      "local_time": "07:15",
+      "location": "Recanto de acampamento da margem alta, Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Saudável, descansado e alimentado; Olhos do Criador equipados e integrados ao anel, Refúgio do Viajante recolhido na mochila, barraca anterior e todos os equipamentos preservados; criação e testes em privacidade, sem pagamento nesta rodada; próxima direção não escolhida; antiga levada exterior conhecida e abertura lateral marcada para eventual investigação; nenhuma expedição iniciada; prazo previsto de Orvald termina nesta manhã, sem renovação confirmada.",
+      "next_scene_not_started": true
+    },
+    "next_choice": null,
+    "prose": {
+      "path": "campaign/drafts/CAP029_RASCUNHO.md",
+      "sha256": "923de773856ba95a053f7b873ffa0669dd70f1cfa806c9ee4e4353fa665db913"
+    },
+    "continuity": {
+      "path": "campaign/drafts/CAP029_CONTINUIDADE.json",
+      "sha256": "58e8016658c0366fefbb2b722ace5116944a083f8c98f43df82f43a9f5f51041"
+    },
+    "menu": {
+      "path": "campaign/drafts/ESCOLHAS_CAP029.json",
+      "sha256": "070dfea273d5ba00ddde7e5c3983f448c7f3cc9727bd6d5d6ac35cf1c5cdb9b9"
+    },
+    "index": {
+      "path": "campaign/drafts/INDICE_CAP029.json",
+      "sha256": "5a427d6748b18a0c4134d604185496374af1e26440e87e3b766657e49834bd9d"
+    }
+  },
+  "verification": {
+    "status": "VERIFIED",
+    "head_sha256": "cc7f8cd7e8788500ff0e59c4d36fc87f0b4aa24a0437a3719fab910ce6dd388d",
+    "chapter": "cap029",
+    "revision": 1,
+    "drafts": 28
+  }
+}
