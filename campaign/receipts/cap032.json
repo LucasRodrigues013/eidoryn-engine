@@ -1,0 +1,70 @@
+{
+  "runtime_request_sha256": "2aa23d554d1839b287f87ff78d6f66a5cf89246d293c9df4a84be61627f2e970",
+  "runtime_preparation_record_sha256": "9508183452d5d6344452ac175ec12fb77d412d8611696bae22188f70462aee82",
+  "runtime_execution": {
+    "preparation_sha256": "2799197cf8e2ea7522aeec67a1a1fb0b63457e3f8ce36caa30a8447068e91038",
+    "request_sha256": "2aa23d554d1839b287f87ff78d6f66a5cf89246d293c9df4a84be61627f2e970",
+    "preparation_record_sha256": "9508183452d5d6344452ac175ec12fb77d412d8611696bae22188f70462aee82",
+    "validated_steps": [
+      "recover",
+      "verify",
+      "intent",
+      "context",
+      "world",
+      "characters",
+      "arcane",
+      "conflict",
+      "adventure",
+      "editorial",
+      "prepare",
+      "generate_operator",
+      "audit",
+      "validate"
+    ],
+    "semantic_review": "OPERATOR_ATTESTATION_NOT_INDEPENDENT",
+    "prose_sha256": "34b8a778ebf866bab395b94bfe6dde5b2ace286bb16da00c80eeb21097d229ca"
+  },
+  "status": "VALIDATED_FOR_GIT_COMMIT",
+  "chapter": "cap032",
+  "submission_sha256": "f4f13fc0e80d75461749c3d4ffc2b4c3ab129d9d070e1a45a7b5744b1cc9c795",
+  "previous_head_sha256": "74c30513715f7f4612e3555a1ab58fcac520d523ec8be5558b1834fe6d16c78d",
+  "head_sha256": "144dbc5cf034fa6f9dcb2c06d4c28a2c663b7e48c034ae23d7bc349730f8c8f6",
+  "canon_advanced": false,
+  "files": {
+    "classification": "DRAFT_NON_CANON",
+    "chapter": "cap032",
+    "last_scene": {
+      "scene_id": "cap032_scene12",
+      "title": "O tesouro que respira",
+      "fictional_date": "27 de Brotar de 843",
+      "local_time": "15:40",
+      "location": "Recanto da saída independente, encosta acima da antiga levada, Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Funcional, ombro menos dolorido após descanso, alimentado e hidratado; seis áreas exploradas e expedição concluída com saída independente percorrida. Aceitou voluntariamente o legado de Vaeloryn; ovo vivo sob cuidado de Elion, em Berço do Alvorecer portátil independente, fora da mochila dimensional, apoiado em base firme; condições próximas às observadas no ninho, movimento e sinal térmico presentes após transferência, rota e saída. Não eclodiu, sexo, nome, data e necessidades individuais incertos; nenhuma lealdade compulsória. Ninho vazio ativo, fontes e peças antigas mantidas no lugar, arquivos copiados; refúgio recolhido, equipamentos preservados. Relato ao encarregado e destino regional pendentes.",
+      "next_scene_not_started": true
+    },
+    "next_choice": null,
+    "prose": {
+      "path": "campaign/drafts/CAP032_RASCUNHO.md",
+      "sha256": "34b8a778ebf866bab395b94bfe6dde5b2ace286bb16da00c80eeb21097d229ca"
+    },
+    "continuity": {
+      "path": "campaign/drafts/CAP032_CONTINUIDADE.json",
+      "sha256": "ebc1465543630d75c5cf334dfb259c1ddffd49a7c0ab962e2fd67d38392414ed"
+    },
+    "menu": {
+      "path": "campaign/drafts/ESCOLHAS_CAP032.json",
+      "sha256": "572059228037e036685aab6dd06d9aa39c90c6e6f71693618589829da35615de"
+    },
+    "index": {
+      "path": "campaign/drafts/INDICE_CAP032.json",
+      "sha256": "1e67c5587cf72eb070fed1455c9cef5dcd3730020b28341b85e384160bf991bc"
+    }
+  },
+  "verification": {
+    "status": "VERIFIED",
+    "head_sha256": "144dbc5cf034fa6f9dcb2c06d4c28a2c663b7e48c034ae23d7bc349730f8c8f6",
+    "chapter": "cap032",
+    "revision": 1,
+    "drafts": 31
+  }
+}

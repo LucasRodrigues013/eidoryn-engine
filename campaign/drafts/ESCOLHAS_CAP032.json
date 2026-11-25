@@ -1,0 +1,36 @@
+{
+  "status": "PROPOSTA_NAO_SELECIONADA",
+  "selected": null,
+  "free_action": true,
+  "options": [
+    {
+      "id": "relatar_levada",
+      "intent": "Voltar a Três Moinhos, informar o encarregado sobre as condições, acesso e intervenções na levada sem divulgar detalhes sensíveis do berçário, procurar Barek ou Talia se disponíveis e organizar um local seguro para permanecer com o ovo.",
+      "gain": "Encerrar responsabilidades da inspeção, reencontrar contatos e avaliar apoio local.",
+      "risk": "Perguntas sobre as descobertas e disponibilidade incerta dos contatos.",
+      "consequence": "Regresso ao povoado com cuidado do ovo preservado e relato limitado ao necessário."
+    },
+    {
+      "id": "cuidado_margem",
+      "intent": "Procurar um recanto de acampamento seguro, instalar o Refúgio do Viajante, organizar um espaço permanente de cuidado para o berço, estudar os registros pós-eclosão e observar sinais do ovo sem precipitar seu nascimento.",
+      "gain": "Aprimorar rotina, conforto e preparação para o futuro filhote.",
+      "risk": "Tempo e provisões consumidos, conhecimento ainda parcial.",
+      "consequence": "Pouso e estudo contínuo, sem forçar eclosão ou assumir que a criatura já se desenvolveu."
+    },
+    {
+      "id": "retorno_orvald_cuidado",
+      "intent": "Planejar retorno a Orvald com o ovo protegido externamente no berço, verificar transporte e hospedagem, considerar contatos conhecidos e cumprir o relato da levada antes de partir se possível.",
+      "gain": "Reorganizar uma base de estudos e rede de relações em local conhecido.",
+      "risk": "Reserva anterior encerrada, tempo de deslocamento e disponibilidade incertos.",
+      "consequence": "Preparação de retorno responsável, sem contratação nem chegada automáticas."
+    },
+    {
+      "id": "horizontes_auroride",
+      "intent": "Pesquisar nos registros e com transportadores informações sobre destinos e centros de estudo que possam auxiliar o cuidado dos Aurorídeos, comparar Poço da Gansa, Vale do Salgueiro, Pedra Salgada e horizontes maiores sem revelar a localização do berçário.",
+      "gain": "Abrir uma nova etapa de exploração e aprendizado sobre a linhagem.",
+      "risk": "Informações podem ser incompletas, viagens longas exigem planejamento de cuidado.",
+      "consequence": "Comparação de caminhos futuros sem destino obrigatório nem divulgação sensível."
+    }
+  ],
+  "basis_sha256": "34b8a778ebf866bab395b94bfe6dde5b2ace286bb16da00c80eeb21097d229ca"
+}
