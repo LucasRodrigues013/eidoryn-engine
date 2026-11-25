@@ -1,0 +1,70 @@
+{
+  "runtime_request_sha256": "b93d0fd479075619e42df38b5ad9b2055b90acb3e59534c38957ed0403536ef8",
+  "runtime_preparation_record_sha256": "fdb94dee53c256a104e1236839e69880083d91e1b50f7486cfe6f26a308e8dad",
+  "runtime_execution": {
+    "preparation_sha256": "f2761c34b504e3cc1d6ac3241615b5f49925db5f1f87adc8c8146c296bef033f",
+    "request_sha256": "b93d0fd479075619e42df38b5ad9b2055b90acb3e59534c38957ed0403536ef8",
+    "preparation_record_sha256": "fdb94dee53c256a104e1236839e69880083d91e1b50f7486cfe6f26a308e8dad",
+    "validated_steps": [
+      "recover",
+      "verify",
+      "intent",
+      "context",
+      "world",
+      "characters",
+      "arcane",
+      "conflict",
+      "adventure",
+      "editorial",
+      "prepare",
+      "generate_operator",
+      "audit",
+      "validate"
+    ],
+    "semantic_review": "OPERATOR_ATTESTATION_NOT_INDEPENDENT",
+    "prose_sha256": "cde0b09e80c2d34e097f680e3b4c6e74a679d987f2e949eef2de989302ef0f6c"
+  },
+  "status": "VALIDATED_FOR_GIT_COMMIT",
+  "chapter": "cap026",
+  "submission_sha256": "7ba3093623b97e0150aa2845a836ffcd1d055b87fc4bc8c4afa6e8ce76dd4e34",
+  "previous_head_sha256": "2e943ff9ce1211ef784446fe00fcee35e1cae56f2292ea3fcc74fa9dc2f353c7",
+  "head_sha256": "a692cc9af5fe2f9a887fadb525ebd22779112e3369cf9c3af8d6b777691ad346",
+  "canon_advanced": false,
+  "files": {
+    "classification": "DRAFT_NON_CANON",
+    "chapter": "cap026",
+    "last_scene": {
+      "scene_id": "cap026_scene06",
+      "title": "Preparativos para a manhã",
+      "fictional_date": "24 de Brotar de 843",
+      "local_time": "20:15",
+      "location": "Ala comum da Roda Serena, Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Saudável, jantou e pagou três moedas locais; Armadura da Vontade, anel evoluído, mochila e armas preservados; mapa pessoal atualizado e anel registra trajetos; acomodado para descansar na ala comum da Roda Serena, sono ainda não narrado; pretende consultar Barek após o trabalho da manhã, sem destino posterior decidido.",
+      "next_scene_not_started": true
+    },
+    "next_choice": null,
+    "prose": {
+      "path": "campaign/drafts/CAP026_RASCUNHO.md",
+      "sha256": "cde0b09e80c2d34e097f680e3b4c6e74a679d987f2e949eef2de989302ef0f6c"
+    },
+    "continuity": {
+      "path": "campaign/drafts/CAP026_CONTINUIDADE.json",
+      "sha256": "97eecc53161549ba131d3905a7b40c934a81c4cefaaf05efd6c21ce617d27168"
+    },
+    "menu": {
+      "path": "campaign/drafts/ESCOLHAS_CAP026.json",
+      "sha256": "f9262b70ab60fcf2918410b157430287abe1f9d8d897d9cec664cd40ac158482"
+    },
+    "index": {
+      "path": "campaign/drafts/INDICE_CAP026.json",
+      "sha256": "4a6851e1216ae775a8d7b6ecd6ea8326c4a9ce54d109c8339f52b52f41bc4a8a"
+    }
+  },
+  "verification": {
+    "status": "VERIFIED",
+    "head_sha256": "a692cc9af5fe2f9a887fadb525ebd22779112e3369cf9c3af8d6b777691ad346",
+    "chapter": "cap026",
+    "revision": 1,
+    "drafts": 25
+  }
+}

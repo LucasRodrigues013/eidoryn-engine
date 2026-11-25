@@ -1,0 +1,36 @@
+{
+  "status": "PROPOSTA_NAO_SELECIONADA",
+  "selected": null,
+  "free_action": true,
+  "options": [
+    {
+      "id": "comunicacoes",
+      "intent": "Na manhã seguinte, procurar o responsável pelas comunicações para confirmar o aviso de Isera e depois consultar Barek quando disponível.",
+      "gain": "Avançar na investigação com informação documental e preparar uma conversa mais precisa.",
+      "risk": "O aviso pode estar pendente ou não ser localizado; Barek pode ter outros compromissos.",
+      "consequence": "Possível progresso na identificação das peças, sem promessa de resolução nem missão."
+    },
+    {
+      "id": "mecanismos",
+      "intent": "Na manhã seguinte, visitar espaços públicos dos moinhos e estudar mecanismos com permissão, depois procurar Barek.",
+      "gain": "Aprofundar a engenharia arcana e formular perguntas técnicas usando a Memória Autônoma.",
+      "risk": "Demonstrações podem estar indisponíveis e a observação não revelar o funcionamento interno.",
+      "consequence": "Aprendizado e possibilidades de invenção, sem apropriação de equipamentos."
+    },
+    {
+      "id": "levada",
+      "intent": "Na manhã seguinte, procurar guias e informações sobre as condições da antiga levada, avaliar uma visita futura e retornar para conversar com Barek.",
+      "gain": "Descobrir possibilidades de aventura, referências históricas e condições de acesso.",
+      "risk": "A trilha pode estar impraticável ou a origem dos pilares continuar desconhecida.",
+      "consequence": "Preparação informada sem ingressar automaticamente em área desconhecida."
+    },
+    {
+      "id": "rotas",
+      "intent": "Na manhã seguinte, consultar transportadores sobre Poço da Gansa, Vale do Salgueiro, Pedra Salgada e retorno a Orvald, rever o pouso e conversar com Barek.",
+      "gain": "Comparar possibilidades de viagem e planejar recursos, hospedagem e próxima direção.",
+      "risk": "Partidas, preços e condições das rotas podem não se ajustar à reserva existente.",
+      "consequence": "Planejamento realista sem contratar passagem nem escolher destino automaticamente."
+    }
+  ],
+  "basis_sha256": "cde0b09e80c2d34e097f680e3b4c6e74a679d987f2e949eef2de989302ef0f6c"
+}
