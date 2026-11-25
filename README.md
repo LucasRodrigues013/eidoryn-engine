@@ -1,3 +1,12 @@
+# EIDORYN — GitHub único (operação vigente)
+**Autoridade única: `main` neste repositório privado.** O motor RC3 + Recovery V1 e a diretriz 1.5 permanecem ativos; `campaign/current/HEAD.json` é o único HEAD operacional. `checkpoints/HEAD.json` é congelado pelo manifesto v4.6 e NÃO é cursor de retomada.
+
+- [Motor ativo](campaign/current/MOTOR_ATIVO.json) · [HEAD](campaign/current/HEAD.json) · [Retomada consolidada](campaign/current/RESUME.json)
+- [Operação e autosave](docs/operations/GITHUB_ONLY.md) · [Contrato de submissão](schemas/chapter-submission.example.json)
+- `PYTHONPATH=src python -m eidoryn.github_store verify` / `resume` / `process`. GitHub Actions valida entradas `campaign/inbox/capNNN.json`, grava em commit e avança somente o cursor narrado. O chat envia a entrada e confere o recibo; não existe leitura espontânea de chats. Preserve ratificação explícita, R1–R4, fontes e wiki. Nenhuma dependência operacional do Drive.
+
+---
+## Documentação histórica RC3 (não usar como protocolo atual)
 # EIDORYN ENGINE 5.0 — Living World Architecture
 **5.0.0rc3 · operação editorial aprovada · SQLite oficial bloqueado.**
 

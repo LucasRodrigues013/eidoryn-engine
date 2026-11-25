@@ -1,0 +1,378 @@
+{
+  "schema": "eidoryn/active-editorial-engine/1.0",
+  "active_editorial_version": "5.0.0rc3",
+  "active_genre": "ISEKAI_EPIC_FANTASY_ADVENTURE_NOT_EXPLORATION_SIMULATOR",
+  "status": "AUTHOR_APPROVED_EDITORIAL_MANUAL_OPERATION",
+  "purpose": "director of epic adventure with causal world, independent NPC lives, social/emotional autonomy, observer main-line guidance, persistence and construction",
+  "drive_root_folder_id": "1TH7Csh5T1lVchmI8L61r8MQIDpjq_i3f",
+  "canonical_head_file_id": "1IYy7ALEDy4TVFJ2DqfX2UsLqQ32tHomM",
+  "canonical_checkpoint_file_id": "1-k7QYuC3rg56B77D9CPQuBa7f7wRJmzr",
+  "canonical_revision_at_install": 1,
+  "canonical_checkpoint_logical_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+  "do_not_use_as_story_checkpoint": true,
+  "canon_head_updated_in_this_release": false,
+  "engine": {
+    "file_id": "1u2nfQmNEQyAHoH_m_IfEB3zbIWOZRNuR",
+    "sha256": "41436bfc1759aa6c28ef2f6042e8c375bbe298d2d2f9e686b7e2f71d68d39685",
+    "github_branch": "engine/v5-rc3",
+    "github_commit": "865bc7d33c5f741f647c1cd8c3ee2fc540f5d242",
+    "tree": "7d6f406bf0cf5f17e1d2ce24f717324e144dbcda"
+  },
+  "manifest": {
+    "file_id": "1oScNElmZpf5Zap0fWaehSw5u9XJ8ioxv"
+  },
+  "test_report": {
+    "file_id": "18qwJllA9zn8GTia89jCUj3KUNvONwpzO",
+    "tests_passed": 203
+  },
+  "instructions": {
+    "file_id": "1FwyrcoQzfUX4K-s4U4DZWUV1rcXsfVfC"
+  },
+  "director_guide": {
+    "file_id": "1tk5zQVRJRspwBb8wXZ-3AmD04TdAdib6"
+  },
+  "social_dossiers": {
+    "file_id": "1lLGRgYoY1RdCam7z0tc5xlIbSvwAhfBN"
+  },
+  "regional_atlas": {
+    "file_id": "12-4kFoE0FU2gRlLrHiPArYMT37ircLD5"
+  },
+  "causal_index": {
+    "file_id": "1H0kBPt_-x5uNHRPtBCJyYGanhkTQxJiO"
+  },
+  "adventure_arcs": {
+    "file_id": "1HR8ujY10gwNazfjsHweDvZtLTFchjKzp"
+  },
+  "quickstart": {
+    "file_id": "1JbSQXM4aUnrgMp4RgkDtaXZ4Xt5CFMbh"
+  },
+  "draft_index": {
+    "file_id": "12MbGmwTLIMO-pHQJTn_kU-wY0IwISkQG",
+    "sha256": "73b1f854014ec596624ffc930d99162ba476978e7febe2be4e1c285cb3319847",
+    "drafts": [
+      "cap002",
+      "cap003",
+      "cap004",
+      "cap005",
+      "cap006",
+      "cap007",
+      "cap008",
+      "cap009",
+      "cap010",
+      "cap011",
+      "cap012",
+      "cap013",
+      "cap014",
+      "cap015",
+      "cap016",
+      "cap017",
+      "cap018",
+      "cap019",
+      "cap020",
+      "cap021",
+      "cap022",
+      "cap023",
+      "cap024"
+    ]
+  },
+  "confirmed_story": {
+    "cap001": "CONFIRMED_REV001",
+    "cap002": "DRAFT_NON_CANON",
+    "cap003": "DRAFT_NON_CANON",
+    "cap004": "DRAFT_NON_CANON",
+    "cap005": "DRAFT_NON_CANON",
+    "cap006": "DRAFT_NON_CANON",
+    "cap007": "DRAFT_NON_CANON",
+    "cap008": "DRAFT_NON_CANON",
+    "cap009": "DRAFT_NON_CANON",
+    "cap010": "DRAFT_NON_CANON",
+    "cap011": "DRAFT_NON_CANON",
+    "cap012": "DRAFT_NON_CANON",
+    "cap013": "DRAFT_NON_CANON",
+    "cap014": "DRAFT_NON_CANON",
+    "cap015": "DRAFT_NON_CANON",
+    "cap016": "DRAFT_NON_CANON",
+    "cap017": "DRAFT_NON_CANON",
+    "cap018": "DRAFT_NON_CANON",
+    "cap019": "DRAFT_NON_CANON",
+    "cap020": "DRAFT_NON_CANON",
+    "cap021": "DRAFT_NON_CANON",
+    "cap022": "DRAFT_NON_CANON",
+    "cap023": "DRAFT_NON_CANON",
+    "cap024": "DRAFT_NON_CANON"
+  },
+  "latest_narrated_scene": {
+    "day": 24,
+    "month": "Brotar",
+    "year": 843,
+    "local_time": "12:30",
+    "location": "Quadro público de indicações, entrada, Povoado de Três Moinhos, Valemir, Ildara",
+    "next_day_unselected": true,
+    "next_choice": null,
+    "chapter": "cap024",
+    "authority": "HEAD.resume_cursor; snapshot at activation"
+  },
+  "wiki_rule": "FROZEN_UNLESS_USER_REQUESTS_UPDATE",
+  "live_runtime": false,
+  "automatic_background_memory": false,
+  "operation": "Consultar MOTOR_ATIVO e HEAD atuais; usar active_prompt e HEAD.editorial_direction 1.5, presentation_addendum, presentation_v2 e recovery_addendum. Carregar fontes por IDs e hashes do HEAD e cadeia completa; resolver divergências antes de escrever. Aplicar ritmo adaptativo prospectivamente sem executar menu automaticamente. Manual verified Drive writes, HEAD last. RC3 e overlay Recovery V1 preservados; SQLite oficial bloqueado; wiki congelada.",
+  "known_limitations": [
+    "No automatic ChatGPT-to-Python hook or background memory",
+    "No platform-authenticated message ID guaranteed",
+    "Official SQLite writes blocked; Drive remains canonical authority",
+    "No atomic cross-file Drive transaction or remote CAS; reread before writing",
+    "Chapters 2–24 require separate explicit canon ratification (snapshot at 1.5 activation); no automatic promotion",
+    "Project chat settings require user action; literary longitudinal validation pending"
+  ],
+  "previous_editorial_release": {
+    "version": "4.6.0",
+    "engine": {
+      "file_id": "1982di74Ms0Mgg1Z7XWl2JkVzKCboQHGl",
+      "sha256": "73a894a9ca304dc75461bea594c62c66d34f5cf8b5dddcc7d8eafa86b13170d9"
+    },
+    "marker_backup_id": "19hS0lLxQSf4AAeZ16m9bKdEyWKy9-5OS"
+  },
+  "active_prompt": {
+    "file_id": "1IIYM7WdmpDYLkQoii8vSeudxVVHec1uc",
+    "sha256": "b002bcdfe33cf37154afda24f71a9ebbcb5bb44b1965b3a02c02bd77bb3ec690"
+  },
+  "resume": {
+    "authority": "fresh HEAD.resume_cursor",
+    "index_file_id": "12MbGmwTLIMO-pHQJTn_kU-wY0IwISkQG",
+    "index_sha256": "73b1f854014ec596624ffc930d99162ba476978e7febe2be4e1c285cb3319847",
+    "continuity_file_id": "1vzppkyt2AW5_q6dZV_Uvd4366uyOIRCV",
+    "continuity_sha256": "7c9e4469c6c9ed50f02f7caf66991693c80101b1e7a6074b2a918944a8f66f75",
+    "menu_file_id": "1MRxFYXQTtDZLJwh64S2CVk-NiDUDVR3z",
+    "menu_sha256": "8ed325574f89cba0ff7482e9b419c6eb91340124897aa8f329b87b824038b61f",
+    "note": "Referência ao cursor na ativação; sempre ler HEAD atualizado. RESUME.json anterior histórico, não fonte de cursor."
+  },
+  "choice_policy": {
+    "concrete_choices": 4,
+    "free_action_separate": true,
+    "balanced_gain_risk": true,
+    "no_dominant_option": true
+  },
+  "validation": {
+    "rc3_local_tests": 67,
+    "rc2_reexecuted": 61,
+    "legacy_tests_last_rc2": 203,
+    "author_approval": "Novo motor aprovado. Corrigir as pendências.",
+    "official_sqlite_writes": false,
+    "production_full_homologation": false
+  },
+  "editorial_addendum": {
+    "version": "1.5",
+    "status": "AUTHOR_APPROVED_ACTIVE_MANUAL_EDITORIAL_ADDENDUM",
+    "head_authority": "HEAD.editorial_direction",
+    "sha256_logical": "a7fe24490ea7b5c2e809be98619f9e5356aa811f122999468b9359b26b125052",
+    "rules": [
+      "Avançar materialmente a cada rodada conforme intenção autorizada; não confundir preparação com aventura.",
+      "Capítulos de extensão intermediária, com arcos de cena completos, sem quota rígida; vários capítulos por rodada quando coerente; capítulo não precisa equivaler a dia.",
+      "Comprimir rotinas repetitivas e transições; dramatizar descobertas, conflitos, relações, magia e consequências causais.",
+      "Não forçar menus a cada cena; pausar em decisão material ou mudança de intenção; quatro opções equilibradas e ação livre separada.",
+      "Design consistente: cabeçalho EIDORYN e livro; número/título do capítulo; HUD compacto com data, hora/período e localização hierárquica; divisores discretos, prosa legível, escolhas em cartões uniformes com oportunidade/risco/consequência; estado e recibo técnico compactos separados da ficção. Não usar imagens como evidência de cânone.",
+      "Preservar terceira pessoa próxima, gênero épico isekai, autonomia NPC, liberdade do jogador, poderes v4.2, isolamento de projeto e regras de persistência; não promover rascunhos automaticamente.",
+      "Narrar em terceira pessoa próxima a Elion, como romance vivido: dramatizar interações significativas por diálogo direto, gestos, pausas, percepções sensoriais, emoções e reação do mundo; evitar substituir conversas importantes por resumo. NPCs com vozes, objetivos e limites próprios; pensamentos de Elion coerentes com vontade autorizada.",
+      "Equilibrar avanço e densidade dramática; resumir apenas transições/rotinas, não a experiência central. Não transformar exploração em relatório ou tutorial.",
+      "Aventura efetiva: introduzir ação, conflitos, riscos, descobertas e consequências organicamente ligados ao mundo, não apenas caminhadas e passagem de tempo. Dramatizar as passagens, lugares e detalhes com imersão sensorial, tensão, reações e resolução concreta.",
+      "Ativar direção épica, eventos independentes, Observador quando pertinente, magia, combate e oportunidades de construção ou vínculos conforme causalidade e vontade do jogador; sem ameaças aleatórias obrigatórias, sem nerfs e sem decisões materiais não autorizadas.",
+      "Equipamento de assinatura de Elion: armadura de tecido flexível preto/dourado criada no cap001, e espada negra de dois gumes com guarda e detalhes dourados e bainha criada no cap013. Preferir e manter ambos em continuidade ao longo da história, particularmente combate e viagem, sem substituir arbitrariamente. Preservar escudo/bastão auxiliares; uso conforme contexto e escolha do jogador. Não inventar propriedade absoluta a partir de feitos limitados; não impor nerf.",
+      "Isekai épico vivido: dramatizar ação mágica, sensações, emoção, humor e consequências humanas, com demonstrações concretas dos poderes e equipamentos; preservar agência.",
+      "Arsenal de assinatura: manter armadura original e espada negra; acrescentar katana distinta, criada antes da saída de Orvald por declaração expressa do autor (adendo retrospectivo localizado, recuperada no cap016; não reescrever capítulos anteriores). Alternar armas conforme contexto; conservar equipamentos auxiliares e registrar feitos e localização.",
+      "Aura de protagonista: presença narrativa por postura, silêncio, olhar, humor, convicção e contraste com cenário; testemunhas reagem segundo personalidade, informação e interesse; nunca adesão automática, pontos de aura, intimidação sobrenatural gratuita ou sexto poder. Assinatura estética negro/dourado; efeitos mágicos visíveis somente se produzidos por artefato, técnica ou poder estabelecido. Símbolo pessoal diegético, se desejado, deve ter origem e significado aprovados; não confundir com marca de sabotagem.",
+      "Combate de fantasia cinematográfico: estabelecer espaço e objetivo, antecipar ameaça, encadear ação e reação, variar ritmo e escala sensorial, tornar visível a magia e seus efeitos; construir clímax legível e consequências; mostrar competência extraordinária de Elion sem nerfs, sem inflar inimigos ou duração artificialmente.",
+      "Usar artes existentes (Elementaria, Sigilografia, Cantaria Fônica, Teurgia de Guarda, Forja de Ecos etc.) com suporte, aprendizado, efeitos e testemunhos coerentes; distinguir manifestações de CREATION (exceção às leis) de magia convencional. Nenhuma técnica aprendida ou nova habilidade sem cena e autorização pertinente.",
+      "Referências externas apenas para linguagem de gênero e composição, sem copiar personagens, cenas, símbolos, sistemas ou poderes; tensão pode vir de proteger pessoas, mistério, ética e consequências, não de negar poder. Em descanso, permitir cotidiano significativo e acontecimentos autônomos causalmente ligados, sem batalha obrigatória.",
+      "Interpretar a decisão como intenção, escopo e condições; executar cadeia causal ordinária autorizada até objetivo concluído, mudança material de risco/objetivo ou decisão nova. Não presumir consentimento para compromisso relevante, revelação de CREATION, intimidade, rumo estratégico, gasto extraordinário, nova técnica ou ação irreversível. Ações menores coerentes não exigem confirmação. Jogador pode detalhar ou interromper.",
+      "Alternar compressão de rotina, ritmo natural, imersão/maravilhamento e intensidade épica. Referência flexível: dia comum 1 capítulo e 1 resposta; dia misto 1–2; aventura complexa 2–4 ou mais por necessidade dramática; viagem repetitiva pode abranger dias se autorizada e causalmente plausível. Não forçar passagem de dia, clímax, batalha ou limite rígido.",
+      "Enquadrar perto do momento relevante; condensar higiene, refeições, logística, trajetos, repetição e preparação, sem omitir gasto, descanso, tempo, deslocamento, aprendizado ou consequência relevante. Dramatizar encontros, beleza, diálogos, humor, emoção, magia, descobertas e combate. Vitória legítima pode ser fácil e feliz. Não simular burocracia como substituto de aventura.",
+      "Preservar HUD e abertura/encerramento da apresentação V2, com hora prospectiva plausível, calendário e local hierárquico; marcar mudanças de cenas relevantes, não cada gesto; não inventar minutos históricos. Registros técnicos discretos e separados da prosa.",
+      "Usar ficha completa, inventário e memória restaurada antes de gerar: valar funcional, Anel de Aprendizado, Armadura da Vontade, espadas distintas e técnicas aprendidas; sem nerf, onisciência, perda sem evidência ou sexto poder. Técnicas locais não são CREATION. Conservar pendências R1–R4 e distinguir relatos de observação.",
+      "Mundo avança causalmente com tempo ficcional: agendas NPC, relações, comércio, ecologia, oportunidades e conflitos sem obrigatoriedade. Não prender Elion em investigação não escolhida, nem converter todos os dias em crises. Permitir consequências positivas, repouso e maravilhamento.",
+      "Menu apenas em bifurcação material ou conclusão natural que devolva direção; quatro alternativas equilibradas + ação livre, sem opção dominante; não forçar menu se a intenção cobre o próximo passo. Nunca selecionar automaticamente menu atual. Aprovação editorial não é escolha narrativa.",
+      "Auditar antes da saída: intenção autorizada, intervalo temporal, avanço material, foco das cenas, alterações de inventário/conhecimento/relações/mundo, pendências, motivo de parada. Duas respostas só de preparativos ou mais de dois capítulos em dia comum acionam revisão editorial, sem encurtar cenas essenciais. Persistir prosa integral e deltas pela regra existente; não afirmar salvamento antes de readback.",
+      "Após três dias ficcionais completos de uso real, comparar capítulos por dia de início, intervenções quando mensuráveis, interrupções sem decisão material, avanço, densidade dramática e avaliação autoral. Metas são heurísticas, não garantia. Sem iniciar capítulo para testar."
+    ],
+    "preferred_equipment": {
+      "armor": {
+        "source": "cap001",
+        "description": "camisa interna, túnica negra, calças, botas, sobretudo de capuz com detalhes dourados discretos; tecido/couro flexíveis",
+        "observed": "cap014: resistiu a fragmentos de pedra e impacto do golem sem rasgo nem ferimento perceptível; Elion foi lançado e perdeu o ar momentaneamente; cap017: fragmentos de bronze ricochetearam, tecido inteiro, água encharcou roupas."
+      },
+      "sword": {
+        "source": "cap013",
+        "description": "espada negra de dois gumes, guarda e detalhes dourados, bainha negra, equilíbrio e fio extraordinário; nome próprio não definido",
+        "observed": "cap014: cortou granito, junta de bronze e aro luminoso, lâmina intacta; cap017: cortou peças e moldura de bronze do mecanismo, interrompendo suporte do encanto; intacta."
+      },
+      "continuity_note": "A fonte anterior confirma armadura cap001 e escudo/bastão cap011, não espada afiada anterior. A criação da espada é explicitamente narrada agora para cumprir intenção sem retroagir eventos. Adendo explícito do autor acrescenta katana anterior à partida; não altera criação da espada cap013.",
+      "katana": {
+        "source": "declaração autoral atual: criação anterior à partida de Orvald; lembrança e recuperação no cap016",
+        "description": "lâmina curva de fio claro, bainha escura, punho envolto em tecido negro; nome não definido",
+        "observed": "cap017: cortou corrente de bronze; sem dano visível."
+      }
+    },
+    "research": [
+      {
+        "url": "https://knowyourmeme.com/editorials/guides/what-is-aura-farming-the-viral-internet-slang-and-its-memes-explained",
+        "application": "presença e contraste; não pontuação"
+      },
+      {
+        "url": "https://www.theguardian.com/culture/2025/jun/06/explain-it-to-me-quickly-what-is-aura-farming-and-is-it-cool-or-cringe",
+        "application": "aura como presença na cultura de anime"
+      },
+      {
+        "url": "https://www.clipstudio.net/en/comics-manga/design-tips/",
+        "application": "antecipação, ação, reação, cenário e ritmo"
+      },
+      {
+        "url": "https://www.clipstudio.net/how-to-draw/archives/161982",
+        "application": "clareza e composição visual de duelos"
+      },
+      {
+        "url": "https://www.tappytoon.com/en/book/187",
+        "application": "referência de gênero e confronto com monstros"
+      },
+      {
+        "url": "https://tapas.io/series/tbate-comic/info",
+        "application": "fantasia de ação e reincarnação"
+      },
+      {
+        "url": "https://www.webtoons.com/en/action/omniscient-reader/list?title_no=2154",
+        "application": "agência e mundo em transformação"
+      }
+    ],
+    "scope": "Configuração editorial manual 1.5 ativa; base RC3/recovery, apresentação e cânone preservados; HEAD autoridade de retomada."
+  },
+  "previous_active_prompt": {
+    "file_id": "1Bgd00GG5C9KnUJWEIpf4I0-u4Add-oQL",
+    "sha256": "c04e8b2aa90b2909300e5618d61f072933b677cf5cd307e95ed091add626862d"
+  },
+  "recovery_overlay": {
+    "version": "5.0.0rc3-recovery-v1",
+    "file_id": "1uSBTCFtv9MYfy1Hg9ezuW6MS7QDOHilc",
+    "sha256": "f0b9b32a14a30c04caf4c10adbd45547465515a661f5dbfbf99c6f7e356221a1",
+    "base_engine_sha256": "41436bfc1759aa6c28ef2f6042e8c375bbe298d2d2f9e686b7e2f71d68d39685",
+    "github_branch": "engine/v5-rc3",
+    "github_commit": "14de6969ebc0b46bf0ea09b9cf2a2c7dbaa75e7e",
+    "changed_code": [
+      "src/eidoryn/operational.py"
+    ],
+    "test_file_id": "1WyusN5SoXiPkQ2ViovjHL3_258CbgeSi",
+    "test_sha256": "42f8bc6406e1688832349b1f76da11a88261480cc8979878e0824ce060edb271",
+    "test_results": "67 testes RC3 e 10 verificações locais de integração aprovados; sem homologação integral de produção",
+    "status": "ACTIVE_VALIDATED_OVERLAY"
+  },
+  "recovery_memory": {
+    "memory_file_id": "1urmw1044vLnez2OTivlXuioUgzWJ8ePS",
+    "memory_sha256": "28f6da1ee5e54971af4c562f06d7c0359684d51485afa13bdf90ce2528a594db",
+    "inventory_file_id": "16HmyWEQieuyQ6A5XERzJrGONtnOGXfaE",
+    "inventory_sha256": "a15f10baa077dc65c66ec2e04e9081119890e0b0ab043faa425f515270d5228b",
+    "source_file_id": "1WjvIAFdOkbcsvNR3-6wjId8TLQuZZJ6P",
+    "source_sha256": "27ef4aeccd82199e6e413c9a222802256a3d6ff85341769ab5c64af7d4036800",
+    "status": "ACTIVE_AUTHOR_AUTHORIZED_FACT_RECOVERY_ROUTE_CONFLICT_OPEN"
+  },
+  "previous_editorial_addendum": {
+    "version": "1.4",
+    "status": "AUTHOR_REQUESTED_MANUAL_EDITORIAL_ADDENDUM",
+    "head_authority": "HEAD.editorial_direction",
+    "sha256_logical": "05af190b723a0ed923ce101b42fa6f3e695caf5bbd6cf207206cfb2bdc0b6b93",
+    "rules": [
+      "Arsenal de assinatura: manter armadura original e espada negra; acrescentar katana distinta, criada antes da saída de Orvald por declaração expressa do autor (adendo retrospectivo localizado, recuperada no cap016; não reescrever capítulos anteriores). Alternar armas conforme contexto; conservar equipamentos auxiliares e registrar feitos e localização.",
+      "Aura de protagonista: presença narrativa por postura, silêncio, olhar, humor, convicção e contraste com cenário; testemunhas reagem segundo personalidade, informação e interesse; nunca adesão automática, pontos de aura, intimidação sobrenatural gratuita ou sexto poder. Assinatura estética negro/dourado; efeitos mágicos visíveis somente se produzidos por artefato, técnica ou poder estabelecido. Símbolo pessoal diegético, se desejado, deve ter origem e significado aprovados; não confundir com marca de sabotagem.",
+      "Combate de fantasia cinematográfico: estabelecer espaço e objetivo, antecipar ameaça, encadear ação e reação, variar ritmo e escala sensorial, tornar visível a magia e seus efeitos; construir clímax legível e consequências; mostrar competência extraordinária de Elion sem nerfs, sem inflar inimigos ou duração artificialmente.",
+      "Usar artes existentes (Elementaria, Sigilografia, Cantaria Fônica, Teurgia de Guarda, Forja de Ecos etc.) com suporte, aprendizado, efeitos e testemunhos coerentes; distinguir manifestações de CREATION (exceção às leis) de magia convencional. Nenhuma técnica aprendida ou nova habilidade sem cena e autorização pertinente.",
+      "Referências externas apenas para linguagem de gênero e composição, sem copiar personagens, cenas, símbolos, sistemas ou poderes; tensão pode vir de proteger pessoas, mistério, ética e consequências, não de negar poder. Em descanso, permitir cotidiano significativo e acontecimentos autônomos causalmente ligados, sem batalha obrigatória."
+    ],
+    "preferred_equipment": {
+      "armor": {
+        "source": "cap001",
+        "description": "camisa interna, túnica negra, calças, botas, sobretudo de capuz com detalhes dourados discretos; tecido/couro flexíveis",
+        "observed": "cap014: resistiu a fragmentos de pedra e impacto do golem sem rasgo nem ferimento perceptível; Elion foi lançado e perdeu o ar momentaneamente; cap017: fragmentos de bronze ricochetearam, tecido inteiro, água encharcou roupas."
+      },
+      "sword": {
+        "source": "cap013",
+        "description": "espada negra de dois gumes, guarda e detalhes dourados, bainha negra, equilíbrio e fio extraordinário; nome próprio não definido",
+        "observed": "cap014: cortou granito, junta de bronze e aro luminoso, lâmina intacta; cap017: cortou peças e moldura de bronze do mecanismo, interrompendo suporte do encanto; intacta."
+      },
+      "continuity_note": "A fonte anterior confirma armadura cap001 e escudo/bastão cap011, não espada afiada anterior. A criação da espada é explicitamente narrada agora para cumprir intenção sem retroagir eventos. Adendo explícito do autor acrescenta katana anterior à partida; não altera criação da espada cap013.",
+      "katana": {
+        "source": "declaração autoral atual: criação anterior à partida de Orvald; lembrança e recuperação no cap016",
+        "description": "lâmina curva de fio claro, bainha escura, punho envolto em tecido negro; nome não definido",
+        "observed": "cap017: cortou corrente de bronze; sem dano visível."
+      }
+    },
+    "research": [
+      {
+        "url": "https://knowyourmeme.com/editorials/guides/what-is-aura-farming-the-viral-internet-slang-and-its-memes-explained",
+        "application": "presença e contraste; não pontuação"
+      },
+      {
+        "url": "https://www.theguardian.com/culture/2025/jun/06/explain-it-to-me-quickly-what-is-aura-farming-and-is-it-cool-or-cringe",
+        "application": "aura como presença na cultura de anime"
+      },
+      {
+        "url": "https://www.clipstudio.net/en/comics-manga/design-tips/",
+        "application": "antecipação, ação, reação, cenário e ritmo"
+      },
+      {
+        "url": "https://www.clipstudio.net/how-to-draw/archives/161982",
+        "application": "clareza e composição visual de duelos"
+      },
+      {
+        "url": "https://www.tappytoon.com/en/book/187",
+        "application": "referência de gênero e confronto com monstros"
+      },
+      {
+        "url": "https://tapas.io/series/tbate-comic/info",
+        "application": "fantasia de ação e reincarnação"
+      },
+      {
+        "url": "https://www.webtoons.com/en/action/omniscient-reader/list?title_no=2154",
+        "application": "agência e mundo em transformação"
+      }
+    ],
+    "scope": "Configuração editorial ativa; pacote RC3 e commit preservados; não usar como cursor."
+  },
+  "rhythm_activation": {
+    "version": "1.5",
+    "status": "AUTHOR_APPROVED_ACTIVE_MANUAL_EDITORIAL_ADDENDUM",
+    "file_id": "1mELUPnbEdPHC9E9WlJZOKWehgfJxN0RF",
+    "file_name": "DIRETRIZ_NARRATIVA_1_5.json",
+    "sha256": "e6ed0f13aa0f9a8b574bc9b9725cd849afb8beed64575585327dee0dd4cfa146",
+    "logical_sha256": "a7fe24490ea7b5c2e809be98619f9e5356aa811f122999468b9359b26b125052",
+    "base_engine": "5.0.0rc3",
+    "effective_from": "cap025",
+    "approval_date": "2026-11-25",
+    "approval_literal": "Aprovado, aplicar a nova diretriz, avalie, pesquise, aplique, melhore, audite, teste e retorne com a aplicação oque mudou e oque ganhamos",
+    "test_report": {
+      "file_id": "1YdlpEG_sUY4f60WdWHtjNQ3qVuQWBMHk",
+      "sha256": "f489158f0217b94f857ef9458073f7825d6ac75d183cec42a4804ccc3659d7f4",
+      "scenario_passed": 13,
+      "full_rc3_suite_rerun": false,
+      "literary_longitudinal_validation": "PENDING_3_COMPLETED_FICTIONAL_DAYS"
+    },
+    "github": {
+      "branch": "engine/v5-rc3",
+      "commit": "f2f1ea8197f1330aefb8a11674bbe81cbe39b301",
+      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_5.json",
+      "prompt_path": "campaign/editorial/PROMPT_RETOMADA_RITMO_1_5.md",
+      "test_path": "campaign/editorial/AUDITORIA_RITMO_1_5_TESTES.json"
+    },
+    "backups": {
+      "head_file_id": "1BeN1yVbfJ5FzGJHDKzMgisCy_D0xAPzO",
+      "motor_file_id": "1Y1PD5mnBzm4eQ8K9tCZq2fEcNLWjP0jK",
+      "head_bytes_sha256": "2aebcfbdd55cc371f8baa68956739bfad3cbd8911a8f52c68a235d071397f0b2",
+      "motor_bytes_sha256": "5c9dec707147c4fc35eb762ea734ebef9aee24557c34bfc8b05e9bb426dc5f9c"
+    },
+    "canon_advanced": false,
+    "choice_executed": false,
+    "code_release_changed": false,
+    "wiki_changed": false
+  },
+  "historical_resume_at_install": {
+    "file_id": "1AxlW8r930hwjKMD21xYtdj7Jou-YSVtR",
+    "sha256": "6b3b05236c06b4c3b405283f30a9ab31f1a327217ed944c71e0f1c3862d94d2c",
+    "menu_file_id": "1_16SmH79wOrkdyj2Cz7QkKhLn9__0sqM",
+    "head_logical_sha256": "a3523034d00f642a1f701d1f28b0a3c4822b5d63005781647ae471a87c0180de"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "version": "1.4",
+  "status": "AUTHOR_REQUESTED_MANUAL_EDITORIAL_ADDENDUM",
+  "base_engine": "5.0.0rc3",
+  "author_feedback_literal": "Avançou pouco na história, precisamos de mais capítulos, não tão longos e nem tão curtos. Além disso, o design precisa melhorar e ser um padrão igual apresentou antes. Bem feito. Avalie isso, coloque no head pra seguirmos melhorando. Faça isso após isso continue.",
+  "evaluation": "cap005 parte 1 investiu em preparativos, sem partida; evitar repetição e menus prematuros.",
+  "rules": [
+    "Avançar materialmente a cada rodada conforme intenção autorizada; não confundir preparação com aventura.",
+    "Capítulos de extensão intermediária, com arcos de cena completos, sem quota rígida; vários capítulos por rodada quando coerente; capítulo não precisa equivaler a dia.",
+    "Comprimir rotinas repetitivas e transições; dramatizar descobertas, conflitos, relações, magia e consequências causais.",
+    "Não forçar menus a cada cena; pausar em decisão material ou mudança de intenção; quatro opções equilibradas e ação livre separada.",
+    "Design consistente: cabeçalho EIDORYN e livro; número/título do capítulo; HUD compacto com data, hora/período e localização hierárquica; divisores discretos, prosa legível, escolhas em cartões uniformes com oportunidade/risco/consequência; estado e recibo técnico compactos separados da ficção. Não usar imagens como evidência de cânone.",
+    "Preservar terceira pessoa próxima, gênero épico isekai, autonomia NPC, liberdade do jogador, poderes v4.2, isolamento de projeto e regras de persistência; não promover rascunhos automaticamente.",
+    "Narrar em terceira pessoa próxima a Elion, como romance vivido: dramatizar interações significativas por diálogo direto, gestos, pausas, percepções sensoriais, emoções e reação do mundo; evitar substituir conversas importantes por resumo. NPCs com vozes, objetivos e limites próprios; pensamentos de Elion coerentes com vontade autorizada.",
+    "Equilibrar avanço e densidade dramática; resumir apenas transições/rotinas, não a experiência central. Não transformar exploração em relatório ou tutorial.",
+    "Aventura efetiva: introduzir ação, conflitos, riscos, descobertas e consequências organicamente ligados ao mundo, não apenas caminhadas e passagem de tempo. Dramatizar as passagens, lugares e detalhes com imersão sensorial, tensão, reações e resolução concreta.",
+    "Ativar direção épica, eventos independentes, Observador quando pertinente, magia, combate e oportunidades de construção ou vínculos conforme causalidade e vontade do jogador; sem ameaças aleatórias obrigatórias, sem nerfs e sem decisões materiais não autorizadas.",
+    "Equipamento de assinatura de Elion: armadura de tecido flexível preto/dourado criada no cap001, e espada negra de dois gumes com guarda e detalhes dourados e bainha criada no cap013. Preferir e manter ambos em continuidade ao longo da história, particularmente combate e viagem, sem substituir arbitrariamente. Preservar escudo/bastão auxiliares; uso conforme contexto e escolha do jogador. Não inventar propriedade absoluta a partir de feitos limitados; não impor nerf.",
+    "Isekai épico vivido: dramatizar ação mágica, sensações, emoção, humor e consequências humanas, com demonstrações concretas dos poderes e equipamentos; preservar agência.",
+    "Arsenal de assinatura: manter armadura original e espada negra; acrescentar katana distinta, criada antes da saída de Orvald por declaração expressa do autor (adendo retrospectivo localizado, recuperada no cap016; não reescrever capítulos anteriores). Alternar armas conforme contexto; conservar equipamentos auxiliares e registrar feitos e localização.",
+    "Aura de protagonista: presença narrativa por postura, silêncio, olhar, humor, convicção e contraste com cenário; testemunhas reagem segundo personalidade, informação e interesse; nunca adesão automática, pontos de aura, intimidação sobrenatural gratuita ou sexto poder. Assinatura estética negro/dourado; efeitos mágicos visíveis somente se produzidos por artefato, técnica ou poder estabelecido. Símbolo pessoal diegético, se desejado, deve ter origem e significado aprovados; não confundir com marca de sabotagem.",
+    "Combate de fantasia cinematográfico: estabelecer espaço e objetivo, antecipar ameaça, encadear ação e reação, variar ritmo e escala sensorial, tornar visível a magia e seus efeitos; construir clímax legível e consequências; mostrar competência extraordinária de Elion sem nerfs, sem inflar inimigos ou duração artificialmente.",
+    "Usar artes existentes (Elementaria, Sigilografia, Cantaria Fônica, Teurgia de Guarda, Forja de Ecos etc.) com suporte, aprendizado, efeitos e testemunhos coerentes; distinguir manifestações de CREATION (exceção às leis) de magia convencional. Nenhuma técnica aprendida ou nova habilidade sem cena e autorização pertinente.",
+    "Referências externas apenas para linguagem de gênero e composição, sem copiar personagens, cenas, símbolos, sistemas ou poderes; tensão pode vir de proteger pessoas, mistério, ética e consequências, não de negar poder. Em descanso, permitir cotidiano significativo e acontecimentos autônomos causalmente ligados, sem batalha obrigatória."
+  ],
+  "current_player_intent": "Viajar sozinho, aprender caminhos, aventurar-se e conhecer o mundo.",
+  "review": "Avaliar a cada rodada avanço material, ritmo, legibilidade, continuidade, escolhas não executadas e integridade; ajustes incrementais.",
+  "previous_head_sha256": "778e70aa98880178cfb905f5d1df1c1c056842544040bccfc955cf5a045a4a62",
+  "scope": "Adendo editorial aplicado ao MOTOR_ATIVO e HEAD; sem nova release de código nem revisão canônica.",
+  "last_application": {
+    "chapter": "cap017",
+    "progress": "Katana recuperada, pouso e notícias de Serah, teurgia observada, resgate de Darel, mecanismo auxiliar desativado, manhã do dia 7 com carta ainda não lida.",
+    "canon_revision": 1
+  },
+  "additional_author_feedback_literal": "Precisamos narrar Elion interagindo com o mundo, com as pessoas falando, estamos falando de uma história em 3 pessoa sendo vivida, precisa ser sentida e narrada.",
+  "adventure_author_feedback_literal": "(Coloque aventura emocionante, não só faça o tempo passar, narre as passagens, lugares, detalhes, como se estivéssemos vivendo junto dele. Aumente a imersão da história. E também precisamos de ação, uma aventura sem ação e só uma caminhada bonita, precisamos começar a rodar tudo…)",
+  "equipment_author_feedback_literal": "Elion iria finalmente usar sua arma e armadura que invocará antes, e talvez descobrisse o quão afiada e poderosa seria.\n\nEssas são suas armas preferidas e devem ser usadas sempre na história. \n\nAlém disso, narra tudo em detalhes e com vida e emoção e fantasia incrível. Estamos vivendo um isekai",
+  "preferred_equipment": {
+    "armor": {
+      "source": "cap001",
+      "description": "camisa interna, túnica negra, calças, botas, sobretudo de capuz com detalhes dourados discretos; tecido/couro flexíveis",
+      "observed": "cap014: resistiu a fragmentos de pedra e impacto do golem sem rasgo nem ferimento perceptível; Elion foi lançado e perdeu o ar momentaneamente; cap017: fragmentos de bronze ricochetearam, tecido inteiro, água encharcou roupas."
+    },
+    "sword": {
+      "source": "cap013",
+      "description": "espada negra de dois gumes, guarda e detalhes dourados, bainha negra, equilíbrio e fio extraordinário; nome próprio não definido",
+      "observed": "cap014: cortou granito, junta de bronze e aro luminoso, lâmina intacta; cap017: cortou peças e moldura de bronze do mecanismo, interrompendo suporte do encanto; intacta."
+    },
+    "continuity_note": "A fonte anterior confirma armadura cap001 e escudo/bastão cap011, não espada afiada anterior. A criação da espada é explicitamente narrada agora para cumprir intenção sem retroagir eventos. Adendo explícito do autor acrescenta katana anterior à partida; não altera criação da espada cap013.",
+    "katana": {
+      "source": "declaração autoral atual: criação anterior à partida de Orvald; lembrança e recuperação no cap016",
+      "description": "lâmina curva de fio claro, bainha escura, punho envolto em tecido negro; nome não definido",
+      "observed": "cap017: cortou corrente de bronze; sem dano visível."
+    }
+  },
+  "combat_aura_author_feedback_literal": "Além da arma criada atual. Elion teria uma katana, que tinha feito antes de sair, que também usaria no futuro, e lembrava agora dela só.\n\nVamos de escolha 4.\n\nAs lutas precisam ter mais emoção, ser mais envolvente, fantástica. Precisamos ter magias, batalhas extraordinárias e pesquise o símbolo aura do protagonista, isso é um isekai, iguais os grandes manwhas que existem também. Melhore isso no motor e head além do que já temos.",
+  "research": [
+    {
+      "url": "https://knowyourmeme.com/editorials/guides/what-is-aura-farming-the-viral-internet-slang-and-its-memes-explained",
+      "application": "presença e contraste; não pontuação"
+    },
+    {
+      "url": "https://www.theguardian.com/culture/2025/jun/06/explain-it-to-me-quickly-what-is-aura-farming-and-is-it-cool-or-cringe",
+      "application": "aura como presença na cultura de anime"
+    },
+    {
+      "url": "https://www.clipstudio.net/en/comics-manga/design-tips/",
+      "application": "antecipação, ação, reação, cenário e ritmo"
+    },
+    {
+      "url": "https://www.clipstudio.net/how-to-draw/archives/161982",
+      "application": "clareza e composição visual de duelos"
+    },
+    {
+      "url": "https://www.tappytoon.com/en/book/187",
+      "application": "referência de gênero e confronto com monstros"
+    },
+    {
+      "url": "https://tapas.io/series/tbate-comic/info",
+      "application": "fantasia de ação e reincarnação"
+    },
+    {
+      "url": "https://www.webtoons.com/en/action/omniscient-reader/list?title_no=2154",
+      "application": "agência e mundo em transformação"
+    }
+  ]
+}

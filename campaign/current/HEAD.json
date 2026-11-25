@@ -1,0 +1,183 @@
+{
+  "schema": "eidoryn/github-head/1.0",
+  "authority": "github:LucasRodrigues013/eidoryn-engine@main",
+  "world_version": "4.2.0-preproduction",
+  "engine_version": "5.0.0rc3+recovery-v1+github-store.1",
+  "editorial_version": "1.5",
+  "revision": 1,
+  "checkpoint_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+  "last_committed_chapter": "cap001",
+  "drafts_not_canon": [
+    "cap002",
+    "cap003",
+    "cap004",
+    "cap005",
+    "cap006",
+    "cap007",
+    "cap008",
+    "cap009",
+    "cap010",
+    "cap011",
+    "cap012",
+    "cap013",
+    "cap014",
+    "cap015",
+    "cap016",
+    "cap017",
+    "cap018",
+    "cap019",
+    "cap020",
+    "cap021",
+    "cap022",
+    "cap023",
+    "cap024"
+  ],
+  "canonical": {
+    "checkpoint": {
+      "path": "checkpoints/09_CHECKPOINT_CANONICO.json",
+      "sha256": "40c9e8848f2d88fdcd20680cc97ee0543b6c911bad16c40395ce7228d49de206"
+    },
+    "state": {
+      "path": "checkpoints/03_ESTADO_DA_HISTORIA.json",
+      "sha256": "711c726a7c82cbd604a1de83b664eee32881f93e8da33bdb04da1f9e39b84779"
+    },
+    "chronicle": {
+      "path": "checkpoints/04_CRONICA_DE_EVENTOS.md",
+      "sha256": "50b762eecacb2f2719dd2b379eddefe94a95b14f6463d9a162b7d65b5ac7031c"
+    },
+    "confirmed_prose": {
+      "path": "campaign/confirmed/capitulo_cap001.md",
+      "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63"
+    },
+    "confirmed_events": {
+      "path": "campaign/confirmed/eventos_cap001.json",
+      "sha256": "d518045e49a9dc12414cc6b0bb6944c7f55f7d4b64ca2b3b54af2299572d3fe8"
+    },
+    "confirmed_manifest": {
+      "path": "campaign/confirmed/manifesto_cap001_rev001.json",
+      "sha256": "0ed89ec8114911496ece2439993941cf0312ddc6a172c50efa4b1ba84d935fa3"
+    },
+    "wiki": {
+      "path": "snapshots/EIDORYN_WIKI_ATLAS_VIVO_V4_3.html",
+      "sha256": "cbe2d3c38cd4e1aa2d75d7cc5ee3590ea5ad7bb8ee0ff8f367d1d3bef395380d"
+    }
+  },
+  "sources": {
+    "migration_head": {
+      "path": "campaign/migration/HEAD_DRIVE_1_5.json",
+      "sha256": "d26460bdfbd94727cf1e873a3d2c400730775dd0bb7c2bddacaecf0ba8212770"
+    },
+    "migration_motor": {
+      "path": "campaign/migration/MOTOR_DRIVE_1_5.json",
+      "sha256": "ce21d17b6c4dc7655bdea06be378090538616960bf087e7c57ee377d06cf4d54"
+    },
+    "world": {
+      "path": "campaign/canon/01_MUNDO_E_CANONE.md",
+      "sha256": "b2b017db44f88c279580f83dc470573c51e4a36384569fc8dd2cdee2558472e7"
+    },
+    "narration": {
+      "path": "campaign/canon/02_NARRACAO_E_PROTAGONISTA.md",
+      "sha256": "11eab4bb90b54542f6ac65ad62c712f5d95f0dac279c34fdd9e0bf9d69ceffeb"
+    },
+    "addendum": {
+      "path": "campaign/canon/07_ATUALIZACAO_PROJETO_V4_2.md",
+      "sha256": "d1405010808d44f0bc5bb5c2e09945fc29c6726e6a79d3e28a127ee0080c2837"
+    },
+    "power_contract": {
+      "path": "campaign/canon/08_CONTRATO_PODERES_V4_2.json",
+      "sha256": "4eede53a7f48c33f9867d6f19be7fcf93b8a71d2fce73dfcbe602b2f55e37369"
+    },
+    "scene_rules": {
+      "path": "campaign/canon/11_EXPERIENCIA_MUNDO_VIVO_V4_4.md",
+      "sha256": "9d375a6e1948a07b4ec2bc2e15626c8e49491366b7b94f515e0a1f4d91ae2f17"
+    },
+    "editorial": {
+      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_5.json",
+      "sha256": "e6ed0f13aa0f9a8b574bc9b9725cd849afb8beed64575585327dee0dd4cfa146"
+    },
+    "editorial_1_4": {
+      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_4.json",
+      "sha256": "be3e54f1fcfdcb85ec3ee0c76d34b943ce027a82551d0258925b5612abba8cd1"
+    },
+    "editorial_audit": {
+      "path": "campaign/editorial/RECIBO_ATIVACAO_RITMO_1_5.json",
+      "sha256": "5bf9cb6220f949d1a4c22598c052f41772a28f1454d1a22143c73bd5c5085a4a"
+    },
+    "recovery_memory": {
+      "path": "campaign/recovery/2026-11-24/MEMORIA_RESTAURADA_V1.json",
+      "sha256": "28f6da1ee5e54971af4c562f06d7c0359684d51485afa13bdf90ce2528a594db"
+    },
+    "inventory_baseline": {
+      "path": "campaign/recovery/2026-11-24/INVENTARIO_ELION_DIA7_V2.json",
+      "sha256": "a15f10baa077dc65c66ec2e04e9081119890e0b0ab043faa425f515270d5228b"
+    },
+    "recovery_source": {
+      "path": "campaign/recovery/2026-11-24/EIDORYN_CONVERSA_COMPLETA_E_CONTINUIDADE_V4_6.txt",
+      "sha256": "27ef4aeccd82199e6e413c9a222802256a3d6ff85341769ab5c64af7d4036800"
+    },
+    "atlas": {
+      "path": "eidoryn-engine/data/v46/regional_atlas_v46.json",
+      "sha256": "5a6b0c0b24053f30d10e07dd8b4b928c65408cbeab67d451e4648fae46675846"
+    },
+    "social_dossiers": {
+      "path": "eidoryn-engine/data/v46/social_dossiers_v46.json",
+      "sha256": "de5e4faecdcba03a8ab8c72760e33b75bf29ecae8fe7190af653c3c086cf93ba"
+    },
+    "causal_index": {
+      "path": "eidoryn-engine/data/v46/causal_index_cap004_v46.json",
+      "sha256": "2a68c9ce8b1369421c5e2a5290458e7bae3fd9b8f5bb8a5c6b14e88007d2ef4d"
+    },
+    "arcs": {
+      "path": "eidoryn-engine/data/v46/adventure_arcs.json",
+      "sha256": "b6f352c76b20a6fb59efae17a71f302b0ac6aa34a17954daab0c62ccdc9babfd"
+    },
+    "director_guide": {
+      "path": "docs/01_GUIA_DIRETOR_V4_6.md",
+      "sha256": "a74c6e4c1515c22b24f335a92fe0ad6b6a44fb1dc1ede26b2c2920131b452543"
+    },
+    "source_pdf": {
+      "path": "snapshots/EIDORYN - A SEXTA LEI.pdf",
+      "sha256": "3f2c813e8709e0922f0fec2b58d64146f4bd261cf42b485dacb3953ba5f874b4"
+    }
+  },
+  "resume_cursor": {
+    "classification": "DRAFT_NON_CANON",
+    "chapter": "cap024",
+    "last_scene": {
+      "scene_id": "cap024_scene04",
+      "title": "O povoado das três rodas",
+      "fictional_date": "24 de Brotar de 843",
+      "local_time": "12:30",
+      "location": "Quadro público de indicações, entrada, Povoado de Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Saudável, Armadura da Vontade e anel equipados; espadas guardadas; chegada confirmada, mapa pessoal atualizado; sem hospedagem contratada, sem encontro com Barek; aviso de Isera não confirmado; marca em aberto.",
+      "next_scene_not_started": true
+    },
+    "next_choice": null,
+    "index": {
+      "path": "campaign/drafts/INDICE_CAP024_DIA8.json",
+      "sha256": "73b1f854014ec596624ffc930d99162ba476978e7febe2be4e1c285cb3319847"
+    },
+    "continuity": {
+      "path": "campaign/drafts/CAP024_CONTINUIDADE.json",
+      "sha256": "7c9e4469c6c9ed50f02f7caf66991693c80101b1e7a6074b2a918944a8f66f75"
+    },
+    "menu": {
+      "path": "campaign/drafts/ESCOLHAS_CAP024_DIA8.json",
+      "sha256": "8ed325574f89cba0ff7482e9b419c6eb91340124897aa8f329b87b824038b61f"
+    },
+    "prose": {
+      "path": "campaign/drafts/CAP024_RASCUNHO.md",
+      "sha256": "c9ff79e8140b1a8a93e53325af8dc907697151fb6c57ce9b818d9ded420ae750"
+    }
+  },
+  "migration": {
+    "previous_head_sha256": "4dc193d3d6ebf28506e2d13df75797afc56e6ee5297125a6c67f3e4b0e4fe792",
+    "source_commit": "e00a41fa4503baeabc655d4d80251ead25c4ccb1",
+    "author_request": "GitHub único; salvar HEAD e história conforme capítulos gerados",
+    "legacy_drive_files": "históricos, sem leitura operacional futura",
+    "canon_advanced": false
+  },
+  "wiki_policy": "frozen unless explicit request",
+  "autosave": "submission-triggered; no spontaneous chat access",
+  "head_sha256": "79a66e60b1865ba6fc18656c38860b32d094e47fe6983ca0978cd94d8836e559"
+}

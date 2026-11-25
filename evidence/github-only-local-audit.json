@@ -1,0 +1,24 @@
+{
+  "status": "LOCAL_TESTS_PASSED",
+  "total_tests": 83,
+  "prior_rc3": 67,
+  "new_tests": 16,
+  "chapter": "cap024",
+  "revision": 1,
+  "head_sha256": "79a66e60b1865ba6fc18656c38860b32d094e47fe6983ca0978cd94d8836e559",
+  "baseline_commit": "e00a41fa4503baeabc655d4d80251ead25c4ccb1",
+  "checks": [
+    "complete 23 draft chain and 21 continuity snapshots plus cap005 partial",
+    "canonical checkpoint and mirrors unchanged",
+    "five powers contract, recovery inventory and R1–R4",
+    "new chapter in temp copy only, stale/duplicate/skip/wrong menu/promotion/pending/knowledge/time/tamper/receipt/idempotence tests",
+    "frozen legacy HEAD retained to preserve manifest"
+  ],
+  "limitations": [
+    "Remote Actions not yet verified at local test time",
+    "No ChatGPT internal message trigger; narrator explicitly submits inbox",
+    "Semantic continuity and prose still require editorial review",
+    "Canonical revision 1 locked; ratification not included",
+    "Python 3.13 legacy tests emit ResourceWarning for SQLite connection; passed"
+  ]
+}

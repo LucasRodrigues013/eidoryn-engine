@@ -1,0 +1,11 @@
+{
+  "schema": "eidoryn/chapter-submission/1.0",
+  "expected_head_sha256": "COPIAR HEAD.head_sha256 ATUAL",
+  "chapter": "capNNN",
+  "canon_promotion": false,
+  "choice": {"literal": "mensagem real do jogador", "source": "referência real disponível ou captura por operador", "receipt_type": "OPERATOR_CAPTURE_ONLY", "menu_sha256": "HEAD.resume_cursor.menu.sha256", "option": "id do menu ou free ou continue", "intent": "intenção literal/escopo"},
+  "prose": "texto integral UTF-8 do capítulo",
+  "snapshot": {"_instruction": "Copiar current_story integral do RESUME e atualizar com fatos narrados; preservar todos campos obrigatórios, listas cumulativas e base de inventário. Alterar chapter.id, title, fictional_calendar, narrative_day_index e last_scene. Manter status DRAFT_NON_CANON, base_canon_revision, base_checkpoint_logical_sha256, canon_advanced=false, prior_drafts_promoted=false; last_scene.next_scene_not_started=true. O motor calcula hashes e vínculo com capítulo anterior."},
+  "next_menu": {"status": "PROPOSTA_NAO_SELECIONADA", "selected": null, "free_action": true, "options": [{"id": "a", "intent": "intenção", "gain": "oportunidade", "risk": "risco", "consequence": "consequência"}, {"id": "b", "intent": "intenção distinta", "gain": "oportunidade distinta", "risk": "risco distinto", "consequence": "consequência distinta"}, {"id": "c", "intent": "terceira intenção", "gain": "terceira oportunidade", "risk": "terceiro risco", "consequence": "terceira consequência"}, {"id": "d", "intent": "quarta intenção", "gain": "quarta oportunidade", "risk": "quarto risco", "consequence": "quarta consequência"}]},
+  "audit": {"editorial_version": "1.5", "powers_preserved": true, "agency_preserved": true, "intent": "intenção autorizada", "time_interval": "intervalo", "material_progress": "avanço", "stop_reason": "motivo", "inventory_changes": [], "knowledge_changes": [], "relationship_changes": [], "world_changes": [], "resolved_threads": []}
+}

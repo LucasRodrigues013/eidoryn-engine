@@ -1,0 +1,468 @@
+{
+  "schema": "eidoryn/drive-head/1.0",
+  "authority": "Google Drive canonical checkpoint",
+  "revision": 1,
+  "status": "ACTIVE",
+  "world_version": "4.2.0-preproduction",
+  "checkpoint_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+  "last_committed_chapter": "cap001",
+  "drafts_not_canon": [
+    "cap002",
+    "cap003",
+    "cap004",
+    "cap005",
+    "cap006",
+    "cap007",
+    "cap008",
+    "cap009",
+    "cap010",
+    "cap011",
+    "cap012",
+    "cap013",
+    "cap014",
+    "cap015",
+    "cap016",
+    "cap017",
+    "cap018",
+    "cap019",
+    "cap020",
+    "cap021",
+    "cap022",
+    "cap023",
+    "cap024"
+  ],
+  "drive_root_folder_id": "1TH7Csh5T1lVchmI8L61r8MQIDpjq_i3f",
+  "checkpoint_folder_id": "1bsg6l4Ekr2T7mjrKOOwtK0xh9wMmGFr1",
+  "backup_folder_id": "1V6vVEPjBgj9rWlsWMQZoS9ut1GgYv3vr",
+  "wiki_edit_policy": "EXPLICIT_USER_REQUEST_ONLY",
+  "live_runtime": false,
+  "cross_chat_autosync": false,
+  "update_order": "HEAD_LAST_AFTER_VERIFIED_UPLOADS",
+  "notes": "Cap001 confirmado; cap002–024 rascunhos. Dia 8 12h30 em Três Moinhos. Teurgia de Guarda exercício elementar aprendido; foco devolvido. Partida e chegada realizadas, Barek não encontrado, aviso e perícia pendentes.",
+  "direct_files": {
+    "checkpoint": "1-k7QYuC3rg56B77D9CPQuBa7f7wRJmzr",
+    "state": "148rwkmitkEOrK-3U7muHv9VN6L-fKg7V",
+    "chronicle": "1dkshcmIynCALlz-lPXHbqLpzTROPDqTO",
+    "revision_backup": "1UTKkRe1FXX_T8e8fLx3yo34wIo71moMR",
+    "pending_cap1": "1HdDaDhCraR3kVnXhsvGHdtuuUyw4ODiZ",
+    "source_pdf": "1_hgyJs8urpaUk_zJf1hMBYmNSBOo6-nf",
+    "scene_rulebook": "1P3khXZrfejIP3ypm0WlhIMRK9ZS8csLe",
+    "project_prompt": "1AZEUhjNhS9npMb1TRWVn0II6WzvasKFY",
+    "wiki_snapshot": "1yDVd7aDt-dCnYdE31cdyM3CCAUUSsA3z",
+    "engine_release": "14aGyBl-Ur7ht--94RKQNHjDS2Q7YTP7i",
+    "test_report": "1NBoZLQvSh7DO8D99LIIGFAIJsXeXABt3",
+    "engine_manifest": "1jPiQS3dRYhSA7dCth9FSDs4aiLtBHxvO",
+    "confirmed_cap001": "1QCXDsxz3odYbFdQTn7QRidSgjoq741mw",
+    "events_cap001": "1sZUMmUAC2zJ4asYgnUIdpRxWTBN5ffiY",
+    "manifest_cap001": "1C7pfnt89hSg1tgQCeX7z1T1OnNQpSm5V"
+  },
+  "file_hashes": {
+    "checkpoint_bytes_sha256": "40c9e8848f2d88fdcd20680cc97ee0543b6c911bad16c40395ce7228d49de206",
+    "wiki_snapshot_sha256": "cbe2d3c38cd4e1aa2d75d7cc5ee3590ea5ad7bb8ee0ff8f367d1d3bef395380d",
+    "cap001_md_sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+    "cap001_events_sha256": "d518045e49a9dc12414cc6b0bb6944c7f55f7d4b64ca2b3b54af2299572d3fe8",
+    "state_bytes_sha256": "711c726a7c82cbd604a1de83b664eee32881f93e8da33bdb04da1f9e39b84779",
+    "chronicle_bytes_sha256": "50b762eecacb2f2719dd2b379eddefe94a95b14f6463d9a162b7d65b5ac7031c",
+    "backup_rev001_sha256": "40c9e8848f2d88fdcd20680cc97ee0543b6c911bad16c40395ce7228d49de206"
+  },
+  "deployment_status": "COMMITTED_VERIFIED_REV001",
+  "wiki_last_changed_by_this_release": false,
+  "engine_release_tests_passed": 89,
+  "engine_package_sha256": "b5ceb1b37069dc9d9660b3495776aaae6a65375fb15a105b73b30afa70933459",
+  "historical_draft_sources": [
+    "cap001-2026-11-10, integrado na revisão 001",
+    "09_REFERENCIAS/EIDORYN_JORNADA_PDF_2026-11-10.pdf"
+  ],
+  "save_protocol_version": "4.4.0",
+  "next_uncommitted_chapter": "cap002",
+  "last_canon_time": {
+    "year": 843,
+    "month": "Brotar",
+    "day": 17,
+    "period": "noite",
+    "place": "Hospedaria dos Dois Sinos"
+  },
+  "resume_cursor": {
+    "classification": "DRAFT_NON_CANON",
+    "chapter": "cap024",
+    "last_scene": {
+      "scene_id": "cap024_scene04",
+      "title": "O povoado das três rodas",
+      "fictional_date": "24 de Brotar de 843",
+      "local_time": "12:30",
+      "location": "Quadro público de indicações, entrada, Povoado de Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Saudável, Armadura da Vontade e anel equipados; espadas guardadas; chegada confirmada, mapa pessoal atualizado; sem hospedagem contratada, sem encontro com Barek; aviso de Isera não confirmado; marca em aberto.",
+      "next_scene_not_started": true
+    },
+    "index_file_id": "12MbGmwTLIMO-pHQJTn_kU-wY0IwISkQG",
+    "index_sha256": "73b1f854014ec596624ffc930d99162ba476978e7febe2be4e1c285cb3319847",
+    "continuity_file_id": "1vzppkyt2AW5_q6dZV_Uvd4366uyOIRCV",
+    "continuity_sha256": "7c9e4469c6c9ed50f02f7caf66991693c80101b1e7a6074b2a918944a8f66f75",
+    "menu_sha256": "8ed325574f89cba0ff7482e9b419c6eb91340124897aa8f329b87b824038b61f",
+    "next_choice": null,
+    "menu_file_id": "1MRxFYXQTtDZLJwh64S2CVk-NiDUDVR3z",
+    "prompt_file_id": "1IIYM7WdmpDYLkQoii8vSeudxVVHec1uc",
+    "prompt_sha256": "b002bcdfe33cf37154afda24f71a9ebbcb5bb44b1965b3a02c02bd77bb3ec690"
+  },
+  "editorial_version": "5.0.0rc3",
+  "metadata_update": "Diretriz editorial 1.5 aprovada, aplicação prospectiva a partir de cap025; atualização de ponteiros editoriais, sem escolha, sem revisão de história.",
+  "editorial_direction": {
+    "version": "1.5",
+    "status": "AUTHOR_APPROVED_ACTIVE_MANUAL_EDITORIAL_ADDENDUM",
+    "base_engine": "5.0.0rc3",
+    "author_feedback_literal": "Avançou pouco na história, precisamos de mais capítulos, não tão longos e nem tão curtos. Além disso, o design precisa melhorar e ser um padrão igual apresentou antes. Bem feito. Avalie isso, coloque no head pra seguirmos melhorando. Faça isso após isso continue.",
+    "evaluation": "cap005 parte 1 investiu em preparativos, sem partida; evitar repetição e menus prematuros.",
+    "rules": [
+      "Avançar materialmente a cada rodada conforme intenção autorizada; não confundir preparação com aventura.",
+      "Capítulos de extensão intermediária, com arcos de cena completos, sem quota rígida; vários capítulos por rodada quando coerente; capítulo não precisa equivaler a dia.",
+      "Comprimir rotinas repetitivas e transições; dramatizar descobertas, conflitos, relações, magia e consequências causais.",
+      "Não forçar menus a cada cena; pausar em decisão material ou mudança de intenção; quatro opções equilibradas e ação livre separada.",
+      "Design consistente: cabeçalho EIDORYN e livro; número/título do capítulo; HUD compacto com data, hora/período e localização hierárquica; divisores discretos, prosa legível, escolhas em cartões uniformes com oportunidade/risco/consequência; estado e recibo técnico compactos separados da ficção. Não usar imagens como evidência de cânone.",
+      "Preservar terceira pessoa próxima, gênero épico isekai, autonomia NPC, liberdade do jogador, poderes v4.2, isolamento de projeto e regras de persistência; não promover rascunhos automaticamente.",
+      "Narrar em terceira pessoa próxima a Elion, como romance vivido: dramatizar interações significativas por diálogo direto, gestos, pausas, percepções sensoriais, emoções e reação do mundo; evitar substituir conversas importantes por resumo. NPCs com vozes, objetivos e limites próprios; pensamentos de Elion coerentes com vontade autorizada.",
+      "Equilibrar avanço e densidade dramática; resumir apenas transições/rotinas, não a experiência central. Não transformar exploração em relatório ou tutorial.",
+      "Aventura efetiva: introduzir ação, conflitos, riscos, descobertas e consequências organicamente ligados ao mundo, não apenas caminhadas e passagem de tempo. Dramatizar as passagens, lugares e detalhes com imersão sensorial, tensão, reações e resolução concreta.",
+      "Ativar direção épica, eventos independentes, Observador quando pertinente, magia, combate e oportunidades de construção ou vínculos conforme causalidade e vontade do jogador; sem ameaças aleatórias obrigatórias, sem nerfs e sem decisões materiais não autorizadas.",
+      "Equipamento de assinatura de Elion: armadura de tecido flexível preto/dourado criada no cap001, e espada negra de dois gumes com guarda e detalhes dourados e bainha criada no cap013. Preferir e manter ambos em continuidade ao longo da história, particularmente combate e viagem, sem substituir arbitrariamente. Preservar escudo/bastão auxiliares; uso conforme contexto e escolha do jogador. Não inventar propriedade absoluta a partir de feitos limitados; não impor nerf.",
+      "Isekai épico vivido: dramatizar ação mágica, sensações, emoção, humor e consequências humanas, com demonstrações concretas dos poderes e equipamentos; preservar agência.",
+      "Arsenal de assinatura: manter armadura original e espada negra; acrescentar katana distinta, criada antes da saída de Orvald por declaração expressa do autor (adendo retrospectivo localizado, recuperada no cap016; não reescrever capítulos anteriores). Alternar armas conforme contexto; conservar equipamentos auxiliares e registrar feitos e localização.",
+      "Aura de protagonista: presença narrativa por postura, silêncio, olhar, humor, convicção e contraste com cenário; testemunhas reagem segundo personalidade, informação e interesse; nunca adesão automática, pontos de aura, intimidação sobrenatural gratuita ou sexto poder. Assinatura estética negro/dourado; efeitos mágicos visíveis somente se produzidos por artefato, técnica ou poder estabelecido. Símbolo pessoal diegético, se desejado, deve ter origem e significado aprovados; não confundir com marca de sabotagem.",
+      "Combate de fantasia cinematográfico: estabelecer espaço e objetivo, antecipar ameaça, encadear ação e reação, variar ritmo e escala sensorial, tornar visível a magia e seus efeitos; construir clímax legível e consequências; mostrar competência extraordinária de Elion sem nerfs, sem inflar inimigos ou duração artificialmente.",
+      "Usar artes existentes (Elementaria, Sigilografia, Cantaria Fônica, Teurgia de Guarda, Forja de Ecos etc.) com suporte, aprendizado, efeitos e testemunhos coerentes; distinguir manifestações de CREATION (exceção às leis) de magia convencional. Nenhuma técnica aprendida ou nova habilidade sem cena e autorização pertinente.",
+      "Referências externas apenas para linguagem de gênero e composição, sem copiar personagens, cenas, símbolos, sistemas ou poderes; tensão pode vir de proteger pessoas, mistério, ética e consequências, não de negar poder. Em descanso, permitir cotidiano significativo e acontecimentos autônomos causalmente ligados, sem batalha obrigatória.",
+      "Interpretar a decisão como intenção, escopo e condições; executar cadeia causal ordinária autorizada até objetivo concluído, mudança material de risco/objetivo ou decisão nova. Não presumir consentimento para compromisso relevante, revelação de CREATION, intimidade, rumo estratégico, gasto extraordinário, nova técnica ou ação irreversível. Ações menores coerentes não exigem confirmação. Jogador pode detalhar ou interromper.",
+      "Alternar compressão de rotina, ritmo natural, imersão/maravilhamento e intensidade épica. Referência flexível: dia comum 1 capítulo e 1 resposta; dia misto 1–2; aventura complexa 2–4 ou mais por necessidade dramática; viagem repetitiva pode abranger dias se autorizada e causalmente plausível. Não forçar passagem de dia, clímax, batalha ou limite rígido.",
+      "Enquadrar perto do momento relevante; condensar higiene, refeições, logística, trajetos, repetição e preparação, sem omitir gasto, descanso, tempo, deslocamento, aprendizado ou consequência relevante. Dramatizar encontros, beleza, diálogos, humor, emoção, magia, descobertas e combate. Vitória legítima pode ser fácil e feliz. Não simular burocracia como substituto de aventura.",
+      "Preservar HUD e abertura/encerramento da apresentação V2, com hora prospectiva plausível, calendário e local hierárquico; marcar mudanças de cenas relevantes, não cada gesto; não inventar minutos históricos. Registros técnicos discretos e separados da prosa.",
+      "Usar ficha completa, inventário e memória restaurada antes de gerar: valar funcional, Anel de Aprendizado, Armadura da Vontade, espadas distintas e técnicas aprendidas; sem nerf, onisciência, perda sem evidência ou sexto poder. Técnicas locais não são CREATION. Conservar pendências R1–R4 e distinguir relatos de observação.",
+      "Mundo avança causalmente com tempo ficcional: agendas NPC, relações, comércio, ecologia, oportunidades e conflitos sem obrigatoriedade. Não prender Elion em investigação não escolhida, nem converter todos os dias em crises. Permitir consequências positivas, repouso e maravilhamento.",
+      "Menu apenas em bifurcação material ou conclusão natural que devolva direção; quatro alternativas equilibradas + ação livre, sem opção dominante; não forçar menu se a intenção cobre o próximo passo. Nunca selecionar automaticamente menu atual. Aprovação editorial não é escolha narrativa.",
+      "Auditar antes da saída: intenção autorizada, intervalo temporal, avanço material, foco das cenas, alterações de inventário/conhecimento/relações/mundo, pendências, motivo de parada. Duas respostas só de preparativos ou mais de dois capítulos em dia comum acionam revisão editorial, sem encurtar cenas essenciais. Persistir prosa integral e deltas pela regra existente; não afirmar salvamento antes de readback.",
+      "Após três dias ficcionais completos de uso real, comparar capítulos por dia de início, intervenções quando mensuráveis, interrupções sem decisão material, avanço, densidade dramática e avaliação autoral. Metas são heurísticas, não garantia. Sem iniciar capítulo para testar."
+    ],
+    "current_player_intent": "Viajar sozinho, aprender caminhos, aventurar-se e conhecer o mundo.",
+    "review": "Avaliar a cada rodada avanço material, ritmo, legibilidade, continuidade, escolhas não executadas e integridade; ajustes incrementais.",
+    "previous_head_sha256": "60d6bc5fc0908493c101a4d5cb24a59020d705f9e384a2f635b93bf39c902a89",
+    "scope": "Ativação editorial prospectiva a partir de cap025; preserva RC3, Recovery V1, apresentação V2, poderes, checkpoint e rascunhos. Não constitui autorização de ação ficcional nem release de código.",
+    "last_application": {
+      "chapter": "cap024",
+      "status": "BASE_PRESERVADA_NOVA_DIRETRIZ_AINDA_NAO_EXERCITADA_EM_CAMPANHA",
+      "canon_revision": 1
+    },
+    "additional_author_feedback_literal": "Precisamos narrar Elion interagindo com o mundo, com as pessoas falando, estamos falando de uma história em 3 pessoa sendo vivida, precisa ser sentida e narrada.",
+    "adventure_author_feedback_literal": "(Coloque aventura emocionante, não só faça o tempo passar, narre as passagens, lugares, detalhes, como se estivéssemos vivendo junto dele. Aumente a imersão da história. E também precisamos de ação, uma aventura sem ação e só uma caminhada bonita, precisamos começar a rodar tudo…)",
+    "equipment_author_feedback_literal": "Elion iria finalmente usar sua arma e armadura que invocará antes, e talvez descobrisse o quão afiada e poderosa seria.\n\nEssas são suas armas preferidas e devem ser usadas sempre na história. \n\nAlém disso, narra tudo em detalhes e com vida e emoção e fantasia incrível. Estamos vivendo um isekai",
+    "preferred_equipment": {
+      "armor": {
+        "source": "cap001",
+        "description": "camisa interna, túnica negra, calças, botas, sobretudo de capuz com detalhes dourados discretos; tecido/couro flexíveis",
+        "observed": "cap014: resistiu a fragmentos de pedra e impacto do golem sem rasgo nem ferimento perceptível; Elion foi lançado e perdeu o ar momentaneamente; cap017: fragmentos de bronze ricochetearam, tecido inteiro, água encharcou roupas."
+      },
+      "sword": {
+        "source": "cap013",
+        "description": "espada negra de dois gumes, guarda e detalhes dourados, bainha negra, equilíbrio e fio extraordinário; nome próprio não definido",
+        "observed": "cap014: cortou granito, junta de bronze e aro luminoso, lâmina intacta; cap017: cortou peças e moldura de bronze do mecanismo, interrompendo suporte do encanto; intacta."
+      },
+      "continuity_note": "A fonte anterior confirma armadura cap001 e escudo/bastão cap011, não espada afiada anterior. A criação da espada é explicitamente narrada agora para cumprir intenção sem retroagir eventos. Adendo explícito do autor acrescenta katana anterior à partida; não altera criação da espada cap013.",
+      "katana": {
+        "source": "declaração autoral atual: criação anterior à partida de Orvald; lembrança e recuperação no cap016",
+        "description": "lâmina curva de fio claro, bainha escura, punho envolto em tecido negro; nome não definido",
+        "observed": "cap017: cortou corrente de bronze; sem dano visível."
+      }
+    },
+    "combat_aura_author_feedback_literal": "Além da arma criada atual. Elion teria uma katana, que tinha feito antes de sair, que também usaria no futuro, e lembrava agora dela só.\n\nVamos de escolha 4.\n\nAs lutas precisam ter mais emoção, ser mais envolvente, fantástica. Precisamos ter magias, batalhas extraordinárias e pesquise o símbolo aura do protagonista, isso é um isekai, iguais os grandes manwhas que existem também. Melhore isso no motor e head além do que já temos.",
+    "research": [
+      {
+        "url": "https://knowyourmeme.com/editorials/guides/what-is-aura-farming-the-viral-internet-slang-and-its-memes-explained",
+        "application": "presença e contraste; não pontuação"
+      },
+      {
+        "url": "https://www.theguardian.com/culture/2025/jun/06/explain-it-to-me-quickly-what-is-aura-farming-and-is-it-cool-or-cringe",
+        "application": "aura como presença na cultura de anime"
+      },
+      {
+        "url": "https://www.clipstudio.net/en/comics-manga/design-tips/",
+        "application": "antecipação, ação, reação, cenário e ritmo"
+      },
+      {
+        "url": "https://www.clipstudio.net/how-to-draw/archives/161982",
+        "application": "clareza e composição visual de duelos"
+      },
+      {
+        "url": "https://www.tappytoon.com/en/book/187",
+        "application": "referência de gênero e confronto com monstros"
+      },
+      {
+        "url": "https://tapas.io/series/tbate-comic/info",
+        "application": "fantasia de ação e reincarnação"
+      },
+      {
+        "url": "https://www.webtoons.com/en/action/omniscient-reader/list?title_no=2154",
+        "application": "agência e mundo em transformação"
+      }
+    ],
+    "previous_direction_version": "1.4",
+    "previous_direction_bytes_sha256": "be3e54f1fcfdcb85ec3ee0c76d34b943ce027a82551d0258925b5612abba8cd1",
+    "approval_literal": "Aprovado, aplicar a nova diretriz, avalie, pesquise, aplique, melhore, audite, teste e retorne com a aplicação oque mudou e oque ganhamos",
+    "approval_date": "2026-11-25",
+    "rhythm_policy": {
+      "modes": [
+        "COMPRESSAO",
+        "NATURAL",
+        "IMERSAO",
+        "EPICO"
+      ],
+      "default_daily_chapters": {
+        "ordinary": 1,
+        "mixed": [
+          1,
+          2
+        ],
+        "complex": [
+          2,
+          4
+        ]
+      },
+      "hard_cap": false,
+      "continue_if": [
+        "intent_covers",
+        "routine_or_relevant_scene",
+        "no_material_new_decision"
+      ],
+      "stop_if": [
+        "material_new_decision",
+        "material_risk_change",
+        "natural_completion",
+        "explicit_stop"
+      ],
+      "review_if": {
+        "consecutive_preparation_only": 2,
+        "ordinary_day_chapters_gt": 2
+      },
+      "review_after_completed_fictional_days": 3,
+      "fictional_cursor_preserved": "cap024_scene04",
+      "next_application": "cap025",
+      "no_story_choice": true
+    },
+    "research_1_5": [
+      {
+        "url": "https://thealexandrian.net/wordpress/31509/roleplaying-games/the-art-of-pacing",
+        "application": "Escolhas significativas e compressão de intervalos."
+      },
+      {
+        "url": "https://thealexandrian.net/wordpress/31520/roleplaying-games/the-art-of-pacing-part-2-scene-framing",
+        "application": "Enquadramento de cenas relevantes."
+      },
+      {
+        "url": "https://fate-srd.com/fate-core/defining-scenes",
+        "application": "Competência, proatividade, drama."
+      },
+      {
+        "url": "https://writingexcuses.com/writing-excuses-10-32-how-do-i-control-the-speed-of-the-story/",
+        "application": "Densidade e velocidade variável; destacar momentos importantes."
+      }
+    ]
+  },
+  "head_sha256": "4dc193d3d6ebf28506e2d13df75797afc56e6ee5297125a6c67f3e4b0e4fe792",
+  "active_editorial_addendum": {
+    "version": "1.5",
+    "file_id": "1mELUPnbEdPHC9E9WlJZOKWehgfJxN0RF",
+    "sha256": "e6ed0f13aa0f9a8b574bc9b9725cd849afb8beed64575585327dee0dd4cfa146",
+    "logical_sha256": "a7fe24490ea7b5c2e809be98619f9e5356aa811f122999468b9359b26b125052",
+    "motor_file_id": "1J6YpC0D-SKex23lXq4_iAdfkaj4ZecEd",
+    "motor_bytes_sha256": "ce21d17b6c4dc7655bdea06be378090538616960bf087e7c57ee377d06cf4d54"
+  },
+  "inventory_reconciliation": {
+    "file_id": "16HmyWEQieuyQ6A5XERzJrGONtnOGXfaE",
+    "file_name": "INVENTARIO_ELION_DIA7_V2.json",
+    "sha256": "a15f10baa077dc65c66ec2e04e9081119890e0b0ab043faa425f515270d5228b",
+    "basis_chapter": "cap017",
+    "fictional_date": "23 Brotar 843 manhã dia 7",
+    "status": "ACTIVE_RECOVERED_FACTS_WITH_ROUTE_CONFLICT",
+    "previous": {
+      "file_id": "1gJfCDGWTEsClzzulNGgDiv-y9cgkss3L",
+      "sha256": "61861b6e9eb3fe99558c614e54cd5bfece99a0dfaa652bd9041bbf82847a28a2",
+      "basis_chapter": "cap017",
+      "fictional_date": "23 de Brotar de 843, manhã, dia 7",
+      "status": "DERIVED_CONTINUITY_NOT_CANON_PROMOTION",
+      "previous_head_sha256": "553dfc338bb61680f05e9593f16ce6ff0d8b0fc617b6941906709cfa1a9c4db4",
+      "backup_file_id": "1ESebb6Be_3xIapgCnDZq2B5zWg_W6Tfs",
+      "operation": "Consultar registro de inventário a cada retomada, reconciliar mudanças posteriores com prosa e continuidade; preservar incertezas; não alterar capítulos anteriores."
+    }
+  },
+  "recovery_addendum": {
+    "status": "ACTIVE_AUTHOR_AUTHORIZED_FACT_RECOVERY_ROUTE_CONFLICT_OPEN",
+    "memory_file_id": "1urmw1044vLnez2OTivlXuioUgzWJ8ePS",
+    "memory_file_name": "MEMORIA_RESTAURADA_V1.json",
+    "memory_sha256": "28f6da1ee5e54971af4c562f06d7c0359684d51485afa13bdf90ce2528a594db",
+    "inventory_file_id": "16HmyWEQieuyQ6A5XERzJrGONtnOGXfaE",
+    "inventory_sha256": "a15f10baa077dc65c66ec2e04e9081119890e0b0ab043faa425f515270d5228b",
+    "source_file_id": "1WjvIAFdOkbcsvNR3-6wjId8TLQuZZJ6P",
+    "source_file_name": "EIDORYN_CONVERSA_COMPLETA_E_CONTINUIDADE_V4_6.txt",
+    "source_sha256": "27ef4aeccd82199e6e413c9a222802256a3d6ff85341769ab5c64af7d4036800",
+    "original_cap005_file_id": "1WCV_1Fo1LmSm4a-5lfnp5rLft4EfsIYL",
+    "original_cap006_file_id": "1VGUNQo5mcLFZaXsL-KdLPgd9Ida23Gyi",
+    "active_prose_file_id": "1N7A2WM3e4e46-JrVIe-0sMCNIuut26Gn",
+    "active_prose_sha256": "904520a8bce30127180b16688dfd705815dc428bd2177bc300e0b1d706612aca",
+    "github_branch": "engine/v5-rc3",
+    "github_recovery_commit": "14de6969ebc0b46bf0ea09b9cf2a2c7dbaa75e7e",
+    "github_path": "campaign/recovery/2026-11-24",
+    "backup_head_file_id": "169-BhMl2UNgZHNlSPKg8MU1RwOdTlGYO",
+    "backup_motor_file_id": "1I00tAiw8mPNxkOqEF63UuhcNtjs1orc6",
+    "policy": "Fatos compatíveis e capacidades recuperados por autorização do autor; conflito cronológico aberto. Consultar memória e inventário antes de narrar; aplicar eventos posteriores; não promover capítulos inteiros nem fundir rotas automaticamente.",
+    "overlay": {
+      "version": "5.0.0rc3-recovery-v1",
+      "file_id": "1uSBTCFtv9MYfy1Hg9ezuW6MS7QDOHilc",
+      "sha256": "f0b9b32a14a30c04caf4c10adbd45547465515a661f5dbfbf99c6f7e356221a1",
+      "base_engine_sha256": "41436bfc1759aa6c28ef2f6042e8c375bbe298d2d2f9e686b7e2f71d68d39685",
+      "github_branch": "engine/v5-rc3",
+      "github_commit": "14de6969ebc0b46bf0ea09b9cf2a2c7dbaa75e7e",
+      "changed_code": [
+        "src/eidoryn/operational.py"
+      ],
+      "test_file_id": "1WyusN5SoXiPkQ2ViovjHL3_258CbgeSi",
+      "test_sha256": "42f8bc6406e1688832349b1f76da11a88261480cc8979878e0824ce060edb271",
+      "test_results": "67 testes RC3 e 10 verificações locais de integração aprovados; sem homologação integral de produção",
+      "status": "ACTIVE_VALIDATED_OVERLAY"
+    },
+    "prompt": {
+      "file_id": "1Bgd00GG5C9KnUJWEIpf4I0-u4Add-oQL",
+      "sha256": "c04e8b2aa90b2909300e5618d61f072933b677cf5cd307e95ed091add626862d"
+    }
+  },
+  "last_session_backup_file_id": "1GjSHZQ4G79DNyOvc2RPyIkXylV35iP7c",
+  "presentation_addendum": {
+    "version": "1.0",
+    "status": "ACTIVE_AUTHOR_REQUESTED_PRESENTATION_ONLY",
+    "previous_head_sha256": "ca11d66cced5b0f6c5279e76f9b80bb5bb5c6dea996b6cb9389641c4ffd90c36",
+    "basis_chapter": "cap018",
+    "author_feedback": "Recuperamos e melhorou a história, mas o design é a forma de mostrar precisa continuar Evoluindo, a forma nova era melhor no design de colocar a história pro leitor.",
+    "author_reference": "✦ LIVRO I ✦ / EIDORYN / A SEXTA LEI / O Viajante que Não Foi Prometido / 22 de Brotar, 843 · Primavera · Dia 6 / Ildara › Valemir › Posto dos canais / A noite dos sobreviventes / Capítulo 16 — A espada esquecida / 17h36 · Posto de vigia dos canais / Valemir",
+    "rules": [
+      "Aplicar em cada retomada juntamente com editorial_direction 1.4 e recovery_addendum, sem substituir suas regras.",
+      "Abertura centralizada em estilo livro: ✦ LIVRO I ✦, EIDORYN em destaque, A SEXTA LEI, subtítulo em itálico, ornamento discreto negro/dourado adaptado ao tema.",
+      "Faixa compacta de data (dia de mês, ano), estação e dia de jornada, seguida de hierarquia continente › região › local.",
+      "Título de arco ou cena antes de Capítulo N — título, número arábico, horário narrado ou período se desconhecido, local e região; não inventar horários.",
+      "Prosa fluida de romance, sem cartões excessivos ou relatórios no meio da narrativa; cartas e documentos diegéticos em destaque; separadores ornamentais entre cenas.",
+      "Quatro alternativas equilibradas com título, intenção, oportunidade e risco, ação livre separada. Estado compacto e recibo técnico ao final, sem interromper leitura.",
+      "Refazer apresentação não implica nova ação, alteração de prosa arquivada, promoção canônica ou alteração de menu. Evoluir layout com feedback; manter legibilidade móvel."
+    ],
+    "application": "Reapresentação cap018 sem mudar eventos, menu ou inventário; título de arco editorial A manhã depois da tempestade."
+  },
+  "presentation_v2": {
+    "version": "2.0",
+    "status": "ACTIVE_AUTHOR_REQUESTED",
+    "previous_head_sha256": "9bfd66a7077fce2bc270a260ae1f111367c4783e0efeb9edcf21146520344592",
+    "author_feedback": "Refaça. Quero ver data e hora, local, região e cidade; abertura e encerramento; guardar integralmente os episódios em drafts no GitHub de forma autônoma.",
+    "rules": [
+      "Preservar presentation_addendum V1, editorial_direction 1.4 e recovery_addendum.",
+      "Toda rodada e capítulo: cabeçalho de livro, data, estação, dia de jornada, hora HHhMM, continente, região, cidade/localidade, local exato. Repetir marcações na mudança de cena e no encerramento; o último quadro é o ponto de retomada.",
+      "Definir horas ficcionais prospectivamente conforme duração e cronologia; não atribuir retrospectivamente como se fossem fatos recuperados. Se faltarem dados históricos, distinguir âncora editorial de evidência; cidade desconhecida = não identificada, não inventar jurisdição.",
+      "A cada rodada narrativa arquivar prosa integral individual em Markdown, continuidade, menu, índice e controles no Drive e GitHub; conferir hashes e leitura antes de declarar salvo; manter HEAD por último. Não promover cânone nem alterar prosa prévia ao salvar.",
+      "Ação autônoma durante cada rodada com ferramentas autorizadas; sem execução em segundo plano, sem sincronização automática de chats. Falhas devem ser declaradas e retomadas na próxima sessão."
+    ],
+    "current_clock": {
+      "chapter": "cap024",
+      "status": "NARRATED_PROSPECTIVELY",
+      "date": "24 de Brotar de 843",
+      "season": "Primavera",
+      "day": 8,
+      "continent": "Ildara",
+      "region": "Valemir",
+      "city": "Três Moinhos (povoado)",
+      "opening": {
+        "date": "23 de Brotar de 843",
+        "time": "15:00",
+        "place": "Pátio principal junto à ponte, posto dos canais"
+      },
+      "closing": {
+        "date": "24 de Brotar de 843",
+        "time": "12:30",
+        "place": "Quadro público de indicações, Três Moinhos"
+      },
+      "resume_rule": "Retomar 12h30 de 24 Brotar, sem executar menu antecipadamente."
+    },
+    "github_timing_path": "campaign/drafts/CAP018_APRESENTACAO_V2.json",
+    "github_timing_sha256": "f2542c65e2bfb6352f4292d75a13001647661d5080af128936f294a1dbdeb75c",
+    "previous_clock": {
+      "chapter": "cap022",
+      "status": "NARRATED_PROSPECTIVELY",
+      "date": "23 de Brotar de 843",
+      "season": "Primavera",
+      "day": 7,
+      "continent": "Ildara",
+      "region": "Valemir",
+      "city": null,
+      "opening": {
+        "time": "10:35",
+        "place": "Pátio principal, mureta junto ao canal"
+      },
+      "closing": {
+        "time": "15:00",
+        "place": "Pátio principal, junto à ponte"
+      },
+      "resume_rule": "Retomar 15h00 de 23 Brotar, sem executar menu antecipadamente."
+    }
+  },
+  "github_draft_mirror": {
+    "status": "VERIFIED_DRAFT_CHAIN_THROUGH_CAP024",
+    "repository": "LucasRodrigues013/eidoryn-engine",
+    "branch": "engine/v5-rc3",
+    "folder": "campaign/drafts",
+    "verified_draft_commit": "489db97d669f9ef77c6c3aacaca44e60225bb348",
+    "verified_tree": "4c8330d9cbc67fce9f4854e93e8de51170806bb6",
+    "chapters": 24,
+    "drafts": 23,
+    "indexed_continuities": 21,
+    "historical_partial_cap005_preserved": true,
+    "index_path": "campaign/drafts/INDICE_CAP024_DIA8.json",
+    "policy_path": "campaign/drafts/PROTOCOLO_DE_SALVAMENTO_V1.json",
+    "policy_sha256": "c7e1b8ec2a9dde7fae4fa7da0786f2acd2bf44f8d1f8ad18b22410426b083a5b",
+    "notes": "Cap001 confirmado; cap002–024 drafts. Cap002–003 sem snapshot individual indexado. Arquivos anteriores preservados."
+  },
+  "previous_active_editorial_addendum": {
+    "version": "1.4",
+    "file_id": "1BM0I2Amx0BiEf3Y0vkb-wDof0fkHzWxK",
+    "sha256": "be3e54f1fcfdcb85ec3ee0c76d34b943ce027a82551d0258925b5612abba8cd1",
+    "logical_sha256": "05af190b723a0ed923ce101b42fa6f3e695caf5bbd6cf207206cfb2bdc0b6b93",
+    "motor_file_id": "1J6YpC0D-SKex23lXq4_iAdfkaj4ZecEd",
+    "motor_bytes_sha256": "5c9dec707147c4fc35eb762ea734ebef9aee24557c34bfc8b05e9bb426dc5f9c"
+  },
+  "previous_metadata_update": "Cap023–024: escolhas I e IV em sequência; aprendizado, pouso, viagem e chegada; sem promoção canônica.",
+  "rhythm_activation": {
+    "version": "1.5",
+    "status": "AUTHOR_APPROVED_ACTIVE_MANUAL_EDITORIAL_ADDENDUM",
+    "file_id": "1mELUPnbEdPHC9E9WlJZOKWehgfJxN0RF",
+    "file_name": "DIRETRIZ_NARRATIVA_1_5.json",
+    "sha256": "e6ed0f13aa0f9a8b574bc9b9725cd849afb8beed64575585327dee0dd4cfa146",
+    "logical_sha256": "a7fe24490ea7b5c2e809be98619f9e5356aa811f122999468b9359b26b125052",
+    "base_engine": "5.0.0rc3",
+    "effective_from": "cap025",
+    "approval_date": "2026-11-25",
+    "approval_literal": "Aprovado, aplicar a nova diretriz, avalie, pesquise, aplique, melhore, audite, teste e retorne com a aplicação oque mudou e oque ganhamos",
+    "test_report": {
+      "file_id": "1YdlpEG_sUY4f60WdWHtjNQ3qVuQWBMHk",
+      "sha256": "f489158f0217b94f857ef9458073f7825d6ac75d183cec42a4804ccc3659d7f4",
+      "scenario_passed": 13,
+      "full_rc3_suite_rerun": false,
+      "literary_longitudinal_validation": "PENDING_3_COMPLETED_FICTIONAL_DAYS"
+    },
+    "github": {
+      "branch": "engine/v5-rc3",
+      "commit": "f2f1ea8197f1330aefb8a11674bbe81cbe39b301",
+      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_5.json",
+      "prompt_path": "campaign/editorial/PROMPT_RETOMADA_RITMO_1_5.md",
+      "test_path": "campaign/editorial/AUDITORIA_RITMO_1_5_TESTES.json"
+    },
+    "backups": {
+      "head_file_id": "1BeN1yVbfJ5FzGJHDKzMgisCy_D0xAPzO",
+      "motor_file_id": "1Y1PD5mnBzm4eQ8K9tCZq2fEcNLWjP0jK",
+      "head_bytes_sha256": "2aebcfbdd55cc371f8baa68956739bfad3cbd8911a8f52c68a235d071397f0b2",
+      "motor_bytes_sha256": "5c9dec707147c4fc35eb762ea734ebef9aee24557c34bfc8b05e9bb426dc5f9c"
+    },
+    "canon_advanced": false,
+    "choice_executed": false,
+    "code_release_changed": false,
+    "wiki_changed": false
+  }
+}

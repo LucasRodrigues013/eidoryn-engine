@@ -1,0 +1,2676 @@
+{
+  "schema": "eidoryn/github-resume/1.0",
+  "head_sha256": "79a66e60b1865ba6fc18656c38860b32d094e47fe6983ca0978cd94d8836e559",
+  "authority": "github:LucasRodrigues013/eidoryn-engine@main",
+  "canonical_revision": 1,
+  "last_confirmed": "cap001",
+  "current_cursor": {
+    "scene_id": "cap024_scene04",
+    "title": "O povoado das três rodas",
+    "fictional_date": "24 de Brotar de 843",
+    "local_time": "12:30",
+    "location": "Quadro público de indicações, entrada, Povoado de Três Moinhos, Valemir, Ildara",
+    "protagonist_state": "Saudável, Armadura da Vontade e anel equipados; espadas guardadas; chegada confirmada, mapa pessoal atualizado; sem hospedagem contratada, sem encontro com Barek; aviso de Isera não confirmado; marca em aberto.",
+    "next_scene_not_started": true
+  },
+  "chapter": "cap024",
+  "last_literal": "# EIDORYN — A SEXTA LEI\n*Livro I — O Viajante que Não Foi Prometido · Arco: Além dos canais*\n\n## Capítulo 24 — Onde as águas movem o mundo\n*24 de Brotar, 843 · Primavera · Dia 8 · 06h40 · Ildara › Valemir › Zona rural, cidade não identificada › Posto de vigia dos canais › Alojamento*\n\nO primeiro som da manhã foi o chamado das aves entre os juncos. Elion despertou, lavou-se, vestiu a Armadura da Vontade e recolocou o anel no indicador. Conferiu a mochila e tomou o desjejum no salão.\n\nÀs 07h20, encontrou Isera junto à ponte. A vigia informou que os trabalhadores não haviam relatado nova interdição no caminho público de Três Moinhos.\n\n— Se encontrar Barek, diga que fui eu quem indicou o nome dele. Mas não tente interrompê-lo enquanto estiver trabalhando.\n\n— Estou começando a perceber que essa é uma regra universal entre artífices.\n\n— E vigias.\n\nElion estendeu a mão. Isera apertou-a com firmeza.\n\n— Boa viagem, Elion.\n\n— Obrigado por tudo. Cuide-se, Isera.\n\nNeren acenou da entrada do posto. O viajante respondeu com um gesto e atravessou a ponte, levando consigo as armas guardadas e o mapa que estudara no dia anterior.\n\n### A estrada das águas\n*09h05 · Estrada pública dos canais · Zona rural de Valemir*\n\nO vento da primavera corria sobre os campos. À esquerda, pequenas comportas distribuíam a água entre plantações; à direita, colinas verdes se elevavam sob um céu de nuvens longas e claras.\n\nElion seguia as referências do mapa e registrava no instrumento de orientação os marcos que reconhecia pessoalmente. Descobria pequenas diferenças entre o papel e a estrada: um caminho estreitado pela chuva, uma cerca reconstruída, uma curva do canal escondida atrás dos salgueiros.\n\nMais adiante, ouviu o rangido de madeira e uma exclamação.\n\nUma carroça vazia estava inclinada junto à margem. O condutor e uma mulher de avental tentavam empurrá-la para fora de um sulco profundo, enquanto o animal de tração permanecia parado sob a orientação do homem.\n\n— Precisam de ajuda? — perguntou Elion.\n\n— Precisamos de mais três braços — respondeu a mulher.\n\nEle examinou o terreno e pediu que afastassem o animal do esforço. Com a Armadura da Vontade, sustentou a lateral da carroça e distribuiu o peso enquanto os dois guiavam a roda para o caminho firme.\n\nA madeira subiu com uma facilidade que deixou o condutor de boca aberta.\n\n— Pelas duas luas! O que você come no café da manhã?\n\n— Hoje? Pão.\n\nA mulher soltou uma risada. Elion apoiou a carroça suavemente no chão, sem danificar a roda. Recusou o agradecimento em moedas e perguntou apenas sobre a estrada adiante. Os viajantes confirmaram que vinham de Três Moinhos e haviam passado por uma travessia elevada em funcionamento. Despediram-se, e ele prosseguiu.\n\nNão precisou desembainhar nenhuma das espadas. A força que possuía também servia para aquelas pequenas coisas.\n\n### O povoado das três rodas\n*12h15 · Entrada de Três Moinhos · Valemir, Ildara*\n\nO som chegou antes da visão.\n\nUm grave e contínuo rumor de água entremeado pelo estalo compassado de engrenagens. Depois, sobre os telhados baixos, Elion viu três grandes rodas erguerem-se junto a canais distintos. As pás recolhiam a correnteza, derramavam cortinas brilhantes e moviam eixos que desapareciam no interior das construções.\n\nO viajante parou no alto da pequena descida.\n\nHavia casas de pedra e madeira, varais suspensos, hortas estreitas entre os muros e passarelas que cruzavam os canais. Um aroma de cereal moído e pão quente misturava-se à umidade fresca da água. Perto das oficinas, pequenas inscrições luminosas pulsavam em torno de suportes metálicos.\n\n— Isso é incrível...\n\nElion desceu a rua, deixando-se envolver pelo movimento do povoado. Num quadro público, leu as indicações para hospedagem, oficinas e os três moinhos. Reconheceu a referência ao Terceiro Moinho e a acrescentou ao mapa pessoal.\n\nPróximo à passagem que levava às oficinas, dois trabalhadores conversavam sobre uma mensagem recebida do posto dos canais. Elion ouviu apenas o suficiente para saber que uma solicitação de artífice estava sendo discutida. Não soube se se tratava exatamente do aviso de Isera nem se alguém já havia partido.\n\nÀs 12h30, deteve-se junto ao quadro de indicações. À frente estavam as rodas e as oficinas; ao lado, uma rua levava à hospedagem e ao comércio. Poderia enfim conhecer Barek Dol, estudar o funcionamento daquelas maravilhas ou acomodar-se primeiro.\n\nTinha chegado a Três Moinhos.\n\n*Encerramento: 12h30 · 24 de Brotar de 843 · Quadro público de indicações, entrada de Três Moinhos · Valemir, Ildara · Povoado de Três Moinhos.*\n",
+  "current_story": {
+    "status": "DRAFT_NON_CANON",
+    "base_canon_revision": 1,
+    "base_checkpoint_logical_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+    "chapter": {
+      "id": "cap024",
+      "title": "Onde as águas movem o mundo",
+      "prose_file": "CAP024_RASCUNHO.md",
+      "prose_sha256": "c9ff79e8140b1a8a93e53325af8dc907697151fb6c57ce9b818d9ded420ae750",
+      "narrative_day_index": 8,
+      "fictional_calendar": {
+        "day": 24,
+        "month": "Brotar",
+        "year": 843,
+        "season": "Primavera"
+      }
+    },
+    "last_scene": {
+      "scene_id": "cap024_scene04",
+      "title": "O povoado das três rodas",
+      "fictional_date": "24 de Brotar de 843",
+      "local_time": "12:30",
+      "location": "Quadro público de indicações, entrada, Povoado de Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Saudável, Armadura da Vontade e anel equipados; espadas guardadas; chegada confirmada, mapa pessoal atualizado; sem hospedagem contratada, sem encontro com Barek; aviso de Isera não confirmado; marca em aberto.",
+      "next_scene_not_started": true
+    },
+    "choice_receipt": {
+      "option": "teurgia",
+      "literal": "Vamos de escolha 4. Mas antes realizar a escolha 1.",
+      "source": "Mensagem real do jogador nesta conversa; ID de plataforma não exposto; captura por operador",
+      "menu_hash": "64c0c584013368bf3c478a3dbbdced495c63dd620ac0c5648e5e239ce9ed87ba",
+      "receipt_type": "OPERATOR_CAPTURE_ONLY",
+      "approval_of_prior_chapters": false,
+      "canon_advanced": false,
+      "menu_bytes_sha256": "a8ab5586d2c1313be57ad102e542c764717ba056b6f5fbfc9900e49ffd99eaf4",
+      "base_head_logical_sha256": "83c0952bd76cb7050833493543637eb73ae39626533691355e21a30bc96c322a",
+      "base_revision": 1,
+      "ordered_options": [
+        "teurgia",
+        "partida"
+      ],
+      "secondary_choice": {
+        "option": "partida",
+        "literal": "Vamos de escolha 4. Mas antes realizar a escolha 1.",
+        "source": "Mensagem real do jogador nesta conversa; ID de plataforma não exposto; captura por operador",
+        "menu_hash": "64c0c584013368bf3c478a3dbbdced495c63dd620ac0c5648e5e239ce9ed87ba",
+        "receipt_type": "OPERATOR_CAPTURE_ONLY",
+        "approval_of_prior_chapters": false,
+        "canon_advanced": false
+      }
+    },
+    "characters_new": [],
+    "new_knowledge": [
+      "Relato de estrada utilizável com lama; não verificado diretamente",
+      "Retorno fluvial depende de cargas e disponibilidade",
+      "Grupo a pé para Cevada Alta aceita conversar sobre companhia",
+      "Percorreu estrada Orvald–Cevada Alta, registrou marcos e desvios; primeiro trajeto solo.",
+      "Cervo de bruma observado diretamente; identificação e sazonalidade segundo viajante.",
+      "Canção de trabalho em Cevada Alta aprendida por contato com Maela.",
+      "Relatos de rotas para Três Moinhos, Poço da Gansa e marco na colina ainda não verificados.",
+      "Melva: fruta amarela, doce e ácida, identificada por Maela. Marca de passagem pública e acesso de coleta reservado ensinados por Serah.",
+      "Golem de limo observado filtrando água; Borun relatou hábitos locais e estudos da filha, sem prova de potabilidade. Cruzamento público rumo à região dos canais, segundo Serah, não confundir com estrada de Três Moinhos. Trecho baixo alagado segundo Serah.",
+      "Serah indicou trilha elevada pública; terra instável após chuvas. Avistou Veyra, canais, campos e montanhas a distância; ouviu relincho e grito.",
+      "Relatos de Liora/Cael: barreira de interdição ausente; roda afundou e terreno cedeu. Causa da ausência não verificada.",
+      "Serah declarou ter fechado barreira ontem; dois toques espaçados do posto dos canais pedem auxílio segundo Serah; coluna de fumaça vista, origem desconhecida. Cael e Liora transportam correspondência entre povoados.",
+      "Feitos aferidos: espada corta granito e bronze, interrompeu aro luminoso; armadura resistiu a fragmentos e impacto neste combate. Não generalizar para invulnerabilidade ou todo material.",
+      "Testemunhos de Isera e Neren sobre retirada de caixa e intervenção no guardião; identidade, autenticidade da ordem e causa técnica não verificadas.",
+      "Cunha escura com marca observada diretamente; registro de peças de condução para comportas lido por Isera. Relação com barreira desaparecida não comprovada.",
+      "Isera usa foco de cerâmica e teurgia de guarda, exibiu traço azul; Elion ainda não havia aprendido técnica no cap016; exercício elementar aprendido no cap023.",
+      "Serah informou que Liora, Cael e mula chegaram a Cevada Alta; tratamento não detalhado.",
+      "Katana corta bronze sem dano visível; espada negra cortou suporte físico do encanto, não mana abstrata. Armadura resistiu a fragmentos, não impediu encharcamento.",
+      "Foco verde da comporta é evidência distinta da cunha do golem. Isera não confirmou causa.",
+      "Neren relata carta e estrada aberta a pé; conteúdo e rota ainda não verificados.",
+      "Neren relata Darel acordado e reclamando da sopa; condição clínica não diagnosticada.",
+      "Carta de Cael com testemunho de Liora: Liora descansa, mula em cuidados, carroça indisponível; pino inteiro no lado seco e madeira não partida no encaixe, segundo relato; não prova remoção deliberada.",
+      "Liora relata viajante de capa cinza/remendo vermelho perguntando em Cevada Alta na véspera do acidente sobre peças dos moinhos; semelhante à descrição de Isera, identidade e relação não confirmadas.",
+      "Carta relata caminho liberado para pedestres por moradores; carroças aguardam avaliação; Elion ainda não verificou pessoalmente.",
+      "Elion lê registro em valar funcional; Isera explica abreviações técnicas. Carga de condução para comportas; entrega não confirmada.",
+      "Hipótese de distração para retirada de carga, não fato; Isera redigiu advertência e pedido de artífice para examinar cunha e placa separadamente; envio então pendente no cap018; enviado no cap020.",
+      "Isera informou que trabalhadores recolheram cunha e placa nesta manhã; guardadas separadamente, sem limpeza.",
+      "Anel de Aprendizado organizou informações observadas por toque/intenção; sulcos sobrepostos na cunha e arco interrompido com três sulcos na placa; semelhança direta não prova autoria ou causa.",
+      "Fragmento comum de bronze comparado; reconheceu elementos de condução; função e origem das marcas ainda não decifradas.",
+      "Foco cerâmico de Isera produz geometria azul regular junto ao bronze comum e distorce junto à placa, que pulsa verde; Isera interpreta como vestígio do encanto. Não prova causa nem equivalência funcional.",
+      "Elion examinou foco com autorização após dissipação; aprofundou diferença entre ressonância momentânea e encanto duradouro. Reproduziu Cantaria Fônica elementar em cerâmica comum, halo e vibração variaram com nota; ainda não havia aprendido Teurgia de Guarda no cap020; exercício elementar aprendido no cap023.",
+      "Isera acrescentou semelhança das marcas ao aviso e entregou correspondência e pedido de artífice a mensageiro, que partiu pela ponte; entrega não confirmada.",
+      "Isera mostrou mapa regional do posto e autorizou estudo; Elion memorizou legendas e referências com anel e acrescentou caminhos percorridos/relatados ao mapa pessoal.",
+      "Isera indicou Três Moinhos e Barek Dol no Terceiro Moinho; Poço da Gansa comercial, Vale do Salgueiro rural/bosques e Pedra Salgada comercial; referências, não visitas. Casa das Letras em Orvald, arquivos de Havendre e escolas de Novácria como possíveis fontes.",
+      "Manual local de manutenção: condução, ancoragem, desgaste e distinção entre marcas de função e de identificação; anel assimilou conteúdo. Marca não encontrou correspondência exata; Darel não reconhece fornecedor regular, sugere registros do Terceiro Moinho, não prova origem.",
+      "Isera recomenda estrada pública dos canais, observar interdições e evitar baixios encharcados; hospedagem junto ao canal é indicação, sem reserva.",
+      "Três Moinhos planejado para manhã de 24 Brotar, condicionado a novidades; sem partida, sem obrigação.",
+      "Teurgia de Guarda: Isera ensinou exercício elementar de barreira com foco de cerâmica, geometria, intenção, fórmula em valar, gestos e ritmo; anel assimilou fonte autorizada. Elion manifestou, reposicionou, protegeu alvo externo de bola de madeira e desfez a barreira; foco devolvido. Não é CREATION nem domínio de defesas coletivas.",
+      "Isera relata nenhuma nova interdição na rota pública; caminhou até Três Moinhos, registrou marcos observados. Ajudou carroça vazia usando força e distribuição de peso da Armadura da Vontade; nenhuma arma usada, recusou moedas.",
+      "Três Moinhos visitado no ramo ativo pela primeira vez dia 8; três rodas, canais, oficinas, quadro de indicações públicas; mapa atualizado. Conversa ouvida sobre pedido de artífice, identidade da mensagem e despacho não confirmados."
+    ],
+    "inventory_and_economy": {
+      "retained": [
+        "mochila dimensional de CREATION (segredo)",
+        "armadura flexível preto/dourado (cap001): intacta após confronto com golem",
+        "manual introdutório de valar",
+        "mapa/cópias de consulta",
+        "chave do quarto",
+        "barraca compacta, isolante e manta, guardados na mochila",
+        "mapa pessoal com rota Orvald–Cevada Alta e referências da trilha do bosque",
+        "escudo de aço leve",
+        "bastão de combate reforçado",
+        "alavanca metálica (última utilização junto à carroça; destino posterior não narrado)",
+        "espada negra de dois gumes com guarda e detalhes dourados, bainha negra (equipamento preferido; nome próprio não definido)",
+        "katana de lâmina curva e bainha escura, criada antes de sair de Orvald por declaração autoral, recuperada cap016"
+      ],
+      "obtained": [
+        "comprovante escrito de hospedagem por Brena",
+        "via com número de protocolo de declaração/registro local (NÃO identidade definitiva)"
+      ],
+      "stay": "Reserva em Orvald até manhã de 26 Brotar preservada; acampou em área comum de Cevada Alta na noite 21, sem pagamento narrado. Pouso oferecido no posto na noite 22, sem pagamento narrado. Pouso no posto noite 23 autorizado, sem pagamento narrado. Partiu do posto dia 24; hospedagem em Três Moinhos ainda não contratada.",
+      "creation_usage": "Nenhuma nova criação; anel utilizado na lição cap023; Teurgia convencional com foco emprestado devolvido.",
+      "monetary_exact_amounts": "não definidos em fonte; não inventar valores",
+      "new_items": [],
+      "payment": null,
+      "baseline_inventory_file_id": "16HmyWEQieuyQ6A5XERzJrGONtnOGXfaE",
+      "baseline_inventory_sha256": "a15f10baa077dc65c66ec2e04e9081119890e0b0ab043faa425f515270d5228b",
+      "current_delta": {
+        "day": "24 Brotar 843 12:30",
+        "wearing": [
+          "Armadura da Vontade",
+          "Anel de Aprendizado Inteligente"
+        ],
+        "carrying": [
+          "Mochila dimensional; espada negra e uchigatana guardadas"
+        ],
+        "new_owned_items": [],
+        "removed_items": [],
+        "third_party_documents": "Foco de cerâmica de Isera emprestado para exercício, devolvido; anotações e mapa próprios atualizados.",
+        "reviewed_confirmed": [
+          "espada",
+          "katana",
+          "escudo",
+          "bastao",
+          "barraca",
+          "isolante",
+          "manta",
+          "recipientes",
+          "filtro",
+          "cordas_adicionais",
+          "ferramentas_corte",
+          "socorros",
+          "lona",
+          "roupas_climas",
+          "lanterna",
+          "orientacao",
+          "chave",
+          "bolsa",
+          "moedas",
+          "agua",
+          "mapa_pessoal",
+          "atestado",
+          "protocolo"
+        ],
+        "pending_location": [
+          "corda",
+          "alavanca",
+          "escada"
+        ],
+        "notes": "Corda inicial e alavanca não vistas na conferência, escada destino desconhecido; não declarar perda. Quantidades não fixadas. 58 registros-base preservados."
+      }
+    },
+    "pending": [
+      "Significado, função, procedência e autoria das marcas; perícia especializada pendente; identidade dos homens, carga e barreira não comprovadas.",
+      "Aviso enviado no cap020; recebimento, resposta e artífice pendentes.",
+      "Destino da corda inicial, alavanca e escada não confirmado.",
+      "Identificar se mensagem ouvida em Três Moinhos é a de Isera; artífice e resposta não confirmados.",
+      "Barek ainda não encontrado; alojamento não contratado; próximo menu não selecionado."
+    ],
+    "canon_advanced": false,
+    "prior_drafts_promoted": false,
+    "schema": "eidoryn/noncanonical-session-snapshot/5.0rc3",
+    "characters": [
+      {
+        "name": "Elion",
+        "role": "protagonista",
+        "notable_change": "Saudável, Armadura da Vontade e anel equipados; espadas guardadas; chegada confirmada, mapa pessoal atualizado; sem hospedagem contratada, sem encontro com Barek; aviso de Isera não confirmado; marca em aberto."
+      },
+      {
+        "name": "Brena Salo",
+        "role": "hospedeira",
+        "notable_change": "emitiu comprovante de hospedagem e viu protocolo"
+      },
+      {
+        "name": "Oren",
+        "role": "irmão de Brena",
+        "notable_change": "continuou reparos e interagiu na noite"
+      },
+      {
+        "name": "Oriana Vale",
+        "role": "guarda da ponte",
+        "notable_change": "atendeu declaração e emitiu via de protocolo; primeiro encontro direto"
+      },
+      {
+        "name": "Rovan Hel",
+        "role": "capitão da guarda",
+        "notable_change": "avistado, identidade inferida por Elion; sem apresentação formal"
+      },
+      {
+        "name": "Vesla Rio",
+        "role": "horticultora",
+        "notable_change": "primeiro encontro com Elion, explicou águas e hortas"
+      },
+      {
+        "name": "Dami Suor",
+        "role": "barqueira e aprendiz cartógrafa",
+        "notable_change": "primeiro encontro com Elion, explicou perigos do rio"
+      },
+      {
+        "name": "Iria Fen",
+        "role": "professora de leitura",
+        "notable_change": "ensinou termos no protocolo local e leitura de mapa"
+      },
+      {
+        "name": "Enni Del",
+        "role": "escrivã/professora",
+        "notable_change": "orientou consulta de mapas e leituras de geografia"
+      },
+      {
+        "name": "Merek",
+        "role": "transportador; proposta condicional para Cevada Alta"
+      },
+      {
+        "name": "Navor",
+        "role": "barqueiro; possibilidade de passagem para Três Moinhos"
+      },
+      {
+        "name": "Maela",
+        "role": "moradora de Cevada Alta",
+        "notable_change": "Contato musical inicial; indicou pouso e mencionou marco."
+      },
+      {
+        "id": "npc_serah_cevada",
+        "name": "Serah",
+        "role": "Cuida das trilhas; verifica condições após chuvas; roupas verdes e marrons, cabelos castanhos em trança, bastão; cão Taro; voz prática e seca. Idade/espécie não confirmadas."
+      },
+      {
+        "id": "npc_borun_cevada",
+        "name": "Borun",
+        "role": "Dhorin cesteiro; barba grisalha, mãos grossas; filha estuda plantas e águas, neto sonha ser capitão; afável e bem-humorado. Idade não fixada."
+      },
+      {
+        "id": "npc_cael_mensageiro",
+        "name": "Cael",
+        "role": "Jovem ruivo, mensageiro, lança curta; assustado mas colaborou na defesa e no resgate.",
+        "notable_change": "Escreveu carta ao posto com testemunho de Liora; agradeceu Elion."
+      },
+      {
+        "id": "npc_liora_mensageira",
+        "name": "Liora",
+        "role": "Mensageira; consciente, lesão na perna direita, gravidade não diagnosticada; retirada da carroça.",
+        "notable_change": "Descansa em Cevada Alta segundo carta, testemunhou viajante de capa cinzenta/remendo vermelho na véspera do acidente."
+      },
+      {
+        "name": "Observador do Limiar",
+        "role": "Voz conhecida de Elion; reapareceu privadamente; não afirmou saber a causa do sinal."
+      },
+      {
+        "id": "npc_isera_vigia_canais",
+        "name": "Isera",
+        "role": "Vigia de cabelos curtos; sustenta barreira azulada, usa lança; braço dolorido, sem diagnóstico; coordenou retirada de trabalhadores e buscou Neren.",
+        "notable_change": "Despediu-se no posto; mantém custódia das evidências e aguarda artífice; indicou Barek."
+      },
+      {
+        "id": "npc_neren_vigia_canais",
+        "name": "Neren",
+        "role": "Rapaz que tocou sino; testa com sangue seco, resgatado de torre; testemunhou homem mexer no peito do guardião.",
+        "notable_change": "Faixa limpa na testa; relatou Darel acordado, ouviu conversa."
+      },
+      {
+        "id": "npc_darel_canais",
+        "name": "Darel",
+        "role": "Trabalhador resgatado do mecanismo auxiliar, vivo, recebeu cuidados.",
+        "notable_change": "Caminha devagar, conversa sobre recebimentos; não reconhece marca como fornecedor regular; agradece resgate."
+      }
+    ],
+    "open_threads": [
+      "Identificação civil/registro mais amplo ainda não concluído",
+      "tarifas de cargas na ponte em discussão",
+      "marcas do Arco da Ponte Antiga sem interpretação definitiva",
+      "vínculo com Vesla e Dami, sem compromissos formais",
+      "Poço da Gansa ainda não visitado; Três Moinhos visitado cap024",
+      "Marco de pedra citado por Maela, ainda não observado",
+      "Mapa pessoal em progresso",
+      "Reserva de Orvald até manhã de 26 Brotar; Brena informada de ausência possível.",
+      "Conhecer filha de Borun, se desejado; verificar condições das trilhas e canais.",
+      "Barreira da passagem de carroças ausente segundo Liora; investigar causa, não atribuir culpa.",
+      "Sino respondido, Neren resgatado, golem incapacitado, incêndio reduzido; recuperação e destino dos trabalhadores/feridos não plenamente confirmados.",
+      "Caixa retirada, segundo Isera: peças de condução para Três Moinhos; dois homens fugiram pela estrada; identidade e ordem não verificadas; possível conexão com barreira ausente ainda sem provas.",
+      "Liora, Cael e mula chegaram a Cevada Alta conforme Serah; recuperação pendente.",
+      "Valar funcional desde anel; aprofundar inscrições e abreviações técnicas desconhecidas.",
+      "Carta lida; pino inteiro e descrição de capa são testemunhos, identidade e causa não comprovadas.",
+      "Significado, função, procedência e autoria das marcas; perícia especializada pendente; identidade dos homens, carga e barreira não comprovadas.",
+      "Aviso enviado no cap020; recebimento, resposta e artífice pendentes.",
+      "Destino da corda inicial, alavanca e escada não confirmado.",
+      "Identificar se mensagem ouvida em Três Moinhos é a de Isera; artífice e resposta não confirmados.",
+      "Barek ainda não encontrado; alojamento não contratado; próximo menu não selecionado."
+    ],
+    "authorized_actions_in_order": [
+      "Negociar com viajantes e barqueiros uma jornada rumo a Três Moinhos ou Cevada Alta",
+      "Viajar sozinho, aprender caminhos, aventurar-se e conhecer o mundo.",
+      "Caminho da natureza: percorrer trilhas públicas próximas, observar fauna e desenhar referências de orientação.",
+      "O alto das colinas — explorar uma trilha pública elevada, observando fauna e referências naturais; aventura e ação conforme nova orientação editorial.",
+      "Responder ao sino e prestar auxílio; usar equipamento preferido, registrar preferência recorrente por espada e armadura; narrativa isekai imersiva.",
+      "Permanecer no posto, prestar auxílio, recuperar katana criada antes da partida, preservar arsenal e aprimorar combate e aura narrativa.",
+      "A carta de Cevada Alta — conversar com Isera e conhecer seu conteúdo; discutir cooperação sem aceitar missão.",
+      "Examinar evidências com autorização de Isera e utilizar Anel de Aprendizado.",
+      "Caminho 3: estudo da marca; solicitar mapa e locais de estudo, aprender com anel, conferir pertences e preparar viagem, sem partir.",
+      "Caminho I: pedir lição prática de Teurgia de Guarda a Isera e usar anel.",
+      "Caminho IV: organizar pouso, descansar e partir sozinho a pé para Três Moinhos na manhã de 24 Brotar, se caminho permitir."
+    ],
+    "scene_sequence": [
+      {
+        "id": "cap005_scene01",
+        "title": "Além do horizonte",
+        "local_time": "07:08",
+        "location": "Hospedaria dos Dois Sinos"
+      },
+      {
+        "id": "cap005_scene02",
+        "title": "As estradas dos homens",
+        "local_time": "08:36",
+        "location": "Pátio das Caravanas"
+      },
+      {
+        "id": "cap005_scene03",
+        "title": "A estrada que corria",
+        "local_time": "09:24",
+        "location": "Ribeira dos Ninhos"
+      },
+      {
+        "scene_id": "cap005_scene04",
+        "title": "Um mundo que não cabia na mochila",
+        "fictional_date": "21 de Brotar de 843",
+        "local_time": "manhã, após 09:24; minuto final não fixado",
+        "location": "Ribeira dos Ninhos, Orvald, Valemir, Ildara",
+        "protagonist_state": "No cais, avaliando propostas de transporte; não partiu, não pagou, não firmou contrato",
+        "next_scene_not_started": true
+      },
+      {
+        "id": "cap005_scene05",
+        "title": "Partida por conta própria",
+        "local_time": "21 Brotar 09h45–10h40",
+        "location": "Orvald, saída rural"
+      },
+      {
+        "id": "cap006_scene01",
+        "title": "O caminho dos sinos distantes",
+        "local_time": "21 Brotar 13h18–fim da tarde",
+        "location": "Estrada Orvald–Cevada Alta"
+      },
+      {
+        "id": "cap007_scene01",
+        "title": "Onde a terra guarda canções",
+        "local_time": "21 Brotar 17h46",
+        "location": "Cevada Alta"
+      },
+      {
+        "id": "cap007_scene02",
+        "title": "Sob duas luas",
+        "local_time": "21 Brotar noite",
+        "location": "Área de pouso de Cevada Alta"
+      },
+      {
+        "scene_id": "cap007_scene03",
+        "title": "O horizonte era um convite",
+        "fictional_date": "22 de Brotar de 843",
+        "local_time": "manhã, após 07:35; minuto final não fixado",
+        "location": "Cevada Alta, Valemir, Ildara",
+        "protagonist_state": "Elion acordado, acampamento desmontado, coletou indicações sobre rotas, nenhuma próxima escolha executada",
+        "next_scene_not_started": true
+      },
+      {
+        "scene_id": "cap008_scene01",
+        "title": "Aquilo que a floresta ensina",
+        "fictional_date": "22 de Brotar de 843",
+        "local_time": "manhã após 08:12; minuto final não fixado",
+        "location": "Trilha pública do bosque da nascente, Cevada Alta, Valemir, Ildara",
+        "protagonist_state": "Recebeu orientação de Serah e segue sozinho à nascente",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap009_scene01",
+        "title": "O coração de lama",
+        "fictional_date": "22 de Brotar de 843",
+        "local_time": "início da tarde; minuto final não fixado (cena iniciada às 11:06)",
+        "location": "Primeiras cercas de Cevada Alta, Valemir, Ildara",
+        "protagonist_state": "Retornou do bosque, mostrou mapa a Serah, conhece Borun e golem de limo, nenhum próximo caminho escolhido",
+        "next_scene_not_started": true
+      },
+      {
+        "scene_id": "cap010_scene01",
+        "title": "O vale além dos campos",
+        "fictional_date": "22 de Brotar de 843",
+        "local_time": "após 13:26; antes de 14:17",
+        "location": "Trilha das colinas, Cevada Alta, Valemir, Ildara",
+        "protagonist_state": "Ouviu grito e correu na direção do socorro.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap011_scene01",
+        "title": "Presas entre as pedras",
+        "fictional_date": "22 de Brotar de 843",
+        "local_time": "após 14:17; antes de 15:08",
+        "location": "Passagem da antiga vigia, Cevada Alta, Valemir, Ildara",
+        "protagonist_state": "Afastou lobos, retirou Liora da carroça, ouviu relato da barreira ausente.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap012_scene01",
+        "title": "O sino que não devia tocar",
+        "fictional_date": "22 de Brotar de 843",
+        "local_time": "após 15:08; minuto final não fixado",
+        "location": "Antiga torre de vigia, trilha elevada de Cevada Alta, Valemir, Ildara",
+        "protagonist_state": "Elion em segurança junto a Serah, Taro, Cael e Liora; escudo e bastão em mãos/ao alcance; ouviu sinal de socorro distante, não partiu para o posto.",
+        "next_scene_not_started": true
+      },
+      {
+        "scene_id": "cap013_scene01",
+        "title": "A lâmina do viajante",
+        "fictional_date": "22 de Brotar de 843",
+        "local_time": "após 15:19; antes de 16:02",
+        "location": "Trilha de pedra e ponte do canal, Valemir, Ildara",
+        "protagonist_state": "Partiu sozinho, guardou escudo e bastão, criou espada e bainha, veste armadura original; corre ao ouvir estrondo.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap014_scene01",
+        "title": "O guardião despedaçado",
+        "fictional_date": "22 de Brotar de 843",
+        "local_time": "após 16:02; antes de 16:21",
+        "location": "Pátio do posto de vigia dos canais, Valemir, Ildara",
+        "protagonist_state": "Golem de serviço incapacitado; armadura e espada intactas, nenhum ferimento perceptível; corre com Isera para resgatar Neren.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap015_scene01",
+        "title": "O preço de uma chama",
+        "fictional_date": "22 de Brotar de 843",
+        "local_time": "após 16:21; fim de tarde, minuto final não fixado",
+        "location": "Posto de vigia dos canais, Valemir, Ildara",
+        "protagonist_state": "Neren resgatado; chamas diminuíram; Elion com espada embainhada e armadura intacta, fala com Isera/Neren, pistas observadas, fugitivos não perseguidos.",
+        "next_scene_not_started": true
+      },
+      {
+        "scene_id": "cap016_scene01",
+        "title": "A espada esquecida",
+        "fictional_date": "22 de Brotar de 843",
+        "local_time": "anoitecer após 17:36; antes de 19:12",
+        "location": "Posto de vigia dos canais, Valemir, Ildara",
+        "protagonist_state": "Permaneceu no posto, recuperou katana, ambas ao alcance, Serah chegou, observou teurgia e percebeu luz verde.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap017_scene01",
+        "title": "O homem diante da correnteza",
+        "fictional_date": "23 de Brotar de 843",
+        "local_time": "manhã; hora não fixada",
+        "location": "Posto de vigia dos canais, Valemir, Ildara",
+        "protagonist_state": "Acordou no alojamento do posto, armas guardadas na mochila, Darel resgatado, mecanismo interditado; Neren informou chegada de carta e relato de estrada aberta a pé; carta não lida.",
+        "next_scene_not_started": true
+      },
+      {
+        "scene_id": "cap018_scene01",
+        "title": "A carta de Cevada Alta",
+        "fictional_date": "23 de Brotar de 843",
+        "local_time": "manhã",
+        "location": "Salão do posto de vigia dos canais, Valemir, Ildara",
+        "protagonist_state": "Leu carta de Cael, discutiu testemunhos e hipóteses com Isera.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap018_scene02",
+        "title": "O aviso que precisava chegar",
+        "fictional_date": "23 de Brotar de 843",
+        "local_time": "manhã; minuto não fixado",
+        "location": "Salão do posto de vigia dos canais, Valemir, Ildara",
+        "protagonist_state": "Vestiu Armadura da Vontade, anel no indicador, mochila com as duas espadas guardadas. Leu carta de Cael com testemunho de Liora; Isera redigiu aviso a Três Moinhos e pedido de artífice, envio pendente. Sem compromisso de serviço, viagem ou perícia iniciados.",
+        "next_scene_not_started": true
+      },
+      {
+        "scene_id": "cap019_scene01",
+        "title": "Aquilo que o metal recordava",
+        "fictional_date": "23 de Brotar de 843",
+        "local_time": "08:00",
+        "location": "Salão principal, Posto de vigia dos canais, zona rural, cidade não identificada, Valemir, Ildara",
+        "protagonist_state": "Solicita autorização de Isera para examinar peças; segue com ela.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap019_scene02",
+        "title": "O silêncio das runas",
+        "fictional_date": "23 de Brotar de 843",
+        "local_time": "08:12",
+        "location": "Depósito de ferramentas, Posto de vigia dos canais, zona rural, cidade não identificada, Valemir, Ildara",
+        "protagonist_state": "Examina cunha, bronze e placa com Anel de Aprendizado; observa gravações sobrepostas e marca semelhante nas duas evidências.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap020_scene01",
+        "title": "A música das coisas impossíveis",
+        "fictional_date": "23 de Brotar de 843",
+        "local_time": "09:05",
+        "location": "Depósito de ferramentas, Posto de vigia dos canais, zona rural, cidade não identificada, Valemir, Ildara",
+        "protagonist_state": "Isera demonstra resposta do foco, Elion examina foco com permissão e reproduz Cantaria Fônica elementar em cerâmica separada.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap020_scene02",
+        "title": "Um caminho para os moinhos",
+        "fictional_date": "23 de Brotar de 843",
+        "local_time": "10:18",
+        "location": "Pátio principal, Posto de vigia dos canais, zona rural, cidade não identificada, Valemir, Ildara",
+        "protagonist_state": "Isera atualiza aviso e entrega a mensageiro; ele parte pela ponte.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap021_scene01",
+        "title": "O mundo entre as páginas",
+        "fictional_date": "23 de Brotar de 843",
+        "local_time": "10:35",
+        "location": "Pátio principal, mureta junto ao canal, Posto de vigia dos canais, zona rural, cidade não identificada, Valemir, Ildara",
+        "protagonist_state": "Pede mapas e lugares de estudo a Isera.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap021_scene02",
+        "title": "A geografia de um novo mundo",
+        "fictional_date": "23 de Brotar de 843",
+        "local_time": "10:48",
+        "location": "Sala de registros, Posto de vigia dos canais, zona rural, cidade não identificada, Valemir, Ildara",
+        "protagonist_state": "Estuda mapa com anel e atualiza mapa pessoal; recebe referências de estudo.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap022_scene01",
+        "title": "O conhecimento é uma arma",
+        "fictional_date": "23 de Brotar de 843",
+        "local_time": "11:42",
+        "location": "Sala de registros, Posto de vigia dos canais, zona rural, cidade não identificada, Valemir, Ildara",
+        "protagonist_state": "Consulta manual autorizado; Darel não reconhece marca de fornecedor regular.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap022_scene02",
+        "title": "O viajante e seu arsenal",
+        "fictional_date": "23 de Brotar de 843",
+        "local_time": "13:20",
+        "location": "Alojamento, Posto de vigia dos canais, zona rural, cidade não identificada, Valemir, Ildara",
+        "protagonist_state": "Confere equipamentos e provisões em privacidade, sem criar novos itens.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap022_scene03",
+        "title": "Antes que a estrada o chamasse",
+        "fictional_date": "23 de Brotar de 843",
+        "local_time": "14:38",
+        "location": "Pátio principal, junto à ponte, Posto de vigia dos canais, zona rural, cidade não identificada, Valemir, Ildara",
+        "protagonist_state": "Conversa com Isera sobre viagem; planeja sair na manhã seguinte, condicionado a novidades.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap023_scene01",
+        "title": "A luz que guarda",
+        "fictional_date": "23 de Brotar de 843",
+        "local_time": "15:00",
+        "location": "Pátio principal, junto à ponte, Posto de vigia dos canais, zona rural, cidade não identificada, Valemir, Ildara",
+        "protagonist_state": "Solicita lição a Isera, que aceita após deveres.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap023_scene02",
+        "title": "A primeira barreira",
+        "fictional_date": "23 de Brotar de 843",
+        "local_time": "16:10",
+        "location": "Área de exercícios do pátio, Posto de vigia dos canais, zona rural, cidade não identificada, Valemir, Ildara",
+        "protagonist_state": "Anel assimila instrução e foco de ensino; manifesta e desfaz barreira elementar, reposiciona e protege boneco de palha; devolve foco.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap023_scene03",
+        "title": "As duas luas sobre os canais",
+        "fictional_date": "23 de Brotar de 843",
+        "local_time": "19:25",
+        "location": "Salão e alojamento, Posto de vigia dos canais, zona rural, cidade não identificada, Valemir, Ildara",
+        "protagonist_state": "Pouso autorizado por Isera, jantar e despedida de Neren; sem notícia do artífice.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap024_scene01",
+        "title": "Onde as águas movem o mundo",
+        "fictional_date": "24 de Brotar de 843",
+        "local_time": "06:40",
+        "location": "Alojamento, Posto de vigia dos canais, zona rural, cidade não identificada, Valemir, Ildara",
+        "protagonist_state": "Acorda, equipa armadura e anel, desjejum.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap024_scene02",
+        "title": "A despedida",
+        "fictional_date": "24 de Brotar de 843",
+        "local_time": "07:20",
+        "location": "Ponte, Posto de vigia dos canais, zona rural, cidade não identificada, Valemir, Ildara",
+        "protagonist_state": "Isera relata ausência de nova interdição; despedida e partida a pé sozinho.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap024_scene03",
+        "title": "A estrada das águas",
+        "fictional_date": "24 de Brotar de 843",
+        "local_time": "09:05",
+        "location": "Estrada pública dos canais, zona rural, Valemir, Ildara",
+        "protagonist_state": "Registra marcos e ajuda carroça vazia com força e distribuição de peso da armadura; recusa moedas.",
+        "next_scene_not_started": false
+      },
+      {
+        "scene_id": "cap024_scene04",
+        "title": "O povoado das três rodas",
+        "fictional_date": "24 de Brotar de 843",
+        "local_time": "12:15",
+        "location": "Entrada, Povoado de Três Moinhos, Valemir, Ildara",
+        "protagonist_state": "Chega a Três Moinhos e lê quadro público; ouve conversa sobre solicitação de artífice.",
+        "next_scene_not_started": false
+      }
+    ],
+    "previous_draft": "cap023",
+    "previous_draft_sha256": "8ee8138d9ff88f2c845dab6b48d17f154738e70a060f0f4b06e4f1da4bd9293f",
+    "prose_drive_id": "1RUP65yEUa9WYz_NuDxrLiU5Mosco6zgj",
+    "source_chat_url": null,
+    "prior_choice_receipts": [
+      {
+        "option": "rota",
+        "literal": "EIDORYN — Dia 5. Escolho Além do horizonte. Negociar com viajantes e barqueiros uma jornada rumo a Três Moinhos ou Cevada Alta. Continuar a narrativa sem promover automaticamente os rascunhos.",
+        "source": "Mensagem do usuário nesta conversa; ID de plataforma não exposto; captura por operador",
+        "menu_hash": "2a85251a0b2bc16261d443e68fa4e819d083f6f64b69dd0c92a3fec6f110bd83",
+        "receipt_type": "OPERATOR_CAPTURE_ONLY",
+        "approval_of_prior_chapters": false,
+        "canon_advanced": false,
+        "menu_bytes_sha256": "19771e7e20e3a91c43d3fa45b43a4c40ca6b9f6de9f6390140ef9ed7f34bbee4",
+        "base_head_logical_sha256": "a3523034d00f642a1f701d1f28b0a3c4822b5d63005781647ae471a87c0180de",
+        "base_revision": 1
+      },
+      {
+        "option": "free",
+        "literal": "Avançou pouco na história, precisamos de mais capítulos, não tão longos e nem tão curtos. Além disso, o design precisa melhorar e ser um padrão igual apresentou antes. Bem feito. Avalie isso, coloque no head pra seguirmos melhorando. Faça isso após isso continue.\n\nContinuar história: escolha livre: Elion quer aprender a viajar sozinho e aprender os caminhos e se aventurar. Agora era sobre conhecer o mundo…",
+        "source": "Mensagem real do usuário nesta conversa; ID de plataforma não exposto; captura por operador",
+        "receipt_type": "OPERATOR_CAPTURE_ONLY",
+        "menu_hash": "3f8298160f1e2fc545e7fe3d7b317b6b0d1e14ccea4569e51f0d274b046cf196",
+        "menu_bytes_sha256": "541172ec3cfd82777795b045afbc8b45bb3d6a6f0a39443ebf2c3666a5028efd",
+        "base_head_logical_sha256": "180d99f946d8782648adb2ecd501bce7356b4d8f3754bd27507f3f7c52f7baa3",
+        "editorial_head_logical_sha256": "a04836a080e85694b5723fea4d3fe79ae88426a6dffb21521c79df3eefcc0804",
+        "base_revision": 1,
+        "approval_of_prior_chapters": false,
+        "canon_advanced": false
+      },
+      {
+        "option": "campo",
+        "literal": "Vamos de escolha 4.\n\nPrecisamos narrar Elion interagindo com o mundo, com as pessoas falando, estamos falando de uma história em 3 pessoa sendo vivida, precisa ser sentida e narrada.",
+        "source": "Mensagem real do jogador; captura por operador, ID de plataforma não exposto",
+        "receipt_type": "OPERATOR_CAPTURE_ONLY",
+        "menu_hash": "014877e4d0294c0269481a97899dc58014a89a0357a305500b2446beca565ecc",
+        "menu_bytes_sha256": "f59d8b416d52099a0dbe7f23673044dc8e177da4510478d036f5789de1cf0a96",
+        "base_head_logical_sha256": "6fdaf03d4620a9e2acd68e48a0c5f9f2c390be616f5c4d5fc88eca891df06d14",
+        "base_revision": 1,
+        "approval_of_prior_chapters": false,
+        "canon_advanced": false
+      },
+      {
+        "option": "trilha_alta",
+        "literal": "Vamos de opção 4.\n\n(Coloque aventura emocionante, não só faça o tempo passar, narre as passagens, lugares, detalhes, como se estivéssemos vivendo junto dele. Aumente a imersão da história. E também precisamos de ação, uma aventura sem ação e só uma caminhada bonita, precisamos começar a rodar tudo…)",
+        "source": "Mensagem real do jogador nesta conversa; ID de plataforma não exposto; captura por operador",
+        "menu_hash": "12556499894e6bb1f084c9ab74c62e9ba8aeeed62a8f049aacae0a4ce8dc7642",
+        "receipt_type": "OPERATOR_CAPTURE_ONLY",
+        "approval_of_prior_chapters": false,
+        "canon_advanced": false,
+        "menu_bytes_sha256": "db88e4bc600e091c4ee9dce43b377b0ec550f4ff7f41fc55076360c08ad2cd13",
+        "base_head_logical_sha256": "d763f38eeeb6116c8bdf1bacba7e3c07ba18222d10b77ee8e697480309ca0339",
+        "base_revision": 1
+      },
+      {
+        "option": "socorro",
+        "literal": "Vamos de ação 1, responder ao sino.\n\nElion iria finalmente usar sua arma e armadura que invocará antes, e talvez descobrisse o quão afiada e poderosa seria.\n\nEssas são suas armas preferidas e devem ser usadas sempre na história. \n\nAlém disso, narra tudo em detalhes e com vida e emoção e fantasia incrível. Estamos vivendo um isekai",
+        "source": "Mensagem real do jogador nesta conversa; ID de plataforma não exposto; captura por operador",
+        "menu_hash": "df0af871543f4609870c8fb3428e55ee78c0f9c865543d52cd8143e0b9644de2",
+        "receipt_type": "OPERATOR_CAPTURE_ONLY",
+        "approval_of_prior_chapters": false,
+        "canon_advanced": false,
+        "menu_bytes_sha256": "cecad127fde420ddc45bd7a5a4a559a62ecc7cd1b9831d4d2a276a1cdddeae05",
+        "base_head_logical_sha256": "ba6944a6dd72102482e1ce4bef145129238df5b369d1c80f3ce40c8fa723b2f0",
+        "base_revision": 1
+      },
+      {
+        "option": "posto",
+        "literal": "Além da arma criada atual. Elion teria uma katana, que tinha feito antes de sair, que também usaria no futuro, e lembrava agora dela só.\n\nVamos de escolha 4.\n\nAs lutas precisam ter mais emoção, ser mais envolvente, fantástica. Precisamos ter magias, batalhas extraordinárias e pesquise o símbolo aura do protagonista, isso é um isekai, iguais os grandes manwhas que existem também. Melhore isso no motor e head além do que já temos.",
+        "source": "Mensagem real do jogador nesta conversa; ID de plataforma não exposto; captura por operador",
+        "menu_hash": "31f28f3724f7d84cc61ead4292296a65f96324cce0ec6cd2d499ddd5ea8084f6",
+        "receipt_type": "OPERATOR_CAPTURE_ONLY",
+        "approval_of_prior_chapters": false,
+        "canon_advanced": false,
+        "menu_bytes_sha256": "f0a2870c53f9629caf9e3455e797014650ee0bb6820fb79575abf5a8b2df3c6a",
+        "base_head_logical_sha256": "778e70aa98880178cfb905f5d1df1c1c056842544040bccfc955cf5a045a4a62",
+        "base_revision": 1
+      },
+      {
+        "option": "carta",
+        "literal": "EIDORYN — Escolho 1. A carta de Cevada Alta. Conversar com Isera e conhecer seu conteúdo.",
+        "source": "Mensagem real do jogador nesta conversa; ID de plataforma não exposto; captura por operador",
+        "menu_hash": "d16e8e1ad58f1e97aa816702e9989a25da5b4561d3aaa04ab589d499f275a5e6",
+        "receipt_type": "OPERATOR_CAPTURE_ONLY",
+        "approval_of_prior_chapters": false,
+        "canon_advanced": false,
+        "menu_bytes_sha256": "7c843eb5d736cf59e7b52b914e16719b3b04168568530d3ff4c181175861870b",
+        "base_head_logical_sha256": "aa29f1a29cddc3b666b6e4084c409a91c07f44def16fc847faf17452edb15cee",
+        "base_revision": 1
+      },
+      {
+        "option": "vestigios",
+        "literal": "EIDORYN — Escolho 1. Os vestígios do ataque. Examinar as evidências com Isera e utilizar o Anel de Aprendizado.",
+        "source": "Mensagem real do jogador nesta conversa; ID de plataforma não exposto; captura por operador",
+        "menu_hash": "21fcdf30e0cb8c7d59926082c7e19dae48ece76cead907993fcd25fc0ca66bfe",
+        "receipt_type": "OPERATOR_CAPTURE_ONLY",
+        "approval_of_prior_chapters": false,
+        "canon_advanced": false,
+        "menu_bytes_sha256": "da73b0e6793c3e7c84a1d3dcb980239eb95d7589168a756a3f7fd5bf46128c0b",
+        "base_head_logical_sha256": "1b2fe1a9191d480cbb41d56bf76d1c16ea215a8838e2a0c4916b53304ec147fb",
+        "base_revision": 1
+      },
+      {
+        "option": "artifice",
+        "literal": "Vamos de caminho de 3.\n\nElion também irá ver e pedir se possuem um mapa e locais de estudo, para assim aprender com o anel e gravar as informações de locais, possíveis referências, aprender mais e oque teria que se preparar para o próximo local que iria. Revisaria seus pertences e ouviria sobre a viagem que deixaria agora planejada pra sair.",
+        "source": "Mensagem real do jogador nesta conversa; ID de plataforma não exposto; captura por operador",
+        "menu_hash": "86497c7c211938976d5d6e6475990b8f055ed904d3d27d7d5ed3a29e2d383766",
+        "receipt_type": "OPERATOR_CAPTURE_ONLY",
+        "approval_of_prior_chapters": false,
+        "canon_advanced": false,
+        "menu_bytes_sha256": "a33211fc4c9446431c101eabc8e1a73857cb3a69c2a0926be866258782255c96",
+        "base_head_logical_sha256": "c5fd21ac8a9e8f4ec24002a5b9e4b546baead9f1ecd9c5f4fdd3851ac8d7418d",
+        "base_revision": 1,
+        "base_head_status": "Candidato cap020 validado localmente e arquivos cap020 publicados; HEAD remoto ainda cap018 na leitura inicial."
+      }
+    ],
+    "discovered_locations": [
+      "Cevada Alta",
+      "estrada rural Orvald–Cevada Alta",
+      "área de pouso comum de Cevada Alta",
+      "trilha pública do bosque da nascente",
+      "nascente e riacho; cruzamento público",
+      "Trilha pública das pedras brancas",
+      "Antiga torre de vigia (ruína)",
+      "Posto de vigia da estrada dos canais (referência distante, ainda não visitado)",
+      "Trilha de pedra ao canal",
+      "Ponte baixa do posto dos canais",
+      "Posto de vigia dos canais (visitado)",
+      "Comporta auxiliar do posto dos canais",
+      "Depósito de ferramentas do posto dos canais",
+      "Sala de registros do posto dos canais",
+      "Estrada pública do posto a Três Moinhos",
+      "Três Moinhos",
+      "Quadro público de indicações de Três Moinhos"
+    ],
+    "events": [
+      "Dispensou ofertas de transporte, avisou Brena de possível ausência, confirmou circulação pela via comum a pé.",
+      "Saiu de Orvald às 10h40 do dia 21, sozinho.",
+      "Observou cervo de bruma e filhotes sem interferir; ajudou carroceiro a retirar roda da valeta; chegou a Cevada Alta às 17h46.",
+      "Cantou com moradores e conheceu Maela; criou discretamente barraca, isolante e manta; acampou na área comum.",
+      "Dia 22 desmontou acampamento e guardou equipamentos; recolheu indicações sobre destinos e marco; nenhuma escolha seguinte.",
+      "Maela deu uma melva a Elion e indicou Serah. Serah, acompanhada do cão Taro, orientou a trilha pública e separou acesso de coleta reservado. Elion anotou referência e seguiu sozinho.",
+      "Elion viu golem de limo filtrando água, sem tocar ou alimentar. Conheceu Borun, conversou sobre fauna, família, música e viagem, trocaram alimento. Registrou curva do riacho e cruzamento público; retornou a Cevada Alta. Serah relatou passagem baixa alagada e indicou possibilidade de conversar com filha de Borun; não confirmou travessia dos canais.",
+      "Subiu pela trilha das pedras brancas, avistou torre antiga e correu ao ouvir pedido de socorro.",
+      "Encontrou carroça tombada, mula ferida e três lobos; usou CREATION discretamente, afastou lobos sem perseguição, estabilizou carroça e retirou Liora com Cael. Liora relatou barreira ausente e Cael relatou deslizamento.",
+      "Liora conduzida a terreno firme, mula em ponto estável. Serah, Taro e dois moradores chegaram; Serah pediu preparo de transporte e anunciou intenção de enviar aviso. Dois toques de auxílio e fumaça distante. Observador do Limiar falou privadamente, sem identificar causa.",
+      "Elion aceita responder ao sino; Cael permanece com Liora, Serah orienta trajeto. Guarda escudo e bastão na mochila discretamente; cria espada negra de dois gumes e bainha, prefere conjunto com armadura preto/dourado original. Ouve novo toque interrompido por estrondo.",
+      "Posto em incêndio; Isera protege trabalhadores com barreira. Golem de serviço de granito e bronze golpeou Elion; tecido resistiu a fragmentos e impacto, sem rasgo nem ferimento perceptível; Elion foi lançado e perdeu ar por um instante. Espada cortou mão de granito, junta de bronze e aro luminoso; golem desabou. Isera viu equipamento e feitos, não criação.",
+      "Criou escada portátil discretamente e resgatou Neren com Isera; trabalhadores reduziram incêndio com baldes, Elion ajudou retirar caixas. Isera relata dois homens com ordem de retirada de carga, fuga pela estrada com caixa, um com capa cinza e remendo vermelho; Neren relata homem mexendo no peito do guardião, estalo e perda de controle. Elion observou cunha escura com símbolo de círculo interrompido por três traços entre peças do aro. Isera leu registro de peças de condução para comportas de Três Moinhos. Observador comentou em privado.",
+      "Permaneceu no posto, incêndio apagado, recuperou katana preexistente (adendo autoral); Serah e Taro chegaram, relatou Liora/Cael no povoado e mula viva sob cuidados. Isera demonstrou foco cerâmico de teurgia de guarda; não ensinou técnica ainda. Luz verde da comporta e vibração da água.",
+      "Comporta auxiliar encantada repetia movimento e produziu espiral de água, bronze e pedras. Isera ergueu barreira, Serah afastou Neren/Taro. Katana cortou corrente de bronze; Elion resgatou Darel e usou espada negra para separar moldura do foco verde, interrompendo encanto. Isera interditou mecanismo; causa não apurada. Elion dormiu no posto, acordou manhã 23 com notícia de carroça/carta e estrada a pé segundo Neren.",
+      "Dia 7: veste Armadura da Vontade, anel no indicador, leva mochila. Neren relata Darel acordado. Isera entrega carta para leitura: Cael e Liora relatam pino de barreira inteiro, descrição de viajante e estrada para pedestres; Elion não confunde relato com prova. Lê registro em valar, Isera explica abreviações; vigia redige aviso e pedido de artífice, envio pendente. Elion não assume obrigação.",
+      "Elion solicita exame; Isera autoriza e acompanha. Com anel, examina cunha, bronze comum e placa; ambos observam marca semelhante e gravações sobrepostas.",
+      "Isera demonstra foco; Elion usa anel e reproduz Cantaria Fônica já recuperada. Mensageiro parte com aviso atualizado e pedido de artífice; Elion permanece no pátio, sem compromisso.",
+      "Elion solicita mapa e fontes de estudo; Isera disponibiliza sala de registros. Anel memoriza mapa; Elion acrescenta dados ao mapa pessoal.",
+      "Darel conversa, caminha devagar e agradece resgate; sem diagnóstico. Elion confere arsenal e equipamento de viagem em privacidade; nenhuma criação ou aquisição nova, nem perda comprovada. Planeja saída para manhã seguinte; não recebeu resposta.",
+      "Isera ensinou exercício após deveres; Elion realizou com sucesso e devolveu peças. Pouso autorizado no posto, jantar, descanso; dormiu 21h10. Nenhuma resposta do artífice até a noite.",
+      "Acordou 06h40, partiu 07h20 a pé sozinho; ajudou carroça na estrada, chegou a Três Moinhos 12h15; encerrou 12h30 no quadro público. Sem encontro com Barek, compromisso, hospedagem ou compra."
+    ],
+    "editorial_direction_sha256": "05af190b723a0ed923ce101b42fa6f3e695caf5bbd6cf207206cfb2bdc0b6b93",
+    "preferred_equipment": {
+      "armor": {
+        "source": "cap001",
+        "description": "Armadura da Vontade, evolução do conjunto negro/dourado com runas interiores e complementos; capacidades de MEMORIA_RESTAURADA_V1 preservadas.",
+        "observed": "cap014: resistiu a fragmentos de pedra e impacto do golem sem rasgo nem ferimento perceptível; Elion foi lançado e perdeu o ar momentaneamente; cap017: fragmentos de bronze ricochetearam, tecido inteiro, água encharcou roupas."
+      },
+      "sword": {
+        "source": "cap013",
+        "description": "espada negra de dois gumes, guarda e detalhes dourados, bainha negra, equilíbrio e fio extraordinário; nome próprio não definido",
+        "observed": "cap014: cortou granito, junta de bronze e aro luminoso, lâmina intacta; cap017: cortou peças e moldura de bronze do mecanismo, interrompendo suporte do encanto; intacta."
+      },
+      "continuity_note": "A fonte anterior confirma armadura cap001 e escudo/bastão cap011, não espada afiada anterior. A criação da espada é explicitamente narrada agora para cumprir intenção sem retroagir eventos. Adendo explícito do autor acrescenta katana anterior à partida; não altera criação da espada cap013.",
+      "katana": {
+        "source": "21 Brotar 08h26 na fonte recuperada; cap016–017",
+        "description": "lâmina curva de fio claro, bainha escura, punho envolto em tecido negro; nome não definido",
+        "observed": "cap017: cortou corrente de bronze; sem dano visível."
+      }
+    },
+    "recovery_context": {
+      "memory_file_id": "1urmw1044vLnez2OTivlXuioUgzWJ8ePS",
+      "memory_sha256": "28f6da1ee5e54971af4c562f06d7c0359684d51485afa13bdf90ce2528a594db",
+      "inventory_baseline_file_id": "16HmyWEQieuyQ6A5XERzJrGONtnOGXfaE",
+      "inventory_baseline_sha256": "a15f10baa077dc65c66ec2e04e9081119890e0b0ab043faa425f515270d5228b",
+      "knowledge": {
+        "valar": "fluência funcional, leitura/escrita, documentos, ambiguidade, expressões antigas por contexto; textos desconhecidos não garantidos",
+        "magic": "Cantaria Fônica elementar demonstrada; compreensão teórica de Retorno, Forma, Vínculo, Testemunho, Limite; condução, ancoragem, ressonância, distribuição de forças; não domina todas as artes nem Teurgia de Guarda",
+        "sources": "acervo público permitido, compêndio de história das Cidades Livres, geografia Valemir, tradições Letha, Novácria, arquitetura urbana e debates sobre Sexta Lei; fontes restritas não tocadas",
+        "creation": "efeitos e artefatos são aplicações de CREATION, não poderes inaugurais adicionais; semente viva demonstrada, animais/consciência não testados"
+      },
+      "route_conflicts": [
+        {
+          "id": "R1",
+          "active": "21 Brotar 10h40 saída solo Orvald; 17h46 Cevada Alta; acampamento",
+          "original": "21 Brotar 10h37–18h36 biblioteca; 20h54 quarto Orvald",
+          "decision": "Preservar ambas; manhã até 09h19 compatível, estudos do restante dia como conhecimento recuperado; horários/lugar posteriores não mesclar sem autorização."
+        },
+        {
+          "id": "R2",
+          "active": "22 Brotar Cevada Alta, Serah, Borun, lobos, Cael/Liora, posto, golem, Neren e Darel",
+          "original": "22 Brotar 06h42–11h34 Orvald, visitas Tessa/Hadrik, Selka, clareira, lombo-de-xisto, Três Moinhos",
+          "decision": "Poderes e saber recuperados; encontros, rotas, horários, pagamentos e testemunhas exclusivos do ramo original preservados sem afirmar que ocorreram no ramo ativo."
+        },
+        {
+          "id": "R3",
+          "active": "23 Brotar manhã posto dos canais, carta não lida, menu cap017",
+          "original": "22 Brotar 21h16 casa de hóspedes Três Moinhos, menu dia 7 diferente",
+          "decision": "Manter cursor e menu cap017 intactos; menu histórico não selecionado nem executado."
+        },
+        {
+          "id": "R4",
+          "active": "cap014 golem lança Elion e perde ar; dificuldade de leitura em cap017",
+          "original": "Armadura da Vontade protege/controle extraordinário; valar funcional desde dia5",
+          "decision": "Registrar contradição de descrição, preservar prosa existente como arquivo, não inventar desligamento, custo, falha ou perda de memória. Aplicar capacidade restaurada prospectivamente; não confundir ler valar com decifrar runas desconhecidas."
+        }
+      ],
+      "precedence": "Fatos restaurados prevalecem sobre descrições históricas; aplicar delta narrado, sem mesclar rotas."
+    },
+    "episode_timing": {
+      "date": "24 de Brotar de 843",
+      "season": "Primavera",
+      "day": 8,
+      "continent": "Ildara",
+      "region": "Valemir",
+      "city": "Três Moinhos (povoado; estatuto municipal não definido)",
+      "locality": "Três Moinhos",
+      "opening": {
+        "scene_id": "cap024_scene01",
+        "title": "Onde as águas movem o mundo",
+        "fictional_date": "24 de Brotar de 843",
+        "local_time": "06:40",
+        "location": "Alojamento, Posto de vigia dos canais, zona rural, cidade não identificada, Valemir, Ildara",
+        "protagonist_state": "Acorda, equipa armadura e anel, desjejum.",
+        "next_scene_not_started": false
+      },
+      "closing": {
+        "scene_id": "cap024_scene04",
+        "title": "O povoado das três rodas",
+        "fictional_date": "24 de Brotar de 843",
+        "local_time": "12:30",
+        "location": "Quadro público de indicações, entrada, Povoado de Três Moinhos, Valemir, Ildara",
+        "protagonist_state": "Saudável, Armadura da Vontade e anel equipados; espadas guardadas; chegada confirmada, mapa pessoal atualizado; sem hospedagem contratada, sem encontro com Barek; aviso de Isera não confirmado; marca em aberto.",
+        "next_scene_not_started": true
+      }
+    },
+    "continuity_correction": {
+      "scope": "Somente estado derivado corrente; cap019/020 originais preservados.",
+      "correction": "Aviso saiu 10h18 cap020. Removida pendência obsoleta de envio; recebimento e resposta ainda pendentes. HEAD cap018 atrasado em relação a drafts publicados; retomada pelo candidato cap020 e índice verificado."
+    },
+    "travel_plan": {
+      "destination": "Três Moinhos",
+      "status": "CHEGADA_CONFIRMADA",
+      "planned_departure": "24 Brotar 843, manhã, condicionado a novidades",
+      "mode": "a pé, estrada pública dos canais",
+      "sources": "Isera e mapa do posto; carta cap018; não percorrido",
+      "study": [
+        "Barek Dol no Terceiro Moinho",
+        "oficinas e registros de procedência",
+        "hospedagem junto ao canal a consultar"
+      ],
+      "risks": [
+        "baixios encharcados",
+        "interdições",
+        "fauna"
+      ],
+      "other_references": [
+        "Poço da Gansa",
+        "Vale do Salgueiro",
+        "Pedra Salgada",
+        "Havendre",
+        "Novácria"
+      ],
+      "no_scale": true,
+      "no_booking": true,
+      "actual_departure": "24 Brotar 843 07h20",
+      "arrival": "24 Brotar 843 12h15",
+      "closing": "24 Brotar 843 12h30, quadro público de indicações"
+    },
+    "arcane_progress": {
+      "teurgia_de_guarda": {
+        "status": "EXERCICIO_ELEMENTAR_DEMONSTRADO",
+        "source": "Isera, foco emprestado, cap023 16h10",
+        "demonstrated": [
+          "manifestação",
+          "reposicionamento",
+          "defesa externa contra bola de madeira",
+          "dissipação voluntária"
+        ],
+        "not_demonstrated": [
+          "defesa coletiva",
+          "máximos de potência",
+          "execução sem foco ou com foco próprio"
+        ],
+        "creation": false,
+        "focus_owned": false
+      }
+    }
+  },
+  "menu": {
+    "status": "PROPOSTA_NAO_SELECIONADA",
+    "basis_sha256": "c9ff79e8140b1a8a93e53325af8dc907697151fb6c57ce9b818d9ded420ae750",
+    "day": "24 de Brotar de 843 12h30",
+    "selected": null,
+    "options": [
+      {
+        "id": "barek",
+        "intent": "O mestre do Terceiro Moinho — procurar Barek Dol, apresentar indicação de Isera e mostrar o desenho da marca.",
+        "gain": "Contato com artífice e possível esclarecimento.",
+        "risk": "Barek pode estar ocupado; marca ainda sem identificação.",
+        "consequence": "Conversa e eventual orientação sem aceitar missão."
+      },
+      {
+        "id": "hospedagem",
+        "intent": "Um teto entre as águas — procurar hospedagem, conhecer condições e explorar comércio e refeições.",
+        "gain": "Base local e contatos.",
+        "risk": "Preço e disponibilidade não confirmados.",
+        "consequence": "Pouso se houver acordo; sem pagamento prévio."
+      },
+      {
+        "id": "oficinas",
+        "intent": "O coração das engrenagens — conhecer espaços públicos das oficinas, pedir autorização para estudar técnicas, materiais e focos com o anel.",
+        "gain": "Engenharia arcana e aprendizado prático.",
+        "risk": "Acesso e ensino dependem de autorização e disponibilidade.",
+        "consequence": "Estudos sem apropriar objetos ou informações restritas."
+      },
+      {
+        "id": "mensagem",
+        "intent": "As notícias do posto — perguntar aos trabalhadores sobre o pedido de artífice, identificar se é a mensagem de Isera e saber dos próximos passos.",
+        "gain": "Coordenação e confirmação de testemunhos.",
+        "risk": "Relato ouvido pode se referir a outra mensagem.",
+        "consequence": "Investigação sem atribuir culpa ou assumir missão."
+      }
+    ],
+    "free_action": true,
+    "editorial_note": "Nenhuma alternativa executada."
+  },
+  "protagonist_base": {
+    "name": "Elion",
+    "age": 29,
+    "appearance": "1,80m; corpo saudável, atlético e estruturado; sem barba, aparência bonita; corte de cabelo específico não definido",
+    "origin": "Terra contemporânea; viajante em Eidoryn",
+    "personality": "Expressivo, brincalhão, exuberante e forte; coração generoso; protege pessoas, coerente quando sério; inspiração temperamental em Lloyd Frontera, sem copiar identidade",
+    "values": [
+      "cuidar de pessoas acima de objetos",
+      "agir conforme a própria noção do certo",
+      "preservar liberdade e vínculos"
+    ],
+    "points": null,
+    "determinations": [
+      "aprender costumes locais",
+      "sobreviver com autonomia",
+      "ocultar CREATION até escolher quando e a quem revelá-la"
+    ],
+    "selected_skill": "CREATION",
+    "skills_allowed": [
+      "METEOR",
+      "TIME STOP",
+      "DRAGON LORD",
+      "CREATION",
+      "INFINITE TREASURY"
+    ],
+    "height_m": 1.8,
+    "experience": [
+      "treinamento e experiências militares",
+      "corrida",
+      "academia",
+      "camping",
+      "conhecimentos gerais e cultura nerd",
+      "músico profissional; conhece amplamente instrumentos e faz apresentações privadas"
+    ],
+    "relationship_history": "Referiu-se a parceira no perfil de origem, sem identidade/condição no mundo ficcional determinadas."
+  },
+  "canonical_context": {
+    "schema": "eidoryn/free-chat-state/1.0",
+    "world_id": "eidoryn",
+    "world_version": "4.2.0-preproduction",
+    "is_authoritative_for": "player_campaign_state_mirror_of_checkpoint",
+    "status": "ACTIVE",
+    "revision": 1,
+    "saved_chapters": 1,
+    "event_count": 14,
+    "last_event_hash": "78a1ab655828e14785a33f97db07357928d023b202c7c281dd5a567876d008b7",
+    "opening_reference": {
+      "year": 843,
+      "month": "Brotar",
+      "day": 17,
+      "time": "07:20",
+      "season": "Primavera",
+      "region": "Valemir",
+      "starting_place": "Ponte de Orvald",
+      "location_id": "loc_passagem",
+      "scene_started": true,
+      "time_advanced": true
+    },
+    "protagonist": {
+      "name": "Elion",
+      "age": 29,
+      "appearance": "1,80m; corpo saudável, atlético e estruturado; sem barba, aparência bonita; corte de cabelo específico não definido",
+      "origin": "Terra contemporânea; viajante em Eidoryn",
+      "personality": "Expressivo, brincalhão, exuberante e forte; coração generoso; protege pessoas, coerente quando sério; inspiração temperamental em Lloyd Frontera, sem copiar identidade",
+      "values": [
+        "cuidar de pessoas acima de objetos",
+        "agir conforme a própria noção do certo",
+        "preservar liberdade e vínculos"
+      ],
+      "points": null,
+      "determinations": [
+        "aprender costumes locais",
+        "sobreviver com autonomia",
+        "ocultar CREATION até escolher quando e a quem revelá-la"
+      ],
+      "selected_skill": "CREATION",
+      "skills_allowed": [
+        "METEOR",
+        "TIME STOP",
+        "DRAGON LORD",
+        "CREATION",
+        "INFINITE TREASURY"
+      ],
+      "height_m": 1.8,
+      "experience": [
+        "treinamento e experiências militares",
+        "corrida",
+        "academia",
+        "camping",
+        "conhecimentos gerais e cultura nerd",
+        "músico profissional; conhece amplamente instrumentos e faz apresentações privadas"
+      ],
+      "relationship_history": "Referiu-se a parceira no perfil de origem, sem identidade/condição no mundo ficcional determinadas."
+    },
+    "player_consent": {
+      "world_start": true,
+      "skill_selection_confirmed": true
+    },
+    "inventory": [
+      {
+        "id": "inv_bolsa_elion",
+        "type": "creation_artifact",
+        "name": "Mochila dimensional discreta",
+        "properties": [
+          "aparência de mochila comum de lona e couro",
+          "armazenamento muito vasto",
+          "recuperação por pensamento",
+          "interface para CREATION de itens locais",
+          "acesso exclusivo a Elion",
+          "inspeção por terceiros mostra mochila comum",
+          "recuperação pelo dono concebida"
+        ],
+        "visibility": "secret",
+        "origin": "CREATION",
+        "observed_tested": [
+          "criação de objetos e guarda/retirada por intenção"
+        ],
+        "not_a_second_inaugural_skill": true
+      },
+      {
+        "id": "inv_vestuário_elion",
+        "type": "creation_artifact",
+        "name": "Conjunto de viagem preto com detalhes dourados",
+        "components": [
+          "camisa interna",
+          "túnica",
+          "calça",
+          "botas",
+          "sobretudo com capuz"
+        ],
+        "properties": [
+          "aparência discreta de viajante",
+          "conforto para movimento",
+          "defesa extraordinária desejada/materializada, grau ainda desconhecido pelo protagonista"
+        ],
+        "visibility": "public_appearance_private_power",
+        "origin": "CREATION"
+      },
+      {
+        "id": "inv_roupas_antigas",
+        "name": "Roupas da Terra originais",
+        "storage": "Mochila dimensional"
+      },
+      {
+        "id": "inv_provisoes",
+        "name": "Itens criados de teste",
+        "items": [
+          "maçã parcialmente consumida",
+          "pedra guardada",
+          "água",
+          "corda",
+          "ferramenta pequena",
+          "moeda local criada, não utilizada no comércio"
+        ],
+        "storage": "Mochila dimensional"
+      },
+      {
+        "id": "inv_moedas_ganhas",
+        "name": "Moedas locais ganhas na música",
+        "note": "Parte usada para pagar uma diária; saldo remanescente pequeno, sem valor numérico estabelecido"
+      },
+      {
+        "id": "inv_chave_hospedaria",
+        "name": "Chave de quarto da Hospedaria dos Dois Sinos",
+        "custody": "temporária, devolução ao deixar hospedaria"
+      }
+    ],
+    "player_relationships": [
+      {
+        "npc_id": "npc_tessa",
+        "name": "Tessa Varn",
+        "type": "amizade nascente",
+        "basis": "sopa e pão oferecidos, lavar tigelas, despedida amigável",
+        "known_to_pc": true
+      },
+      {
+        "npc_id": "npc_malvi_copa",
+        "name": "Malvi Copa",
+        "type": "colaboração musical inicial",
+        "basis": "tocaram em conjunto, divisão justa de gorjetas e indicação de possibilidade de hospedaria",
+        "known_to_pc": true
+      },
+      {
+        "npc_id": "npc_soren_orvald",
+        "name": "Soren",
+        "type": "conhecido musical",
+        "basis": "flautista que acompanhou Elion e Malvi na praça",
+        "known_to_pc": true
+      },
+      {
+        "npc_id": "npc_brena_salo",
+        "name": "Brena Salo",
+        "type": "hóspede/patroa ocasional",
+        "basis": "pagamento de diária, apresentação em troca de jantar, proposta de conversar sobre shows futuros sem compromisso",
+        "known_to_pc": true
+      },
+      {
+        "npc_id": "npc_oriana",
+        "name": "Oriana Vale",
+        "type": "avistada, sem relação direta",
+        "basis": "observação do posto de guarda e informação de Tessa",
+        "known_to_pc": true
+      },
+      {
+        "npc_id": "npc_rovan",
+        "name": "Rovan Hel",
+        "type": "mencionado, não conhecido",
+        "basis": "informação de Tessa",
+        "known_to_pc": true
+      }
+    ],
+    "discovered_locations": [
+      {
+        "id": "loc_passagem",
+        "name": "Ponte de Orvald",
+        "region": "Valemir",
+        "first_seen": "843-01-17"
+      },
+      {
+        "id": "loc_tessa_forno",
+        "name": "Cozinha e forno de Tessa",
+        "region": "Orvald",
+        "first_seen": "843-01-17"
+      },
+      {
+        "id": "loc_patio_velas",
+        "name": "Pátio das Velas",
+        "region": "Orvald",
+        "first_seen": "843-01-17"
+      },
+      {
+        "id": "loc_praca_copas",
+        "name": "Praça das Copas",
+        "region": "Orvald",
+        "first_seen": "843-01-17"
+      },
+      {
+        "id": "loc_ribeira_ninhos",
+        "name": "Ribeira dos Ninhos",
+        "region": "Orvald",
+        "first_seen": "843-01-17"
+      },
+      {
+        "id": "loc_dois_sinos",
+        "name": "Hospedaria dos Dois Sinos",
+        "region": "Orvald",
+        "first_seen": "843-01-17"
+      },
+      {
+        "id": "loc_casa_letras",
+        "name": "Casa das Letras",
+        "region": "Orvald",
+        "visibility": "fachada / indicação"
+      },
+      {
+        "id": "loc_oficina_roldanas",
+        "name": "Oficina das Roldanas",
+        "region": "Orvald",
+        "visibility": "fachada / exterior"
+      }
+    ],
+    "player_knowledge": [
+      {
+        "statement": "Está nas Cidades Livres de Orvald, em Valemir; o rio é o Veyra",
+        "provenance": "Tessa + observação"
+      },
+      {
+        "statement": "Compreende fala local mas ainda não domina leitura em valar e não sabe explicar a tradução",
+        "provenance": "experiência direta"
+      },
+      {
+        "statement": "Existe tensão tributária de ponte e jurisdições diferentes; não possui leitura exata das ordens",
+        "provenance": "Tessa + observação; ainda incompleto"
+      },
+      {
+        "statement": "Praça das Copas tem músicos; Casa das Letras ensina; Hospedaria dos Dois Sinos hospeda viajantes e tem apresentações",
+        "provenance": "Tessa, Malvi, exploração, Brena"
+      },
+      {
+        "statement": "Arcana cotidiana depende de práticas, materiais e manutenção; não conhece todas as regras",
+        "provenance": "Tessa + artesão da rua"
+      },
+      {
+        "statement": "Com CREATION pode materializar objetos e interfaces projetadas; mochila funciona para testes comuns",
+        "provenance": "uso próprio; Observador"
+      },
+      {
+        "statement": "Roupa foi concebida para proteção extraordinária, sem teste de resistência realizado",
+        "provenance": "intenção e criação própria; alcance desconhecido"
+      }
+    ],
+    "consequences": [
+      {
+        "id": "cons_quarto_pago",
+        "description": "Quarto simples pago por uma noite na Hospedaria dos Dois Sinos, com acesso ao banho e jantar em troca de música",
+        "duration": "noite 17-18 Brotar 843"
+      },
+      {
+        "id": "cons_primeiros_contatos",
+        "description": "Começou relações cordiais com Tessa, Malvi, Soren e Brena; nenhuma promessa duradoura"
+      },
+      {
+        "id": "cons_sigilo",
+        "description": "CREATION não foi revelado publicamente nem atribuído a Elion por testemunha"
+      }
+    ],
+    "active_campaign_arcs": [
+      {
+        "id": "arc_pertencimento_orvald",
+        "name": "Encontrar lugar e construir vínculos em Orvald",
+        "status": "aberto_sem_missão_obrigatória"
+      },
+      {
+        "id": "arc_conhecer_magia",
+        "name": "Aprender leitura, magia e costumes locais",
+        "status": "aberto"
+      },
+      {
+        "id": "arc_creation_sigilo",
+        "name": "Uso discreto e consciente da habilidade CREATION",
+        "status": "decisão_de_elion"
+      }
+    ],
+    "last_canon_chapter": "cap001",
+    "storage": {
+      "strategy": "ChatGPT Project para fontes estaveis; Library EIDORYN_A_SEXTA_LEI para checkpoint e espelhos; backup local opcional",
+      "autosave_live": false,
+      "library_multi_file_atomic_commit": false,
+      "cloud_backend_online": false,
+      "github_connected_write": false,
+      "supabase_online": false,
+      "cross_chat_memory_requires_explicit_read_and_verified_write": true,
+      "checkpoint_file": "09_CHECKPOINT_CANONICO.json"
+    },
+    "do_not_auto_mutate": [
+      "character_creation",
+      "skill_selection",
+      "world_start",
+      "retroactive_facts"
+    ],
+    "comment": "Cânone v4.2 em PRE_GAME; revisão 0; personagem e poder NÃO escolhidos; calendário de Eidoryn não avança pela data real.",
+    "power_contract_version": "4.2.0",
+    "narrative_addendum_version": "4.2.0",
+    "canonical_checkpoint": "09_CHECKPOINT_CANONICO.json",
+    "current_position": {
+      "year": 843,
+      "month": "Brotar",
+      "day": 17,
+      "time_label": "noite, dormindo",
+      "continent": "Ildara",
+      "region": "Valemir",
+      "political_authority": "Cidades Livres de Orvald",
+      "place": "Hospedaria dos Dois Sinos",
+      "sub_location": "quarto pago no andar superior"
+    },
+    "save_protocol_version": "4.4.0",
+    "current_scene": {
+      "location": "Hospedaria dos Dois Sinos, Orvald, Valemir",
+      "time_label": "17 de Brotar, ano 843 — noite, depois de adormecer (hora exata não fixada)",
+      "chapter": "cap001",
+      "date": {
+        "year": 843,
+        "month": "Brotar",
+        "day": 17,
+        "period": "noite"
+      },
+      "next_draft_day": {
+        "year": 843,
+        "month": "Brotar",
+        "day": 18,
+        "period": "manhã"
+      }
+    },
+    "editorial_runtime_version": "4.4.0"
+  },
+  "recovered_memory": {
+    "schema": "eidoryn/recovery-addendum/1.0",
+    "status": "ACTIVE_AUTHOR_AUTHORIZED_FACT_RECOVERY_ROUTE_CONFLICT_OPEN",
+    "source": {
+      "filename": "EIDORYN_CONVERSA_COMPLETA_E_CONTINUIDADE_V4_6.txt",
+      "sha256": "27ef4aeccd82199e6e413c9a222802256a3d6ff85341769ab5c64af7d4036800",
+      "bytes": 706931,
+      "lines": 15274,
+      "provenance": "Exportação composta fornecida pelo autor; capítulos 1–3 anexos recuperados, 4 rascunho verificado, 5–6 transcrição pública; não é exportação nativa integral. A fonte contém versão divergente dos dias 5–6."
+    },
+    "base_head_sha256": "de1cd464096d80cec6764f9aaaab7d529d82e697dd8ef3206f48552543b474fd",
+    "base_revision": 1,
+    "active_cursor": {
+      "scene_id": "cap017_scene01",
+      "title": "O homem diante da correnteza",
+      "fictional_date": "23 de Brotar de 843",
+      "local_time": "manhã; hora não fixada",
+      "location": "Posto de vigia dos canais, Valemir, Ildara",
+      "protagonist_state": "Acordou no alojamento do posto, armas guardadas na mochila, Darel resgatado, mecanismo interditado; Neren informou chegada de carta e relato de estrada aberta a pé; carta não lida.",
+      "next_scene_not_started": true
+    },
+    "scope": "Restaurar fatos compatíveis e direção literária, preservar integralmente rascunhos e checkpoint transacional; nenhum capítulo novo narrado. O pedido autoriza atualizar cânone factual, não resolve duas cronologias incompatíveis. Não promover os capítulos inteiros até conciliação.",
+    "canon_facts": [
+      {
+        "date": "21 Brotar 843, dia 5 07h24",
+        "fact": "Anel de aprendizado, leitura/escrita valar funcional; memória retém fontes e contradições, aprendizagem acelerada por toque/intenção; sem onisciência, novo poder ou custo inventado.",
+        "ref": "L1574–1789"
+      },
+      {
+        "date": "21 Brotar 843, dia 5 08h03",
+        "fact": "CREATION criou materiais simples/compostos/mecanismo funcional e uma planta genuinamente viva; não testou animal ou consciência. Criou chama azul quente, luz sem calor, corrente de ar e arco elétrico, dissipados. São efeitos de CREATION, não domínio de Elementaria.",
+        "ref": "L1807–1916"
+      },
+      {
+        "date": "21 Brotar 843, dia 5 08h26",
+        "fact": "Uchigatana criada na hospedaria, sem nome, propriedades mágicas de preservação e resistência; fio excepcional; mesma katana cap016, distinta da espada negra cap013.",
+        "ref": "L1926–2071"
+      },
+      {
+        "date": "21 Brotar 843, dia 5 08h51",
+        "fact": "Equipamentos de sobrevivência, orientação e lanterna, complementos defensivos; planta e irrigação deixadas no quarto.",
+        "ref": "L2079–2236"
+      },
+      {
+        "date": "21 Brotar 843, dia 5 13h12 na fonte original",
+        "fact": "Conhecimento das cinco leis e tradições; Cantaria Fônica elementar executada com vibração e halo em cerâmica. Elion NÃO é analfabeto; domínio funcional de valar e memória dos conteúdos públicos estudados; conhecimento não equivale a experiência ou verdade.",
+        "ref": "L2691–2850; L3304–3328"
+      },
+      {
+        "date": "21 Brotar 843, dia 5 tarde na fonte original",
+        "fact": "História das Cidades Livres, geografia de Valemir, Letha, escolas de Novácria, urbanismo, engenharia, povos e cultura, debates Sexta Lei (sem resposta definitiva); sonho voluntário de fundar cidade no futuro, sem fundação executada.",
+        "ref": "L2617–2687; L2856–3328"
+      },
+      {
+        "date": "22 Brotar 843, dia 6 07h03–07h29 na fonte original",
+        "fact": "Conhecimentos rúnicos e Armadura da Vontade: integra conjunto original e complementos, força/velocidade/agilidade/reflexos/percepção/equilíbrio, controle fino, resistência física/arcana e redirecionamento; runas internas douradas. Preservar capacidade sem nerfs; data/local do aperfeiçoamento no ramo ativo em aberto.",
+        "ref": "L3683–3903"
+      },
+      {
+        "date": "22 Brotar 843, dia 6 13h16–14h02 na fonte original",
+        "fact": "Testes exitosos de levantar grandes blocos, velocidade, saltos, mudança de direção, delicadeza, distribuição/neutralização de esforço no solo, barreira próxima ao corpo e proteção contra impactos, corte, perfuração, calor e efeito arcano; máximos não medidos. Registre como capacidade restaurada; realização geográfica dos testes pertence à rota histórica.",
+        "ref": "L4441–4769"
+      }
+    ],
+    "knowledge": {
+      "valar": "fluência funcional, leitura/escrita, documentos, ambiguidade, expressões antigas por contexto; textos desconhecidos não garantidos",
+      "magic": "Cantaria Fônica elementar demonstrada; compreensão teórica de Retorno, Forma, Vínculo, Testemunho, Limite; condução, ancoragem, ressonância, distribuição de forças; não domina todas as artes nem Teurgia de Guarda",
+      "sources": "acervo público permitido, compêndio de história das Cidades Livres, geografia Valemir, tradições Letha, Novácria, arquitetura urbana e debates sobre Sexta Lei; fontes restritas não tocadas",
+      "creation": "efeitos e artefatos são aplicações de CREATION, não poderes inaugurais adicionais; semente viva demonstrada, animais/consciência não testados"
+    },
+    "characters": {
+      "Laira Senn": {
+        "description": "cartógrafa elyriana alta, esguia, cabelo claro em trança com couro verde, orelhas alongadas, pele dourada, cicatriz sobrancelha esquerda, olhos verdes, botas com barro, voz clara; trabalha com medições e fontes datadas, conhece Dami, cobra trabalho",
+        "source": "L2856–3011",
+        "status": "encontro original D5 14h46 preservado; encaixe temporal pendente"
+      },
+      "Selka Nár": {
+        "description": "transportadora ferina, alta, forte, olhos dourados, orelhas felinas com tufos, pelagem escura junto rosto, cauda curta, colete de couro camisa verde, cicatriz antebraço, voz grave; fretes, pragmática; grata pelo resgate, não conhece origem CREATION",
+        "source": "L4320–4437; L4775–5132",
+        "status": "rota histórica, não contato ativo confirmado"
+      },
+      "Barek Dol": {
+        "description": "dhorin meia-idade, baixo, largo, barba castanho-avermelhada rente, marca nariz, avental couro camisa azul, responsável Terceiro Moinho; explica condução, retorno, desgaste; convite informal fora da manhã seguinte",
+        "source": "L5237–5368",
+        "status": "rota histórica, não contato ativo confirmado"
+      },
+      "Tarvek": {
+        "description": "jovem dhorin na biblioteca, repreendido por transportar tábuas com uma mão ocupada",
+        "source": "L2553–2559",
+        "status": "preservado como observação original, não relação estabelecida"
+      }
+    },
+    "route_conflicts": [
+      {
+        "id": "R1",
+        "active": "21 Brotar 10h40 saída solo Orvald; 17h46 Cevada Alta; acampamento",
+        "original": "21 Brotar 10h37–18h36 biblioteca; 20h54 quarto Orvald",
+        "decision": "Preservar ambas; manhã até 09h19 compatível, estudos do restante dia como conhecimento recuperado; horários/lugar posteriores não mesclar sem autorização."
+      },
+      {
+        "id": "R2",
+        "active": "22 Brotar Cevada Alta, Serah, Borun, lobos, Cael/Liora, posto, golem, Neren e Darel",
+        "original": "22 Brotar 06h42–11h34 Orvald, visitas Tessa/Hadrik, Selka, clareira, lombo-de-xisto, Três Moinhos",
+        "decision": "Poderes e saber recuperados; encontros, rotas, horários, pagamentos e testemunhas exclusivos do ramo original preservados sem afirmar que ocorreram no ramo ativo."
+      },
+      {
+        "id": "R3",
+        "active": "23 Brotar manhã posto dos canais, carta não lida, menu cap017",
+        "original": "22 Brotar 21h16 casa de hóspedes Três Moinhos, menu dia 7 diferente",
+        "decision": "Manter cursor e menu cap017 intactos; menu histórico não selecionado nem executado."
+      },
+      {
+        "id": "R4",
+        "active": "cap014 golem lança Elion e perde ar; dificuldade de leitura em cap017",
+        "original": "Armadura da Vontade protege/controle extraordinário; valar funcional desde dia5",
+        "decision": "Registrar contradição de descrição, preservar prosa existente como arquivo, não inventar desligamento, custo, falha ou perda de memória. Aplicar capacidade restaurada prospectivamente; não confundir ler valar com decifrar runas desconhecidas."
+      }
+    ],
+    "editorial_rules": [
+      "Restaurar prosa de romance épico isekai em terceira pessoa próxima, PT-BR, cenas completas com estímulo sensorial, diálogos extensos com vozes próprias, humor espontâneo, pensamentos nerd/militar/músico, relações e consequências; não narrar como relatório.",
+      "Apresentar título de cena primeiro, imediatamente abaixo data com mês por nome, ano, horário de referência, lugar hierárquico e dia; ritmo orgânico; capítulos de tamanho intermediário com avanço material, cenas significativas desenvolvidas; dias completos quando natural, sem quota.",
+      "Descrever pessoas adultas e povos por presença física observável, voz, gesto, profissão, vestes, beleza quando relevante à perspectiva, sem romance automático; NPCs continuam seus trabalhos e objetivos fora da cena.",
+      "Exploração, magia real, ciência arcana, combate cinematográfico e aura de protagonista por ação e postura; preservar adendo 1.4, sem nerfs, sem confundir CREATION com técnicas locais. Mostrar competência real do anel e armadura.",
+      "Quatro escolhas concretas equilibradas + ação livre separada, permitir sequência múltipla autorizada; ganhos/riscos não garantidos, sem duração provável; menu apenas decisão relevante.",
+      "Antes de narrar, ler HEAD, motor, fonte recuperada, inventário V2, memória de personagens/conhecimento, cursor, histórico literal e conflitos; se divergência, não sobrescrever nem fundir; registrar alterações com fonte e data."
+    ],
+    "long_term_goal": "Viajar, compreender Eidoryn, magia, culturas e pessoas, e talvez fundar uma cidade livre após aventuras, sem promessa de execução.",
+    "observer": "Privado, comentários irônicos e epistemológicos; não concede missões compulsórias, não sabe tudo; preservar conhecimento e segredo CREATION.",
+    "source_excerpts": [
+      {
+        "file": "CAP005_V4_6_FONTE_RECUPERADA.md",
+        "sha256": "61fc39caeedc9acdd4589c98c5e7b3cce65f90443c020b43f8bb5c4d537ac0d9"
+      },
+      {
+        "file": "CAP006_V4_6_FONTE_RECUPERADA.md",
+        "sha256": "b15a05a267c26408d766219dbcc0610f71740b4f04184d47d8ad2921a4178d5e"
+      }
+    ],
+    "inventory_sha256": "a15f10baa077dc65c66ec2e04e9081119890e0b0ab043faa425f515270d5228b",
+    "preserve": {
+      "checkpoint_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+      "draft_index_sha256": "b40dd8fbd378e09cac32c118e99f62d2c6658f6a7669670c7b9ca3f90edefd95",
+      "continuity_sha256": "680bee4032bd3a9fee3583813412548a62946e6d47a779ff50d5fef7de561cd9",
+      "menu_sha256": "7c843eb5d736cf59e7b52b914e16719b3b04168568530d3ff4c181175861870b",
+      "editorial_1_4": "05af190b723a0ed923ce101b42fa6f3e695caf5bbd6cf207206cfb2bdc0b6b93"
+    }
+  },
+  "inventory_baseline": {
+    "schema": "eidoryn/inventory-reconciliation/2.0",
+    "status": "ACTIVE_AUTHOR_REQUESTED_RECOVERED_FACTS_WITH_ROUTE_CONFLICT",
+    "date": "23 de Brotar de 843, manhã, dia 7",
+    "base_revision": 1,
+    "base_head_sha256": "de1cd464096d80cec6764f9aaaab7d529d82e697dd8ef3206f48552543b474fd",
+    "basis_chapter": "cap017",
+    "user_request": "Antes de avançar, reveja o arsenal e itens que Elion fez na estalagem e quais estão com ele na mochila e monte sua bagagem que tem e oque temos ? Vamos lembrar isso e o dia que foi feito",
+    "sources": [
+      {
+        "chapter": "cap001",
+        "name": "capitulo_cap001.md",
+        "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63"
+      },
+      {
+        "chapter": "cap002",
+        "name": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+        "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c"
+      },
+      {
+        "chapter": "cap003",
+        "name": "CAP003_DIA3_RASCUNHO_20261110.md",
+        "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7"
+      },
+      {
+        "chapter": "cap004",
+        "name": "CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f"
+      },
+      {
+        "chapter": "cap005",
+        "name": "CAP005_RASCUNHO_INTEGRAL.md",
+        "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0"
+      },
+      {
+        "chapter": "cap006",
+        "name": "CAP006_RASCUNHO.md",
+        "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9"
+      },
+      {
+        "chapter": "cap007",
+        "name": "CAP007_RASCUNHO.md",
+        "sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f"
+      },
+      {
+        "chapter": "cap008",
+        "name": "CAP008_RASCUNHO.md",
+        "sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb"
+      },
+      {
+        "chapter": "cap009",
+        "name": "CAP009_RASCUNHO.md",
+        "sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0"
+      },
+      {
+        "chapter": "cap010",
+        "name": "CAP010_RASCUNHO.md",
+        "sha256": "2699445c14bb4bd4d2688c304987fe55d4619958a8a322dac0f15a545bc55dd5"
+      },
+      {
+        "chapter": "cap011",
+        "name": "CAP011_RASCUNHO.md",
+        "sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c"
+      },
+      {
+        "chapter": "cap012",
+        "name": "CAP012_RASCUNHO.md",
+        "sha256": "3724da6df8b943ae16d5088c587757df412ca971d437f4b3f0293e8a59d4558c"
+      },
+      {
+        "chapter": "cap013",
+        "name": "CAP013_RASCUNHO.md",
+        "sha256": "d2c1eb19a59b5cb99ee225871a8e2ddcb0faf88a081e63b34f2cd55b022755a7"
+      },
+      {
+        "chapter": "cap014",
+        "name": "CAP014_RASCUNHO.md",
+        "sha256": "d36c3ac0332c4a176871485c5eca985ee8c18a45817cc39ecf6900294a682ea4"
+      },
+      {
+        "chapter": "cap015",
+        "name": "CAP015_RASCUNHO.md",
+        "sha256": "ef8c95828cfbdb48cb73152c2cb957dd038c21c5669abcdb6ab72bb707dd1e12"
+      },
+      {
+        "chapter": "cap016",
+        "name": "CAP016_RASCUNHO.md",
+        "sha256": "15a9da5600ad2b9f051a64d1d18cf8fe02fcdea343b4ec57b010dbdda2ac6fdd"
+      },
+      {
+        "chapter": "cap017",
+        "name": "CAP017_RASCUNHO.md",
+        "sha256": "b3cb86edd8943584a01156d2677c400f3bdee33e1687522bd31c537b2d081990"
+      }
+    ],
+    "items": [
+      {
+        "id": "mochila",
+        "name": "Mochila dimensional",
+        "category": "artefato",
+        "fictional_date": "17 Brotar 843, dia 1",
+        "origin": "CREATION; atrás de depósito em Orvald",
+        "last_known_location": "com Elion",
+        "status": "posse_confirmada",
+        "sources": "cap001, cap017",
+        "notes": "Lona encerada escura/couro; espaço vasto, acesso exclusivo, recuperação por intenção, aparência normal em inspeção; interface local de CREATION, não segundo poder."
+      },
+      {
+        "id": "armadura",
+        "name": "Conjunto negro/dourado — Armadura da Vontade",
+        "category": "arsenal",
+        "fictional_date": "17 Brotar 843, dia 1; complementos 21 Brotar 08h51; aperfeiçoamento original 22 Brotar 07h29 (data histórica; local cronológico em conflito)",
+        "origin": "CREATION; atrás de depósito",
+        "last_known_location": "com Elion; posição exata ao acordar não narrada",
+        "status": "posse_confirmada",
+        "sources": "cap001, cap014, cap017; fonte V4.6 L2124–2170, L3800–3903, L4441–4769",
+        "notes": "Mesmo conjunto, não substituição. Integração de inscrições internas douradas e peças complementares; amplifica força, velocidade, percepção/reflexos, agilidade, equilíbrio e controle fino; proteção física e arcana, intercepta/absorve/redireciona esforços. Aperfeiçoamento de sustentação e neutralização/distribuição de esforços externos no teste 13h16 original. Preservar feitos originais como capacidades, não impor nerf; máximos não medidos. Local e encaixe temporal dos testes D6 pendentes. Cap014 impacto e perda momentânea de ar são fatos narrados do ramo ativo, não prova de fraqueza permanente; não inventar explicação retroativa."
+      },
+      {
+        "id": "espada",
+        "name": "Espada negra e bainha",
+        "category": "arsenal",
+        "fictional_date": "22 Brotar 843, dia 6, após 15h19 antes 16h02",
+        "origin": "CREATION; trilha para posto",
+        "last_known_location": "mochila",
+        "status": "guardado_confirmado",
+        "sources": "cap013, cap014, cap017",
+        "notes": "Dois gumes, guarda/detalhes dourados, cortou granito e bronze; intacta."
+      },
+      {
+        "id": "katana",
+        "name": "Uchigatana sem nome e bainha",
+        "category": "arsenal",
+        "fictional_date": "21 Brotar 843, dia 5, 08h26",
+        "origin": "CREATION; quarto superior dos Dois Sinos",
+        "last_known_location": "mochila",
+        "status": "guardado_confirmado",
+        "sources": "Fonte V4.6 L1926–2071; cap016–017",
+        "notes": "Mesma katana recuperada no cap016; bainha negra com ondas discretas, guarda simples, punho escuro, lâmina curva de brilho profundo e fio excepcional, equilíbrio extraordinário, preservação e resistência mágicas, bloco denso cortado sem marca; bronze cortado no cap017. Não atribuir nome nem classificação comparativa sem evidência."
+      },
+      {
+        "id": "escudo",
+        "name": "Escudo resistente de aço leve",
+        "category": "arsenal",
+        "fictional_date": "22 Brotar, dia 6, após 14h17",
+        "origin": "CREATION; passagem da antiga vigia",
+        "last_known_location": "mochila",
+        "status": "guardado_confirmado",
+        "sources": "cap011, cap013",
+        "notes": "Empunhadura firme; conteve ataque de lobo."
+      },
+      {
+        "id": "bastao",
+        "name": "Bastão de combate reforçado",
+        "category": "arsenal",
+        "fictional_date": "22 Brotar, dia 6, após 14h17",
+        "origin": "CREATION; passagem da antiga vigia",
+        "last_known_location": "mochila",
+        "status": "guardado_confirmado",
+        "sources": "cap011, cap013",
+        "notes": "Usado para repelir lobos."
+      },
+      {
+        "id": "barraca",
+        "name": "Barraca compacta",
+        "category": "camping",
+        "fictional_date": "21 Brotar, dia 5, fim de tarde/noite",
+        "origin": "CREATION; pouso comum de Cevada Alta",
+        "last_known_location": "mochila",
+        "status": "guardado_confirmado",
+        "sources": "cap007",
+        "notes": "Guardado na manhã de 22 Brotar; não há perda narrada."
+      },
+      {
+        "id": "isolante",
+        "name": "Isolante",
+        "category": "camping",
+        "fictional_date": "21 Brotar, dia 5, fim de tarde/noite",
+        "origin": "CREATION; pouso comum de Cevada Alta",
+        "last_known_location": "mochila",
+        "status": "guardado_confirmado",
+        "sources": "cap007",
+        "notes": "Guardado na manhã de 22 Brotar; não há perda narrada."
+      },
+      {
+        "id": "manta",
+        "name": "Manta de primavera",
+        "category": "camping",
+        "fictional_date": "21 Brotar, dia 5, fim de tarde/noite",
+        "origin": "CREATION; pouso comum de Cevada Alta",
+        "last_known_location": "mochila",
+        "status": "guardado_confirmado",
+        "sources": "cap007",
+        "notes": "Guardado na manhã de 22 Brotar; não há perda narrada."
+      },
+      {
+        "id": "roupas_terra",
+        "name": "Roupas originais da Terra",
+        "category": "pessoal",
+        "fictional_date": "17 Brotar, dia 1 (chegada/guarda)",
+        "origin": "trazidas da Terra; não criadas",
+        "last_known_location": "mochila",
+        "status": "guardado_confirmado",
+        "sources": "cap001, checkpoint rev001",
+        "notes": "Não inventar componentes; sem descarte narrado."
+      },
+      {
+        "id": "pedra",
+        "name": "Pedra de teste",
+        "category": "teste",
+        "fictional_date": "17 Brotar, dia 1",
+        "origin": "teste de armazenamento; origem específica não narrada",
+        "last_known_location": "mochila (último registro)",
+        "status": "retido_sem_baixa",
+        "sources": "cap001, checkpoint rev001",
+        "notes": "Guardada; retirada e guarda testadas."
+      },
+      {
+        "id": "ferramenta",
+        "name": "Pequena ferramenta",
+        "category": "ferramenta",
+        "fictional_date": "17 Brotar, dia 1",
+        "origin": "teste inicial CREATION/armazenamento",
+        "last_known_location": "mochila (último registro)",
+        "status": "retido_sem_baixa",
+        "sources": "cap001, checkpoint rev001",
+        "notes": "Tipo não especificado."
+      },
+      {
+        "id": "corda",
+        "name": "Corda de teste",
+        "category": "ferramenta",
+        "fictional_date": "17 Brotar, dia 1",
+        "origin": "teste inicial CREATION/armazenamento",
+        "last_known_location": "último uso: carroça na antiga vigia",
+        "status": "destino_pendente",
+        "sources": "cap001, cap011",
+        "notes": "Usada para estabilizar carroça no dia 6; não narrada recolha; não declarar perda. Existem também cordas adicionais criadas 21 Brotar 08h51; não confundir com a corda usada no resgate."
+      },
+      {
+        "id": "alavanca",
+        "name": "Pequena alavanca metálica",
+        "category": "ferramenta",
+        "fictional_date": "22 Brotar, dia 6, após 14h17",
+        "origin": "CREATION; resgate de Liora",
+        "last_known_location": "último uso: carroça",
+        "status": "destino_pendente",
+        "sources": "cap011, cap017 continuidade",
+        "notes": "Recolha não narrada."
+      },
+      {
+        "id": "escada",
+        "name": "Escada portátil resistente",
+        "category": "ferramenta",
+        "fictional_date": "22 Brotar, dia 6, após 16h21",
+        "origin": "CREATION; torre do posto",
+        "last_known_location": "último uso: torre do posto",
+        "status": "destino_pendente",
+        "sources": "cap015",
+        "notes": "Não há confirmação de guarda, entrega ou abandono."
+      },
+      {
+        "id": "maca",
+        "name": "Maçã de teste",
+        "category": "consumivel",
+        "fictional_date": "17 Brotar, dia 1",
+        "origin": "CREATION",
+        "last_known_location": "mochila (último registro no dia 1)",
+        "status": "parcialmente_consumido_saldo_incerto",
+        "sources": "cap001, checkpoint rev001",
+        "notes": "Mordida, não afirmar restante comestível atualmente."
+      },
+      {
+        "id": "agua",
+        "name": "Água e provisões",
+        "category": "consumivel",
+        "fictional_date": "desde 17 Brotar; pão criado 18 Brotar",
+        "origin": "teste inicial e CREATION; retiradas posteriores da mochila",
+        "last_known_location": "mochila, saldo desconhecido",
+        "status": "consumo_sem_contagem",
+        "sources": "cap001, cap002, cap004, cap006, cap009, cap012",
+        "notes": "Água bebida/oferecida; pão/alimento consumido/partilhado; sem estoque numérico, recipientes não definidos."
+      },
+      {
+        "id": "moeda_teste",
+        "name": "Moeda local experimental",
+        "category": "dinheiro",
+        "fictional_date": "17 Brotar, dia 1",
+        "origin": "CREATION",
+        "last_known_location": "mochila, separada no dia 1",
+        "status": "retido_sem_baixa",
+        "sources": "cap001, checkpoint rev001",
+        "notes": "Não utilizada em comércio na última confirmação; destino específico posterior não narrado."
+      },
+      {
+        "id": "bolsa",
+        "name": "Bolsa de couro castanho com cordão",
+        "category": "dinheiro",
+        "fictional_date": "19 Brotar, dia 3, 07h06",
+        "origin": "CREATION; quarto da Hospedaria dos Dois Sinos",
+        "last_known_location": "bolso interno do sobretudo (última localização explícita)",
+        "status": "retido_sem_baixa",
+        "sources": "cap003",
+        "notes": "Moedas suficientes para sete noites+café e reserva; parte gasta; saldo desconhecido."
+      },
+      {
+        "id": "moedas",
+        "name": "Moedas locais ganhas na música e criadas",
+        "category": "dinheiro",
+        "fictional_date": "ganhas 17 e 19 Brotar; criação 19 Brotar",
+        "origin": "ganhos musicais e CREATION, distinguir origens",
+        "last_known_location": "com Elion; saldo/local exato não confirmado",
+        "status": "saldo_incerto",
+        "sources": "cap001, cap002, cap003",
+        "notes": "Diárias, cordão, taxa de mesa e manual registrados; nenhuma quantidade numérica atribuída."
+      },
+      {
+        "id": "chave",
+        "name": "Chave do quarto",
+        "category": "documento",
+        "fictional_date": "17 Brotar, dia 1",
+        "origin": "custódia temporária Brena",
+        "last_known_location": "com Elion, retida no snapshot",
+        "status": "posse_confirmada",
+        "sources": "checkpoint rev001, cap003, cap017 continuidade",
+        "notes": "Devolução ao encerrar estadia; reserva até manhã de 26 Brotar."
+      },
+      {
+        "id": "cordao",
+        "name": "Tira de cordão da chave",
+        "category": "pessoal",
+        "fictional_date": "18 Brotar, dia 2",
+        "origin": "comprada com moeda ganha na música",
+        "last_known_location": "com Elion por continuidade, posição não fixada",
+        "status": "retido_sem_baixa",
+        "sources": "cap002",
+        "notes": "Não confundir com corda de resgate."
+      },
+      {
+        "id": "cartao",
+        "name": "Cartão de exercícios de valar",
+        "category": "estudo",
+        "fictional_date": "18 Brotar, dia 2",
+        "origin": "Iria Fen; recebido na Casa das Letras",
+        "last_known_location": "mochila, última guarda explícita dia 2; usado dia 3",
+        "status": "retido_sem_baixa",
+        "sources": "cap002, cap003",
+        "notes": "Não consta descarte."
+      },
+      {
+        "id": "manual",
+        "name": "Manual introdutório de valar usado",
+        "category": "estudo",
+        "fictional_date": "19 Brotar, dia 3",
+        "origin": "comprado na Casa das Letras",
+        "last_known_location": "com Elion, retido no snapshot",
+        "status": "posse_confirmada",
+        "sources": "cap003, cap004, cap017 continuidade",
+        "notes": "Volume regional não foi emprestado. Fluência funcional em leitura/escrita restaurada pelo anel em 21 Brotar, 07h24; manual continua como fonte."
+      },
+      {
+        "id": "mapas",
+        "name": "Esboço de Orvald e cópia parcial do mapa público",
+        "category": "estudo",
+        "fictional_date": "19 Brotar, dia 3",
+        "origin": "copiados com autorização de Enni",
+        "last_known_location": "com Elion, retidos no snapshot",
+        "status": "posse_confirmada",
+        "sources": "cap003, cap017 continuidade",
+        "notes": "Não são atlas regional completo."
+      },
+      {
+        "id": "anotacoes",
+        "name": "Apontamentos e sequência de leitura",
+        "category": "estudo",
+        "fictional_date": "20 Brotar, dia 4",
+        "origin": "copiados na Casa das Letras",
+        "last_known_location": "com Elion por continuidade; posição não confirmada",
+        "status": "retido_sem_baixa",
+        "sources": "cap004",
+        "notes": "Incluem títulos indicados por Enni; sem caderno/pena próprios confirmados."
+      },
+      {
+        "id": "mapa_pessoal",
+        "name": "Mapa pessoal de viagem",
+        "category": "estudo",
+        "fictional_date": "21 Brotar, dia 5; ampliado dia 6",
+        "origin": "desenhado pelo próprio Elion",
+        "last_known_location": "mochila (última guarda dia 6)",
+        "status": "guardado_confirmado",
+        "sources": "cap006, cap007, cap008, cap009, cap010",
+        "notes": "Orvald–Cevada Alta, trilhas e referências; distinguir relatos e trajetos comprovados."
+      },
+      {
+        "id": "recibo",
+        "name": "Tira de comprovante de reserva",
+        "category": "documento",
+        "fictional_date": "19 Brotar, dia 3, após 07h48",
+        "origin": "Brena",
+        "last_known_location": "com Elion por continuidade",
+        "status": "retido_sem_baixa",
+        "sources": "cap003",
+        "notes": "Sete noites 19–25; saída manhã 26; não identificação."
+      },
+      {
+        "id": "atestado",
+        "name": "Comprovante de hospedagem assinado",
+        "category": "documento",
+        "fictional_date": "20 Brotar, dia 4, manhã",
+        "origin": "Brena",
+        "last_known_location": "com Elion; guardado junto ao protocolo dia 5",
+        "status": "posse_confirmada",
+        "sources": "cap004, cap005, cap017 continuidade",
+        "notes": "Atesta hospedagem desde 17 e reserva até 26."
+      },
+      {
+        "id": "protocolo",
+        "name": "Via de protocolo da guarda",
+        "category": "documento",
+        "fictional_date": "20 Brotar, dia 4, manhã",
+        "origin": "Oriana Vale",
+        "last_known_location": "com Elion; guardado com comprovante dia 5",
+        "status": "posse_confirmada",
+        "sources": "cap004, cap005, cap017 continuidade",
+        "notes": "Declaração de extravio registrada; não cidadania/identidade universal."
+      },
+      {
+        "id": "anel_aprendizado",
+        "name": "Anel de Aprendizado Inteligente",
+        "category": "artefato",
+        "fictional_date": "21 Brotar 843, dia 5 07h24",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "indicador de Elion (último registro original); posse restaurada",
+        "status": "posse_confirmada",
+        "sources": "Fonte V4.6 L1574–1789, L5385–5391",
+        "notes": "Grafite, filamento prateado. Examina fontes por toque/intenção, organiza dados, ensina e integra à memória; conexão desligável, conhecimento retido, sem fadiga/custo observado. Não inventa dados, não altera personalidade, não decide, não é pessoa/segundo poder; fontes podem estar erradas."
+      },
+      {
+        "id": "esferas_teste",
+        "name": "Três esferas de teste",
+        "category": "teste",
+        "fictional_date": "21 Brotar 843, dia 5 08h03",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "recolhidos; armazenamento exato não descrito",
+        "status": "retido_sem_baixa",
+        "sources": "Fonte V4.6 L1807–1916",
+        "notes": "Cristal translúcido, flexível, mecanismo de engrenagens microscópicas funcionais."
+      },
+      {
+        "id": "condutores_teste",
+        "name": "Duas esferas condutoras",
+        "category": "teste",
+        "fictional_date": "21 Brotar 843, dia 5 08h03",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "recolhidos; armazenamento exato não descrito",
+        "status": "retido_sem_baixa",
+        "sources": "Fonte V4.6 L1807–1916",
+        "notes": "Teste de arco elétrico; fenômeno dissipado, objetos recolhidos."
+      },
+      {
+        "id": "planta",
+        "name": "Planta viva e vaso com terra fértil",
+        "category": "biologia",
+        "fictional_date": "21 Brotar 843, dia 5 08h03",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "junto à janela do quarto dos Dois Sinos",
+        "status": "localizacao_ultima_confirmada",
+        "sources": "Fonte V4.6 L1828–1878, L3353–3355, L3565–3569",
+        "notes": "Semente viva germinada; não é criatura consciente. Saudável no último registro original; não está na mochila."
+      },
+      {
+        "id": "irrigacao",
+        "name": "Sistema fechado de irrigação da planta",
+        "category": "artefato",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "vaso no quarto dos Dois Sinos",
+        "status": "localizacao_ultima_confirmada",
+        "sources": "Fonte V4.6 L2172–2188",
+        "notes": "Funcionou; não recolhido."
+      },
+      {
+        "id": "bloco_katana",
+        "name": "Bloco denso seccionado no teste da uchigatana",
+        "category": "teste",
+        "fictional_date": "21 Brotar 843, dia 5 08h26",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "quarto; destino não narrado",
+        "status": "destino_pendente",
+        "sources": "Fonte V4.6 L2027–2049",
+        "notes": "Duas partes; não presumir material ou recolha."
+      },
+      {
+        "id": "recipientes",
+        "name": "Recipientes resistentes de conservação",
+        "category": "sobrevivencia",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "mochila; retenção por continuidade, sem baixa",
+        "status": "guardado_confirmado",
+        "sources": "Fonte V4.6 L2098–2120",
+        "notes": "Água limpa e alimentos."
+      },
+      {
+        "id": "filtro",
+        "name": "Filtro portátil",
+        "category": "sobrevivencia",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "mochila; retenção por continuidade, sem baixa",
+        "status": "guardado_confirmado",
+        "sources": "Fonte V4.6 L2098–2120",
+        "notes": "Componentes inspecionáveis/substituíveis."
+      },
+      {
+        "id": "lona",
+        "name": "Lona impermeável ultraleve",
+        "category": "sobrevivencia",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "mochila; retenção por continuidade, sem baixa",
+        "status": "guardado_confirmado",
+        "sources": "Fonte V4.6 L2098–2120",
+        "notes": "Abrigo e proteção."
+      },
+      {
+        "id": "cordas_adicionais",
+        "name": "Cordas adicionais",
+        "category": "sobrevivencia",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "mochila; retenção por continuidade, sem baixa",
+        "status": "guardado_confirmado",
+        "sources": "Fonte V4.6 L2098–2120",
+        "notes": "Quantidade não fixada."
+      },
+      {
+        "id": "ferramentas_corte",
+        "name": "Ferramentas de corte comuns",
+        "category": "sobrevivencia",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "mochila; retenção por continuidade, sem baixa",
+        "status": "guardado_confirmado",
+        "sources": "Fonte V4.6 L2098–2120",
+        "notes": "Tipos e quantidades não fixados."
+      },
+      {
+        "id": "socorros",
+        "name": "Material de primeiros socorros",
+        "category": "sobrevivencia",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "mochila; retenção por continuidade, sem baixa",
+        "status": "guardado_confirmado",
+        "sources": "Fonte V4.6 L2098–2120",
+        "notes": "Composição não enumerada."
+      },
+      {
+        "id": "cozinha",
+        "name": "Recipientes de cozinha",
+        "category": "sobrevivencia",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "mochila; retenção por continuidade, sem baixa",
+        "status": "guardado_confirmado",
+        "sources": "Fonte V4.6 L2098–2120",
+        "notes": "Tipos não enumerados."
+      },
+      {
+        "id": "roupas_climas",
+        "name": "Roupas para diferentes climas",
+        "category": "sobrevivencia",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "mochila; retenção por continuidade, sem baixa",
+        "status": "guardado_confirmado",
+        "sources": "Fonte V4.6 L2098–2120",
+        "notes": "Não confundir com armadura original."
+      },
+      {
+        "id": "lanterna",
+        "name": "Lanterna encantada",
+        "category": "sobrevivencia",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "mochila; retenção por continuidade, sem baixa",
+        "status": "guardado_confirmado",
+        "sources": "Fonte V4.6 L2098–2120",
+        "notes": "Luz ajustável por intenção."
+      },
+      {
+        "id": "orientacao",
+        "name": "Instrumento de orientação",
+        "category": "sobrevivencia",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "mochila; retenção por continuidade, sem baixa",
+        "status": "guardado_confirmado",
+        "sources": "Fonte V4.6 L2098–2120",
+        "notes": "Registra direções e referências verificadas/conhecidas, posição relativa; não revela rotas desconhecidas."
+      },
+      {
+        "id": "bracadeiras",
+        "name": "Braçadeiras / protetores de antebraço",
+        "category": "arsenal",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "com Elion; peças menores sob roupa, maiores na mochila no último registro original",
+        "status": "posse_confirmada",
+        "sources": "Fonte V4.6 L2124–2170, L3621–3635, L3895–3901",
+        "notes": "Metal escuro, articulações precisas; peça testada sem arranhão. Integradas à Armadura da Vontade; não duplicar o conjunto."
+      },
+      {
+        "id": "grevas",
+        "name": "Grevas",
+        "category": "arsenal",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "com Elion; peças menores sob roupa, maiores na mochila no último registro original",
+        "status": "posse_confirmada",
+        "sources": "Fonte V4.6 L2124–2170, L3621–3635, L3895–3901",
+        "notes": "Peças complementares. Integradas à Armadura da Vontade; não duplicar o conjunto."
+      },
+      {
+        "id": "ombros",
+        "name": "Proteções de ombro",
+        "category": "arsenal",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "com Elion; peças menores sob roupa, maiores na mochila no último registro original",
+        "status": "posse_confirmada",
+        "sources": "Fonte V4.6 L2124–2170, L3621–3635, L3895–3901",
+        "notes": "Peças complementares. Integradas à Armadura da Vontade; não duplicar o conjunto."
+      },
+      {
+        "id": "luvas",
+        "name": "Luvas reforçadas",
+        "category": "arsenal",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "com Elion; peças menores sob roupa, maiores na mochila no último registro original",
+        "status": "posse_confirmada",
+        "sources": "Fonte V4.6 L2124–2170, L3621–3635, L3895–3901",
+        "notes": "Peças complementares. Integradas à Armadura da Vontade; não duplicar o conjunto."
+      },
+      {
+        "id": "colar",
+        "name": "Colar de defesa",
+        "category": "arsenal",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "com Elion; peças menores sob roupa, maiores na mochila no último registro original",
+        "status": "posse_confirmada",
+        "sources": "Fonte V4.6 L2124–2170, L3621–3635, L3895–3901",
+        "notes": "Usável sob roupa. Integradas à Armadura da Vontade; não duplicar o conjunto."
+      },
+      {
+        "id": "teste_placa",
+        "name": "Bloco de teste e projétil metálico",
+        "category": "teste",
+        "fictional_date": "21 Brotar 843, dia 5 08h51",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "destino individual não narrado",
+        "status": "destino_pendente",
+        "sources": "Fonte V4.6 L2146–2158",
+        "notes": "Teste privado de proteção."
+      },
+      {
+        "id": "pena",
+        "name": "Pena de escrita comprada",
+        "category": "pessoal",
+        "fictional_date": "até 21 Brotar 843, dia 5 07h24",
+        "origin": "compra; data exata não fixada",
+        "last_known_location": "com material de escrita (inferência)",
+        "status": "retido_sem_baixa",
+        "sources": "Fonte V4.6 L1685–1695",
+        "notes": "Folha limpa usada no teste; quantidade restante desconhecida."
+      },
+      {
+        "id": "ceramica_cantaria",
+        "name": "Peça de cerâmica de ressonância",
+        "category": "estudo",
+        "fictional_date": "21 Brotar 843, dia 5 13h12",
+        "origin": "origem não especificada",
+        "last_known_location": "recolhida após teste; propriedade/guarda não explicitadas",
+        "status": "destino_pendente",
+        "sources": "Fonte V4.6 L2794–2825",
+        "notes": "Não confundir com foco de Isera; vibração e halo por Cantaria Fônica."
+      },
+      {
+        "id": "ensaios_runicos",
+        "name": "Placas, contatos, fonte arcana, cristal, esfera e peças articuladas de ensaio",
+        "category": "teste",
+        "fictional_date": "22 Brotar 843, dia 6 07h03 (cronologia original)",
+        "origin": "CREATION; quarto dos Dois Sinos",
+        "last_known_location": "último registro original: materiais de teste; destino individual não fixado",
+        "status": "retido_sem_baixa",
+        "sources": "Fonte V4.6 L3683–3748",
+        "notes": "Condução, ancoragem, distribuição de esforços e ressonância; criação e experimentação recuperadas, local exato no ramo ativo pendente."
+      },
+      {
+        "id": "ensaios_clareira",
+        "name": "Massas de pedra, dispositivo mecânico, suportes, barreiras e materiais de ensaio",
+        "category": "teste",
+        "fictional_date": "22 Brotar 843, dia 6 13h16–14h02 (cronologia original)",
+        "origin": "CREATION; clareira do Veyra na versão original",
+        "last_known_location": "guardados ao fim dos testes na fonte original; posição no ramo ativo pendente",
+        "status": "ramo_historico_pendente",
+        "sources": "Fonte V4.6 L4474–4554, L4632–4740",
+        "notes": "Terreno restaurado; sem quantidades/peso definidos; não duplicar recursos sem confirmação."
+      },
+      {
+        "id": "pao_tessa",
+        "name": "Pão pago a Tessa",
+        "category": "consumivel",
+        "fictional_date": "22 Brotar 843, dia 6 09h06 (rota original)",
+        "origin": "comprado",
+        "last_known_location": "mochila no ramo original; consumo/ocorrência na rota ativa pendentes",
+        "status": "ramo_historico_pendente",
+        "sources": "Fonte V4.6 L4127–4163",
+        "notes": "Sem saldo presumido."
+      },
+      {
+        "id": "chave_tres_moinhos",
+        "name": "Chave da casa de hóspedes de Três Moinhos",
+        "category": "documento",
+        "fictional_date": "22 Brotar 843, dia 6 21h16 (rota original)",
+        "origin": "hospedagem paga",
+        "last_known_location": "Três Moinhos na rota histórica, não na mochila ativa",
+        "status": "ramo_historico_pendente",
+        "sources": "Fonte V4.6 L5372–5391",
+        "notes": "Não coexistir com alojamento no posto sem ponte cronológica aprovada."
+      }
+    ],
+    "exclusions": [
+      "Alaúdes e flauta de terceiros: usados, não adquiridos.",
+      "Cunha e placa verde: evidências observadas no posto, não saqueadas.",
+      "Foco de cerâmica: pertence a Isera.",
+      "Agulha grossa e capa impermeável: preços consultados, não compradas.",
+      "Melva, queijo e pão oferecidos: consumo/saldo não registrado, não assumir estoque.",
+      "Efeitos de chama azul, luz fria, ar e arco elétrico dissipados: capacidades demonstradas, não itens armazenados.",
+      "Três Moinhos: chave e pão do ramo original não presumidos no ramo ativo.",
+      "Nenhuma aquisição de instrumento musical próprio comprovada."
+    ],
+    "policy": "Conservar itens anteriores sem inventar quantidades, perda, recolha ou criação; distinguir criação, aquisição, guarda, consumo, empréstimo e destino pendente. Consultar inventário em cada retomada e registrar alterações futuras com data e fonte. Não avançar história ou alterar escolha, capítulos ou revisão. Fonte recuperada prevalece sobre omissões de resumos. Não fundir rotas incompatíveis; distinguir posse, fato compatível e ramo histórico pendente.",
+    "source_recovery": {
+      "filename": "EIDORYN_CONVERSA_COMPLETA_E_CONTINUIDADE_V4_6.txt",
+      "sha256": "27ef4aeccd82199e6e413c9a222802256a3d6ff85341769ab5c64af7d4036800",
+      "bytes": 706931,
+      "lines": 15274,
+      "provenance": "Exportação composta fornecida pelo autor; capítulos 1–3 anexos recuperados, 4 rascunho verificado, 5–6 transcrição pública; não é exportação nativa integral. A fonte contém versão divergente dos dias 5–6."
+    },
+    "previous_inventory_sha256": "61861b6e9eb3fe99558c614e54cd5bfece99a0dfaa652bd9041bbf82847a28a2"
+  },
+  "editorial": {
+    "version": "1.5",
+    "status": "AUTHOR_APPROVED_ACTIVE_MANUAL_EDITORIAL_ADDENDUM",
+    "base_engine": "5.0.0rc3",
+    "author_feedback_literal": "Avançou pouco na história, precisamos de mais capítulos, não tão longos e nem tão curtos. Além disso, o design precisa melhorar e ser um padrão igual apresentou antes. Bem feito. Avalie isso, coloque no head pra seguirmos melhorando. Faça isso após isso continue.",
+    "evaluation": "cap005 parte 1 investiu em preparativos, sem partida; evitar repetição e menus prematuros.",
+    "rules": [
+      "Avançar materialmente a cada rodada conforme intenção autorizada; não confundir preparação com aventura.",
+      "Capítulos de extensão intermediária, com arcos de cena completos, sem quota rígida; vários capítulos por rodada quando coerente; capítulo não precisa equivaler a dia.",
+      "Comprimir rotinas repetitivas e transições; dramatizar descobertas, conflitos, relações, magia e consequências causais.",
+      "Não forçar menus a cada cena; pausar em decisão material ou mudança de intenção; quatro opções equilibradas e ação livre separada.",
+      "Design consistente: cabeçalho EIDORYN e livro; número/título do capítulo; HUD compacto com data, hora/período e localização hierárquica; divisores discretos, prosa legível, escolhas em cartões uniformes com oportunidade/risco/consequência; estado e recibo técnico compactos separados da ficção. Não usar imagens como evidência de cânone.",
+      "Preservar terceira pessoa próxima, gênero épico isekai, autonomia NPC, liberdade do jogador, poderes v4.2, isolamento de projeto e regras de persistência; não promover rascunhos automaticamente.",
+      "Narrar em terceira pessoa próxima a Elion, como romance vivido: dramatizar interações significativas por diálogo direto, gestos, pausas, percepções sensoriais, emoções e reação do mundo; evitar substituir conversas importantes por resumo. NPCs com vozes, objetivos e limites próprios; pensamentos de Elion coerentes com vontade autorizada.",
+      "Equilibrar avanço e densidade dramática; resumir apenas transições/rotinas, não a experiência central. Não transformar exploração em relatório ou tutorial.",
+      "Aventura efetiva: introduzir ação, conflitos, riscos, descobertas e consequências organicamente ligados ao mundo, não apenas caminhadas e passagem de tempo. Dramatizar as passagens, lugares e detalhes com imersão sensorial, tensão, reações e resolução concreta.",
+      "Ativar direção épica, eventos independentes, Observador quando pertinente, magia, combate e oportunidades de construção ou vínculos conforme causalidade e vontade do jogador; sem ameaças aleatórias obrigatórias, sem nerfs e sem decisões materiais não autorizadas.",
+      "Equipamento de assinatura de Elion: armadura de tecido flexível preto/dourado criada no cap001, e espada negra de dois gumes com guarda e detalhes dourados e bainha criada no cap013. Preferir e manter ambos em continuidade ao longo da história, particularmente combate e viagem, sem substituir arbitrariamente. Preservar escudo/bastão auxiliares; uso conforme contexto e escolha do jogador. Não inventar propriedade absoluta a partir de feitos limitados; não impor nerf.",
+      "Isekai épico vivido: dramatizar ação mágica, sensações, emoção, humor e consequências humanas, com demonstrações concretas dos poderes e equipamentos; preservar agência.",
+      "Arsenal de assinatura: manter armadura original e espada negra; acrescentar katana distinta, criada antes da saída de Orvald por declaração expressa do autor (adendo retrospectivo localizado, recuperada no cap016; não reescrever capítulos anteriores). Alternar armas conforme contexto; conservar equipamentos auxiliares e registrar feitos e localização.",
+      "Aura de protagonista: presença narrativa por postura, silêncio, olhar, humor, convicção e contraste com cenário; testemunhas reagem segundo personalidade, informação e interesse; nunca adesão automática, pontos de aura, intimidação sobrenatural gratuita ou sexto poder. Assinatura estética negro/dourado; efeitos mágicos visíveis somente se produzidos por artefato, técnica ou poder estabelecido. Símbolo pessoal diegético, se desejado, deve ter origem e significado aprovados; não confundir com marca de sabotagem.",
+      "Combate de fantasia cinematográfico: estabelecer espaço e objetivo, antecipar ameaça, encadear ação e reação, variar ritmo e escala sensorial, tornar visível a magia e seus efeitos; construir clímax legível e consequências; mostrar competência extraordinária de Elion sem nerfs, sem inflar inimigos ou duração artificialmente.",
+      "Usar artes existentes (Elementaria, Sigilografia, Cantaria Fônica, Teurgia de Guarda, Forja de Ecos etc.) com suporte, aprendizado, efeitos e testemunhos coerentes; distinguir manifestações de CREATION (exceção às leis) de magia convencional. Nenhuma técnica aprendida ou nova habilidade sem cena e autorização pertinente.",
+      "Referências externas apenas para linguagem de gênero e composição, sem copiar personagens, cenas, símbolos, sistemas ou poderes; tensão pode vir de proteger pessoas, mistério, ética e consequências, não de negar poder. Em descanso, permitir cotidiano significativo e acontecimentos autônomos causalmente ligados, sem batalha obrigatória.",
+      "Interpretar a decisão como intenção, escopo e condições; executar cadeia causal ordinária autorizada até objetivo concluído, mudança material de risco/objetivo ou decisão nova. Não presumir consentimento para compromisso relevante, revelação de CREATION, intimidade, rumo estratégico, gasto extraordinário, nova técnica ou ação irreversível. Ações menores coerentes não exigem confirmação. Jogador pode detalhar ou interromper.",
+      "Alternar compressão de rotina, ritmo natural, imersão/maravilhamento e intensidade épica. Referência flexível: dia comum 1 capítulo e 1 resposta; dia misto 1–2; aventura complexa 2–4 ou mais por necessidade dramática; viagem repetitiva pode abranger dias se autorizada e causalmente plausível. Não forçar passagem de dia, clímax, batalha ou limite rígido.",
+      "Enquadrar perto do momento relevante; condensar higiene, refeições, logística, trajetos, repetição e preparação, sem omitir gasto, descanso, tempo, deslocamento, aprendizado ou consequência relevante. Dramatizar encontros, beleza, diálogos, humor, emoção, magia, descobertas e combate. Vitória legítima pode ser fácil e feliz. Não simular burocracia como substituto de aventura.",
+      "Preservar HUD e abertura/encerramento da apresentação V2, com hora prospectiva plausível, calendário e local hierárquico; marcar mudanças de cenas relevantes, não cada gesto; não inventar minutos históricos. Registros técnicos discretos e separados da prosa.",
+      "Usar ficha completa, inventário e memória restaurada antes de gerar: valar funcional, Anel de Aprendizado, Armadura da Vontade, espadas distintas e técnicas aprendidas; sem nerf, onisciência, perda sem evidência ou sexto poder. Técnicas locais não são CREATION. Conservar pendências R1–R4 e distinguir relatos de observação.",
+      "Mundo avança causalmente com tempo ficcional: agendas NPC, relações, comércio, ecologia, oportunidades e conflitos sem obrigatoriedade. Não prender Elion em investigação não escolhida, nem converter todos os dias em crises. Permitir consequências positivas, repouso e maravilhamento.",
+      "Menu apenas em bifurcação material ou conclusão natural que devolva direção; quatro alternativas equilibradas + ação livre, sem opção dominante; não forçar menu se a intenção cobre o próximo passo. Nunca selecionar automaticamente menu atual. Aprovação editorial não é escolha narrativa.",
+      "Auditar antes da saída: intenção autorizada, intervalo temporal, avanço material, foco das cenas, alterações de inventário/conhecimento/relações/mundo, pendências, motivo de parada. Duas respostas só de preparativos ou mais de dois capítulos em dia comum acionam revisão editorial, sem encurtar cenas essenciais. Persistir prosa integral e deltas pela regra existente; não afirmar salvamento antes de readback.",
+      "Após três dias ficcionais completos de uso real, comparar capítulos por dia de início, intervenções quando mensuráveis, interrupções sem decisão material, avanço, densidade dramática e avaliação autoral. Metas são heurísticas, não garantia. Sem iniciar capítulo para testar."
+    ],
+    "current_player_intent": "Viajar sozinho, aprender caminhos, aventurar-se e conhecer o mundo.",
+    "review": "Avaliar a cada rodada avanço material, ritmo, legibilidade, continuidade, escolhas não executadas e integridade; ajustes incrementais.",
+    "previous_head_sha256": "60d6bc5fc0908493c101a4d5cb24a59020d705f9e384a2f635b93bf39c902a89",
+    "scope": "Ativação editorial prospectiva a partir de cap025; preserva RC3, Recovery V1, apresentação V2, poderes, checkpoint e rascunhos. Não constitui autorização de ação ficcional nem release de código.",
+    "last_application": {
+      "chapter": "cap024",
+      "status": "BASE_PRESERVADA_NOVA_DIRETRIZ_AINDA_NAO_EXERCITADA_EM_CAMPANHA",
+      "canon_revision": 1
+    },
+    "additional_author_feedback_literal": "Precisamos narrar Elion interagindo com o mundo, com as pessoas falando, estamos falando de uma história em 3 pessoa sendo vivida, precisa ser sentida e narrada.",
+    "adventure_author_feedback_literal": "(Coloque aventura emocionante, não só faça o tempo passar, narre as passagens, lugares, detalhes, como se estivéssemos vivendo junto dele. Aumente a imersão da história. E também precisamos de ação, uma aventura sem ação e só uma caminhada bonita, precisamos começar a rodar tudo…)",
+    "equipment_author_feedback_literal": "Elion iria finalmente usar sua arma e armadura que invocará antes, e talvez descobrisse o quão afiada e poderosa seria.\n\nEssas são suas armas preferidas e devem ser usadas sempre na história. \n\nAlém disso, narra tudo em detalhes e com vida e emoção e fantasia incrível. Estamos vivendo um isekai",
+    "preferred_equipment": {
+      "armor": {
+        "source": "cap001",
+        "description": "camisa interna, túnica negra, calças, botas, sobretudo de capuz com detalhes dourados discretos; tecido/couro flexíveis",
+        "observed": "cap014: resistiu a fragmentos de pedra e impacto do golem sem rasgo nem ferimento perceptível; Elion foi lançado e perdeu o ar momentaneamente; cap017: fragmentos de bronze ricochetearam, tecido inteiro, água encharcou roupas."
+      },
+      "sword": {
+        "source": "cap013",
+        "description": "espada negra de dois gumes, guarda e detalhes dourados, bainha negra, equilíbrio e fio extraordinário; nome próprio não definido",
+        "observed": "cap014: cortou granito, junta de bronze e aro luminoso, lâmina intacta; cap017: cortou peças e moldura de bronze do mecanismo, interrompendo suporte do encanto; intacta."
+      },
+      "continuity_note": "A fonte anterior confirma armadura cap001 e escudo/bastão cap011, não espada afiada anterior. A criação da espada é explicitamente narrada agora para cumprir intenção sem retroagir eventos. Adendo explícito do autor acrescenta katana anterior à partida; não altera criação da espada cap013.",
+      "katana": {
+        "source": "declaração autoral atual: criação anterior à partida de Orvald; lembrança e recuperação no cap016",
+        "description": "lâmina curva de fio claro, bainha escura, punho envolto em tecido negro; nome não definido",
+        "observed": "cap017: cortou corrente de bronze; sem dano visível."
+      }
+    },
+    "combat_aura_author_feedback_literal": "Além da arma criada atual. Elion teria uma katana, que tinha feito antes de sair, que também usaria no futuro, e lembrava agora dela só.\n\nVamos de escolha 4.\n\nAs lutas precisam ter mais emoção, ser mais envolvente, fantástica. Precisamos ter magias, batalhas extraordinárias e pesquise o símbolo aura do protagonista, isso é um isekai, iguais os grandes manwhas que existem também. Melhore isso no motor e head além do que já temos.",
+    "research": [
+      {
+        "url": "https://knowyourmeme.com/editorials/guides/what-is-aura-farming-the-viral-internet-slang-and-its-memes-explained",
+        "application": "presença e contraste; não pontuação"
+      },
+      {
+        "url": "https://www.theguardian.com/culture/2025/jun/06/explain-it-to-me-quickly-what-is-aura-farming-and-is-it-cool-or-cringe",
+        "application": "aura como presença na cultura de anime"
+      },
+      {
+        "url": "https://www.clipstudio.net/en/comics-manga/design-tips/",
+        "application": "antecipação, ação, reação, cenário e ritmo"
+      },
+      {
+        "url": "https://www.clipstudio.net/how-to-draw/archives/161982",
+        "application": "clareza e composição visual de duelos"
+      },
+      {
+        "url": "https://www.tappytoon.com/en/book/187",
+        "application": "referência de gênero e confronto com monstros"
+      },
+      {
+        "url": "https://tapas.io/series/tbate-comic/info",
+        "application": "fantasia de ação e reincarnação"
+      },
+      {
+        "url": "https://www.webtoons.com/en/action/omniscient-reader/list?title_no=2154",
+        "application": "agência e mundo em transformação"
+      }
+    ],
+    "previous_direction_version": "1.4",
+    "previous_direction_bytes_sha256": "be3e54f1fcfdcb85ec3ee0c76d34b943ce027a82551d0258925b5612abba8cd1",
+    "approval_literal": "Aprovado, aplicar a nova diretriz, avalie, pesquise, aplique, melhore, audite, teste e retorne com a aplicação oque mudou e oque ganhamos",
+    "approval_date": "2026-11-25",
+    "rhythm_policy": {
+      "modes": [
+        "COMPRESSAO",
+        "NATURAL",
+        "IMERSAO",
+        "EPICO"
+      ],
+      "default_daily_chapters": {
+        "ordinary": 1,
+        "mixed": [
+          1,
+          2
+        ],
+        "complex": [
+          2,
+          4
+        ]
+      },
+      "hard_cap": false,
+      "continue_if": [
+        "intent_covers",
+        "routine_or_relevant_scene",
+        "no_material_new_decision"
+      ],
+      "stop_if": [
+        "material_new_decision",
+        "material_risk_change",
+        "natural_completion",
+        "explicit_stop"
+      ],
+      "review_if": {
+        "consecutive_preparation_only": 2,
+        "ordinary_day_chapters_gt": 2
+      },
+      "review_after_completed_fictional_days": 3,
+      "fictional_cursor_preserved": "cap024_scene04",
+      "next_application": "cap025",
+      "no_story_choice": true
+    },
+    "research_1_5": [
+      {
+        "url": "https://thealexandrian.net/wordpress/31509/roleplaying-games/the-art-of-pacing",
+        "application": "Escolhas significativas e compressão de intervalos."
+      },
+      {
+        "url": "https://thealexandrian.net/wordpress/31520/roleplaying-games/the-art-of-pacing-part-2-scene-framing",
+        "application": "Enquadramento de cenas relevantes."
+      },
+      {
+        "url": "https://fate-srd.com/fate-core/defining-scenes",
+        "application": "Competência, proatividade, drama."
+      },
+      {
+        "url": "https://writingexcuses.com/writing-excuses-10-32-how-do-i-control-the-speed-of-the-story/",
+        "application": "Densidade e velocidade variável; destacar momentos importantes."
+      }
+    ]
+  },
+  "power_contract": {
+    "policy_version": "4.2.0",
+    "mode": "OP_PODER_REAL_COM_CONSEQUENCIAS_REAIS",
+    "pre_game": {
+      "protagonist_created": false,
+      "skill_selected": null,
+      "events_committed": 0
+    },
+    "invariants": [
+      "A habilidade escolhida funciona plenamente desde a primeira manifestação.",
+      "Não impor cooldown, mana, nível, lacre, antidomínio, blindagem total ou enfraquecimento retroativo sem escolha explícita do leitor e alteração versionada do cânone.",
+      "Quando a capacidade declarada resolve um obstáculo físico, resolver o obstáculo; o desafio seguinte pode ser a reação do mundo, não a negação do feito.",
+      "Poder não substitui afeto consentido, conhecimento que não foi adquirido, legitimidade de governo ou confiança pessoal.",
+      "A ação pode ter resultados positivos, celebrações e soluções simples; não punir todo uso de poder com tragédia.",
+      "As cinco leis gerais da magia não são justificativa para negar as cinco habilidades inaugurais: elas podem ser exceções documentadas."
+    ],
+    "skills": [
+      {
+        "id": "skill_sky",
+        "name": "METEOR",
+        "guarantee": "Convoca meteoros reais e controla trajetória e impacto desde o início.",
+        "never_impose": [
+          "meteoritos falsos",
+          "escudo universal anticometa",
+          "cooldown arbitrário",
+          "mana mínima inventada"
+        ],
+        "consequences": [
+          "segurança ambiental",
+          "percepção pública",
+          "alterações na geografia quando efetivamente ocorridas"
+        ]
+      },
+      {
+        "id": "skill_gap",
+        "name": "TIME STOP",
+        "guarantee": "Suspende o tempo até o protagonista decidir libertá-lo; agência preservada.",
+        "never_impose": [
+          "tempo limite secreto",
+          "fadiga automática",
+          "inimigo imune por conveniência",
+          "custo retroativo"
+        ],
+        "consequences": [
+          "vantagem tática real",
+          "testemunhas observam apenas antes e depois",
+          "interações físicas fixadas no primeiro uso"
+        ]
+      },
+      {
+        "id": "skill_bond",
+        "name": "DRAGON LORD",
+        "guarantee": "Convoca, compreende e comanda dragões efetivamente desde o primeiro uso.",
+        "never_impose": [
+          "ser mero candidato",
+          "ordem dependente de amizade",
+          "dragão qualquer imune sem cânone anterior",
+          "teste de dignidade para ativar comando"
+        ],
+        "consequences": [
+          "dragões lembram das ordens",
+          "pactos sociais e políticos reagem",
+          "personalidade e vínculos não desaparecem"
+        ]
+      },
+      {
+        "id": "skill_matter",
+        "name": "CREATION",
+        "guarantee": "Cria matéria e objetos do nada de forma real e imediata.",
+        "never_impose": [
+          "saldo oculto de mana",
+          "criações desaparecem ao amanhecer",
+          "materiais básicos proibidos por roteiro",
+          "punição automática por toda criação"
+        ],
+        "consequences": [
+          "uso seguro de máquinas complexas pode exigir saber técnico",
+          "mercados, trabalhadores e comunidades podem reagir",
+          "obras construídas ocupam espaço e geram manutenção"
+        ]
+      },
+      {
+        "id": "skill_vault",
+        "name": "INFINITE TREASURY",
+        "guarantee": "Acesso dimensional excepcionalmente abundante a riquezas, ferramentas e artefatos, sem saldo finito inventado.",
+        "never_impose": [
+          "estoque esgota após uma cena",
+          "pedágio de resgate arbitrário",
+          "itens desaparecem por tensão forçada",
+          "tesouro comum renomeado como infinito"
+        ],
+        "consequences": [
+          "itens têm história e funcionamento",
+          "riqueza influencia preços e interesses",
+          "escolhas de uso produzem vínculos e rivalidades"
+        ]
+      }
+    ],
+    "power_truth_source": [
+      "data/policies/power_contract_v4_2.json",
+      "data/worldpack_v3.json",
+      "data/world_seed_v2.json",
+      "docs/ERRATA_PODERES_V3.md"
+    ],
+    "editorial_warning": "Regras adicionais jamais mudam retroativamente o alcance já demonstrado de um poder. Se uma ação pode funcionar, descreva seu êxito antes das consequências."
+  },
+  "presentation": {
+    "v1": {
+      "version": "1.0",
+      "status": "ACTIVE_AUTHOR_REQUESTED_PRESENTATION_ONLY",
+      "previous_head_sha256": "ca11d66cced5b0f6c5279e76f9b80bb5bb5c6dea996b6cb9389641c4ffd90c36",
+      "basis_chapter": "cap018",
+      "author_feedback": "Recuperamos e melhorou a história, mas o design é a forma de mostrar precisa continuar Evoluindo, a forma nova era melhor no design de colocar a história pro leitor.",
+      "author_reference": "✦ LIVRO I ✦ / EIDORYN / A SEXTA LEI / O Viajante que Não Foi Prometido / 22 de Brotar, 843 · Primavera · Dia 6 / Ildara › Valemir › Posto dos canais / A noite dos sobreviventes / Capítulo 16 — A espada esquecida / 17h36 · Posto de vigia dos canais / Valemir",
+      "rules": [
+        "Aplicar em cada retomada juntamente com editorial_direction 1.4 e recovery_addendum, sem substituir suas regras.",
+        "Abertura centralizada em estilo livro: ✦ LIVRO I ✦, EIDORYN em destaque, A SEXTA LEI, subtítulo em itálico, ornamento discreto negro/dourado adaptado ao tema.",
+        "Faixa compacta de data (dia de mês, ano), estação e dia de jornada, seguida de hierarquia continente › região › local.",
+        "Título de arco ou cena antes de Capítulo N — título, número arábico, horário narrado ou período se desconhecido, local e região; não inventar horários.",
+        "Prosa fluida de romance, sem cartões excessivos ou relatórios no meio da narrativa; cartas e documentos diegéticos em destaque; separadores ornamentais entre cenas.",
+        "Quatro alternativas equilibradas com título, intenção, oportunidade e risco, ação livre separada. Estado compacto e recibo técnico ao final, sem interromper leitura.",
+        "Refazer apresentação não implica nova ação, alteração de prosa arquivada, promoção canônica ou alteração de menu. Evoluir layout com feedback; manter legibilidade móvel."
+      ],
+      "application": "Reapresentação cap018 sem mudar eventos, menu ou inventário; título de arco editorial A manhã depois da tempestade."
+    },
+    "v2": {
+      "version": "2.0",
+      "status": "ACTIVE_AUTHOR_REQUESTED",
+      "previous_head_sha256": "9bfd66a7077fce2bc270a260ae1f111367c4783e0efeb9edcf21146520344592",
+      "author_feedback": "Refaça. Quero ver data e hora, local, região e cidade; abertura e encerramento; guardar integralmente os episódios em drafts no GitHub de forma autônoma.",
+      "rules": [
+        "Preservar presentation_addendum V1, editorial_direction 1.4 e recovery_addendum.",
+        "Toda rodada e capítulo: cabeçalho de livro, data, estação, dia de jornada, hora HHhMM, continente, região, cidade/localidade, local exato. Repetir marcações na mudança de cena e no encerramento; o último quadro é o ponto de retomada.",
+        "Definir horas ficcionais prospectivamente conforme duração e cronologia; não atribuir retrospectivamente como se fossem fatos recuperados. Se faltarem dados históricos, distinguir âncora editorial de evidência; cidade desconhecida = não identificada, não inventar jurisdição.",
+        "A cada rodada narrativa arquivar prosa integral individual em Markdown, continuidade, menu, índice e controles no Drive e GitHub; conferir hashes e leitura antes de declarar salvo; manter HEAD por último. Não promover cânone nem alterar prosa prévia ao salvar.",
+        "Ação autônoma durante cada rodada com ferramentas autorizadas; sem execução em segundo plano, sem sincronização automática de chats. Falhas devem ser declaradas e retomadas na próxima sessão."
+      ],
+      "current_clock": {
+        "chapter": "cap024",
+        "status": "NARRATED_PROSPECTIVELY",
+        "date": "24 de Brotar de 843",
+        "season": "Primavera",
+        "day": 8,
+        "continent": "Ildara",
+        "region": "Valemir",
+        "city": "Três Moinhos (povoado)",
+        "opening": {
+          "date": "23 de Brotar de 843",
+          "time": "15:00",
+          "place": "Pátio principal junto à ponte, posto dos canais"
+        },
+        "closing": {
+          "date": "24 de Brotar de 843",
+          "time": "12:30",
+          "place": "Quadro público de indicações, Três Moinhos"
+        },
+        "resume_rule": "Retomar 12h30 de 24 Brotar, sem executar menu antecipadamente."
+      },
+      "github_timing_path": "campaign/drafts/CAP018_APRESENTACAO_V2.json",
+      "github_timing_sha256": "f2542c65e2bfb6352f4292d75a13001647661d5080af128936f294a1dbdeb75c",
+      "previous_clock": {
+        "chapter": "cap022",
+        "status": "NARRATED_PROSPECTIVELY",
+        "date": "23 de Brotar de 843",
+        "season": "Primavera",
+        "day": 7,
+        "continent": "Ildara",
+        "region": "Valemir",
+        "city": null,
+        "opening": {
+          "time": "10:35",
+          "place": "Pátio principal, mureta junto ao canal"
+        },
+        "closing": {
+          "time": "15:00",
+          "place": "Pátio principal, junto à ponte"
+        },
+        "resume_rule": "Retomar 15h00 de 23 Brotar, sem executar menu antecipadamente."
+      }
+    },
+    "rule": "Regras de estilo vigentes; referências antigas de armazenamento/cursor são históricas. HEAD atual governa."
+  },
+  "source_refs": {
+    "migration_head": {
+      "path": "campaign/migration/HEAD_DRIVE_1_5.json",
+      "sha256": "d26460bdfbd94727cf1e873a3d2c400730775dd0bb7c2bddacaecf0ba8212770"
+    },
+    "migration_motor": {
+      "path": "campaign/migration/MOTOR_DRIVE_1_5.json",
+      "sha256": "ce21d17b6c4dc7655bdea06be378090538616960bf087e7c57ee377d06cf4d54"
+    },
+    "world": {
+      "path": "campaign/canon/01_MUNDO_E_CANONE.md",
+      "sha256": "b2b017db44f88c279580f83dc470573c51e4a36384569fc8dd2cdee2558472e7"
+    },
+    "narration": {
+      "path": "campaign/canon/02_NARRACAO_E_PROTAGONISTA.md",
+      "sha256": "11eab4bb90b54542f6ac65ad62c712f5d95f0dac279c34fdd9e0bf9d69ceffeb"
+    },
+    "addendum": {
+      "path": "campaign/canon/07_ATUALIZACAO_PROJETO_V4_2.md",
+      "sha256": "d1405010808d44f0bc5bb5c2e09945fc29c6726e6a79d3e28a127ee0080c2837"
+    },
+    "power_contract": {
+      "path": "campaign/canon/08_CONTRATO_PODERES_V4_2.json",
+      "sha256": "4eede53a7f48c33f9867d6f19be7fcf93b8a71d2fce73dfcbe602b2f55e37369"
+    },
+    "scene_rules": {
+      "path": "campaign/canon/11_EXPERIENCIA_MUNDO_VIVO_V4_4.md",
+      "sha256": "9d375a6e1948a07b4ec2bc2e15626c8e49491366b7b94f515e0a1f4d91ae2f17"
+    },
+    "editorial": {
+      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_5.json",
+      "sha256": "e6ed0f13aa0f9a8b574bc9b9725cd849afb8beed64575585327dee0dd4cfa146"
+    },
+    "editorial_1_4": {
+      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_4.json",
+      "sha256": "be3e54f1fcfdcb85ec3ee0c76d34b943ce027a82551d0258925b5612abba8cd1"
+    },
+    "editorial_audit": {
+      "path": "campaign/editorial/RECIBO_ATIVACAO_RITMO_1_5.json",
+      "sha256": "5bf9cb6220f949d1a4c22598c052f41772a28f1454d1a22143c73bd5c5085a4a"
+    },
+    "recovery_memory": {
+      "path": "campaign/recovery/2026-11-24/MEMORIA_RESTAURADA_V1.json",
+      "sha256": "28f6da1ee5e54971af4c562f06d7c0359684d51485afa13bdf90ce2528a594db"
+    },
+    "inventory_baseline": {
+      "path": "campaign/recovery/2026-11-24/INVENTARIO_ELION_DIA7_V2.json",
+      "sha256": "a15f10baa077dc65c66ec2e04e9081119890e0b0ab043faa425f515270d5228b"
+    },
+    "recovery_source": {
+      "path": "campaign/recovery/2026-11-24/EIDORYN_CONVERSA_COMPLETA_E_CONTINUIDADE_V4_6.txt",
+      "sha256": "27ef4aeccd82199e6e413c9a222802256a3d6ff85341769ab5c64af7d4036800"
+    },
+    "atlas": {
+      "path": "eidoryn-engine/data/v46/regional_atlas_v46.json",
+      "sha256": "5a6b0c0b24053f30d10e07dd8b4b928c65408cbeab67d451e4648fae46675846"
+    },
+    "social_dossiers": {
+      "path": "eidoryn-engine/data/v46/social_dossiers_v46.json",
+      "sha256": "de5e4faecdcba03a8ab8c72760e33b75bf29ecae8fe7190af653c3c086cf93ba"
+    },
+    "causal_index": {
+      "path": "eidoryn-engine/data/v46/causal_index_cap004_v46.json",
+      "sha256": "2a68c9ce8b1369421c5e2a5290458e7bae3fd9b8f5bb8a5c6b14e88007d2ef4d"
+    },
+    "arcs": {
+      "path": "eidoryn-engine/data/v46/adventure_arcs.json",
+      "sha256": "b6f352c76b20a6fb59efae17a71f302b0ac6aa34a17954daab0c62ccdc9babfd"
+    },
+    "director_guide": {
+      "path": "docs/01_GUIA_DIRETOR_V4_6.md",
+      "sha256": "a74c6e4c1515c22b24f335a92fe0ad6b6a44fb1dc1ede26b2c2920131b452543"
+    },
+    "source_pdf": {
+      "path": "snapshots/EIDORYN - A SEXTA LEI.pdf",
+      "sha256": "3f2c813e8709e0922f0fec2b58d64146f4bd261cf42b485dacb3953ba5f874b4"
+    }
+  },
+  "storage_rule": "GitHub only; snapshot narrado não ratifica cânone. Não execute menu sem escolha."
+}
