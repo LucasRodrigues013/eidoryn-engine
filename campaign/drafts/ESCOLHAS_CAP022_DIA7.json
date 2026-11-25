@@ -1,0 +1,38 @@
+{
+  "status": "PROPOSTA_NAO_SELECIONADA",
+  "basis_sha256": "0251e5a4853dc54085ef1c17cfeb0b2dcf2da1705df8d4b316bce72789d20ca0",
+  "day": "23 de Brotar de 843 15h00",
+  "selected": null,
+  "options": [
+    {
+      "id": "teurgia",
+      "intent": "A tarde das runas — pedir a Isera uma lição de Teurgia de Guarda, se disponível.",
+      "gain": "Conhecimento prático de proteção arcana.",
+      "risk": "Isera tem deveres; requer instrução.",
+      "consequence": "Possível prática antes da viagem."
+    },
+    {
+      "id": "posto",
+      "intent": "As pessoas por trás dos canais — conversar com Neren e Darel, esclarecer destino dos itens de resgate e aguardar novidades.",
+      "gain": "Vínculos, testemunhos e eventual recuperação de equipamento.",
+      "risk": "Informações ou itens podem não estar disponíveis.",
+      "consequence": "Permanência no posto até nova decisão."
+    },
+    {
+      "id": "estudo",
+      "intent": "O laboratório do viajante — estudar anotações e praticar Cantaria Fônica com material comum, em privacidade.",
+      "gain": "Consolidar conhecimentos e explorar aplicações já aprendidas.",
+      "risk": "Experiência ainda limitada; não garante técnica nova.",
+      "consequence": "Prática sem expor CREATION."
+    },
+    {
+      "id": "partida",
+      "intent": "Ao nascer do próximo sol — organizar pouso para esta noite, descansar e partir sozinho para Três Moinhos na manhã de 24 Brotar, caso a estrada permita.",
+      "gain": "Iniciar jornada planejada e conhecer novo povoado.",
+      "risk": "Rota não percorrida; condições e hospedagem não garantidas.",
+      "consequence": "Avançar até evento significativo sem obrigação de missão."
+    }
+  ],
+  "free_action": true,
+  "editorial_note": "Nenhuma alternativa executada."
+}
