@@ -1,0 +1,14 @@
+{
+  "schema": "eidoryn/draft-persistence-policy/1.0",
+  "status": "AUTHOR_AUTHORIZED_PER_TURN",
+  "branch": "engine/v5-rc3",
+  "folder": "campaign/drafts",
+  "rules": [
+    "Cada episódio integral em Markdown individual, nunca somente resumo; conservar versões e classificação de rascunho.",
+    "Registrar data, hora de abertura, transições e encerramento, continente, região, cidade/localidade e local exato; quando cidade não identificada usar null e explicar. Relógio narrativo prospectivo coerente; retrospectivas marcadas como editoriais.",
+    "A cada rodada narrativa, validar prosa, continuidade, escolhas, inventário, índice e HEAD; espelhar novos arquivos completos e controles no GitHub, conferir hashes e leitura antes de declarar salvo. Drive continua autoridade; HEAD por último após validação.",
+    "Não avançar ou promover cânone por salvar. Não alterar capítulos anteriores para ajustar design. Em falha declarar pendência e preservar cópia Drive.",
+    "Execução autônoma dentro de cada resposta com conectores autorizados, sem processo em segundo plano ou captura automática de chats."
+  ],
+  "author_request": "Guardar integralmente os episódios em drafts no GitHub, informar data, hora, local, região e cidade no começo e no fim e salvar de forma autônoma."
+}

@@ -1,0 +1,38 @@
+{
+  "status": "PROPOSTA_NAO_SELECIONADA",
+  "basis_sha256": "801410fbe7b4eae814ec5d6cbded7d8f19426e246a895a75b046745c861baeb7",
+  "day": "23 de Brotar de 843, manhã",
+  "selected": null,
+  "options": [
+    {
+      "id": "vestigios",
+      "intent": "Os vestígios do ataque — examinar com autorização de Isera a cunha, a placa verde e os registros.",
+      "gain": "Compreender inscrições e possíveis relações entre os incidentes.",
+      "risk": "Evidências incompletas e mecanismos potencialmente perigosos.",
+      "consequence": "Possível hipótese técnica fundamentada, sem atribuição automática de culpa."
+    },
+    {
+      "id": "teurgia",
+      "intent": "A primeira lição — pedir a Isera orientação sobre Teurgia de Guarda, se disponível.",
+      "gain": "Aprender magia convencional e compreender a defesa do posto.",
+      "risk": "Deveres da vigia e necessidade de prática.",
+      "consequence": "Possível instrução e demonstração, sem garantir domínio."
+    },
+    {
+      "id": "moinhos",
+      "intent": "Além dos canais — pedir indicações e partir a pé para Três Moinhos, oferecer-se para levar o aviso se Isera concordar.",
+      "gain": "Conhecer os moinhos, seus artífices e novo território.",
+      "risk": "Rota apenas relatada como aberta; situação da carga desconhecida.",
+      "consequence": "Viagem e possível entrega de advertência, sem aceitar missão compulsória."
+    },
+    {
+      "id": "cevada",
+      "intent": "A palavra dos mensageiros — retornar a Cevada Alta para visitar Liora, Cael, Serah e Borun.",
+      "gain": "Fortalecer vínculos e ouvir testemunhos diretamente.",
+      "risk": "Adia a viagem aos moinhos; recuperação e lembranças podem ser limitadas.",
+      "consequence": "Possível reencontro e novas informações."
+    }
+  ],
+  "free_action": true,
+  "editorial_note": "Nenhuma alternativa executada."
+}

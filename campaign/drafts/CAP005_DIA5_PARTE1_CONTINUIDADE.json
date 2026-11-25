@@ -1,0 +1,180 @@
+{
+  "status": "DRAFT_NON_CANON",
+  "base_canon_revision": 1,
+  "base_checkpoint_logical_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+  "chapter": {
+    "id": "cap005",
+    "title": "Além do horizonte",
+    "prose_file": "CAP005_DIA5_PARTE1_RASCUNHO.md",
+    "prose_sha256": "9669e86f6c17deaa9fa3549bdb9a15d9251e703150a96a71088cfd96d186c924",
+    "narrative_day_index": 5,
+    "fictional_calendar": {
+      "day": 21,
+      "month": "Brotar",
+      "year": 843,
+      "season": "Primavera"
+    }
+  },
+  "last_scene": {
+    "scene_id": "cap005_scene04",
+    "title": "Um mundo que não cabia na mochila",
+    "fictional_date": "21 de Brotar de 843",
+    "local_time": "manhã, após 09:24; minuto final não fixado",
+    "location": "Ribeira dos Ninhos, Orvald, Valemir, Ildara",
+    "protagonist_state": "No cais, avaliando propostas de transporte; não partiu, não pagou, não firmou contrato",
+    "next_scene_not_started": true
+  },
+  "choice_receipt": {
+    "option": "rota",
+    "literal": "EIDORYN — Dia 5. Escolho Além do horizonte. Negociar com viajantes e barqueiros uma jornada rumo a Três Moinhos ou Cevada Alta. Continuar a narrativa sem promover automaticamente os rascunhos.",
+    "source": "Mensagem do usuário nesta conversa; ID de plataforma não exposto; captura por operador",
+    "menu_hash": "2a85251a0b2bc16261d443e68fa4e819d083f6f64b69dd0c92a3fec6f110bd83",
+    "receipt_type": "OPERATOR_CAPTURE_ONLY",
+    "approval_of_prior_chapters": false,
+    "canon_advanced": false,
+    "menu_bytes_sha256": "19771e7e20e3a91c43d3fa45b43a4c40ca6b9f6de9f6390140ef9ed7f34bbee4",
+    "base_head_logical_sha256": "a3523034d00f642a1f701d1f28b0a3c4822b5d63005781647ae471a87c0180de",
+    "base_revision": 1
+  },
+  "characters_new": [
+    {
+      "name": "Merek",
+      "role": "transportador; proposta condicional para Cevada Alta"
+    },
+    {
+      "name": "Navor",
+      "role": "barqueiro; possibilidade de passagem para Três Moinhos"
+    }
+  ],
+  "new_knowledge": [
+    "Relato de estrada utilizável com lama; não verificado diretamente",
+    "Retorno fluvial depende de cargas e disponibilidade",
+    "Grupo a pé para Cevada Alta aceita conversar sobre companhia"
+  ],
+  "inventory_and_economy": {
+    "retained": [
+      "mochila dimensional de CREATION (segredo)",
+      "traje preto/dourado de proteção ainda não testada",
+      "manual introdutório de valar",
+      "mapa/cópias de consulta",
+      "chave do quarto"
+    ],
+    "obtained": [
+      "comprovante escrito de hospedagem por Brena",
+      "via com número de protocolo de declaração/registro local (NÃO identidade definitiva)"
+    ],
+    "stay": "reserva anterior até manhã de 26 de Brotar",
+    "creation_usage": "nenhum novo uso; segredo preservado",
+    "monetary_exact_amounts": "não definidos em fonte; não inventar valores",
+    "new_items": [],
+    "payment": null
+  },
+  "pending": [
+    "confirmar destino, percurso, preço, documentação e retorno",
+    "escolher um dos quatro caminhos ou ação livre"
+  ],
+  "canon_advanced": false,
+  "prior_drafts_promoted": false,
+  "schema": "eidoryn/noncanonical-session-snapshot/5.0rc3",
+  "characters": [
+    {
+      "name": "Elion",
+      "role": "protagonista",
+      "notable_change": "declaração de extravio registrada, maior conhecimento de campo/rios e leitura; não recebeu cidadania"
+    },
+    {
+      "name": "Brena Salo",
+      "role": "hospedeira",
+      "notable_change": "emitiu comprovante de hospedagem e viu protocolo"
+    },
+    {
+      "name": "Oren",
+      "role": "irmão de Brena",
+      "notable_change": "continuou reparos e interagiu na noite"
+    },
+    {
+      "name": "Oriana Vale",
+      "role": "guarda da ponte",
+      "notable_change": "atendeu declaração e emitiu via de protocolo; primeiro encontro direto"
+    },
+    {
+      "name": "Rovan Hel",
+      "role": "capitão da guarda",
+      "notable_change": "avistado, identidade inferida por Elion; sem apresentação formal"
+    },
+    {
+      "name": "Vesla Rio",
+      "role": "horticultora",
+      "notable_change": "primeiro encontro com Elion, explicou águas e hortas"
+    },
+    {
+      "name": "Dami Suor",
+      "role": "barqueira e aprendiz cartógrafa",
+      "notable_change": "primeiro encontro com Elion, explicou perigos do rio"
+    },
+    {
+      "name": "Iria Fen",
+      "role": "professora de leitura",
+      "notable_change": "ensinou termos no protocolo local e leitura de mapa"
+    },
+    {
+      "name": "Enni Del",
+      "role": "escrivã/professora",
+      "notable_change": "orientou consulta de mapas e leituras de geografia"
+    },
+    {
+      "name": "Merek",
+      "role": "transportador; proposta condicional para Cevada Alta"
+    },
+    {
+      "name": "Navor",
+      "role": "barqueiro; possibilidade de passagem para Três Moinhos"
+    }
+  ],
+  "open_threads": [
+    "Identificação civil/registro mais amplo ainda não concluído",
+    "tarifas de cargas na ponte em discussão",
+    "marcas do Arco da Ponte Antiga sem interpretação definitiva",
+    "aprendizado de valar em progresso",
+    "vínculo com Vesla e Dami, sem compromissos formais",
+    "trajetos para Cevada Alta e Três Moinhos ainda não percorridos",
+    "confirmar destino, percurso, preço, documentação e retorno",
+    "escolher um dos quatro caminhos ou ação livre"
+  ],
+  "authorized_actions_in_order": [
+    "Negociar com viajantes e barqueiros uma jornada rumo a Três Moinhos ou Cevada Alta"
+  ],
+  "scene_sequence": [
+    {
+      "id": "cap005_scene01",
+      "title": "Além do horizonte",
+      "local_time": "07:08",
+      "location": "Hospedaria dos Dois Sinos"
+    },
+    {
+      "id": "cap005_scene02",
+      "title": "As estradas dos homens",
+      "local_time": "08:36",
+      "location": "Pátio das Caravanas"
+    },
+    {
+      "id": "cap005_scene03",
+      "title": "A estrada que corria",
+      "local_time": "09:24",
+      "location": "Ribeira dos Ninhos"
+    },
+    {
+      "scene_id": "cap005_scene04",
+      "title": "Um mundo que não cabia na mochila",
+      "fictional_date": "21 de Brotar de 843",
+      "local_time": "manhã, após 09:24; minuto final não fixado",
+      "location": "Ribeira dos Ninhos, Orvald, Valemir, Ildara",
+      "protagonist_state": "No cais, avaliando propostas de transporte; não partiu, não pagou, não firmou contrato",
+      "next_scene_not_started": true
+    }
+  ],
+  "previous_draft": "cap004",
+  "previous_draft_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+  "prose_drive_id": "1SgfDbKLnIHvgiPq5PmQP7hHV7sSkI7-b",
+  "source_chat_url": null
+}

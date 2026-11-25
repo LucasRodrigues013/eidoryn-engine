@@ -1,0 +1,26 @@
+{
+  "schema": "eidoryn/episode-presentation/2.0",
+  "chapter": "cap018",
+  "source_prose_sha256": "801410fbe7b4eae814ec5d6cbded7d8f19426e246a895a75b046745c861baeb7",
+  "status": "EDITORIAL_CLOCK_ANCHORS_ASSIGNED_NOW_NOT_RECOVERED",
+  "day": 7,
+  "date": "23 de Brotar de 843",
+  "season": "Primavera",
+  "continent": "Ildara",
+  "region": "Valemir",
+  "city": null,
+  "city_note": "Posto rural; cidade ou jurisdição municipal não identificada na fonte.",
+  "opening": {
+    "time": "07:30",
+    "place": "Alojamento do posto de vigia dos canais"
+  },
+  "scene02": {
+    "time": "07:45",
+    "place": "Salão do posto de vigia dos canais"
+  },
+  "closing": {
+    "time": "08:00",
+    "place": "Salão do posto de vigia dos canais"
+  },
+  "note": "Horários editoriais estabelecidos nesta reapresentação; fonte anterior dizia manhã. Nenhum evento ou ação alterado."
+}
