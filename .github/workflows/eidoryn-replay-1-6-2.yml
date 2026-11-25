@@ -1,0 +1,27 @@
+name: EIDORYN | Replay de prosa no Unified Runtime
+on:
+  push:
+    branches: ['audit/unified-runtime-1.6.2-replay']
+permissions:
+  contents: write
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Activate in disposable checkout and replay
+        run: |
+          python -c "from eidoryn.runtime import activate; print(activate('.'))"
+          python docs/experiments/unified-runtime-1.6.2/replay_runtime.py
+          python -m eidoryn.runtime verify
+          git diff --exit-code -- campaign/drafts campaign/confirmed checkpoints snapshots campaign/inbox campaign/receipts
+      - name: Save only audit results
+        run: |
+          git add docs/experiments/unified-runtime-1.6.2/RESULTADO.json
+          git config user.name 'eidoryn-audit[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'audit: verified narrative replay with unified runtime'
+          git push origin HEAD:refs/heads/audit/unified-runtime-1.6.2-replay
