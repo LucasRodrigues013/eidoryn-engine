@@ -1,0 +1,38 @@
+{
+  "status": "PROPOSTA_NAO_SELECIONADA",
+  "basis_sha256": "cc4cae449928269204de35838e90982eba3da440837439710a9a07ed7c4ef0d8",
+  "day": "23 de Brotar de 843 10h35",
+  "selected": null,
+  "options": [
+    {
+      "id": "moinhos",
+      "intent": "As rodas de Três Moinhos — pedir a Isera a rota e partir sozinho a pé rumo ao povoado.",
+      "gain": "Exploração, contato com artífices e cultura arcana.",
+      "risk": "Estrada relatada aberta, não percorrida; destino da carga desconhecido.",
+      "consequence": "Viagem sem obrigação de perseguir suspeitos."
+    },
+    {
+      "id": "teurgia",
+      "intent": "A arte da proteção — pedir a Isera uma primeira lição prática de Teurgia de Guarda, se disponível.",
+      "gain": "Aprender fundamentos de defesa arcana.",
+      "risk": "Deveres de Isera e técnica requerem instrução.",
+      "consequence": "Possível instrução e prática, não domínio automático."
+    },
+    {
+      "id": "artifice",
+      "intent": "O significado da marca — permanecer no posto e aprofundar estudos das inscrições, aguardar notícia do artífice.",
+      "gain": "Análise mais fundamentada e possibilidade de perícia.",
+      "risk": "O artífice pode demorar; informações incompletas.",
+      "consequence": "Investigação adicional sem atribuir culpa."
+    },
+    {
+      "id": "cevada",
+      "intent": "De volta aos campos — retornar a Cevada Alta e visitar Liora, Cael, Serah e Borun.",
+      "gain": "Reencontros e testemunhos diretos.",
+      "risk": "Adia chegada a Três Moinhos.",
+      "consequence": "Fortalecer vínculos e conhecer o estado dos feridos."
+    }
+  ],
+  "free_action": true,
+  "editorial_note": "Nenhuma alternativa executada."
+}
