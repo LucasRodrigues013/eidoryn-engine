@@ -1,0 +1,34 @@
+name: EIDORYN | Homologar Unified Runtime 1.6.2
+on:
+  push:
+    branches: ['release/unified-runtime-1.6.2']
+permissions:
+  contents: write
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Baseline and regression tests
+        run: |
+          python -m eidoryn.github_store verify
+          python -m unittest discover -s tests_v5 -q
+      - name: Activate on isolated release branch and validate
+        run: |
+          python -c "from eidoryn.runtime import activate; print(activate('.'))"
+          python -m eidoryn.runtime verify
+          python -m unittest discover -s tests_v5 -q
+          python -m eidoryn.runtime process
+          git diff --exit-code -- campaign/drafts campaign/confirmed checkpoints snapshots campaign/inbox campaign/receipts
+      - name: Publish verified candidate
+        run: |
+          git add -- campaign/current/HEAD.json campaign/current/MOTOR_ATIVO.json campaign/current/RESUME.json
+          git config user.name 'eidoryn-release[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'release: activate unified runtime 1.6.2'
+          git push origin HEAD:refs/heads/release/unified-runtime-1.6.2
