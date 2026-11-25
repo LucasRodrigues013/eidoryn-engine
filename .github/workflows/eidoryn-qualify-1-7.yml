@@ -1,0 +1,35 @@
+name: EIDORYN | Homologar Legendary Fantasy Experience 1.7.0
+on:
+  push:
+    branches: ['release/legendary-experience-1.7.0']
+permissions:
+  contents: write
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Verify immutable baseline and activate isolated candidate
+        run: |
+          git worktree add --detach "$RUNNER_TEMP/eidoryn-base" 56b3a4ebff1367ef0c39d7528b1d7e039ecbc4c2
+          (cd "$RUNNER_TEMP/eidoryn-base" && python -m eidoryn.runtime verify)
+          python -c "import os; from eidoryn.legendary import activate; print(activate('.', os.environ['RUNNER_TEMP']+'/eidoryn-base'))"
+          python -m eidoryn.runtime verify
+      - name: Full regression and new experience tests
+        run: |
+          python -m unittest discover -s tests_v5 -q
+          python -m eidoryn.runtime process
+          python -m eidoryn.runtime verify
+          git diff --exit-code -- campaign/drafts campaign/confirmed checkpoints snapshots campaign/inbox campaign/receipts campaign/requests campaign/preparations
+      - name: Publish verified candidate
+        run: |
+          git add -- campaign/current/HEAD.json campaign/current/MOTOR_ATIVO.json campaign/current/RESUME.json
+          git config user.name 'eidoryn-release[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'release: activate Legendary Fantasy Experience 1.7.0'
+          git push origin HEAD:refs/heads/release/legendary-experience-1.7.0
