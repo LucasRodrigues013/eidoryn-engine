@@ -28,7 +28,22 @@ def recover_drive(folder, *, include_literal=False):
     last=idx['drafts'][-1];snap=obj(last['continuity_file_name'],last['continuity_sha256']);require(snap['status']=='DRAFT_NON_CANON' and snap['base_canon_revision']==h['revision'] and snap['chapter']['prose_sha256']==last['sha256'],'Continuidade divergente')
     menu=obj('ESCOLHAS_RETOMADA.json',h['resume_cursor']['menu_sha256']);require(menu['status']=='PROPOSTA_NAO_SELECIONADA' and menu['basis_sha256']==last['sha256'] and menu['selected'] is None,'Menu incompatível');validate_new_options(menu['options'])
     require(h['resume_cursor']['chapter']==last['id'] and h['resume_cursor']['last_scene']==snap['last_scene'],'Cursor divergente')
-    return {'authority':'Drive canonical HEAD; draft cursor separate','revision':h['revision'],'head_sha256':h['head_sha256'],'canonical_state':cp['state'],'canonical_literal':canon.decode('utf-8') if include_literal else None,'drafts':drafts,'last_narrated':snap['last_scene'],'draft_context':{k:snap[k] for k in ('characters','inventory_and_economy','open_threads','authorized_actions_in_order')},'options':menu,'next_choice':None,'write_performed':False,'remote_authentication':'connector/operator; not established by this CLI'}
+    # Optional, versioned factual recovery; older HEADs remain supported.
+    # The original cursor/checkpoint/menu remain authoritative; the recovered
+    # inventory is a dated baseline, never a replacement for later events.
+    recovery = None
+    if h.get('recovery_addendum'):
+        r=h['recovery_addendum']; invref=h['inventory_reconciliation']
+        memory=obj(r['memory_file_name'],r['memory_sha256'])
+        inventory=obj(invref['file_name'],invref['sha256'])
+        require(memory['schema']=='eidoryn/recovery-addendum/1.0' and inventory['schema']=='eidoryn/inventory-reconciliation/2.0','Formato de recuperação incompatível')
+        require(memory['inventory_sha256']==r['inventory_sha256']==invref['sha256'],'Inventário recuperado divergente')
+        require(memory['source']['sha256']==r['source_sha256'],'Proveniência divergente')
+        require(memory['base_revision']<=h['revision'],'Recuperação de revisão futura')
+        read(r['source_file_name'],r['source_sha256'])
+        require(len({i['id'] for i in inventory['items']})==len(inventory['items']),'Itens recuperados duplicados')
+        recovery={'facts':memory['canon_facts'],'knowledge':memory['knowledge'],'characters':memory['characters'],'inventory_baseline':inventory,'route_conflicts':memory['route_conflicts'],'editorial_rules':memory['editorial_rules'],'long_term_goal':memory['long_term_goal'],'observer':memory['observer'],'source':memory['source'],'basis_cursor':memory['active_cursor'],'policy':'Use recovered facts as active continuity; apply later recorded changes; do not merge conflicting routes or promote chapters automatically.'}
+    return {'authority':'Drive canonical HEAD; draft cursor separate','revision':h['revision'],'head_sha256':h['head_sha256'],'canonical_state':cp['state'],'canonical_literal':canon.decode('utf-8') if include_literal else None,'drafts':drafts,'last_narrated':snap['last_scene'],'draft_context':{k:snap[k] for k in ('characters','inventory_and_economy','open_threads','authorized_actions_in_order')},'recovery':recovery,'options':menu,'next_choice':None,'write_performed':False,'remote_authentication':'connector/operator; not established by this CLI'}
 
 def capture_choice(menu, *, option, literal, source, expected_menu_hash):
     """Bind explicit literal choice to the displayed menu, never imply authenticity."""
