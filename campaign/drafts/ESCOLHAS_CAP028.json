@@ -1,0 +1,36 @@
+{
+  "status": "PROPOSTA_NAO_SELECIONADA",
+  "selected": null,
+  "free_action": true,
+  "options": [
+    {
+      "id": "pouso_moinhos",
+      "intent": "Procurar Mara na Roda Serena, garantir pouso para esta noite se disponível, jantar e descansar para estudar o novo princípio amanhã.",
+      "gain": "Estabelecer base temporária e reservar tempo para desenvolver conhecimentos.",
+      "risk": "A ala comum ou quartos podem estar ocupados, exigindo alternativa.",
+      "consequence": "Possível permanência em Três Moinhos sem compromisso prolongado."
+    },
+    {
+      "id": "barek_nivel",
+      "intent": "Procurar Barek ainda nesta tarde, se disponível, mostrar o esboço da levada e discutir o princípio de medição e desvio.",
+      "gain": "Confrontar a hipótese com experiência técnica e explorar uma invenção útil.",
+      "risk": "O mestre pode estar ocupado ou não reconhecer a estrutura antiga.",
+      "consequence": "Possível aprendizado prático e novas ideias, sem iniciar uma criação não escolhida."
+    },
+    {
+      "id": "orvald_rota",
+      "intent": "Consultar transportadores sobre retorno a Orvald, verificar a reserva e organizar a viagem com pouso ou partida conforme condições.",
+      "gain": "Reencontrar contatos, preservar a base anterior e retomar estudos.",
+      "risk": "Prazo da reserva curto e viagem possivelmente longa.",
+      "consequence": "Preparar retorno sem assumir chegada a tempo ou contratar automaticamente."
+    },
+    {
+      "id": "vale_gansa",
+      "intent": "Comparar rotas e oportunidades para Poço da Gansa, Vale do Salgueiro e Pedra Salgada, buscando uma nova etapa da jornada.",
+      "gain": "Encontrar possibilidades comerciais, naturais e de aventura fora de Três Moinhos.",
+      "risk": "Informações, transporte e alojamento podem ser incertos.",
+      "consequence": "Escolher uma direção futura com conhecimento de opções reais, sem impor destino."
+    }
+  ],
+  "basis_sha256": "445c790a9a7d6030d986a1515be1f3779f69185c648f64dad0eff3e7b5057ec5"
+}

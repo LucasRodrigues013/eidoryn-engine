@@ -1,0 +1,70 @@
+{
+  "runtime_request_sha256": "176aa90ed0d2c9ea2bced85514c44de74bea803ced4d31725f719f8f13c6cdc3",
+  "runtime_preparation_record_sha256": "f9d9638cc1d9afdd71642b88aed0c63aa669debe3e4622a32e1e4d84b01bed86",
+  "runtime_execution": {
+    "preparation_sha256": "ee4565e5d80b47d99dcf5ef4050500deba02c5182041b12ca853c6d851cfda14",
+    "request_sha256": "176aa90ed0d2c9ea2bced85514c44de74bea803ced4d31725f719f8f13c6cdc3",
+    "preparation_record_sha256": "f9d9638cc1d9afdd71642b88aed0c63aa669debe3e4622a32e1e4d84b01bed86",
+    "validated_steps": [
+      "recover",
+      "verify",
+      "intent",
+      "context",
+      "world",
+      "characters",
+      "arcane",
+      "conflict",
+      "adventure",
+      "editorial",
+      "prepare",
+      "generate_operator",
+      "audit",
+      "validate"
+    ],
+    "semantic_review": "OPERATOR_ATTESTATION_NOT_INDEPENDENT",
+    "prose_sha256": "445c790a9a7d6030d986a1515be1f3779f69185c648f64dad0eff3e7b5057ec5"
+  },
+  "status": "VALIDATED_FOR_GIT_COMMIT",
+  "chapter": "cap028",
+  "submission_sha256": "59587fbc2999858e1676cf0ad32d00546da00ee512e9d084d2fdc1a2466e0a3b",
+  "previous_head_sha256": "4161e256682069efc178c8888cc2a53be575da97a8ea895824d722af3c536864",
+  "head_sha256": "41b04c77f52132e4b70ab18821c15915b17c4732273d144f03fe0bd483beafdb",
+  "canon_advanced": false,
+  "files": {
+    "classification": "DRAFT_NON_CANON",
+    "chapter": "cap028",
+    "last_scene": {
+      "scene_id": "cap028_scene05",
+      "title": "A praça ao fim da tarde",
+      "fictional_date": "25 de Brotar de 843",
+      "local_time": "16:55",
+      "location": "Praça das Comportas, Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Saudável, equipamentos preservados; orientação de Talia paga com quatro moedas locais, visita exterior à levada concluída e retorno à praça; mapa atualizado, inscrição e hipótese de indicador de nível registradas; companhia temporária encerrada; pouso e próximo destino indefinidos.",
+      "next_scene_not_started": true
+    },
+    "next_choice": null,
+    "prose": {
+      "path": "campaign/drafts/CAP028_RASCUNHO.md",
+      "sha256": "445c790a9a7d6030d986a1515be1f3779f69185c648f64dad0eff3e7b5057ec5"
+    },
+    "continuity": {
+      "path": "campaign/drafts/CAP028_CONTINUIDADE.json",
+      "sha256": "b34f0378d7f871aacb7f7f35e715192a6ae7ccc28b2c2ce61df65f64fbf41738"
+    },
+    "menu": {
+      "path": "campaign/drafts/ESCOLHAS_CAP028.json",
+      "sha256": "f7bbe853f99a265775d549c9070977f622c3b7f099ede20f1e8be08a5c2fb568"
+    },
+    "index": {
+      "path": "campaign/drafts/INDICE_CAP028.json",
+      "sha256": "f813090ce4c9a54280300bb0f1bbe96346911f39feaa46aa231bd4d17ab3dcad"
+    }
+  },
+  "verification": {
+    "status": "VERIFIED",
+    "head_sha256": "41b04c77f52132e4b70ab18821c15915b17c4732273d144f03fe0bd483beafdb",
+    "chapter": "cap028",
+    "revision": 1,
+    "drafts": 27
+  }
+}
