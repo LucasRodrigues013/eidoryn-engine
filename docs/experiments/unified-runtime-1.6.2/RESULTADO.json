@@ -1,0 +1,54 @@
+{
+  "status": "PASS_EXPERIMENT_ONLY",
+  "base": {
+    "status": "VERIFIED",
+    "head_sha256": "dc764ff0b702b77e7143351f33f46a82be237f86fa6a90366a387f929d5be76d",
+    "chapter": "cap024",
+    "revision": 1,
+    "drafts": 23
+  },
+  "chapters": {
+    "A25": {
+      "head": "b32e04df8d971e1429cbadb81c0835ce56ef0beee18ea679ceb4f113cc4a0e0b",
+      "words": 835,
+      "runtime_events": 10,
+      "typed_facts": 6,
+      "ledger_entries": 3,
+      "world_progress": 0,
+      "menu_options": 0,
+      "prep": "d2af30fc15ac77b2547d9d9252bd45e4ebb5629963e9aa8fd33edd52d8ffe8a2"
+    },
+    "A26": {
+      "head": "5fe5d2679c1edc7622be61a079e8398a13574af12a6b153ce970d0c5456738b0",
+      "words": 2127,
+      "runtime_events": 24,
+      "typed_facts": 15,
+      "ledger_entries": 6,
+      "world_progress": 1,
+      "menu_options": 0,
+      "prep": "95627b217b1ca19e1dd9743c868a146628fa4394a2e104a4be25c5dd438de23b"
+    },
+    "A27": {
+      "head": "05fa69106b46e4dc3538833b4876028931ce5abf3bdba8a8ecb446db66d06d3c",
+      "words": 2879,
+      "runtime_events": 43,
+      "typed_facts": 27,
+      "ledger_entries": 11,
+      "world_progress": 2,
+      "menu_options": 4,
+      "prep": "95de07975a5a2710117de3f46e97e8607c47187ac6f7c0176d27c13c441a9721"
+    },
+    "B25": {
+      "head": "a9fbf45ded400c95a5d5e580ddfa03c15171c2b7fbb189cdd0c6fa8faf64368a",
+      "words": 537,
+      "runtime_events": 5,
+      "typed_facts": 3,
+      "ledger_entries": 1,
+      "world_progress": 0,
+      "menu_options": 4,
+      "prep": "3e83be531aa2c6bf677e8bc10fefd968ac3019d531343960ca19329b41d6b2a2"
+    }
+  },
+  "words": 6378,
+  "note": "Same experimental prose, reconstructed audit receipts only; endpoint windows are not exact walking durations. No independent literary score. No official story modified."
+}
