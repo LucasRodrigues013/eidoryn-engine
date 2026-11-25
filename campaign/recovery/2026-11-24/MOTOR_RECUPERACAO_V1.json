@@ -1,0 +1,205 @@
+{
+  "schema": "eidoryn/active-editorial-engine/1.0",
+  "active_editorial_version": "5.0.0rc3",
+  "active_genre": "ISEKAI_EPIC_FANTASY_ADVENTURE_NOT_EXPLORATION_SIMULATOR",
+  "status": "AUTHOR_APPROVED_EDITORIAL_MANUAL_OPERATION",
+  "purpose": "director of epic adventure with causal world, independent NPC lives, social/emotional autonomy, observer main-line guidance, persistence and construction",
+  "drive_root_folder_id": "1TH7Csh5T1lVchmI8L61r8MQIDpjq_i3f",
+  "canonical_head_file_id": "1IYy7ALEDy4TVFJ2DqfX2UsLqQ32tHomM",
+  "canonical_checkpoint_file_id": "1-k7QYuC3rg56B77D9CPQuBa7f7wRJmzr",
+  "canonical_revision_at_install": 1,
+  "canonical_checkpoint_logical_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+  "do_not_use_as_story_checkpoint": true,
+  "canon_head_updated_in_this_release": true,
+  "engine": {
+    "file_id": "1u2nfQmNEQyAHoH_m_IfEB3zbIWOZRNuR",
+    "sha256": "41436bfc1759aa6c28ef2f6042e8c375bbe298d2d2f9e686b7e2f71d68d39685",
+    "github_branch": "engine/v5-rc3",
+    "github_commit": "865bc7d33c5f741f647c1cd8c3ee2fc540f5d242",
+    "tree": "7d6f406bf0cf5f17e1d2ce24f717324e144dbcda"
+  },
+  "manifest": {
+    "file_id": "1oScNElmZpf5Zap0fWaehSw5u9XJ8ioxv"
+  },
+  "test_report": {
+    "file_id": "18qwJllA9zn8GTia89jCUj3KUNvONwpzO",
+    "tests_passed": 203
+  },
+  "instructions": {
+    "file_id": "1FwyrcoQzfUX4K-s4U4DZWUV1rcXsfVfC"
+  },
+  "director_guide": {
+    "file_id": "1tk5zQVRJRspwBb8wXZ-3AmD04TdAdib6"
+  },
+  "social_dossiers": {
+    "file_id": "1lLGRgYoY1RdCam7z0tc5xlIbSvwAhfBN"
+  },
+  "regional_atlas": {
+    "file_id": "12-4kFoE0FU2gRlLrHiPArYMT37ircLD5"
+  },
+  "causal_index": {
+    "file_id": "1H0kBPt_-x5uNHRPtBCJyYGanhkTQxJiO"
+  },
+  "adventure_arcs": {
+    "file_id": "1HR8ujY10gwNazfjsHweDvZtLTFchjKzp"
+  },
+  "quickstart": {
+    "file_id": "1JbSQXM4aUnrgMp4RgkDtaXZ4Xt5CFMbh"
+  },
+  "draft_index": {
+    "file_id": "1hqNsKSvg-pYfo0cmPgJI5d4gcsNP_knn",
+    "drafts": [
+      "cap002",
+      "cap003",
+      "cap004"
+    ]
+  },
+  "confirmed_story": {
+    "cap001": "CONFIRMED_REV001",
+    "cap002": "DRAFT_NON_CANON",
+    "cap003": "DRAFT_NON_CANON",
+    "cap004": "DRAFT_NON_CANON"
+  },
+  "latest_narrated_scene": {
+    "day": 20,
+    "month": "Brotar",
+    "year": 843,
+    "local_time": "20:47",
+    "location": "Hospedaria dos Dois Sinos, Orvald",
+    "next_day_unselected": true
+  },
+  "wiki_rule": "FROZEN_UNLESS_USER_REQUESTS_UPDATE",
+  "live_runtime": false,
+  "automatic_background_memory": false,
+  "operation": "Use active_prompt and fresh HEAD/complete draft chain; manual verified Drive writes, HEAD last. Old guide/instructions/test_report fields are historical v4.6 references. Aplicar HEAD.editorial_direction e editorial_addendum 1.4; conferir correspondência do hash lógico. HEAD continua autoridade de retomada. Aplicar overlay RC3 de recuperação V1 e novo prompt. Carregar fatos restaurados, inventário, fonte e conflitos via HEAD.recovery_addendum; não usar cursor histórico como estado atual.",
+  "known_limitations": [
+    "No automatic ChatGPT-to-Python hook or background memory",
+    "No platform-authenticated message ID guaranteed",
+    "Official SQLite writes blocked; Drive remains canonical authority",
+    "No atomic cross-file Drive transaction or remote CAS; reread before writing",
+    "Chapters 2–4 require separate explicit canon ratification",
+    "Project chat settings require user action; literary longitudinal validation pending"
+  ],
+  "previous_editorial_release": {
+    "version": "4.6.0",
+    "engine": {
+      "file_id": "1982di74Ms0Mgg1Z7XWl2JkVzKCboQHGl",
+      "sha256": "73a894a9ca304dc75461bea594c62c66d34f5cf8b5dddcc7d8eafa86b13170d9"
+    },
+    "marker_backup_id": "19hS0lLxQSf4AAeZ16m9bKdEyWKy9-5OS"
+  },
+  "active_prompt": {
+    "file_id": "1Bgd00GG5C9KnUJWEIpf4I0-u4Add-oQL",
+    "sha256": "c04e8b2aa90b2909300e5618d61f072933b677cf5cd307e95ed091add626862d"
+  },
+  "resume": {
+    "file_id": "1AxlW8r930hwjKMD21xYtdj7Jou-YSVtR",
+    "sha256": "6b3b05236c06b4c3b405283f30a9ab31f1a327217ed944c71e0f1c3862d94d2c",
+    "menu_file_id": "1_16SmH79wOrkdyj2Cz7QkKhLn9__0sqM",
+    "head_logical_sha256": "a3523034d00f642a1f701d1f28b0a3c4822b5d63005781647ae471a87c0180de"
+  },
+  "choice_policy": {
+    "concrete_choices": 4,
+    "free_action_separate": true,
+    "balanced_gain_risk": true,
+    "no_dominant_option": true
+  },
+  "validation": {
+    "rc3_local_tests": 67,
+    "rc2_reexecuted": 61,
+    "legacy_tests_last_rc2": 203,
+    "author_approval": "Novo motor aprovado. Corrigir as pendências.",
+    "official_sqlite_writes": false,
+    "production_full_homologation": false
+  },
+  "editorial_addendum": {
+    "version": "1.4",
+    "status": "AUTHOR_REQUESTED_MANUAL_EDITORIAL_ADDENDUM",
+    "head_authority": "HEAD.editorial_direction",
+    "sha256_logical": "05af190b723a0ed923ce101b42fa6f3e695caf5bbd6cf207206cfb2bdc0b6b93",
+    "rules": [
+      "Arsenal de assinatura: manter armadura original e espada negra; acrescentar katana distinta, criada antes da saída de Orvald por declaração expressa do autor (adendo retrospectivo localizado, recuperada no cap016; não reescrever capítulos anteriores). Alternar armas conforme contexto; conservar equipamentos auxiliares e registrar feitos e localização.",
+      "Aura de protagonista: presença narrativa por postura, silêncio, olhar, humor, convicção e contraste com cenário; testemunhas reagem segundo personalidade, informação e interesse; nunca adesão automática, pontos de aura, intimidação sobrenatural gratuita ou sexto poder. Assinatura estética negro/dourado; efeitos mágicos visíveis somente se produzidos por artefato, técnica ou poder estabelecido. Símbolo pessoal diegético, se desejado, deve ter origem e significado aprovados; não confundir com marca de sabotagem.",
+      "Combate de fantasia cinematográfico: estabelecer espaço e objetivo, antecipar ameaça, encadear ação e reação, variar ritmo e escala sensorial, tornar visível a magia e seus efeitos; construir clímax legível e consequências; mostrar competência extraordinária de Elion sem nerfs, sem inflar inimigos ou duração artificialmente.",
+      "Usar artes existentes (Elementaria, Sigilografia, Cantaria Fônica, Teurgia de Guarda, Forja de Ecos etc.) com suporte, aprendizado, efeitos e testemunhos coerentes; distinguir manifestações de CREATION (exceção às leis) de magia convencional. Nenhuma técnica aprendida ou nova habilidade sem cena e autorização pertinente.",
+      "Referências externas apenas para linguagem de gênero e composição, sem copiar personagens, cenas, símbolos, sistemas ou poderes; tensão pode vir de proteger pessoas, mistério, ética e consequências, não de negar poder. Em descanso, permitir cotidiano significativo e acontecimentos autônomos causalmente ligados, sem batalha obrigatória."
+    ],
+    "preferred_equipment": {
+      "armor": {
+        "source": "cap001",
+        "description": "camisa interna, túnica negra, calças, botas, sobretudo de capuz com detalhes dourados discretos; tecido/couro flexíveis",
+        "observed": "cap014: resistiu a fragmentos de pedra e impacto do golem sem rasgo nem ferimento perceptível; Elion foi lançado e perdeu o ar momentaneamente; cap017: fragmentos de bronze ricochetearam, tecido inteiro, água encharcou roupas."
+      },
+      "sword": {
+        "source": "cap013",
+        "description": "espada negra de dois gumes, guarda e detalhes dourados, bainha negra, equilíbrio e fio extraordinário; nome próprio não definido",
+        "observed": "cap014: cortou granito, junta de bronze e aro luminoso, lâmina intacta; cap017: cortou peças e moldura de bronze do mecanismo, interrompendo suporte do encanto; intacta."
+      },
+      "continuity_note": "A fonte anterior confirma armadura cap001 e escudo/bastão cap011, não espada afiada anterior. A criação da espada é explicitamente narrada agora para cumprir intenção sem retroagir eventos. Adendo explícito do autor acrescenta katana anterior à partida; não altera criação da espada cap013.",
+      "katana": {
+        "source": "declaração autoral atual: criação anterior à partida de Orvald; lembrança e recuperação no cap016",
+        "description": "lâmina curva de fio claro, bainha escura, punho envolto em tecido negro; nome não definido",
+        "observed": "cap017: cortou corrente de bronze; sem dano visível."
+      }
+    },
+    "research": [
+      {
+        "url": "https://knowyourmeme.com/editorials/guides/what-is-aura-farming-the-viral-internet-slang-and-its-memes-explained",
+        "application": "presença e contraste; não pontuação"
+      },
+      {
+        "url": "https://www.theguardian.com/culture/2025/jun/06/explain-it-to-me-quickly-what-is-aura-farming-and-is-it-cool-or-cringe",
+        "application": "aura como presença na cultura de anime"
+      },
+      {
+        "url": "https://www.clipstudio.net/en/comics-manga/design-tips/",
+        "application": "antecipação, ação, reação, cenário e ritmo"
+      },
+      {
+        "url": "https://www.clipstudio.net/how-to-draw/archives/161982",
+        "application": "clareza e composição visual de duelos"
+      },
+      {
+        "url": "https://www.tappytoon.com/en/book/187",
+        "application": "referência de gênero e confronto com monstros"
+      },
+      {
+        "url": "https://tapas.io/series/tbate-comic/info",
+        "application": "fantasia de ação e reincarnação"
+      },
+      {
+        "url": "https://www.webtoons.com/en/action/omniscient-reader/list?title_no=2154",
+        "application": "agência e mundo em transformação"
+      }
+    ],
+    "scope": "Configuração editorial ativa; pacote RC3 e commit preservados; não usar como cursor."
+  },
+  "previous_active_prompt": {
+    "file_id": "1-r7nDeLYQNHzGkBVHxK2nyB6t8lwKduy",
+    "sha256": "eb495c084e0ecf4216ebd677cbbf942de3af7ea316c0bd56e48d646403c14020"
+  },
+  "recovery_overlay": {
+    "version": "5.0.0rc3-recovery-v1",
+    "file_id": "1uSBTCFtv9MYfy1Hg9ezuW6MS7QDOHilc",
+    "sha256": "f0b9b32a14a30c04caf4c10adbd45547465515a661f5dbfbf99c6f7e356221a1",
+    "base_engine_sha256": "41436bfc1759aa6c28ef2f6042e8c375bbe298d2d2f9e686b7e2f71d68d39685",
+    "github_branch": "engine/v5-rc3",
+    "github_commit": "14de6969ebc0b46bf0ea09b9cf2a2c7dbaa75e7e",
+    "changed_code": [
+      "src/eidoryn/operational.py"
+    ],
+    "test_file_id": "1WyusN5SoXiPkQ2ViovjHL3_258CbgeSi",
+    "test_sha256": "42f8bc6406e1688832349b1f76da11a88261480cc8979878e0824ce060edb271",
+    "test_results": "67 testes RC3 e 10 verificações locais de integração aprovados; sem homologação integral de produção",
+    "status": "ACTIVE_VALIDATED_OVERLAY"
+  },
+  "recovery_memory": {
+    "memory_file_id": "1urmw1044vLnez2OTivlXuioUgzWJ8ePS",
+    "memory_sha256": "28f6da1ee5e54971af4c562f06d7c0359684d51485afa13bdf90ce2528a594db",
+    "inventory_file_id": "16HmyWEQieuyQ6A5XERzJrGONtnOGXfaE",
+    "inventory_sha256": "a15f10baa077dc65c66ec2e04e9081119890e0b0ab043faa425f515270d5228b",
+    "source_file_id": "1WjvIAFdOkbcsvNR3-6wjId8TLQuZZJ6P",
+    "source_sha256": "27ef4aeccd82199e6e413c9a222802256a3d6ff85341769ab5c64af7d4036800",
+    "status": "ACTIVE_AUTHOR_AUTHORIZED_FACT_RECOVERY_ROUTE_CONFLICT_OPEN"
+  }
+}
