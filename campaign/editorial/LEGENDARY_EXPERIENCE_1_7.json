@@ -10,7 +10,7 @@
   "modules": {
     "creation_innovation": {
       "goal": "CREATION: inventividade, engenharia e repertório acumulado, sem nerfs.",
-      "direction": "Mostrar função, aparência, originalidade, uso e efeitos reais; distinguir ideia, protótipo e criação realizada. Conhecimento expande ideias, nunca custo artificial.",
+      "direction": "Mostrar função, aparência, originalidade, uso e efeitos reais; distinguir ideia, protótipo e criação realizada. Conhecimento expande ideias, nunca custo artificial. Usar conhecimentos e artefatos acumulados em soluções, lazer, exploração e grandes feitos quando pertinentes, sem depender de nova criação a cada capítulo.",
       "examples": [
         "Armadura da Vontade e arsenal negro/dourado preservados",
         "oficina viajante",
@@ -62,7 +62,7 @@
     },
     "narrative_payoff": {
       "goal": "Preparações antigas e descobertas recompensadas de forma causal.",
-      "direction": "Guardar promessas e referências; recuperar quando pertinente, combinar conhecimentos; não convergir tudo à Sexta Lei nem adiar toda recompensa.",
+      "direction": "Guardar promessas e referências; recuperar quando pertinente, combinar conhecimentos; não convergir tudo à Sexta Lei nem adiar toda recompensa. Completar o objetivo autorizado até uma consequência concreta ou bifurcação material; não repetir preparativos que já foram cumpridos.",
       "examples": [
         "observação local torna-se invenção futura",
         "relíquia esclarece história regional",
@@ -82,7 +82,7 @@
     },
     "companion_development": {
       "goal": "Companhia, amizades, mulheres adultas marcantes, romance consensual, vida cotidiana e jornadas coletivas.",
-      "direction": "Personagens com corpo, aparência, presença, voz, profissão, metas e limites próprios. Convites e reciprocidade reais; sem recrutamento automático, posse, afeto por pontuação ou romance obrigatório. Alternar aventuras, humor, refeições, música, cuidado, conversas, repouso, saudade e convivência.",
+      "direction": "Personagens com corpo, aparência, presença, voz, profissão, metas e limites próprios. Convites e reciprocidade reais; sem recrutamento automático, posse, afeto por pontuação ou romance obrigatório. Alternar aventuras, humor, refeições, música, cuidado, conversas, repouso, saudade e convivência. A classificação applied abrange também convivência significativa, humor compartilhado, amizade, confiança, cooperação, química, reencontro ou conflito relacional, sem recrutamento ou romance; citar evidência literal. Held não se justifica apenas pela ausência de company/romance.",
       "examples": [
         "amiga navegadora",
         "inventora independente",
@@ -155,5 +155,43 @@
     "knowledge": "Fatos por fonte; payoff remete a registro prévio; sem conhecimento onisciente.",
     "power": "Cinco poderes intocados; CREATION mantém criação imediata real. Não exigir pesquisa como pedágio de poder.",
     "world": "Reputação e consequências positivas/negativas causais, não punição obrigatória; frentes continuam independentes."
+  },
+  "editorial_revision": "1.7.0-r2",
+  "editorial_refinement": {
+    "revision": "1.7.0-r2",
+    "status": "APPROVED_PROSPECTIVE_EDITORIAL_REFINEMENT",
+    "basis": {
+      "commit": "c2c2f4203a0862e6f9c6a2427bda2ce25e437e2e",
+      "chapter": "cap027",
+      "finding": "Cap025–027: 6489 palavras, oito revisões por capítulo, nove applied, cinco módulos held em todos. Usuário aprova seis prioridades; não alterar recibos anteriores nem reescrever capítulos."
+    },
+    "priorities": {
+      "invisible_guardrails": {
+        "instruction": "Narrar a experiência, não a governança. Retirar reafirmações redundantes de limites, hipóteses, permissão, posse, ausência de compromissos ou liberdade quando diálogo/ação já demonstram. Preservar incerteza diegética quando relevante; registrar restrições e fontes no audit, não na voz do narrador.",
+        "review": "Antes de entregar, ler em voz narrativa e remover redundâncias; não cortar informação necessária, intenção ou consequência."
+      },
+      "complete_experiences": {
+        "instruction": "Uma intenção autorizada deve atravessar preparativos ordinários, percurso e execução até resultado concreto ou bifurcação material. Condensar consultas repetidas, refeições, deslocamentos, compra simples e organização. Evitar novo menu que apenas pede autorização para a mesma etapa já autorizada; respeitar risco/compromisso material e escolha de só consultar. Um resultado pode ser descoberta parcial, solução, alegria, derrota, encontro, obra ou conclusão local.",
+        "review": "Identificar objetivo, mudança material, recompensa ou consequência, e por que a parada é necessária. Se dois capítulos consecutivos só preparam o mesmo objetivo, revisar abertura, compressão e autorização; nunca executar além dela."
+      },
+      "emotional_life": {
+        "instruction": "Dar textura a emoções por gesto, diálogo, subtexto, memória, ação compartilhada e repercussão. Criar espaço para conversa pessoal, humor, música, afeto, celebração, descanso, flerte adulto quando cabível e convivência significativa. Não tratar todo NPC como informante; não forçar intimidade, trauma ou romance. Idade adulta precisa de base estabelecida naturalmente; evitar apresentação em formato de ficha.",
+        "review": "Indicar qual interação mudou compreensão, confiança, proximidade ou sentimento e como se manifesta; se nenhuma ocorreu, justificar pelo contexto sem quota."
+      },
+      "contrast": {
+        "instruction": "Alternar rotina significativa, beleza, descoberta, humor e espetáculo conforme causas e ritmo; não tornar toda refeição cena longa, todo encontro lição ou toda paz prelúdio de ataque. Dramatizar o extraordinário com escala, sentidos, ações claras e consequência humana. Vitória fácil é legítima.",
+        "review": "Checar variação entre cenas e capítulos e conservar os momentos de absorção após feitos."
+      },
+      "creative_realization": {
+        "instruction": "Transformar aprendizado em oportunidade de uso real, não apenas memória de mais informações. Demonstrar inventividade, combinação de conhecimentos, teste, utilidade, beleza e repercussão quando autorizado. Usar Memória Autônoma e equipamentos existentes em problemas e lazer; distinguir uso, ideia e nova criação. Nunca condicionar CREATION a custo, treinamento, mana ou desbloqueio artificial.",
+        "review": "Identificar efeito concreto de uso/invenção ou oportunidade futura plausível, sem criar gratuitamente nem confundir possibilidade com fato."
+      },
+      "recurring_relationships": {
+        "instruction": "Buscar reencontros e continuidade de relações conhecidas quando geografia, tempo, agendas e intenção permitirem; evitar substituir sempre pessoas por novos informantes. Companheiros podem surgir por interesses convergentes, não por sorteio. Companhia, amizade, rivalidade, cooperação, brincadeira, confiança e química têm valor mesmo sem recrutamento/romance. Não presumir atração ou consentimento; preservar independência de cada pessoa.",
+        "review": "Companion development applied quando houver evidência literal de convivência significativa, cooperação, química, aproximação, conflito relacional, reconciliação ou reencontro, mesmo sem alteração formal. Held apenas se não houver desenvolvimento pertinente; mera presença não basta. Usar daily_life e/ou relações tipadas já existentes quando cabível; não exigir company/romance."
+      }
+    },
+    "pre_delivery": "Preparar e revisar os seis pontos dentro dos oito módulos e sete revisões existentes. Usar evidência literal para applied; nenhuma quota, nota automática, novo menu ou fato inventado. Não transcrever checklist na prosa. Se problema de composição, revisar antes de persistir. Se autorização limita o capítulo a consulta, oferecer conclusão honesta e caminhos acionáveis.",
+    "longitudinal": "Avaliar após três dias completos conforme cadence existente, distinguindo tamanho, avanço, emoções, variedade e satisfação. A avaliação não obriga batalhas, romance, fama nem recompensa material. Capítulos anteriores e notas permanecem intocados."
   }
 }

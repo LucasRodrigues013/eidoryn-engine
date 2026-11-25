@@ -146,3 +146,16 @@ class LegendaryTests(unittest.TestCase):
         self.assertIsNotNone(restored)
         self.s['snapshot']['characters'].append(dict(name=restored['name'],role=restored['type'],notable_change='Registro restaurado do checkpoint, sem reencontro.'))
         self.assertEqual(self.apply()['profiles'],{})
+
+    def test_editorial_refinement_in_preparation(self):
+        policy=self.prep['brief']['legendary']['policy'];self.assertEqual(policy['editorial_revision'],'1.7.0-r2')
+        self.assertEqual(set(policy['editorial_refinement']['priorities']),{'invisible_guardrails','complete_experiences','emotional_life','contrast','creative_realization','recurring_relationships'})
+        self.assertIn('sem recrutamento',policy['modules']['companion_development']['direction'])
+        self.assertEqual(self.prep['brief']['legendary']['state']['company'],{})
+    def test_shared_humor_without_recruitment_or_romance(self):
+        quote='Dami riu da brincadeira e ofereceu outra canção ao viajante.'
+        self.add('daily_life','shared_humor',quote,impact='Convivência e humor compartilhado sem promessa de companhia.')
+        self.s['audit']['legendary']['reviews']['companion_development']=dict(status='applied',reason='Humor compartilhado fortalece contato anterior sem compromisso formal.',evidence=quote)
+        st=self.apply();self.assertEqual(st['company'],{});self.assertEqual(st['romance'],{})
+        self.assertEqual(st['last_review']['reviews']['companion_development']['status'],'applied')
+        self.assertEqual(st['moments'][-1]['kind'],'daily_life')
