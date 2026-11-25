@@ -1,0 +1,36 @@
+{
+  "status": "PROPOSTA_NAO_SELECIONADA",
+  "selected": null,
+  "free_action": true,
+  "options": [
+    {
+      "id": "guia_levada",
+      "intent": "Procurar Talia Venn, combinar condições de orientação e preparar uma visita à antiga levada, se houver disponibilidade e acesso seguro.",
+      "gain": "Transformar as observações em exploração concreta e conhecer possíveis técnicas antigas.",
+      "risk": "Guia indisponível, condições de trilha desfavoráveis ou vestígios inconclusivos.",
+      "consequence": "Uma possível aventura local, com entrada apenas quando condições e autorização permitirem."
+    },
+    {
+      "id": "registros_moinhos",
+      "intent": "Procurar registros públicos de manutenção e procedência, comparando exemplos técnicos e marcas com o anel.",
+      "gain": "Aprofundar conhecimento técnico e buscar referências que auxiliem perícia e história das obras.",
+      "risk": "Documentação incompleta, acesso restrito ou nenhuma coincidência exata.",
+      "consequence": "Avanço informacional sem retirar evidências ou assumir serviço."
+    },
+    {
+      "id": "retorno_orvald",
+      "intent": "Organizar retorno a Orvald, verificando rotas, tempo de viagem e a reserva anterior, sem prometer acompanhar o artífice.",
+      "gain": "Reencontrar contatos e reorganizar a base de viagem e estudos.",
+      "risk": "A reserva termina na manhã seguinte e o percurso pode não caber no tempo disponível.",
+      "consequence": "Planejamento de retorno e preservação das relações, sem garantia de chegada antes do prazo."
+    },
+    {
+      "id": "novo_destino",
+      "intent": "Consultar transportadores sobre Poço da Gansa, Vale do Salgueiro e Pedra Salgada, avaliar pouso e decidir posteriormente a próxima direção.",
+      "gain": "Comparar novas localidades, oportunidades de aventura e opções de transporte.",
+      "risk": "Preços, partidas e condições podem limitar alternativas imediatas.",
+      "consequence": "Preparação para uma nova etapa sem contratação automática ou destino imposto."
+    }
+  ],
+  "basis_sha256": "2b74118c1e80f3cd8d17200e278a511fd8565c30803177e8d64fac525c575b8a"
+}

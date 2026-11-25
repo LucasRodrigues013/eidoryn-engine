@@ -1,0 +1,70 @@
+{
+  "runtime_request_sha256": "5bf228323e9833414648f439e1b2602ccca4aa2073f101cbf2446e92d105574c",
+  "runtime_preparation_record_sha256": "d375bd910018545d6f682db31d2aedb085e9b6d9a908da0acc5d6e09811c28bd",
+  "runtime_execution": {
+    "preparation_sha256": "8aa9165ce17ddf0a3358241cb88faa1e86f0129b05ea7358b55f06517af5490e",
+    "request_sha256": "5bf228323e9833414648f439e1b2602ccca4aa2073f101cbf2446e92d105574c",
+    "preparation_record_sha256": "d375bd910018545d6f682db31d2aedb085e9b6d9a908da0acc5d6e09811c28bd",
+    "validated_steps": [
+      "recover",
+      "verify",
+      "intent",
+      "context",
+      "world",
+      "characters",
+      "arcane",
+      "conflict",
+      "adventure",
+      "editorial",
+      "prepare",
+      "generate_operator",
+      "audit",
+      "validate"
+    ],
+    "semantic_review": "OPERATOR_ATTESTATION_NOT_INDEPENDENT",
+    "prose_sha256": "2b74118c1e80f3cd8d17200e278a511fd8565c30803177e8d64fac525c575b8a"
+  },
+  "status": "VALIDATED_FOR_GIT_COMMIT",
+  "chapter": "cap027",
+  "submission_sha256": "a321576c4940da2ea381a1d44404bc9a6682acd2ce80f980b7d3d2fa38c99e97",
+  "previous_head_sha256": "a692cc9af5fe2f9a887fadb525ebd22779112e3369cf9c3af8d6b777691ad346",
+  "head_sha256": "48e5b2002d488bf73b843b29b2d5ea817aa0366b5be3a61f8b2d350cec54ddfd",
+  "canon_advanced": false,
+  "files": {
+    "classification": "DRAFT_NON_CANON",
+    "chapter": "cap027",
+    "last_scene": {
+      "scene_id": "cap027_scene07",
+      "title": "A próxima parte da jornada",
+      "fictional_date": "25 de Brotar de 843",
+      "local_time": "12:35",
+      "location": "Entrada da oficina do Terceiro Moinho, Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Saudável, descansou e tomou desjejum de provisões próprias; equipamentos e anel evoluído preservados; consultou Talia Venn, observou a levada da placa pública sem ingresso; Barek confirmou recebimento de pedido com nome de Isera, perícia não agendada, marca sem identificação; pouso de 24 encerrado, próximo ainda indefinido; reserva em Orvald até manhã de 26; sem destino escolhido.",
+      "next_scene_not_started": true
+    },
+    "next_choice": null,
+    "prose": {
+      "path": "campaign/drafts/CAP027_RASCUNHO.md",
+      "sha256": "2b74118c1e80f3cd8d17200e278a511fd8565c30803177e8d64fac525c575b8a"
+    },
+    "continuity": {
+      "path": "campaign/drafts/CAP027_CONTINUIDADE.json",
+      "sha256": "9af5a59632c41e5b17139974eaef8d08984a50ae5d819314df44b9e2f45de5f0"
+    },
+    "menu": {
+      "path": "campaign/drafts/ESCOLHAS_CAP027.json",
+      "sha256": "f7ce04ee1b3b45ff61b6016149deb9459e1be5a1d58ee83500004dbbb5b66755"
+    },
+    "index": {
+      "path": "campaign/drafts/INDICE_CAP027.json",
+      "sha256": "c6f6c1dedc3da7406663f03072f0290289b0647a398b0c5424fb11d9ae4d020c"
+    }
+  },
+  "verification": {
+    "status": "VERIFIED",
+    "head_sha256": "48e5b2002d488bf73b843b29b2d5ea817aa0366b5be3a61f8b2d350cec54ddfd",
+    "chapter": "cap027",
+    "revision": 1,
+    "drafts": 26
+  }
+}
