@@ -1,0 +1,13 @@
+{
+  "schema": "eidoryn/round-request/1.0",
+  "chapter": "cap027",
+  "expected_head_sha256": "a692cc9af5fe2f9a887fadb525ebd22779112e3369cf9c3af8d6b777691ad346",
+  "choice": {
+    "literal": "levada",
+    "source": "Mensagem real do jogador nesta conversa; seleção por ID do menu oficial; captura por operador.",
+    "receipt_type": "OPERATOR_CAPTURE_ONLY",
+    "menu_sha256": "f9262b70ab60fcf2918410b157430287abe1f9d8d897d9cec664cd40ac158482",
+    "option": "levada",
+    "intent": "Na manhã seguinte, procurar guias e informações sobre as condições da antiga levada, avaliar uma visita futura e retornar para conversar com Barek."
+  }
+}
