@@ -1,0 +1,28 @@
+name: EIDORYN | Auditoria literária e continuidade 1.6
+on:
+  push:
+    branches: ['audit/qualidade-1.6-20261125']
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify and run isolated narrative branches
+        run: |
+          python -m eidoryn.github_store verify
+          python -m unittest discover -s tests_v5 -q
+          python docs/experiments/qualidade-1.6/run_audit.py
+          python -m eidoryn.github_store verify
+          git diff --exit-code -- campaign checkpoints snapshots
+      - name: Publish audit evidence to audit branch only
+        run: |
+          git add docs/experiments/qualidade-1.6/RESULTADO_TECNICO.json
+          git config user.name 'eidoryn-audit[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'audit: store isolated narrative and adversarial continuity results'
+          git push origin HEAD:refs/heads/audit/qualidade-1.6-20261125
