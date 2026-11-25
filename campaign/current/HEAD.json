@@ -2,8 +2,8 @@
   "schema": "eidoryn/github-head/1.0",
   "authority": "github:LucasRodrigues013/eidoryn-engine@main",
   "world_version": "4.2.0-preproduction",
-  "engine_version": "5.0.0rc3+recovery-v1+github-store.3+editorial.1.6.1",
-  "editorial_version": "1.6.1",
+  "engine_version": "5.0.0rc3+recovery-v1+github-store.4+editorial.1.6.2",
+  "editorial_version": "1.6.2",
   "revision": 1,
   "checkpoint_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
   "last_committed_chapter": "cap001",
@@ -92,8 +92,8 @@
       "sha256": "9d375a6e1948a07b4ec2bc2e15626c8e49491366b7b94f515e0a1f4d91ae2f17"
     },
     "editorial": {
-      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_6_1.json",
-      "sha256": "ce5f9c4d1d0fcbf322f3539c52bcd970731e32ad8fe33c9e6c71ea74b10804d7"
+      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_6_2.json",
+      "sha256": "18943e541c0e1bf803fd2a2ef5a1e4345bfbbd9a14569c16ae5c0099c941dde5"
     },
     "editorial_1_4": {
       "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_4.json",
@@ -174,6 +174,78 @@
     "unexplored_envelopes": {
       "path": "eidoryn-engine/director/ENVELOPES_NAO_EXPLORADOS.json",
       "sha256": "b54d4fd161cd7c7152527f292f2bdbd72e13f622f93fb88bcf32199b0782193f"
+    },
+    "editorial_1_6_1": {
+      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_6_1.json",
+      "sha256": "ce5f9c4d1d0fcbf322f3539c52bcd970731e32ad8fe33c9e6c71ea74b10804d7"
+    },
+    "runtime_runtime_module": {
+      "path": "src/eidoryn/runtime.py",
+      "sha256": "0d59778f47db8915e3360925f576fb21b75123ec5c1ae49f51111c47f7871e41"
+    },
+    "runtime_store_module": {
+      "path": "src/eidoryn/github_store.py",
+      "sha256": "739cc4b1e37addadcec9b8a6f323f782c1cd8e757dfd02c1767353870d5c9334"
+    },
+    "runtime_editorial_module": {
+      "path": "src/eidoryn/excellence.py",
+      "sha256": "aaeb7db522c2c3233f464e75f1aad31bf9e237afb0d6b7ab7348fc5905d6039a"
+    },
+    "runtime_guardian_module": {
+      "path": "src/eidoryn/guardian.py",
+      "sha256": "d54acdfe0fb5297a2033602f242acd45482b060ee92410b8a6b81636f2d71b1b"
+    },
+    "runtime_calendar_module": {
+      "path": "src/eidoryn/chronos.py",
+      "sha256": "d70c456b44d764b71b119d6f5dc6d881de6990d9da09d803cb67faa2c7ebe402"
+    },
+    "runtime_character_module": {
+      "path": "src/eidoryn/characters.py",
+      "sha256": "d34d0e1ebc282280b3925703c9f7f1dbd701b571be45e8674e47c271a46680c2"
+    },
+    "runtime_world_module": {
+      "path": "src/eidoryn/world.py",
+      "sha256": "66808f0b52da4d2975eafd4d9b9ad6ed888f5baa6f3086cb812d8faf5efef6f7"
+    },
+    "runtime_arcane_module": {
+      "path": "src/eidoryn/arcane.py",
+      "sha256": "2530a16b2541204720dc99cd04cb1b44c0cbb51071fcd65e2764777a3b1f382c"
+    },
+    "runtime_conflict_module": {
+      "path": "src/eidoryn/conflict.py",
+      "sha256": "f948cb0c7c9f8858993ac2f12032f026fc482e1248f4f7b8e95fbe866f72c581"
+    },
+    "runtime_direction_module": {
+      "path": "src/eidoryn/direction.py",
+      "sha256": "0ca750a61e9b0b3dd89fa483a13e63beac4b084892cc31d46e7b5dc47999635d"
+    },
+    "runtime_context_module": {
+      "path": "src/eidoryn/context.py",
+      "sha256": "98b7e6487887c2135117c6467e3c3379fb968185d0d0c0e59f4b7a3ee6ca8aef"
+    },
+    "runtime_domain_module": {
+      "path": "src/eidoryn/domain.py",
+      "sha256": "d400485c4da0379f2778a2c9b173b45b5cd1b221e6482fc52b70202570c9a36e"
+    },
+    "runtime_story_module": {
+      "path": "src/eidoryn/story.py",
+      "sha256": "11fc353d588530fd463228ba4aac75ef6d2b02095f3e8beb7174c55b1c6b55b6"
+    },
+    "runtime_operations": {
+      "path": "docs/operations/UNIFIED_RUNTIME_1_6_2.md",
+      "sha256": "d03dc4832e711f1486d02681c993976795870e2a97d0394bb6ac2a38f7f66020"
+    },
+    "runtime_workflow": {
+      "path": ".github/workflows/eidoryn-autosave.yml",
+      "sha256": "f22dc496fc5a7f0f26078164843e4d359a0a994e2d493c90aeb45d814147a249"
+    },
+    "runtime_instructions": {
+      "path": "AGENTS.md",
+      "sha256": "089222401600fe7db8b606fd3e507dddff6e8f06d3a90445d1a671cde2171320"
+    },
+    "runtime_schema": {
+      "path": "schemas/runtime-round.example.json",
+      "sha256": "740426060639fab6227ca0d08a7f0de495bf4fae07e18d5955fe5c30b762f148"
     }
   },
   "resume_cursor": {
@@ -215,7 +287,7 @@
   },
   "wiki_policy": "frozen unless explicit request",
   "autosave": "submission-triggered; no spontaneous chat access",
-  "previous_head_sha256": "f7b2dd88efb26faf045cf12b8d991444ecaf2595a408a39cb40d077f8b75d8c2",
+  "previous_head_sha256": "4f7374734598d92cc6478a2a6978a318ca972188710618ce5cf62f282b3dfc34",
   "editorial_activation": {
     "chapter_after": "cap024",
     "first_complete_day": 9,
@@ -226,5 +298,9 @@
     "day": 8,
     "canon_advanced": false
   },
-  "head_sha256": "4f7374734598d92cc6478a2a6978a318ca972188710618ce5cf62f282b3dfc34"
+  "runtime_activation": {
+    "chapter_after": "cap024",
+    "canon_advanced": false
+  },
+  "head_sha256": "dc764ff0b702b77e7143351f33f46a82be237f86fa6a90366a387f929d5be76d"
 }
