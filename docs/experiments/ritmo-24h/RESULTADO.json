@@ -1,0 +1,105 @@
+{
+  "status": "EXPERIMENT_ONLY_NOT_CANON",
+  "scope": "Teste de 24 horas ficcionais autorizado; escolhas, encontros e eventos hipotéticos exclusivamente para auditoria. Não usar como continuidade, não promover nem submeter à inbox oficial.",
+  "source_commit": "a3ba982ccddf4a59293ab5e947e42621465c5064",
+  "source_head_sha256": "79a66e60b1865ba6fc18656c38860b32d094e47fe6983ca0978cd94d8836e559",
+  "source_cursor": "cap024, 24 Brotar 843 12:30",
+  "method": "Contagem lexical: sequências de letras Unicode, hífen/apóstrofo interno; exclui quadros, títulos, notas e menus identificados. Dia de início do capítulo. Parte 1 do cap005 não contada duas vezes. Cap002 é trecho recuperado; cap001 edição consolidada.",
+  "baseline": {
+    "chapters": 24,
+    "days_completed": 7,
+    "raw_words": 37131,
+    "narrative_words": 35318,
+    "chapter_mean_first4": 5508,
+    "chapter_mean_5_24": 664.3,
+    "by_day": [
+      {
+        "day": 1,
+        "chapters": 1,
+        "words": 7124
+      },
+      {
+        "day": 2,
+        "chapters": 1,
+        "words": 4353
+      },
+      {
+        "day": 3,
+        "chapters": 1,
+        "words": 5034
+      },
+      {
+        "day": 4,
+        "chapters": 1,
+        "words": 5521
+      },
+      {
+        "day": 5,
+        "chapters": 3,
+        "words": 2129
+      },
+      {
+        "day": 6,
+        "chapters": 10,
+        "words": 6072
+      },
+      {
+        "day": 7,
+        "chapters": 6,
+        "words": 4454
+      },
+      {
+        "day": 8,
+        "chapters": 1,
+        "words": 631,
+        "partial": true
+      }
+    ]
+  },
+  "experiment": {
+    "hours": 24,
+    "chapters": 2,
+    "narrative_words": 2902,
+    "raw_words": 3059,
+    "chapter_words": [
+      1481,
+      1421
+    ],
+    "end": "25 Brotar 843 12:30",
+    "day8_total_if_adopted": 2112,
+    "day9_partial": 1421,
+    "dialogue_line_words": 806,
+    "intermediate_menu": 0,
+    "final_menu": 4,
+    "prose_sha256": [
+      "cbe351cffaecf27d3a7e62a02dbeb8eb580c3b614aaefe04139936bdbcfc6ef0",
+      "f25c511bd270073f1ccfc4237d78c7943267a479714c0fe5757f1d94bb421343"
+    ]
+  },
+  "technical": {
+    "local_runtime": "process + verify in disposable copy; no production submissions",
+    "verified_chapters": 2,
+    "idempotent_each": true,
+    "checkpoint_unchanged": true,
+    "motor_unchanged": true,
+    "simulated_head_sha256": "8a645e9c9ef9962c37f937b1b1a7c64fee96dbe163cace9c297e9c85688720ff",
+    "engine_flags": [
+      [],
+      []
+    ],
+    "engine_grade": null,
+    "remote_chapter_write_tested": false
+  },
+  "editorial": {
+    "assessment": "Autoavaliação provisória, não nota externa. Ritmo melhorou; prosa ainda tem explicações excessivas e arco emocional curto. Não confundir fluidez com qualidade universal.",
+    "target": "Acima de 9/10 após leitura autoral e avaliação comparável; três dias completos de uso real ainda pendentes.",
+    "proposal": "Dia comum 1–2 capítulos, 1800–3500 palavras; dia misto 2–3, 3000–5000; aventura 3–4+, 4500–7500 quando necessário. Faixas flexíveis, não quota. Cena com transformação, capítulo com recompensa, menu apenas na decisão material; preservar agência e poderes.",
+    "approved": false
+  },
+  "references": [
+    "https://www.youtube.com/watch?v=jrIogch5DBU",
+    "https://writingexcuses.com/12-15-pacing-with-chapters/",
+    "https://writingexcuses.com/writing-excuses-10-32-how-do-i-control-the-speed-of-the-story/",
+    "https://reedsy.com/studio/resources/how-long-should-a-chapter-be/"
+  ]
+}
