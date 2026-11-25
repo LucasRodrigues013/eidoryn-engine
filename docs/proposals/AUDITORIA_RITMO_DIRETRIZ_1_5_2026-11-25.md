@@ -1,0 +1,32 @@
+# EIDORYN — Auditoria de ritmo e proposta de diretriz 1.5
+Data: 2026-11-25
+Status: PROPOSTA EDITORIAL NÃO ATIVADA. Registro de feedback e análise, não capítulo, não promoção canônica, não release de código.
+Base: 5.0.0rc3 + recovery-v1 + diretriz 1.4 + apresentação vigente. HEAD revisão 1, checkpoint lógico c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947; HEAD lógico 60d6bc5fc0908493c101a4d5cb24a59020d705f9e384a2f635b93bf39c902a89. Cursor cap024, 24 Brotar 843 12:30, Três Moinhos. Índice SHA256 73b1f854014ec596624ffc930d99162ba476978e7febe2be4e1c285cb3319847. Commit anterior da cadeia de rascunhos 489db97d669f9ef77c6c3aacaca44e60225bb348.
+## Feedback autoral
+O leitor aprecia a qualidade e riqueza da narrativa, mas considera maçante a quantidade de intervenções e capítulos para viver um dia. Deseja decidir a direção, viver a aventura com risco, consequência, maravilhamento e competência derivada da ficha; o narrador conduz as ações ordinárias e as passagens do dia. Aprofundar combates, descobertas e outras cenas principais; não exigir sucessivas ações triviais.
+## Evidência
+Capítulos agrupados por dia de início: D1 1; D2 1; D3 1; D4 1; D5 3 (5–7); D6 10 (8–17); D7 6 (18–23); D8 1 (24, em andamento). Cap007 e cap017 atravessam a noite. 19 capítulos iniciados nos dias 5–7, média 6,33; D1–4 média 1. Capítulo não equivale necessariamente a sessão de chat; não há contagem completa de intervenções. Capítulos 18–23: carta, peças, experimentação/aviso, mapas, manual/preparativos, Teurgia e descanso. Poderiam ser duas unidades literárias prospectivamente, respeitando portões de agência. Cap024 demonstra compressão de viagem com encontro breve e chegada.
+## Proposta: ritmo adaptativo orientado por intenção
+1. Ação do jogador = intenção, escopo e condições autorizadas. Execute cadeia causal completa das ações instrumentais ordinárias, cenas necessárias e consequências, até decisão material nova, alteração substancial de risco/objetivo, ou conclusão natural. Não delega compromissos irreversíveis, revelação do segredo, relações íntimas, escolha estratégica de poder ou novo rumo. Jogador pode interromper ou especificar passos.
+2. Cotidiano/viagem rotineira: normalmente 1 resposta e 1 capítulo para o dia ou trecho restante, com transições literárias e marcos; viagens repetitivas podem abranger dias quando autorizadas e causalmente possíveis. Dia misto: 1–2 capítulos em 1–2 respostas como referência. Aventura complexa: 2–4 capítulos ou mais se houver decisões reais e interesse, nunca teto rígido. Batalhas, maravilhas, vínculos significativos: dilatar conforme importância, não alongar por burocracia. Horários exatos só quando relevantes e conhecidos.
+3. Enquadrar perto do acontecimento principal; condensar refeições, higiene, preparação, trajetos, pesquisas redundantes e tarefas usuais. Dramatizar diálogo significativo, descobertas, combate, humor, beleza, convivência e consequências. Não substituir prosa por relatório; não criar crise obrigatória ou penalizar toda vitória.
+4. Usar a ficha integral: CREATION e artefatos funcionam conforme feitos e fatos restaurados; valar funcional, anel, Armadura da Vontade, arsenal e conhecimentos. Sem nerfs; conhecimento não é onisciência. Não inventar limites nem transformar técnica convencional em poder inaugural adicional.
+5. Mundo autônomo: NPCs, ecologia, comércio, notícias e agendas evoluem pelo tempo causal real. Possibilidades variadas e opcionais; nenhum gancho obrigatório. Permitir dias felizes e contemplativos. Não reter o protagonista em investigação sem intenção do jogador.
+6. Menus apenas em bifurcações materiais: quatro opções genuinamente distintas e ação livre; se intenção já cobre o próximo passo, continuar. Não forçar cliffhanger nem menu de rotina. Cabeçalho e apresentação aprovados preservados; estado técnico e recibo discretos no final.
+7. Auditoria invisível: a cada resposta registrar internamente intenção autorizada, intervalo temporal, avanço material, cenas principais, mudanças em inventário/relacionamentos/conhecimento/agenda, pendências, motivo de parada. Se duas respostas consecutivas só realizarem preparativos, revisar enquadramento. Se dia comum ultrapassar dois capítulos, justificar editorialmente. Metas flexíveis, não quotas. Preservar checkpoint, hashes, classificação de rascunhos, conflitos R1–R4 e fontes, HEAD por último após gravações verificadas quando houver autorização de atualização.
+## Critérios de aceite a validar prospectivamente (não testes executados)
+- Chegada a povoado + hospedagem/visita autorizada: não parar para perguntar sobre refeições ou deslocamentos triviais; parar diante de condição relevante nova.
+- Viagem de vários dias autorizada: respeitar rota, tempo, consumo, descanso, eventos independentes; sem teleporte ou saltos sobre decisões.
+- Batalha complexa: narrar espaço, ação, reação, magia, consequências; interromper somente em decisão tática material não coberta; preservar capacidade real.
+- Estudo: condensar leitura repetitiva, dramatizar revelação e treino novo; distinguir saber, fonte e habilidade demonstrada.
+- Oferta de juramento/revelação/compromisso: parar antes de aceitar; não confundir fluidez com perda de agência.
+- Descanso/afeto/maravilhamento: cenas longas quando significativas, sem crise obrigatória.
+- Verificação após próximos 3 dias fictícios: capítulos/dia, intervenções por intenção quando mensuráveis, avanço material, motivo de interrupções, qualidade percebida pelo autor, ausência de regressão de poderes/agência/continuidade.
+## Referências externas (metodologia, não cânone)
+https://thealexandrian.net/wordpress/31520/roleplaying-games/the-art-of-pacing-part-2-scene-framing
+https://thealexandrian.net/wordpress/31509/roleplaying-games/the-art-of-pacing
+https://fate-srd.com/fate-core/defining-scenes
+https://writingexcuses.com/writing-excuses-10-32-how-do-i-control-the-speed-of-the-story/
+https://writingexcuses.com/writing-excuses-10-44-qa-on-pacing/
+## Integridade
+Nenhuma escolha executada, nenhuma cena nova, nenhuma promoção ou alteração do HEAD/checkpoint/motor/wiki. A proposta pode ser ratificada e integrada incrementalmente após decisão autoral. Sessões exatas não apuradas por falta de exportação integral nativa.
