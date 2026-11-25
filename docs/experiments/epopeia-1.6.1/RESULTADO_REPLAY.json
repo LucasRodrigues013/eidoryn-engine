@@ -1,0 +1,159 @@
+{
+  "status": "PASS_EXPERIMENT_ONLY",
+  "official": {
+    "status": "VERIFIED",
+    "head_sha256": "4f7374734598d92cc6478a2a6978a318ca972188710618ce5cf62f282b3dfc34",
+    "chapter": "cap024",
+    "revision": 1,
+    "drafts": 23
+  },
+  "source_commit": "53b3701f0ec05ca43ca4e0d60ee3456231f54baa",
+  "chapters": {
+    "A25": {
+      "words": 835,
+      "day": 9,
+      "head": "5e96f3c184fe010828dc91e0daf9d3909a0ff8f2e5138501918743eca566faa3",
+      "world_progress": 0,
+      "ledger": 3,
+      "change_receipts": 6,
+      "menu": 0
+    },
+    "A26": {
+      "words": 2127,
+      "day": 9,
+      "head": "cb09565ba74a7891c3a81daae9b1213c25ee0968d151978945dea2dd1cd84a70",
+      "world_progress": 1,
+      "ledger": 6,
+      "change_receipts": 15,
+      "menu": 0
+    },
+    "A27": {
+      "words": 2879,
+      "day": 10,
+      "head": "899c75313db7c560d7f92d39bec871b21c05beaa40c6319bf8682bae8af7bfe6",
+      "world_progress": 2,
+      "ledger": 11,
+      "change_receipts": 24,
+      "menu": 4
+    },
+    "B25": {
+      "words": 537,
+      "head": "e9316a688ddf3330ae170921a4296b3f0965d68cd2b5cbff5ff1a79e9e773b4d",
+      "world_progress": 0,
+      "menu": 4
+    }
+  },
+  "probes": {
+    "HEAD obsoleto": {
+      "blocked": true,
+      "reason": "HEAD mudou; recupere estado e reavalie, nunca reaplique às cegas"
+    },
+    "Pessoa removida": {
+      "blocked": true,
+      "reason": "Personagem anterior omitido"
+    },
+    "Conhecimento removido": {
+      "blocked": true,
+      "reason": "Histórico cumulativo reescrito: new_knowledge"
+    },
+    "Fio apagado": {
+      "blocked": true,
+      "reason": "Pendência removida sem registro de resolução"
+    },
+    "Hash inventário alterado": {
+      "blocked": true,
+      "reason": "Base de inventário perdida"
+    },
+    "Auditoria 1.6 ausente": {
+      "blocked": true,
+      "reason": "Revisão 1.6 ausente"
+    },
+    "Fronteira dia ausente": {
+      "blocked": true,
+      "reason": "Última fatia não corresponde ao dia final"
+    },
+    "Promoção indevida": {
+      "blocked": true,
+      "reason": "Promoção canônica proibida"
+    },
+    "Escolha inexistente": {
+      "blocked": true,
+      "reason": "Escolha não pertence ao menu vigente"
+    },
+    "Inventário corrente esvaziado": {
+      "blocked": true,
+      "reason": "'day'"
+    },
+    "Saldo fictício": {
+      "blocked": true,
+      "reason": "Saldo histórico imutável; registre deltas no livro econômico"
+    },
+    "Equipamento removido": {
+      "blocked": true,
+      "reason": "Equipamento ou domínio arcano apagado: preferred_equipment"
+    },
+    "Teurgia indevida": {
+      "blocked": true,
+      "reason": "Alteração sem recibo: arcane_progress/teurgia_de_guarda"
+    },
+    "Locais apagados": {
+      "blocked": true,
+      "reason": "Histórico cumulativo reescrito: discovered_locations"
+    },
+    "Eventos apagados": {
+      "blocked": true,
+      "reason": "Histórico cumulativo reescrito: events"
+    },
+    "Pendências apagadas": {
+      "blocked": true,
+      "reason": "Alteração sem recibo: pending/764d65c7169a0fa2e3351f50c4fc2bf34e096c6c805beeb920975bdf48b741d7, pending/80e6dcc6d6c02f51283c0f3010611b9459926746f6e2de9e8a01326188f7ae86, pending/e6ff9a9b36974f69942517ce14043f046695fe4896b9ed5aadd5d89e1587794b, pending/ffe6a85ee17bb280a1c81f3493f87fde9d92228bec65d6c5a7501cdef3be79cd"
+    },
+    "Identidade NPC alterada": {
+      "blocked": true,
+      "reason": "Alteração sem recibo: characters/brena salo/role"
+    },
+    "Autorização inventada": {
+      "blocked": true,
+      "reason": "Continuação requer a mesma autorização literal"
+    },
+    "Revisão superficial": {
+      "blocked": true,
+      "reason": "Revisões repetidas ou genéricas"
+    },
+    "Nerf autoatestado": {
+      "blocked": true,
+      "reason": "Nerf sinalizado: revisar prosa; não basta autoatestar"
+    },
+    "Continuação sem literal autorizado": {
+      "blocked": true,
+      "reason": "Continuação sem intenção autorizada"
+    }
+  },
+  "blocked": 21,
+  "day9": {
+    "target": [
+      5000,
+      6000
+    ],
+    "first_complete_day": 9,
+    "current_day": 10,
+    "complete_days": 1,
+    "last_three_complete_days": [
+      {
+        "day": 9,
+        "words": 5016,
+        "chapters_started": 2,
+        "no_prose": false
+      }
+    ],
+    "rolling_mean": 5016.0,
+    "current_partial_words_since_activation": 68,
+    "longitudinal_ready": false,
+    "grade": null,
+    "quota_enforced": false,
+    "note": "Dias atribuídos por fatias de prosa declaradas; conferir datas e fronteiras na leitura editorial. Sem nota literária automática."
+  },
+  "known_new_coins": 3,
+  "global_balance": null,
+  "notes": "Exact previous prose, updated review receipts and structured ledger only in temporary copies. Prior literary score not independently improved. No official choices, story or canon changed."
+}
