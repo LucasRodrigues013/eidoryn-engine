@@ -17,6 +17,7 @@ class GitHubStoreTests(unittest.TestCase):
                 for k in ('file_name','continuity_file_name'):
                     if k in x: refs.add(DRAFT+x[k])
         for p in refs: put(self.r,p,read(ROOT,p))
+        motor=obj(self.r,MOTOR); motor['editorial_version']=h['editorial_version']; motor['engine_version']=h['engine_version']; put(self.r,MOTOR,encode(motor),True)
         put(self.r,HEAD,encode(h)); put(self.r,RESUME,encode(packet(self.r)))
         h,_,_,s,m,_=load_head(self.r); self.h=h; self.s=s; self.m=m
         ch=f'cap{chapter_num(h["resume_cursor"]["chapter"])+1:03}'
