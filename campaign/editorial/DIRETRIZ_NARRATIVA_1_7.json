@@ -1,0 +1,271 @@
+{
+  "version": "1.7.0",
+  "status": "AUTHOR_APPROVED_PROSPECTIVE_EPIC_AND_CONTINUITY",
+  "base_engine": "5.0.0rc3",
+  "author_feedback_literal": "Avançou pouco na história, precisamos de mais capítulos, não tão longos e nem tão curtos. Além disso, o design precisa melhorar e ser um padrão igual apresentou antes. Bem feito. Avalie isso, coloque no head pra seguirmos melhorando. Faça isso após isso continue.",
+  "evaluation": "cap005 parte 1 investiu em preparativos, sem partida; evitar repetição e menus prematuros.",
+  "rules": [
+    "Avançar materialmente a cada rodada conforme intenção autorizada; não confundir preparação com aventura.",
+    "Capítulos de extensão intermediária, com arcos de cena completos, sem quota rígida; vários capítulos por rodada quando coerente; capítulo não precisa equivaler a dia.",
+    "Comprimir rotinas repetitivas e transições; dramatizar descobertas, conflitos, relações, magia e consequências causais.",
+    "Não forçar menus a cada cena; pausar em decisão material ou mudança de intenção; quatro opções equilibradas e ação livre separada.",
+    "Design consistente: cabeçalho EIDORYN e livro; número/título do capítulo; HUD compacto com data, hora/período e localização hierárquica; divisores discretos, prosa legível, escolhas em cartões uniformes com oportunidade/risco/consequência; estado e recibo técnico compactos separados da ficção. Não usar imagens como evidência de cânone.",
+    "Preservar terceira pessoa próxima, gênero épico isekai, autonomia NPC, liberdade do jogador, poderes v4.2, isolamento de projeto e regras de persistência; não promover rascunhos automaticamente.",
+    "Narrar em terceira pessoa próxima a Elion, como romance vivido: dramatizar interações significativas por diálogo direto, gestos, pausas, percepções sensoriais, emoções e reação do mundo; evitar substituir conversas importantes por resumo. NPCs com vozes, objetivos e limites próprios; pensamentos de Elion coerentes com vontade autorizada.",
+    "Equilibrar avanço e densidade dramática; resumir apenas transições/rotinas, não a experiência central. Não transformar exploração em relatório ou tutorial.",
+    "Aventura efetiva: introduzir ação, conflitos, riscos, descobertas e consequências organicamente ligados ao mundo, não apenas caminhadas e passagem de tempo. Dramatizar as passagens, lugares e detalhes com imersão sensorial, tensão, reações e resolução concreta.",
+    "Ativar direção épica, eventos independentes, Observador quando pertinente, magia, combate e oportunidades de construção ou vínculos conforme causalidade e vontade do jogador; sem ameaças aleatórias obrigatórias, sem nerfs e sem decisões materiais não autorizadas.",
+    "Equipamento de assinatura de Elion: armadura de tecido flexível preto/dourado criada no cap001, e espada negra de dois gumes com guarda e detalhes dourados e bainha criada no cap013. Preferir e manter ambos em continuidade ao longo da história, particularmente combate e viagem, sem substituir arbitrariamente. Preservar escudo/bastão auxiliares; uso conforme contexto e escolha do jogador. Não inventar propriedade absoluta a partir de feitos limitados; não impor nerf.",
+    "Isekai épico vivido: dramatizar ação mágica, sensações, emoção, humor e consequências humanas, com demonstrações concretas dos poderes e equipamentos; preservar agência.",
+    "Arsenal de assinatura: manter armadura original e espada negra; acrescentar katana distinta, criada antes da saída de Orvald por declaração expressa do autor (adendo retrospectivo localizado, recuperada no cap016; não reescrever capítulos anteriores). Alternar armas conforme contexto; conservar equipamentos auxiliares e registrar feitos e localização.",
+    "Aura de protagonista: presença narrativa por postura, silêncio, olhar, humor, convicção e contraste com cenário; testemunhas reagem segundo personalidade, informação e interesse; nunca adesão automática, pontos de aura, intimidação sobrenatural gratuita ou sexto poder. Assinatura estética negro/dourado; efeitos mágicos visíveis somente se produzidos por artefato, técnica ou poder estabelecido. Símbolo pessoal diegético, se desejado, deve ter origem e significado aprovados; não confundir com marca de sabotagem.",
+    "Combate de fantasia cinematográfico: estabelecer espaço e objetivo, antecipar ameaça, encadear ação e reação, variar ritmo e escala sensorial, tornar visível a magia e seus efeitos; construir clímax legível e consequências; mostrar competência extraordinária de Elion sem nerfs, sem inflar inimigos ou duração artificialmente.",
+    "Usar artes existentes (Elementaria, Sigilografia, Cantaria Fônica, Teurgia de Guarda, Forja de Ecos etc.) com suporte, aprendizado, efeitos e testemunhos coerentes; distinguir manifestações de CREATION (exceção às leis) de magia convencional. Nenhuma técnica aprendida ou nova habilidade sem cena e autorização pertinente.",
+    "Referências externas apenas para linguagem de gênero e composição, sem copiar personagens, cenas, símbolos, sistemas ou poderes; tensão pode vir de proteger pessoas, mistério, ética e consequências, não de negar poder. Em descanso, permitir cotidiano significativo e acontecimentos autônomos causalmente ligados, sem batalha obrigatória.",
+    "Interpretar a decisão como intenção, escopo e condições; executar cadeia causal ordinária autorizada até objetivo concluído, mudança material de risco/objetivo ou decisão nova. Não presumir consentimento para compromisso relevante, revelação de CREATION, intimidade, rumo estratégico, gasto extraordinário, nova técnica ou ação irreversível. Ações menores coerentes não exigem confirmação. Jogador pode detalhar ou interromper.",
+    "Alternar compressão de rotina, ritmo natural, imersão/maravilhamento e intensidade épica. Referência flexível: dia comum 1 capítulo e 1 resposta; dia misto 1–2; aventura complexa 2–4 ou mais por necessidade dramática; viagem repetitiva pode abranger dias se autorizada e causalmente plausível. Não forçar passagem de dia, clímax, batalha ou limite rígido.",
+    "Enquadrar perto do momento relevante; condensar higiene, refeições, logística, trajetos, repetição e preparação, sem omitir gasto, descanso, tempo, deslocamento, aprendizado ou consequência relevante. Dramatizar encontros, beleza, diálogos, humor, emoção, magia, descobertas e combate. Vitória legítima pode ser fácil e feliz. Não simular burocracia como substituto de aventura.",
+    "Preservar HUD e abertura/encerramento da apresentação V2, com hora prospectiva plausível, calendário e local hierárquico; marcar mudanças de cenas relevantes, não cada gesto; não inventar minutos históricos. Registros técnicos discretos e separados da prosa.",
+    "Usar ficha completa, inventário e memória restaurada antes de gerar: valar funcional, Anel de Aprendizado, Armadura da Vontade, espadas distintas e técnicas aprendidas; sem nerf, onisciência, perda sem evidência ou sexto poder. Técnicas locais não são CREATION. Conservar pendências R1–R4 e distinguir relatos de observação.",
+    "Mundo avança causalmente com tempo ficcional: agendas NPC, relações, comércio, ecologia, oportunidades e conflitos sem obrigatoriedade. Não prender Elion em investigação não escolhida, nem converter todos os dias em crises. Permitir consequências positivas, repouso e maravilhamento.",
+    "Menu apenas em bifurcação material ou conclusão natural que devolva direção; quatro alternativas equilibradas + ação livre, sem opção dominante; não forçar menu se a intenção cobre o próximo passo. Nunca selecionar automaticamente menu atual. Aprovação editorial não é escolha narrativa.",
+    "Auditar antes da saída: intenção autorizada, intervalo temporal, avanço material, foco das cenas, alterações de inventário/conhecimento/relações/mundo, pendências, motivo de parada. Duas respostas só de preparativos ou mais de dois capítulos em dia comum acionam revisão editorial, sem encurtar cenas essenciais. Persistir prosa integral e deltas pela regra existente; não afirmar salvamento antes de readback.",
+    "Após três dias ficcionais completos de uso real, comparar capítulos por dia de início, intervenções quando mensuráveis, interrupções sem decisão material, avanço, densidade dramática e avaliação autoral. Metas são heurísticas, não garantia. Sem iniciar capítulo para testar.",
+    "A referência anterior de capítulos/dia é substituída somente quanto à densidade pela 1.6: média móvel imersiva 5–6 mil palavras por dia completo, centro 5.500; 2–3 capítulos típicos; escolher extensão pela transformação, não por relógio. Sem mínimo/máximo obrigatório, sem inflar texto, nem ultrapassar escolha material.",
+    "Tratar o dia como unidade de experiência, capítulos como arcos de mudança e respostas como unidade de interação. Intensificar cenas centrais: estímulo, objetivo, gesto, diálogo com subtexto, percepção, consequência e interioridade. Cortar repetição e exposição vazia, não vida cotidiana significativa.",
+    "Revisar sete componentes antes da publicação, com evidência textual e avaliação de repetição; registrar fatias de dias por linhas quando capítulo atravessa meia-noite, progresso e recompensa, transformação e motivo de parada. Alertas de volume são consultivos; qualidade literária requer leitura semântica e retorno do autor.",
+    "Uma autorização de desenvolvimento do motor não constitui escolha narrativa. Experimentos anteriores não são fatos da campanha; não usar os capítulos de teste como continuidade.",
+    "A Sexta Lei é horizonte épico recorrente; entregar descobertas parciais, consequências e recompensas em arcos escolhidos, por múltiplas vias independentes. Verdade final requer aprovação e evidências; não vincular todos os arcos nem transformar Elion em salvador obrigatório.",
+    "Tramas em quatro camadas; alternar maravilhamento, conflitos, história, dungeons, batalhas, artefatos, missões voluntárias, grandes feitos, perdas e vida pessoal. Não introduzir perigo por quota; fixar origem, geografia, custódia, atores e condições antes de revelação; sem saques regeneráveis, nerfs ou perda arbitrária.",
+    "Frentes autônomas revisadas por tempo ficcional, não por relógio real; movimento exige causa e registro, pode estagnar, retroceder ou concluir sem Elion. Segredo do diretor não vira conhecimento do protagonista. NPCs podem unir-se ou partir por vontade própria.",
+    "Não reescrever eventos, locais, inventário histórico, atributos ou pendências sem recibo; saldo global desconhecido não é número; registrar entradas e saídas conhecidas, inclusive saques, custódia, criação, perdas e devoluções. Não substituir validação semântica por uma declaração.",
+    "Revisar os sete componentes com evidência literal e avaliação individual; bloquear sinal de nerf, exigir revisão da prosa. Registrar escolha, oportunidades alternativas, transformação e consequências sem convergência obrigatória. Evitar prosa negativa explicando regras: mostrá-las em ação e subtexto.",
+    "Preparar oito envelopes de aventuras (dungeons, exploração marítima, torneios, batalhas, maravilhamento e grandes acontecimentos) com origem, acesso, geografia, risco, recompensas, perdas possíveis e múltiplas soluções; sete regiões-sombra existentes continuam privadas. Fixar fatos específicos e tesouros antes da revelação; nunca impor encontro ou recompensa. Validar calendário, janela de episódio e data de inventário; não perder campos de continuidade.",
+    "Cada rodada real exige solicitação vinculada ao HEAD e menu, preparação calculada e persistida antes da geração, prosa e auditoria vinculadas à mesma escolha, validação e recibo Git. O narrador executa a geração e a revisão semântica; nenhum chat hook ou API de geração é presumido.",
+    "Reutilizar projeções dos motores de domínio sem segundo ledger; evidência para cada conhecimento, evento, local, viagem, economia e ação tipada; agenda e conflitos com recursos e causas; preservar cinco poderes. O runtime impede bypass estrutural, mas não certifica autenticidade de mensagens ou verdade semântica.",
+    "Ativar os oito módulos Legendary Fantasy Experience em toda preparação e auditoria. Revisar com aplicabilidade contextual, sem quotas, sem copiar Arifureta. Integrar invenções, presença, combate, dungeons, maravilhamento, payoff, reputação e companheiros ao runtime.",
+    "Promover oportunidades naturais de amizade, convivência, romance adulto e companhia duradoura, sem impor solidão nem grupo obrigatório. NPCs adultas atraentes têm vida, aparência, personalidade, competência, metas e liberdade próprias. Descrever traços corporais relevantes com naturalidade; preservar fontes e idade desconhecida. Intimidade consensual entre adultos em tom não gráfico; decisões românticas materiais exigem autorização e reciprocidade. Nenhuma alteração retrospectiva de Elion ou vínculos.",
+    "Planejar expedições específicas antes da revelação; registrar invenções, feitos, vínculos, reputação e recompensas com evidência. Preservar mundo independente, quatro camadas e cinco horizontes existentes; O Arquiteto do Impossível é eixo opcional, não fato ou título."
+  ],
+  "current_player_intent": "Viajar sozinho, aprender caminhos, aventurar-se e conhecer o mundo.",
+  "review": "Avaliar a cada rodada avanço material, ritmo, legibilidade, continuidade, escolhas não executadas e integridade; ajustes incrementais.",
+  "previous_head_sha256": "60d6bc5fc0908493c101a4d5cb24a59020d705f9e384a2f635b93bf39c902a89",
+  "scope": "Extensão editorial e validação prospectiva, mantém integralmente regras 1.6.2 e anteriores; não promove cânone.",
+  "last_application": {
+    "chapter": "cap024",
+    "status": "PROSPECTIVA_SEM_ESCOLHA_NARRATIVA",
+    "canon_revision": 1
+  },
+  "additional_author_feedback_literal": "Precisamos narrar Elion interagindo com o mundo, com as pessoas falando, estamos falando de uma história em 3 pessoa sendo vivida, precisa ser sentida e narrada.",
+  "adventure_author_feedback_literal": "(Coloque aventura emocionante, não só faça o tempo passar, narre as passagens, lugares, detalhes, como se estivéssemos vivendo junto dele. Aumente a imersão da história. E também precisamos de ação, uma aventura sem ação e só uma caminhada bonita, precisamos começar a rodar tudo…)",
+  "equipment_author_feedback_literal": "Elion iria finalmente usar sua arma e armadura que invocará antes, e talvez descobrisse o quão afiada e poderosa seria.\n\nEssas são suas armas preferidas e devem ser usadas sempre na história. \n\nAlém disso, narra tudo em detalhes e com vida e emoção e fantasia incrível. Estamos vivendo um isekai",
+  "preferred_equipment": {
+    "armor": {
+      "source": "cap001",
+      "description": "camisa interna, túnica negra, calças, botas, sobretudo de capuz com detalhes dourados discretos; tecido/couro flexíveis",
+      "observed": "cap014: resistiu a fragmentos de pedra e impacto do golem sem rasgo nem ferimento perceptível; Elion foi lançado e perdeu o ar momentaneamente; cap017: fragmentos de bronze ricochetearam, tecido inteiro, água encharcou roupas."
+    },
+    "sword": {
+      "source": "cap013",
+      "description": "espada negra de dois gumes, guarda e detalhes dourados, bainha negra, equilíbrio e fio extraordinário; nome próprio não definido",
+      "observed": "cap014: cortou granito, junta de bronze e aro luminoso, lâmina intacta; cap017: cortou peças e moldura de bronze do mecanismo, interrompendo suporte do encanto; intacta."
+    },
+    "continuity_note": "A fonte anterior confirma armadura cap001 e escudo/bastão cap011, não espada afiada anterior. A criação da espada é explicitamente narrada agora para cumprir intenção sem retroagir eventos. Adendo explícito do autor acrescenta katana anterior à partida; não altera criação da espada cap013.",
+    "katana": {
+      "source": "declaração autoral atual: criação anterior à partida de Orvald; lembrança e recuperação no cap016",
+      "description": "lâmina curva de fio claro, bainha escura, punho envolto em tecido negro; nome não definido",
+      "observed": "cap017: cortou corrente de bronze; sem dano visível."
+    }
+  },
+  "combat_aura_author_feedback_literal": "Além da arma criada atual. Elion teria uma katana, que tinha feito antes de sair, que também usaria no futuro, e lembrava agora dela só.\n\nVamos de escolha 4.\n\nAs lutas precisam ter mais emoção, ser mais envolvente, fantástica. Precisamos ter magias, batalhas extraordinárias e pesquise o símbolo aura do protagonista, isso é um isekai, iguais os grandes manwhas que existem também. Melhore isso no motor e head além do que já temos.",
+  "research": [
+    {
+      "url": "https://knowyourmeme.com/editorials/guides/what-is-aura-farming-the-viral-internet-slang-and-its-memes-explained",
+      "application": "presença e contraste; não pontuação"
+    },
+    {
+      "url": "https://www.theguardian.com/culture/2025/jun/06/explain-it-to-me-quickly-what-is-aura-farming-and-is-it-cool-or-cringe",
+      "application": "aura como presença na cultura de anime"
+    },
+    {
+      "url": "https://www.clipstudio.net/en/comics-manga/design-tips/",
+      "application": "antecipação, ação, reação, cenário e ritmo"
+    },
+    {
+      "url": "https://www.clipstudio.net/how-to-draw/archives/161982",
+      "application": "clareza e composição visual de duelos"
+    },
+    {
+      "url": "https://www.tappytoon.com/en/book/187",
+      "application": "referência de gênero e confronto com monstros"
+    },
+    {
+      "url": "https://tapas.io/series/tbate-comic/info",
+      "application": "fantasia de ação e reincarnação"
+    },
+    {
+      "url": "https://www.webtoons.com/en/action/omniscient-reader/list?title_no=2154",
+      "application": "agência e mundo em transformação"
+    }
+  ],
+  "previous_direction_version": "1.6.2",
+  "previous_direction_bytes_sha256": "be3e54f1fcfdcb85ec3ee0c76d34b943ce027a82551d0258925b5612abba8cd1",
+  "approval_literal": "Aprovado, aplicar a nova diretriz, avalie, pesquise, aplique, melhore, audite, teste e retorne com a aplicação oque mudou e oque ganhamos",
+  "approval_date": "2026-11-25",
+  "rhythm_policy": {
+    "modes": [
+      "COMPRESSAO",
+      "NATURAL",
+      "IMERSAO",
+      "EPICO"
+    ],
+    "default_daily_chapters": {
+      "ordinary": 1,
+      "mixed": [
+        1,
+        2
+      ],
+      "complex": [
+        2,
+        4
+      ]
+    },
+    "hard_cap": false,
+    "continue_if": [
+      "intent_covers",
+      "routine_or_relevant_scene",
+      "no_material_new_decision"
+    ],
+    "stop_if": [
+      "material_new_decision",
+      "material_risk_change",
+      "natural_completion",
+      "explicit_stop"
+    ],
+    "review_if": {
+      "consecutive_preparation_only": 2,
+      "ordinary_day_chapters_gt": 2
+    },
+    "review_after_completed_fictional_days": 3,
+    "fictional_cursor_preserved": "cap024_scene04",
+    "next_application": "cap025",
+    "no_story_choice": true
+  },
+  "research_1_5": [
+    {
+      "url": "https://thealexandrian.net/wordpress/31509/roleplaying-games/the-art-of-pacing",
+      "application": "Escolhas significativas e compressão de intervalos."
+    },
+    {
+      "url": "https://thealexandrian.net/wordpress/31520/roleplaying-games/the-art-of-pacing-part-2-scene-framing",
+      "application": "Enquadramento de cenas relevantes."
+    },
+    {
+      "url": "https://fate-srd.com/fate-core/defining-scenes",
+      "application": "Competência, proatividade, drama."
+    },
+    {
+      "url": "https://writingexcuses.com/writing-excuses-10-32-how-do-i-control-the-speed-of-the-story/",
+      "application": "Densidade e velocidade variável; destacar momentos importantes."
+    }
+  ],
+  "author_feedback_1_6": "Ritmo imersivo, média de 5 a 6k por dia, não por regra; aumentar capítulos ou imersão conforme experiência e pesquisa; aproveitar tudo que já temos e melhorar.",
+  "pacing": {
+    "target_words_per_complete_day": [
+      5000,
+      6000
+    ],
+    "central_reference": 5500,
+    "rolling_complete_days": 3,
+    "chapter_words_reference": [
+      1800,
+      3000
+    ],
+    "typical_chapters": [
+      2,
+      3
+    ],
+    "hard_quota": false,
+    "day_modes": {
+      "COMPRESSAO": {
+        "words": "variável; travessias repetitivas ou rotina condensada",
+        "chapters": "conforme relevância"
+      },
+      "NATURAL": {
+        "words": [
+          2500,
+          4500
+        ],
+        "chapters": [
+          1,
+          2
+        ]
+      },
+      "IMERSAO": {
+        "words": [
+          5000,
+          6500
+        ],
+        "chapters": [
+          2,
+          3
+        ]
+      },
+      "EPICO": {
+        "words": [
+          6000,
+          8000
+        ],
+        "chapters": "3–4 ou mais se necessário"
+      }
+    },
+    "exploration_reference": [
+      4000,
+      6000
+    ],
+    "partial_day_policy": "Não contar dia parcial de ativação ou dia atual na média. Dias comprimidos sem texto recebem zero e são identificados. Atribuir prosa por dia de cena, sem duplicar capítulos."
+  },
+  "modules": {
+    "narrative_pacing": "Escolher modo por cena; distinguir tempo ficcional, tempo de leitura e decisão; alternar compressão e expansão; revisar média móvel, sem inflar nem cortar.",
+    "scene_director": "Cada cena tem desejo, resistência ou descoberta, mudança e repercussão; entrada próxima ao relevante, saída após efeito; permitir prazer, repouso e maravilhamento sem ameaça.",
+    "character_intelligence": "Voz, interesse, limites, subtexto, memória e agendas próprias. Elion em terceira pessoa próxima; sem inventar decisões materiais ou consentimento.",
+    "epic_director": "Magia vivida em ação, sensorialidade, geografia clara e consequências; competência real, poder sem nerf, sem conflito artificial; intensidade por relevância.",
+    "plot_progression": "Promessa, progresso, recompensa; fios de curto/médio/longo prazo; não exigir solução ou missão a cada dia; fontes, incerteza e consequências.",
+    "literary_qa": "Revisar continuidade, agência, repetição, vozes, subtexto, exposição, transições e ritmo antes de persistir; métricas são diagnósticas; nota humana separada.",
+    "chapter_composer": "Agrupar cenas de um arco causal completo; 2–3 capítulos substanciais como referência, não por quota; quebrar por transformação ou decisão material, não por horário, cenário ou limite de resposta. Se intenção ampla permite, narrar vários capítulos na rodada."
+  },
+  "references": [
+    {
+      "url": "https://www.brandonsanderson.com/blogs/blog/brandon-sandersons-2025-guide-to-plot-lecture-2",
+      "application": "Promessa, progresso, recompensa."
+    },
+    {
+      "url": "https://writingexcuses.com/19-04-live-recording-pacing-with-guest-fonda-lee/",
+      "application": "Variação de interioridade, contexto e ritmo."
+    },
+    {
+      "url": "https://writingexcuses.com/12-14-controlling-pacing-with-structure/",
+      "application": "Estrutura, diálogos e transições."
+    },
+    {
+      "url": "https://writingexcuses.com/17-34-developing-subtext/",
+      "application": "Subtexto e voz."
+    },
+    {
+      "url": "https://reedsy.com/studio/resources/how-long-should-a-chapter-be/",
+      "application": "Extensão orientada pelo gênero e função do capítulo, referência adulta 2–4 mil."
+    },
+    {
+      "url": "https://writingexcuses.com/writing-excuses-10-31-how-do-i-control-the-readers-sense-of-progress/",
+      "application": "Progresso percebido distinto do tempo decorrido."
+    }
+  ],
+  "quality_target": "Buscar avaliação autoral >9; não gerar nota automática, nem prometer qualidade garantida. Auditoria longitudinal após 3 dias ficcionais completos reais, excluindo dia parcial de ativação.",
+  "author_feedback_1_6_1": "Corrigir as dez vulnerabilidades e evoluir a arquitetura de tramas e acontecimentos independentes; ampliar trama principal e secundárias, antagonistas, companheiros, grandes batalhas, descobertas, itens, baús, missões, lugares, dungeons, conquistas e perdas; aprimorar quatro camadas e preservar liberdade.",
+  "architecture_path": "campaign/editorial/ARQUITETURA_EPICA_1_6_1.json",
+  "continuity_policy": "Recibos de mudança com antes/depois, evidência literal e razão; memórias cumulativas; valores históricos indeterminados permanecem indeterminados; ledger prospectivo; sete revisões com evidência; nerf sinalizado exige revisão do texto, não autoatestado.",
+  "world_policy": "Frentes existentes e canais. Revisar frentes pelo tempo ficcional; avanço somente com causa, ator, registro e visibilidade; resultados não automáticos. Horizonte central revisto em cada rodada, sem exigir progresso diário ou missão obrigatória.",
+  "author_feedback_1_6_2": "Implementar Unified Narrative Runtime, consolidar arquitetura, corrigir nove lacunas, recuperar, verificar, preparar, gerar, auditar, liberar e entregar em conjunto.",
+  "author_feedback_1_7": "gostei da proposta de evolução, vamos fazer ela, e colocar todos os dados bons que mostrou para nossa historia e aproveitar isso. Tambem precisamos deixar a historia com mulheres legais que vao acompanhar lucas, e tambem como um isekai, precisamos destacar personagens, aparencia, beleza, dados corporais e demais detalhes, estamos falando de um fantasia que pode ser narrada em 18+, então precisamos aproveitar nao so tudo que vimos mas isso tambem. Nao de batalhas viver, mas do dia a dia com mulheres bonitas, companheiros incriveis, batalhas impossiveis e aventuras alem da compreensão, e nao quero viver isso sozinho, a ideia e conseguirmos isso ao longo da historia, igual hajime fez e fazer um grande mundo.",
+  "legendary_experience_path": "campaign/editorial/LEGENDARY_EXPERIENCE_1_7.json"
+}

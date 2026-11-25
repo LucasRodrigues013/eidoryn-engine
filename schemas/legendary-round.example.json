@@ -1,0 +1,99 @@
+{
+  "note": "Adendo ao runtime-round.example.json. Exemplo vazio somente se nenhum registro ocorrer. Ver documentação.",
+  "request_optional": {
+    "legendary_plans": []
+  },
+  "audit_legendary": {
+    "reviews": {
+      "creation_innovation": {
+        "status": "held",
+        "reason": "Exemplo estrutural; substituir por avaliação específica da cena."
+      },
+      "epic_combat": {
+        "status": "held",
+        "reason": "Exemplo estrutural; substituir por avaliação específica da cena."
+      },
+      "legendary_presence": {
+        "status": "held",
+        "reason": "Exemplo estrutural; substituir por avaliação específica da cena."
+      },
+      "dungeon_discovery": {
+        "status": "held",
+        "reason": "Exemplo estrutural; substituir por avaliação específica da cena."
+      },
+      "wonder_fantasy": {
+        "status": "held",
+        "reason": "Exemplo estrutural; substituir por avaliação específica da cena."
+      },
+      "narrative_payoff": {
+        "status": "held",
+        "reason": "Exemplo estrutural; substituir por avaliação específica da cena."
+      },
+      "legend_reputation": {
+        "status": "held",
+        "reason": "Exemplo estrutural; substituir por avaliação específica da cena."
+      },
+      "companion_development": {
+        "status": "held",
+        "reason": "Exemplo estrutural; substituir por avaliação específica da cena."
+      }
+    },
+    "records": []
+  },
+  "record_examples": {
+    "profile": {
+      "id": "profile_example",
+      "kind": "profile",
+      "person": "NPC adulta de exemplo",
+      "fields": {
+        "age_years": 26,
+        "adult": true,
+        "build": "atlética",
+        "hair": "escuro",
+        "eyes": "castanhos",
+        "voice": "firme",
+        "goals": [
+          "meta independente"
+        ]
+      },
+      "evidence": "Trecho literal da narrativa.",
+      "basis": "Não é personagem ou fato oficial."
+    },
+    "company": {
+      "id": "join_example",
+      "kind": "company",
+      "person": "NPC de exemplo",
+      "status": "joined",
+      "goal": "objetivo próprio",
+      "boundary": "limite de compromisso",
+      "mutual_agreement": true,
+      "npc_agreement": "trecho literal",
+      "player_agreement": "trecho literal",
+      "authorization": "escolha literal",
+      "evidence": "trecho literal",
+      "basis": "motivo"
+    },
+    "romance": {
+      "id": "romance_example",
+      "kind": "romance",
+      "person": "NPC de exemplo",
+      "stage": "courtship",
+      "mutual_consent": true,
+      "npc_consent": "trecho literal",
+      "player_consent": "trecho literal",
+      "authorization": "escolha literal",
+      "evidence": "trecho literal",
+      "basis": "motivo"
+    },
+    "expedition": {
+      "id": "enter_example",
+      "kind": "expedition",
+      "expedition_id": "planned_id",
+      "phase": "entered",
+      "outcome": "entrada narrada",
+      "authorization": "escolha literal",
+      "evidence": "trecho literal",
+      "basis": "motivo"
+    }
+  }
+}

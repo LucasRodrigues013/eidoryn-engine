@@ -85,13 +85,16 @@ def brief(packet,choice):
 
 def build_preparation(root,request):
     from . import github_store as g
-    exact_keys(request,('schema','chapter','expected_head_sha256','choice'))
     h,_,_,_,menu,_=g.load_head(root)
-    require(h['editorial_version']==VERSION and request['schema']=='eidoryn/round-request/1.0','Versão de solicitação inválida')
+    exact_keys(request,('schema','chapter','expected_head_sha256','choice'),('legendary_plans',) if h['editorial_version']=='1.7.0' else ())
+    require(h['editorial_version'] in (VERSION,'1.7.0') and request['schema']=='eidoryn/round-request/1.0','Versão de solicitação inválida')
     require(request['expected_head_sha256']==h['head_sha256'] and request['chapter']==f"cap{g.chapter_num(h['resume_cursor']['chapter'])+1:03}",'Solicitação obsoleta ou fora de ordem')
     c=request['choice']; require(c['menu_sha256']==h['resume_cursor']['menu']['sha256'],'Menu da solicitação divergente');choice_intent(menu,c)
     g.verify(root); p=g.packet(root)
     result={'schema':'eidoryn/round-preparation/1.0','chapter':request['chapter'],'head_sha256':h['head_sha256'],'request_sha256':digest(request),'source_manifest_sha256':digest(h['sources']),'brief':brief(p,c)}
+    if h['editorial_version']=='1.7.0':
+        from . import legendary
+        result['brief']['legendary']={'policy':p['legendary']['policy'],'state':p['legendary']['state'],'candidates':p['legendary']['candidates'],'party_current':p['legendary']['party_current'],'required_reviews':p['legendary']['required_reviews'],'expedition_plans':legendary.plans(p,request.get('legendary_plans',[]))}
     result['preparation_sha256']=digest(result)
     return result
 
@@ -286,6 +289,9 @@ def validate(root,h,old,s,submission):
     validate_domain(prose,old,s,extra,state,v,start,end,submission['choice'])
     if any(x['type']=='battle' for x in submission['audit']['guardian']['big_events']):require(any(x['kind']=='conflict' for x in extra['domain_actions']),'Batalha sem registro tipado de conflito')
     validate_menu(submission['next_menu'],submission['audit']['guardian']['choice_routes'])
+    if h['editorial_version']=='1.7.0':
+        from . import legendary
+        state['legendary']=legendary.validate(root,h,old,s,submission,state,prep)
     state['through_chapter']=ch
     state['last_execution']={'preparation_sha256':prep['preparation_sha256'],'request_sha256':digest(req),'preparation_record_sha256':digest(prep),'validated_steps':STEPS[:14],'semantic_review':'OPERATOR_ATTESTATION_NOT_INDEPENDENT','prose_sha256':g.bytes_hash(prose.encode('utf-8'))}
     return state

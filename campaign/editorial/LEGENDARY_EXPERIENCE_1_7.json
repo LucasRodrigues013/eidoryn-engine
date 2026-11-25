@@ -1,0 +1,159 @@
+{
+  "schema": "eidoryn/legendary-experience/1.0",
+  "version": "1.7.0",
+  "title": "Legendary Fantasy Experience — A Era das Grandes Realizações",
+  "classification": "APPROVED_EDITORIAL_DIRECTION_NOT_NARRATED_FACT",
+  "inspiration": {
+    "work": "Arifureta: From Commonplace to World's Strongest",
+    "application": "Técnicas de gênero: invenção, labirinto com identidade e recompensa, contraste de competência, companheiros, consequência e payoff. Não copiar personagens, arsenal, cenas, cosmologia, sete labirintos ou personalidade."
+  },
+  "modules": {
+    "creation_innovation": {
+      "goal": "CREATION: inventividade, engenharia e repertório acumulado, sem nerfs.",
+      "direction": "Mostrar função, aparência, originalidade, uso e efeitos reais; distinguir ideia, protótipo e criação realizada. Conhecimento expande ideias, nunca custo artificial.",
+      "examples": [
+        "Armadura da Vontade e arsenal negro/dourado preservados",
+        "oficina viajante",
+        "embarcações e veículos arcanos",
+        "instrumentos musicais únicos",
+        "infraestrutura e cidade livre"
+      ]
+    },
+    "epic_combat": {
+      "goal": "Batalhas legíveis, espetaculares, inteligência tática e vitória legítima.",
+      "direction": "Estabelecer espaço, objetivo, capacidades e risco; variar escala, iniciativa, clímax e aftermath humano. Não inflar inimigos ou fabricar imunidade; vitória simples e feliz possível.",
+      "examples": [
+        "proteção simultânea de pessoas",
+        "duelo de técnicas",
+        "batalha regional",
+        "criatura colossal"
+      ]
+    },
+    "legendary_presence": {
+      "goal": "Aura por contraste, postura, humor, convicção e competência.",
+      "direction": "Mostrar reações individuais, silêncio, gestos e impacto; sem pontos de aura, obediência automática, sexto poder ou humilhação repetitiva.",
+      "examples": [
+        "autoridade sem título",
+        "inventor diante de mestres",
+        "música, proteção e coragem",
+        "contraste cotidiano/espetáculo"
+      ]
+    },
+    "dungeon_discovery": {
+      "goal": "Expedições com identidade, história ambiental, múltiplas soluções e recompensas.",
+      "direction": "Fixar origem, geografia, atores, acesso, conteúdo, custódia e consequências antes da revelação; explorar com princípio, desenvolvimento e desfecho, não menu a cada sala.",
+      "examples": [
+        "forja de Dravun",
+        "observatório de Asterfall",
+        "ruínas marítimas de Caldria",
+        "câmaras do Colosso da Raiz",
+        "registros de Namar"
+      ]
+    },
+    "wonder_fantasy": {
+      "goal": "Maravilhamento não reduzido à luta: paisagens, cidades, espécies, culturas e fenômenos.",
+      "direction": "Escolher imagens sensoriais específicas, escala e emoção; permitir respirar e viver a beleza. Não explicar toda magia imediatamente.",
+      "examples": [
+        "auroras arcanas",
+        "arquitetura impossível",
+        "vida marítima e dracônica",
+        "festas e artes"
+      ]
+    },
+    "narrative_payoff": {
+      "goal": "Preparações antigas e descobertas recompensadas de forma causal.",
+      "direction": "Guardar promessas e referências; recuperar quando pertinente, combinar conhecimentos; não convergir tudo à Sexta Lei nem adiar toda recompensa.",
+      "examples": [
+        "observação local torna-se invenção futura",
+        "relíquia esclarece história regional",
+        "favor lembrado",
+        "conclusão satisfatória independente"
+      ]
+    },
+    "legend_reputation": {
+      "goal": "Fama e reconhecimento por testemunhas, relatos, ações e impactos.",
+      "direction": "Rumores percorrem rotas e tempo; pessoas reagem de forma diversa, títulos não surgem automaticamente nem tornam Elion onipresente.",
+      "examples": [
+        "convite de artífice",
+        "celebração local",
+        "rivalidade profissional",
+        "reconhecimento em outra cidade com canal comprovado"
+      ]
+    },
+    "companion_development": {
+      "goal": "Companhia, amizades, mulheres adultas marcantes, romance consensual, vida cotidiana e jornadas coletivas.",
+      "direction": "Personagens com corpo, aparência, presença, voz, profissão, metas e limites próprios. Convites e reciprocidade reais; sem recrutamento automático, posse, afeto por pontuação ou romance obrigatório. Alternar aventuras, humor, refeições, música, cuidado, conversas, repouso, saudade e convivência.",
+      "examples": [
+        "amiga navegadora",
+        "inventora independente",
+        "guerreira de objetivos próprios",
+        "historiadora e artista",
+        "companheiros homens e não humanos autônomos",
+        "romance adulto não gráfico"
+      ]
+    }
+  },
+  "personal_axis": {
+    "name": "O Arquiteto do Impossível",
+    "classification": "OPTIONAL_NONLINEAR_EDITORIAL_AXIS",
+    "horizons": [
+      "descoberta e ofícios",
+      "aventura e expedição",
+      "reconhecimento causal",
+      "conflitos por liberdade e conhecimento",
+      "legado escolhido"
+    ],
+    "rule": "Complementar a Sexta Lei, não resolver mistério, não impor ordem, missão, destino ou título. Elion pode ignorar todo eixo."
+  },
+  "life": {
+    "principles": [
+      "Não viver somente de batalhas. Companhia pode ser duradoura, temporária, reencontro ou jornada compartilhada; não forçar grupo imediato.",
+      "Mulheres adultas atraentes e distintas podem ser companheiras, amigas, rivais, aliadas ou interesses românticos; não existem para admirar Elion.",
+      "Homens e outras espécies podem ser companheiros igualmente relevantes; todos têm agendas, competência, vulnerabilidade e objetivos independentes.",
+      "Romances podem evoluir em ritmo natural, inclusive mais de um vínculo somente por escolhas explícitas e acordo livre de todos os envolvidos; sem harém automático, coerção, ciúme obrigatório ou exclusividade presumida.",
+      "Maturidade narrativa 18+: violência ficcional proporcional, conflitos morais, paixão, beijos, tensão romântica e intimidade adulta consensual tratada de modo não gráfico, com transição discreta quando necessário. Personagens menores ou de idade ambígua não são interesses sexuais.",
+      "Preservar identidade Elion, 29 anos, nome já fixado; menção Lucas não autoriza renomear. Não determinar parceira da Terra ou estado conjugal por inferência."
+    ],
+    "appearance_fields": [
+      "age_years",
+      "adult",
+      "species",
+      "origin",
+      "height",
+      "build",
+      "hair",
+      "eyes",
+      "skin",
+      "face",
+      "distinctive_marks",
+      "attire",
+      "bearing",
+      "voice",
+      "personality",
+      "goals",
+      "skills",
+      "boundaries"
+    ],
+    "portrayal": "Traços físicos e corporais visíveis de modo contextual: altura, constituição, postura, rosto, cabelos, olhos, pele, vestuário, voz e gestos; beleza em perspectivas pessoais, não notas, medidas íntimas compulsórias, inventário corporal ou sexualização de menores. Idades exatas desconhecidas ficam null até estabelecidas. Ficha é bastidor; prosa não despeja ficha."
+  },
+  "cadence": {
+    "rule": "Nenhuma quota de romance, batalha, tesouro ou criação. Revisar os oito módulos em cada capítulo: applied ou held com motivo específico. Três dias completos para avaliar variedade, desenvolvimento e recompensa sem forçar acontecimentos.",
+    "daily_life": [
+      "refeições e viagens compartilhadas",
+      "música e celebrações",
+      "banter e humor",
+      "estudo e trabalho em dupla",
+      "conversas privadas e cuidado",
+      "conflitos e reconciliações",
+      "repouso e saudade"
+    ]
+  },
+  "continuity": {
+    "companions": "Somente encontro ativo e convite/aceitação narrados; entrada e saída verificáveis. Candidatos antigos e não encontrados não são presentes.",
+    "romance": "Adultez explícita e consentimento; relação não nasce por cortesia ou companheirismo. Escolha do jogador não é consentimento alheio.",
+    "discovery": "Expedição planejada antes de revelação, vincular plano ao pacote; segredo permanece diretor. Não adquirir prêmio por antecipação.",
+    "knowledge": "Fatos por fonte; payoff remete a registro prévio; sem conhecimento onisciente.",
+    "power": "Cinco poderes intocados; CREATION mantém criação imediata real. Não exigir pesquisa como pedágio de poder.",
+    "world": "Reputação e consequências positivas/negativas causais, não punição obrigatória; frentes continuam independentes."
+  }
+}
