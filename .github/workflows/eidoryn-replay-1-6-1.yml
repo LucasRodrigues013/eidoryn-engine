@@ -1,0 +1,28 @@
+name: EIDORYN | Reaplicar auditoria literária 1.6.1
+on:
+  push:
+    branches: ['audit/epopeia-1.6.1-replay']
+permissions:
+  contents: write
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Replay prior experimental prose and 21 adversarial cases
+        run: |
+          python -m eidoryn.github_store verify
+          python docs/experiments/epopeia-1.6.1/replay.py
+          python -m eidoryn.github_store verify
+          git diff --exit-code -- campaign checkpoints snapshots
+      - name: Record result on audit branch only
+        run: |
+          git add docs/experiments/epopeia-1.6.1/RESULTADO_REPLAY.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'eidoryn-audit[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'audit: verified replay of original experimental prose and continuity mutations'
+          git push origin HEAD:refs/heads/audit/epopeia-1.6.1-replay
