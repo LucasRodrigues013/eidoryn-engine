@@ -1,0 +1,36 @@
+{
+  "status": "PROPOSTA_NAO_SELECIONADA",
+  "selected": null,
+  "free_action": true,
+  "options": [
+    {
+      "id": "acolher_ovo",
+      "intent": "Aceitar voluntariamente o cuidado do ovo conforme o legado, estudar as condições do ninho e construir com CREATION uma incubadora portátil independente, testar estabilidade e transferência segura, preservar o berçário e preparar retorno sem comprimir o ser vivo na mochila.",
+      "gain": "Possibilidade de acolher uma nova vida e assumir um vínculo de cuidado ao longo da jornada.",
+      "risk": "Necessidades vitais ainda parcialmente compreendidas e transporte exige segurança demonstrada; responsabilidade contínua.",
+      "consequence": "Se a transferência for segura, custódia voluntária e cuidados reais, sem eclosão ou lealdade garantidas."
+    },
+    {
+      "id": "estudar_bercario",
+      "intent": "Permanecer no berçário para aprofundar a tradução, medir as condições do ninho, estudar os registros dos Aurorídeos e os sistemas de manutenção sem assumir custódia ou mover o ovo.",
+      "gain": "Compreender melhor a linhagem, os mecanismos e os requisitos de cuidado antes de decidir.",
+      "risk": "Passagem do tempo e lacunas nos registros; provisões e repouso precisam ser considerados.",
+      "consequence": "Mais conhecimento e possibilidade de decisão informada, ovo permanece no ninho."
+    },
+    {
+      "id": "preservar_santuario",
+      "intent": "Preservar o ovo no ninho em funcionamento, registrar o estado e verificar a rota de saída independente, retornando à superfície para proteger a informação e informar o encarregado sobre as condições de acesso sem divulgar detalhes sensíveis desnecessários.",
+      "gain": "Conservar o ambiente original e permitir avaliação futura sem transferir custódia.",
+      "risk": "Condições podem mudar durante a ausência e a saída alternativa não está confirmada.",
+      "consequence": "Retorno com registros e dever de avaliar proteção do local, ovo permanece no ninho."
+    },
+    {
+      "id": "buscar_ajuda_ovo",
+      "intent": "Investigar nos registros referências a cuidadores, conhecimentos dracônicos ou contatos habilitados, preparar uma consulta responsável a pessoas de confiança e decidir como obter ajuda, sem retirar o ovo nesta rodada.",
+      "gain": "Possibilidade de apoio especializado, preservação e relações responsáveis com o mundo.",
+      "risk": "Especialistas podem estar distantes ou desconhecidos; divulgação exige prudência.",
+      "consequence": "Abrir busca de conhecimento e apoio, sem delegar automaticamente o cuidado ou revelar a localização."
+    }
+  ],
+  "basis_sha256": "ed1b8740fa112bca5d1e2a63c2b8380b66b3b20456a64a2a91b44c4615f8a66c"
+}

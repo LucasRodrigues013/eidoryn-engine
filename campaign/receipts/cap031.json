@@ -1,0 +1,70 @@
+{
+  "runtime_request_sha256": "bcb5f35a42effab1ff9195434b2d7645ccc5181553c34d4eeeac8d7c76201782",
+  "runtime_preparation_record_sha256": "1001633cf349caa08ff83642ed9e5338078e247703b3d9058594e9a73b9add2f",
+  "runtime_execution": {
+    "preparation_sha256": "7d76c0544c39c3d0761ba8c1a261c16fb1a74995a02b6b0ae1e79f31b66e184d",
+    "request_sha256": "bcb5f35a42effab1ff9195434b2d7645ccc5181553c34d4eeeac8d7c76201782",
+    "preparation_record_sha256": "1001633cf349caa08ff83642ed9e5338078e247703b3d9058594e9a73b9add2f",
+    "validated_steps": [
+      "recover",
+      "verify",
+      "intent",
+      "context",
+      "world",
+      "characters",
+      "arcane",
+      "conflict",
+      "adventure",
+      "editorial",
+      "prepare",
+      "generate_operator",
+      "audit",
+      "validate"
+    ],
+    "semantic_review": "OPERATOR_ATTESTATION_NOT_INDEPENDENT",
+    "prose_sha256": "ed1b8740fa112bca5d1e2a63c2b8380b66b3b20456a64a2a91b44c4615f8a66c"
+  },
+  "status": "VALIDATED_FOR_GIT_COMMIT",
+  "chapter": "cap031",
+  "submission_sha256": "a17accd9cb853e29bcbbcd261fc4b0fb8e0efa5eb65943309f4b265e42890c01",
+  "previous_head_sha256": "a9c8d08cdfff5a9973487083d834ddb339a8a2d58ba7b0670ebbf17b887f609f",
+  "head_sha256": "74c30513715f7f4612e3555a1ab58fcac520d523ec8be5558b1834fe6d16c78d",
+  "canon_advanced": false,
+  "files": {
+    "classification": "DRAFT_NON_CANON",
+    "chapter": "cap031",
+    "last_scene": {
+      "scene_id": "cap031_scene05",
+      "title": "A vida preservada",
+      "fictional_date": "26 de Brotar de 843",
+      "local_time": "17:35",
+      "location": "Ninho central do Berçário do Alvorecer, interior da antiga levada, Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Saudável funcionalmente, ombro dolorido após impacto sem limitação observada; descansou brevemente e bebeu água. Armadura e lâminas sem danos visíveis, espadas guardadas, Olhos equipados, mochila e refúgio preservados. Duelo vencido; guardião imóvel com circuito de articulações interrompido, núcleo âmbar fraco, não destruído. Berçário alcançado, arquivos registrados, ovo com movimento e pulso térmico observado permanece no ninho estável; nenhuma custódia, eclosão, nome, sexo ou decisão de acolhimento; saída independente indicada, não percorrida.",
+      "next_scene_not_started": true
+    },
+    "next_choice": null,
+    "prose": {
+      "path": "campaign/drafts/CAP031_RASCUNHO.md",
+      "sha256": "ed1b8740fa112bca5d1e2a63c2b8380b66b3b20456a64a2a91b44c4615f8a66c"
+    },
+    "continuity": {
+      "path": "campaign/drafts/CAP031_CONTINUIDADE.json",
+      "sha256": "835c1dc5c1864945aa9d5726dab5abf2830206fe93b9f62c978ff20a517214e5"
+    },
+    "menu": {
+      "path": "campaign/drafts/ESCOLHAS_CAP031.json",
+      "sha256": "6ef2afe582c2e024a48a2eb5cc95f31fb14cbacfe80bba74cd4c22ea9a00231b"
+    },
+    "index": {
+      "path": "campaign/drafts/INDICE_CAP031.json",
+      "sha256": "903dfd881b2a7e08658f6f2d54db8853be955a495e25504cbd01bfd5d673e30c"
+    }
+  },
+  "verification": {
+    "status": "VERIFIED",
+    "head_sha256": "74c30513715f7f4612e3555a1ab58fcac520d523ec8be5558b1834fe6d16c78d",
+    "chapter": "cap031",
+    "revision": 1,
+    "drafts": 30
+  }
+}
