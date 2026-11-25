@@ -1,8 +1,8 @@
 {
   "schema": "eidoryn/github-active-engine/1.0",
   "authority": "github:LucasRodrigues013/eidoryn-engine@main",
-  "engine_version": "5.0.0rc3+recovery-v1+github-store.4+editorial.1.6.2",
-  "editorial_version": "1.6.2",
+  "engine_version": "5.0.0rc3+recovery-v1+github-store.4+editorial.1.7.0",
+  "editorial_version": "1.7.0",
   "head_path": "campaign/current/HEAD.json",
   "resume_path": "campaign/current/RESUME.json",
   "runtime_module": "eidoryn.runtime",
@@ -40,5 +40,16 @@
     "validate",
     "persist",
     "readback"
+  ],
+  "legendary_module": "eidoryn.legendary",
+  "legendary_reviews": [
+    "creation_innovation",
+    "epic_combat",
+    "legendary_presence",
+    "dungeon_discovery",
+    "wonder_fantasy",
+    "narrative_payoff",
+    "legend_reputation",
+    "companion_development"
   ]
 }
