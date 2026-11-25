@@ -1,0 +1,38 @@
+{
+  "status": "PROPOSTA_NAO_SELECIONADA",
+  "basis_sha256": "c9ff79e8140b1a8a93e53325af8dc907697151fb6c57ce9b818d9ded420ae750",
+  "day": "24 de Brotar de 843 12h30",
+  "selected": null,
+  "options": [
+    {
+      "id": "barek",
+      "intent": "O mestre do Terceiro Moinho — procurar Barek Dol, apresentar indicação de Isera e mostrar o desenho da marca.",
+      "gain": "Contato com artífice e possível esclarecimento.",
+      "risk": "Barek pode estar ocupado; marca ainda sem identificação.",
+      "consequence": "Conversa e eventual orientação sem aceitar missão."
+    },
+    {
+      "id": "hospedagem",
+      "intent": "Um teto entre as águas — procurar hospedagem, conhecer condições e explorar comércio e refeições.",
+      "gain": "Base local e contatos.",
+      "risk": "Preço e disponibilidade não confirmados.",
+      "consequence": "Pouso se houver acordo; sem pagamento prévio."
+    },
+    {
+      "id": "oficinas",
+      "intent": "O coração das engrenagens — conhecer espaços públicos das oficinas, pedir autorização para estudar técnicas, materiais e focos com o anel.",
+      "gain": "Engenharia arcana e aprendizado prático.",
+      "risk": "Acesso e ensino dependem de autorização e disponibilidade.",
+      "consequence": "Estudos sem apropriar objetos ou informações restritas."
+    },
+    {
+      "id": "mensagem",
+      "intent": "As notícias do posto — perguntar aos trabalhadores sobre o pedido de artífice, identificar se é a mensagem de Isera e saber dos próximos passos.",
+      "gain": "Coordenação e confirmação de testemunhos.",
+      "risk": "Relato ouvido pode se referir a outra mensagem.",
+      "consequence": "Investigação sem atribuir culpa ou assumir missão."
+    }
+  ],
+  "free_action": true,
+  "editorial_note": "Nenhuma alternativa executada."
+}
