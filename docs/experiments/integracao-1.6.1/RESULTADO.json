@@ -1,0 +1,65 @@
+{
+  "status": "DIAGNOSTIC_ONLY",
+  "main_base": "fbd0fe1bc254a49dd9ed9a36f417d641e43a9fc3",
+  "results": [
+    {
+      "name": "Manifesto com módulos de execução inexistentes",
+      "result": "ACCEPTED",
+      "detail": {
+        "status": "VERIFIED",
+        "head_sha256": "4f7374734598d92cc6478a2a6978a318ca972188710618ce5cf62f282b3dfc34",
+        "chapter": "cap024",
+        "revision": 1,
+        "drafts": 23
+      }
+    },
+    {
+      "name": "ID de escolha, literal e intenção incompatíveis",
+      "result": "ACCEPTED",
+      "detail": "validate_submission retornou sem erro; nada persistido."
+    },
+    {
+      "name": "Local final distante sem viagem ou passagem de tempo",
+      "result": "ACCEPTED",
+      "detail": "validate_submission retornou sem erro; nada persistido."
+    },
+    {
+      "name": "Recompensa duplicada sem aquisição narrada, com trecho alheio",
+      "result": "ACCEPTED",
+      "detail": "validate_submission retornou sem erro; nada persistido."
+    },
+    {
+      "name": "Identidade alterada com recibo e evidência irrelevante",
+      "result": "ACCEPTED",
+      "detail": "validate_submission retornou sem erro; nada persistido."
+    },
+    {
+      "name": "Nerf sem expressão lexical conhecida",
+      "result": "ACCEPTED",
+      "detail": "validate_submission retornou sem erro; nada persistido."
+    },
+    {
+      "name": "Mesmo avanço de frente contado duas vezes",
+      "result": "ACCEPTED",
+      "detail": "validate_submission retornou sem erro; nada persistido."
+    },
+    {
+      "name": "Quatro alternativas formalmente diferentes mas convergentes",
+      "result": "ACCEPTED",
+      "detail": "validate_submission retornou sem erro; nada persistido."
+    },
+    {
+      "name": "Conhecimento novo sem fonte narrativa",
+      "result": "ACCEPTED",
+      "detail": "validate_submission retornou sem erro; nada persistido."
+    },
+    {
+      "name": "RESUME com hash divergente (controle positivo de bloqueio)",
+      "result": "BLOCKED",
+      "detail": "Pacote de retomada divergente"
+    }
+  ],
+  "accepted": 9,
+  "blocked": 1,
+  "note": "Amostras sintéticas em fixtures descartáveis. Não alteram história oficial. Testam lacunas de validação, não provam falha em prosa real."
+}
