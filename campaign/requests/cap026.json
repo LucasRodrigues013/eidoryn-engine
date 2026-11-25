@@ -1,0 +1,13 @@
+{
+  "schema": "eidoryn/round-request/1.0",
+  "chapter": "cap026",
+  "expected_head_sha256": "2e943ff9ce1211ef784446fe00fcee35e1cae56f2292ea3fcc74fa9dc2f353c7",
+  "choice": {
+    "literal": "Pergunta sobre a cidade para a atendente, onde poderia comer, pontos bacanas, se teriam lugares para conhecer interessantes para aventureiros, e oque é importante, restaurante pra jantar e tambem aproveitar pra conhecer a cidade, lugares, rotas, ver se tinha mapas da cidade para usar com o anel e nao se perder e entender oque poderia fazer e se programar para o dia seguinte avançar na barek e talvez desvendar misterios. e tambem entender qual seria seu novo caminho e para onde poderia ir.",
+    "source": "Mensagem real do jogador nesta conversa; ID de plataforma não exposto; captura por operador.",
+    "receipt_type": "OPERATOR_CAPTURE_ONLY",
+    "menu_sha256": "4493aa2f90faf487693b9b1c3e0f8305cbf76015e912e186fa42f23394fa27dd",
+    "option": "free",
+    "intent": "Pergunta sobre a cidade para a atendente, onde poderia comer, pontos bacanas, se teriam lugares para conhecer interessantes para aventureiros, e oque é importante, restaurante pra jantar e tambem aproveitar pra conhecer a cidade, lugares, rotas, ver se tinha mapas da cidade para usar com o anel e nao se perder e entender oque poderia fazer e se programar para o dia seguinte avançar na barek e talvez desvendar misterios. e tambem entender qual seria seu novo caminho e para onde poderia ir."
+  }
+}
