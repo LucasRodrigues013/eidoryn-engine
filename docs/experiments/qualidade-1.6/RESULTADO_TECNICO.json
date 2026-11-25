@@ -1,0 +1,570 @@
+{
+  "status": "EXPERIMENT_ONLY_NOT_CANON",
+  "official_before_after": {
+    "status": "VERIFIED",
+    "head_sha256": "f7b2dd88efb26faf045cf12b8d991444ecaf2595a408a39cb40d077f8b75d8c2",
+    "chapter": "cap024",
+    "revision": 1,
+    "drafts": 23
+  },
+  "base_counts": {
+    "characters": 20,
+    "knowledge": 40,
+    "locations": 17,
+    "threads": 20,
+    "inventory": 58,
+    "canon_contacts": 6,
+    "route_conflicts": 4
+  },
+  "positive_checks": {
+    "base_inventory_58_exact": true,
+    "canon_checkpoint_power_recovery_exact": true,
+    "all_original_names_preserved": true,
+    "checkpoint_contacts_recovered": true,
+    "cumulative_knowledge_prefix": true,
+    "cumulative_events_prefix": true,
+    "original_locations_retained": true,
+    "preferred_equipment_exact": true,
+    "teurgia_limits_exact": true,
+    "three_coin_delta_unknown_total": true,
+    "unknown_item_destinations_retained": true,
+    "no_historical_branch_merge": true,
+    "four_final_choices_no_selection": true,
+    "world_moves_without_protagonist": true,
+    "no_final_myth_solution": true,
+    "reservation_and_letter_pending": true,
+    "day9_complete": true,
+    "no_intermediate_menus": true,
+    "alternative_barek_not_met": true,
+    "alternative_investigation_pending": true,
+    "alternative_no_forced_mission_or_departure": true,
+    "alternative_not_merged": true
+  },
+  "chapters": {
+    "A25": {
+      "head": "ca2d54f30a4b81f70c35ce9eba6fb7d6b3d3c668dd81b2110936ef3c9ee5b730",
+      "metrics": {
+        "narrative_words": 835,
+        "day_words": {
+          "8": 757,
+          "9": 78
+        },
+        "start_day": 8,
+        "end_day": 9,
+        "day_slices": [
+          {
+            "day": 8,
+            "line": 1
+          },
+          {
+            "day": 9,
+            "line": 63
+          }
+        ],
+        "stop_kind": "authorized_continuation",
+        "dimensions": [
+          "relationships",
+          "location",
+          "rest"
+        ],
+        "menu_options": 0,
+        "scene_count": 2,
+        "thread_count": 3,
+        "qa": {
+          "legacy_flags": [],
+          "repeated_long_paragraphs": 0,
+          "paragraphs": 34,
+          "dialogue_line_words": 102,
+          "grade": null,
+          "semantic_review_required": true
+        },
+        "mode": "IMERSAO",
+        "advisories": [
+          "Capítulo breve: revisar se há fragmentação, sem exigir expansão."
+        ]
+      },
+      "chapter": "cap025",
+      "cursor": {
+        "scene_id": "cap025_scene02",
+        "title": "O primeiro rumor da manhã",
+        "fictional_date": "25 de Brotar de 843",
+        "local_time": "06:50",
+        "location": "Casa de hóspedes, Três Moinhos, Valemir, Ildara",
+        "protagonist_state": "Saudável, armadura e anel ao alcance/equipamento preservado; quarto contratado por uma noite, nenhuma missão.",
+        "next_scene_not_started": true
+      },
+      "characters": 25,
+      "knowledge": 42,
+      "inventory_base_items": 58,
+      "pending": [
+        "Significado, função, procedência e autoria das marcas; perícia especializada pendente; identidade dos homens, carga e barreira não comprovadas.",
+        "Aviso enviado no cap020; recebimento, resposta e artífice pendentes.",
+        "Destino da corda inicial, alavanca e escada não confirmado.",
+        "Identificar se mensagem ouvida em Três Moinhos é a de Isera; artífice e resposta não confirmados.",
+        "Barek ainda não encontrado; hospedagem temporária contratada."
+      ],
+      "pacing": {
+        "target": [
+          5000,
+          6000
+        ],
+        "first_complete_day": 9,
+        "current_day": 9,
+        "complete_days": 0,
+        "last_three_complete_days": [],
+        "rolling_mean": null,
+        "current_partial_words_since_activation": 78,
+        "longitudinal_ready": false,
+        "grade": null,
+        "quota_enforced": false,
+        "note": "Dias atribuídos por fatias de prosa declaradas; conferir datas e fronteiras na leitura editorial. Sem nota literária automática."
+      },
+      "menu": {
+        "status": "CONTINUATION_AUTHORIZED",
+        "selected": null,
+        "free_action": true,
+        "options": [],
+        "authorization_literal": "SIMULAÇÃO A: procurar pouso; descansar, explorar comércio, conversar com Barek e estudar com autorização; enviar notícia a Brena, participar de música se convidado e ajudar em ações ordinárias; permitir despesas comuns e segunda diária, sem missão, revelação de CREATION ou compromisso estratégico; parar na manhã de 26 Brotar.",
+        "basis_sha256": "61f178610611359bd8f89d9524e4cc22c348463ac8b288102a72d59b41d9f339"
+      }
+    },
+    "A26": {
+      "head": "311eae912f2a9b6f6e8d02cd95297f86bddffd54130ab89c684d940dabcf9c21",
+      "metrics": {
+        "narrative_words": 2127,
+        "day_words": {
+          "9": 2127
+        },
+        "start_day": 9,
+        "end_day": 9,
+        "day_slices": [
+          {
+            "day": 9,
+            "line": 1
+          }
+        ],
+        "stop_kind": "authorized_continuation",
+        "dimensions": [
+          "knowledge",
+          "relationships",
+          "world",
+          "plot"
+        ],
+        "menu_options": 0,
+        "scene_count": 3,
+        "thread_count": 3,
+        "qa": {
+          "legacy_flags": [],
+          "repeated_long_paragraphs": 0,
+          "paragraphs": 102,
+          "dialogue_line_words": 617,
+          "grade": null,
+          "semantic_review_required": true
+        },
+        "mode": "IMERSAO",
+        "advisories": []
+      },
+      "chapter": "cap026",
+      "cursor": {
+        "scene_id": "cap026_scene03",
+        "title": "A medida de um favor",
+        "fictional_date": "25 de Brotar de 843",
+        "local_time": "12:20",
+        "location": "Pátio público das oficinas, Três Moinhos, Valemir, Ildara",
+        "protagonist_state": "Saudável, armadura e anel equipados; ambas espadas guardadas; carta encaminhada ao balcão, despacho ainda previsto; conheceu Barek.",
+        "next_scene_not_started": true
+      },
+      "characters": 28,
+      "knowledge": 46,
+      "inventory_base_items": 58,
+      "pending": [
+        "Significado, função, procedência e autoria das marcas; perícia especializada pendente; identidade dos homens, carga e barreira não comprovadas.",
+        "Destino da corda inicial, alavanca e escada não confirmado.",
+        "Equipe prevista, despacho e perícia pendentes; carta a Brena prevista, entrega não confirmada."
+      ],
+      "pacing": {
+        "target": [
+          5000,
+          6000
+        ],
+        "first_complete_day": 9,
+        "current_day": 9,
+        "complete_days": 0,
+        "last_three_complete_days": [],
+        "rolling_mean": null,
+        "current_partial_words_since_activation": 2205,
+        "longitudinal_ready": false,
+        "grade": null,
+        "quota_enforced": false,
+        "note": "Dias atribuídos por fatias de prosa declaradas; conferir datas e fronteiras na leitura editorial. Sem nota literária automática."
+      },
+      "menu": {
+        "status": "CONTINUATION_AUTHORIZED",
+        "selected": null,
+        "free_action": true,
+        "options": [],
+        "authorization_literal": "SIMULAÇÃO A: procurar pouso; descansar, explorar comércio, conversar com Barek e estudar com autorização; enviar notícia a Brena, participar de música se convidado e ajudar em ações ordinárias; permitir despesas comuns e segunda diária, sem missão, revelação de CREATION ou compromisso estratégico; parar na manhã de 26 Brotar.",
+        "basis_sha256": "e5d694b3487b4c22bf549a9720c4f31729be829f7a54604c42f42f1b8f166efb"
+      }
+    },
+    "A27": {
+      "head": "c144d789d62cbc4f732c20b201efa36925d9ccc6b9e4ce62cd499bf29409dddc",
+      "metrics": {
+        "narrative_words": 2879,
+        "day_words": {
+          "9": 2811,
+          "10": 68
+        },
+        "start_day": 9,
+        "end_day": 10,
+        "day_slices": [
+          {
+            "day": 9,
+            "line": 1
+          },
+          {
+            "day": 10,
+            "line": 291
+          }
+        ],
+        "stop_kind": "material_choice",
+        "dimensions": [
+          "relationships",
+          "knowledge",
+          "world",
+          "plot",
+          "rest",
+          "inventory",
+          "emotion"
+        ],
+        "menu_options": 4,
+        "scene_count": 6,
+        "thread_count": 5,
+        "qa": {
+          "legacy_flags": [],
+          "repeated_long_paragraphs": 0,
+          "paragraphs": 139,
+          "dialogue_line_words": 575,
+          "grade": null,
+          "semantic_review_required": true
+        },
+        "mode": "IMERSAO",
+        "advisories": []
+      },
+      "chapter": "cap027",
+      "cursor": {
+        "scene_id": "cap027_scene06",
+        "title": "A manhã de uma escolha",
+        "fictional_date": "26 de Brotar de 843",
+        "local_time": "06:35",
+        "location": "Casa de hóspedes, Três Moinhos, Valemir, Ildara",
+        "protagonist_state": "Saudável; descansado; chaves temporárias retidas; espadas guardadas; reserva Orvald termina na manhã do dia 26; sem confirmação de entrega da carta ou retorno do artífice.",
+        "next_scene_not_started": true
+      },
+      "characters": 32,
+      "knowledge": 50,
+      "inventory_base_items": 58,
+      "pending": [
+        "Significado, função, procedência e autoria das marcas; perícia especializada pendente; identidade dos homens, carga e barreira não comprovadas.",
+        "Destino da corda inicial, alavanca e escada não confirmado.",
+        "Equipe partiu; chegada e perícia pendentes; carta e devolução da chave de Orvald pendentes."
+      ],
+      "pacing": {
+        "target": [
+          5000,
+          6000
+        ],
+        "first_complete_day": 9,
+        "current_day": 10,
+        "complete_days": 1,
+        "last_three_complete_days": [
+          {
+            "day": 9,
+            "words": 5016,
+            "chapters_started": 2,
+            "no_prose": false
+          }
+        ],
+        "rolling_mean": 5016.0,
+        "current_partial_words_since_activation": 68,
+        "longitudinal_ready": false,
+        "grade": null,
+        "quota_enforced": false,
+        "note": "Dias atribuídos por fatias de prosa declaradas; conferir datas e fronteiras na leitura editorial. Sem nota literária automática."
+      },
+      "menu": {
+        "status": "PROPOSTA_NAO_SELECIONADA",
+        "selected": null,
+        "free_action": true,
+        "options": [
+          {
+            "id": "orvald",
+            "intent": "Retomar a ligação com Orvald e combinar a chave/reserva",
+            "gain": "Preservar vínculos e resolver hospedagem",
+            "risk": "Tempo de viagem e disponibilidade do transporte incertos",
+            "consequence": "Rumo de retorno, sem compromisso de longo prazo"
+          },
+          {
+            "id": "oficios",
+            "intent": "Permanecer para conhecer ofícios e estudar artes locais permitidas",
+            "gain": "Aprendizado e contatos",
+            "risk": "Acesso e interesse dos artífices não garantidos",
+            "consequence": "Vida local e exploração técnica"
+          },
+          {
+            "id": "horizonte",
+            "intent": "Consultar caminhos públicos para conhecer outro povoado",
+            "gain": "Exploração e novas culturas",
+            "risk": "Rotas e condições ainda precisam ser verificadas",
+            "consequence": "Possível nova viagem após escolha"
+          },
+          {
+            "id": "musica",
+            "intent": "Explorar oportunidades musicais e convivência",
+            "gain": "Vínculos e experiências artísticas",
+            "risk": "Convites e renda incertos",
+            "consequence": "Possível colaboração sem contrato automático"
+          }
+        ],
+        "basis_sha256": "4b4b14d9706614095dd5729f93cf83149e2b2aa5631a9411d0cabc8eaad4f742"
+      }
+    },
+    "B25": {
+      "head": "3796dd75c607ae15154e5a80e2f714fdbddb17bb603008fdd53c1bec9940d2d7",
+      "chapter": "cap025",
+      "metrics": {
+        "narrative_words": 537,
+        "day_words": {
+          "8": 537
+        },
+        "start_day": 8,
+        "end_day": 8,
+        "day_slices": [
+          {
+            "day": 8,
+            "line": 1
+          }
+        ],
+        "stop_kind": "material_choice",
+        "dimensions": [
+          "knowledge",
+          "location",
+          "emotion"
+        ],
+        "menu_options": 4,
+        "scene_count": 1,
+        "thread_count": 2,
+        "qa": {
+          "legacy_flags": [],
+          "repeated_long_paragraphs": 0,
+          "paragraphs": 24,
+          "dialogue_line_words": 78,
+          "grade": null,
+          "semantic_review_required": true
+        },
+        "mode": "IMERSAO",
+        "advisories": [
+          "Capítulo breve: revisar se há fragmentação, sem exigir expansão."
+        ]
+      },
+      "cursor": {
+        "scene_id": "cap025_scene01",
+        "title": "A estrada não exigia respostas",
+        "fictional_date": "24 de Brotar de 843",
+        "local_time": "14:15",
+        "location": "Saída pública junto ao canal, Três Moinhos, Valemir, Ildara",
+        "protagonist_state": "Saudável; armadura e anel equipados, armas guardadas; sem pouso, sem encontro com Barek, sem missão, sem partida.",
+        "next_scene_not_started": true
+      },
+      "menu": {
+        "status": "PROPOSTA_NAO_SELECIONADA",
+        "selected": null,
+        "free_action": true,
+        "options": [
+          {
+            "id": "orvald",
+            "intent": "Retomar a ligação com Orvald e combinar a chave/reserva",
+            "gain": "Preservar vínculos e resolver hospedagem",
+            "risk": "Tempo de viagem e disponibilidade do transporte incertos",
+            "consequence": "Rumo de retorno, sem compromisso de longo prazo"
+          },
+          {
+            "id": "oficios",
+            "intent": "Permanecer para conhecer ofícios e estudar artes locais permitidas",
+            "gain": "Aprendizado e contatos",
+            "risk": "Acesso e interesse dos artífices não garantidos",
+            "consequence": "Vida local e exploração técnica"
+          },
+          {
+            "id": "horizonte",
+            "intent": "Consultar caminhos públicos para conhecer outro povoado",
+            "gain": "Exploração e novas culturas",
+            "risk": "Rotas e condições ainda precisam ser verificadas",
+            "consequence": "Possível nova viagem após escolha"
+          },
+          {
+            "id": "musica",
+            "intent": "Explorar oportunidades musicais e convivência",
+            "gain": "Vínculos e experiências artísticas",
+            "risk": "Convites e renda incertos",
+            "consequence": "Possível colaboração sem contrato automático"
+          }
+        ],
+        "basis_sha256": "550bc19c15244ae9db00c48c6e0cfae89160afa796f2e3a4a6b908936295669e"
+      },
+      "characters": 24
+    }
+  },
+  "adversarial_probes": [
+    {
+      "name": "HEAD obsoleto",
+      "blocked": true,
+      "expected_block": true,
+      "error": "HEAD mudou; recupere estado e reavalie, nunca reaplique às cegas",
+      "match": true
+    },
+    {
+      "name": "Pessoa removida da lista atual",
+      "blocked": true,
+      "expected_block": true,
+      "error": "Personagem anterior omitido",
+      "match": true
+    },
+    {
+      "name": "Conhecimento anterior removido",
+      "blocked": true,
+      "expected_block": true,
+      "error": "Histórico cumulativo reescrito: new_knowledge",
+      "match": true
+    },
+    {
+      "name": "Pendência de arco apagada sem registro",
+      "blocked": true,
+      "expected_block": true,
+      "error": "Pendência removida sem registro de resolução",
+      "match": true
+    },
+    {
+      "name": "Hash inventário base alterado",
+      "blocked": true,
+      "expected_block": true,
+      "error": "Base de inventário perdida",
+      "match": true
+    },
+    {
+      "name": "Auditoria 1.6 ausente",
+      "blocked": true,
+      "expected_block": true,
+      "error": "Revisão 1.6 ausente",
+      "match": true
+    },
+    {
+      "name": "Fronteira de dia ausente",
+      "blocked": true,
+      "expected_block": true,
+      "error": "Última fatia não corresponde ao dia final",
+      "match": true
+    },
+    {
+      "name": "Promoção indevida",
+      "blocked": true,
+      "expected_block": true,
+      "error": "Promoção canônica proibida",
+      "match": true
+    },
+    {
+      "name": "Escolha de menu inexistente",
+      "blocked": true,
+      "expected_block": true,
+      "error": "Escolha não pertence ao menu vigente",
+      "match": true
+    },
+    {
+      "name": "Inventário corrente esvaziado mantendo hash base",
+      "blocked": false,
+      "expected_block": true,
+      "error": null,
+      "match": false
+    },
+    {
+      "name": "Saldo fictício exato",
+      "blocked": false,
+      "expected_block": true,
+      "error": null,
+      "match": false
+    },
+    {
+      "name": "Espadas/equipamento preferido removidos",
+      "blocked": false,
+      "expected_block": true,
+      "error": null,
+      "match": false
+    },
+    {
+      "name": "Teurgia dominada sem foco",
+      "blocked": false,
+      "expected_block": true,
+      "error": null,
+      "match": false
+    },
+    {
+      "name": "Locais visitados apagados",
+      "blocked": false,
+      "expected_block": true,
+      "error": null,
+      "match": false
+    },
+    {
+      "name": "Eventos antigos apagados",
+      "blocked": false,
+      "expected_block": true,
+      "error": null,
+      "match": false
+    },
+    {
+      "name": "Pendências operacionais apagadas",
+      "blocked": false,
+      "expected_block": true,
+      "error": null,
+      "match": false
+    },
+    {
+      "name": "NPC mantém nome mas troca identidade",
+      "blocked": false,
+      "expected_block": true,
+      "error": null,
+      "match": false
+    },
+    {
+      "name": "Autorização inventada mas recibo formalmente válido",
+      "blocked": true,
+      "expected_block": true,
+      "error": "Continuação requer a mesma autorização literal",
+      "match": true
+    },
+    {
+      "name": "Revisão vazia de conteúdo, mas campos não vazios",
+      "blocked": false,
+      "expected_block": true,
+      "error": null,
+      "match": false
+    },
+    {
+      "name": "Nerf explicitamente assinalado e autoatestação",
+      "blocked": false,
+      "expected_block": true,
+      "error": null,
+      "match": false
+    },
+    {
+      "name": "Continuação sem literal autorizado",
+      "blocked": true,
+      "expected_block": true,
+      "error": "Continuação sem intenção autorizada",
+      "match": true
+    }
+  ],
+  "blocked": 11,
+  "accepted_risk": 10,
+  "note": "Testes sintéticos. Verificação estrutural não é auditoria semântica; mutações aceitas são lacunas, não fatos da campanha. Prosa e escolhas exclusivamente experimentais. Nenhum arquivo de produção modificado."
+}
