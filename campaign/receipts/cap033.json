@@ -1,0 +1,70 @@
+{
+  "runtime_request_sha256": "1d7d31560da90605229a758e0b2afdb1df729651538bda442b836f50b23a98f2",
+  "runtime_preparation_record_sha256": "15425b5af43112dc94cd842af7cbc49b402bc7d235b44fe90767e42cae3e83f7",
+  "runtime_execution": {
+    "preparation_sha256": "14ee77b6dbf6510881f2422ebb61c0e7573011a395853644ccf99580d31e5c0c",
+    "request_sha256": "1d7d31560da90605229a758e0b2afdb1df729651538bda442b836f50b23a98f2",
+    "preparation_record_sha256": "15425b5af43112dc94cd842af7cbc49b402bc7d235b44fe90767e42cae3e83f7",
+    "validated_steps": [
+      "recover",
+      "verify",
+      "intent",
+      "context",
+      "world",
+      "characters",
+      "arcane",
+      "conflict",
+      "adventure",
+      "editorial",
+      "prepare",
+      "generate_operator",
+      "audit",
+      "validate"
+    ],
+    "semantic_review": "OPERATOR_ATTESTATION_NOT_INDEPENDENT",
+    "prose_sha256": "54b258f3f33a0db9d27a942037614b3c1a14910ccf3a64bda504141640bcbb0f"
+  },
+  "status": "VALIDATED_FOR_GIT_COMMIT",
+  "chapter": "cap033",
+  "submission_sha256": "648aebd86b6e98f64e95fb850445a44146fab28d4d89fcf016c2bc1510f2c86a",
+  "previous_head_sha256": "144dbc5cf034fa6f9dcb2c06d4c28a2c663b7e48c034ae23d7bc349730f8c8f6",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "canon_advanced": false,
+  "files": {
+    "classification": "DRAFT_NON_CANON",
+    "chapter": "cap033",
+    "last_scene": {
+      "scene_id": "cap033_scene08",
+      "title": "A próxima paisagem",
+      "fictional_date": "28 de Brotar de 843",
+      "local_time": "11:30",
+      "location": "Abrigo do mapa público, Praça das Comportas, Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Funcional, ombro menos dolorido, descansado, alimentado e hidratado. Ovo sob cuidado voluntário no Berço do Alvorecer externo, agora disfarçado como mochila comum com cobertura removível, circulação preservada e acompanhamento privado contínuo nos Olhos do Criador; sinais térmicos presentes, nenhum aviso de falha observado, sem eclosão, nome ou sexo. Refúgio recolhido. Relato limitado e verdadeiro das condições de acesso e danos encaminhado ao encarregado; avaliação futura sem data. Talia consultada, rotas comparadas, nenhum destino ou transporte contratado; decisão pendente.",
+      "next_scene_not_started": true
+    },
+    "next_choice": null,
+    "prose": {
+      "path": "campaign/drafts/CAP033_RASCUNHO.md",
+      "sha256": "54b258f3f33a0db9d27a942037614b3c1a14910ccf3a64bda504141640bcbb0f"
+    },
+    "continuity": {
+      "path": "campaign/drafts/CAP033_CONTINUIDADE.json",
+      "sha256": "d7955eca74c0c707567db6c5e23154e14634b5807b6cc255fcbd4c61e581b029"
+    },
+    "menu": {
+      "path": "campaign/drafts/ESCOLHAS_CAP033.json",
+      "sha256": "6929de520953b40107c24c15682229de86201c3f3519adb42c4dc9442275babb"
+    },
+    "index": {
+      "path": "campaign/drafts/INDICE_CAP033.json",
+      "sha256": "afdd9cc5ca9db0de7a1c2e246962db545899d91797fbfdf859a74f4d7868a1e1"
+    }
+  },
+  "verification": {
+    "status": "VERIFIED",
+    "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+    "chapter": "cap033",
+    "revision": 1,
+    "drafts": 32
+  }
+}

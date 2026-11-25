@@ -1,0 +1,36 @@
+{
+  "status": "PROPOSTA_NAO_SELECIONADA",
+  "selected": null,
+  "free_action": true,
+  "options": [
+    {
+      "id": "rumo_poco_gansa",
+      "intent": "Organizar e iniciar a viagem a Poço da Gansa, confirmar caminho e condições de transporte, buscar comércio, provisões e informações de itinerários maiores, mantendo o berço discreto e pausas de cuidado.",
+      "gain": "Ampliar rede de contatos, comércio e possibilidades de estudo.",
+      "risk": "Movimento de viajantes e condições de transporte variáveis, informações incompletas.",
+      "consequence": "Nova etapa regional com oportunidades comerciais e sociais, sem garantia de especialista."
+    },
+    {
+      "id": "rumo_vale_salgueiro",
+      "intent": "Organizar e iniciar a viagem ao Vale do Salgueiro, verificar trilhas e pousos, conhecer a natureza local, estudar plantas e procurar condições tranquilas para cuidado e descanso.",
+      "gain": "Exploração de bosques, ecologia e ritmo de viagem mais tranquilo.",
+      "risk": "Trilhas rurais, disponibilidade incerta de serviços e fauna.",
+      "consequence": "Aventura regional e rotina de cuidado em ambiente natural, conforme condições encontradas."
+    },
+    {
+      "id": "rumo_pedra_salgada",
+      "intent": "Organizar e iniciar viagem a Pedra Salgada, verificar rota, suprimentos e pousos, conhecer técnicas de sal e água e apurar o relato de procura de suprimentos sem assumir obrigação de resolver problemas.",
+      "gain": "Oportunidades de engenharia, comércio e investigação de situação local.",
+      "risk": "Possível dificuldade de água, informações não verificadas e necessidades de cuidado.",
+      "consequence": "Nova localidade e possibilidades de auxílio ou estudo conforme escolhas reais."
+    },
+    {
+      "id": "horizonte_novacria",
+      "intent": "Investigar itinerários para Novácria e Lumestra, comparar passagem por Orvald e entrepostos maiores, organizar provisões, repouso e cuidados, iniciar a primeira etapa regional apenas se rota e condições forem confirmadas.",
+      "gain": "Aproximar-se de centros de conhecimento, oficinas e línguas arcanas.",
+      "risk": "Viagem longa, custos e acesso acadêmico não confirmados, logística de cuidado.",
+      "consequence": "Planejamento de horizonte maior e primeira etapa viável, sem chegada ou vaga garantidas."
+    }
+  ],
+  "basis_sha256": "54b258f3f33a0db9d27a942037614b3c1a14910ccf3a64bda504141640bcbb0f"
+}

@@ -38,7 +38,8 @@
     "cap029",
     "cap030",
     "cap031",
-    "cap032"
+    "cap032",
+    "cap033"
   ],
   "canonical": {
     "checkpoint": {
@@ -278,32 +279,32 @@
   },
   "resume_cursor": {
     "classification": "DRAFT_NON_CANON",
-    "chapter": "cap032",
+    "chapter": "cap033",
     "last_scene": {
-      "scene_id": "cap032_scene12",
-      "title": "O tesouro que respira",
-      "fictional_date": "27 de Brotar de 843",
-      "local_time": "15:40",
-      "location": "Recanto da saída independente, encosta acima da antiga levada, Três Moinhos, Valemir, Ildara",
-      "protagonist_state": "Funcional, ombro menos dolorido após descanso, alimentado e hidratado; seis áreas exploradas e expedição concluída com saída independente percorrida. Aceitou voluntariamente o legado de Vaeloryn; ovo vivo sob cuidado de Elion, em Berço do Alvorecer portátil independente, fora da mochila dimensional, apoiado em base firme; condições próximas às observadas no ninho, movimento e sinal térmico presentes após transferência, rota e saída. Não eclodiu, sexo, nome, data e necessidades individuais incertos; nenhuma lealdade compulsória. Ninho vazio ativo, fontes e peças antigas mantidas no lugar, arquivos copiados; refúgio recolhido, equipamentos preservados. Relato ao encarregado e destino regional pendentes.",
+      "scene_id": "cap033_scene08",
+      "title": "A próxima paisagem",
+      "fictional_date": "28 de Brotar de 843",
+      "local_time": "11:30",
+      "location": "Abrigo do mapa público, Praça das Comportas, Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Funcional, ombro menos dolorido, descansado, alimentado e hidratado. Ovo sob cuidado voluntário no Berço do Alvorecer externo, agora disfarçado como mochila comum com cobertura removível, circulação preservada e acompanhamento privado contínuo nos Olhos do Criador; sinais térmicos presentes, nenhum aviso de falha observado, sem eclosão, nome ou sexo. Refúgio recolhido. Relato limitado e verdadeiro das condições de acesso e danos encaminhado ao encarregado; avaliação futura sem data. Talia consultada, rotas comparadas, nenhum destino ou transporte contratado; decisão pendente.",
       "next_scene_not_started": true
     },
     "next_choice": null,
     "prose": {
-      "path": "campaign/drafts/CAP032_RASCUNHO.md",
-      "sha256": "34b8a778ebf866bab395b94bfe6dde5b2ace286bb16da00c80eeb21097d229ca"
+      "path": "campaign/drafts/CAP033_RASCUNHO.md",
+      "sha256": "54b258f3f33a0db9d27a942037614b3c1a14910ccf3a64bda504141640bcbb0f"
     },
     "continuity": {
-      "path": "campaign/drafts/CAP032_CONTINUIDADE.json",
-      "sha256": "ebc1465543630d75c5cf334dfb259c1ddffd49a7c0ab962e2fd67d38392414ed"
+      "path": "campaign/drafts/CAP033_CONTINUIDADE.json",
+      "sha256": "d7955eca74c0c707567db6c5e23154e14634b5807b6cc255fcbd4c61e581b029"
     },
     "menu": {
-      "path": "campaign/drafts/ESCOLHAS_CAP032.json",
-      "sha256": "572059228037e036685aab6dd06d9aa39c90c6e6f71693618589829da35615de"
+      "path": "campaign/drafts/ESCOLHAS_CAP033.json",
+      "sha256": "6929de520953b40107c24c15682229de86201c3f3519adb42c4dc9442275babb"
     },
     "index": {
-      "path": "campaign/drafts/INDICE_CAP032.json",
-      "sha256": "1e67c5587cf72eb070fed1455c9cef5dcd3730020b28341b85e384160bf991bc"
+      "path": "campaign/drafts/INDICE_CAP033.json",
+      "sha256": "afdd9cc5ca9db0de7a1c2e246962db545899d91797fbfdf859a74f4d7868a1e1"
     }
   },
   "migration": {
@@ -315,7 +316,7 @@
   },
   "wiki_policy": "frozen unless explicit request",
   "autosave": "submission-triggered; no spontaneous chat access",
-  "previous_head_sha256": "74c30513715f7f4612e3555a1ab58fcac520d523ec8be5558b1834fe6d16c78d",
+  "previous_head_sha256": "144dbc5cf034fa6f9dcb2c06d4c28a2c663b7e48c034ae23d7bc349730f8c8f6",
   "editorial_activation": {
     "chapter_after": "cap024",
     "first_complete_day": 9,
@@ -347,5 +348,5 @@
     "previous_head_sha256": "084d6f7876efc896042476e0014bc05cba2086d4037c51d2468986b7b622892c",
     "canon_advanced": false
   },
-  "head_sha256": "144dbc5cf034fa6f9dcb2c06d4c28a2c663b7e48c034ae23d7bc349730f8c8f6"
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053"
 }
