@@ -1,0 +1,30 @@
+{
+  "request": {
+    "schema": "eidoryn/round-request/1.0",
+    "chapter": "cap025",
+    "expected_head_sha256": "HEAD vigente",
+    "choice": {
+      "literal": "mensagem real",
+      "source": "captura de operador real",
+      "receipt_type": "OPERATOR_CAPTURE_ONLY",
+      "menu_sha256": "menu vigente",
+      "option": "free",
+      "intent": "mensagem real"
+    }
+  },
+  "audit_runtime": {
+    "preparation_sha256": "hash calculado",
+    "review_steps": [
+      "generate_operator",
+      "audit",
+      "validate"
+    ],
+    "facts": [],
+    "moves": [],
+    "economy_links": [],
+    "world_links": [],
+    "agenda_actions": [],
+    "domain_actions": []
+  },
+  "note": "Exemplo estrutural, listas vazias só quando nenhuma mudança correspondente. Consultar operação 1.6.2."
+}

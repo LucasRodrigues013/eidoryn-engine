@@ -5,8 +5,16 @@ from .world import propose
 from copy import deepcopy
 import re
 
-def prepare(state, *, intent, location, storylets, recent=(), limit=4, opponent_plans=None):
-    nonempty(intent);require(state['mode']=='synthetic','Campanha oficial bloqueada');require(location in state['locations'],'Local inexistente');require(type(limit) is int and 1<=limit<=12,'Limite inválido')
+def prepare(state, **kwargs):
+    require(state['mode']=='synthetic','Campanha oficial bloqueada')
+    return _prepare(state,**kwargs)
+
+def prepare_campaign_projection(state, **kwargs):
+    require(state['mode']=='campaign_projection' and not kwargs.get('opponent_plans'),'Projeção oficial somente leitura')
+    return _prepare(state,**kwargs)
+
+def _prepare(state, *, intent, location, storylets, recent=(), limit=4, opponent_plans=None):
+    nonempty(intent);require(location in state['locations'],'Local inexistente');require(type(limit) is int and 1<=limit<=12,'Limite inválido')
     require(state['actors'].get('player',{}).get('location')==location,'Local diverge do protagonista')
     require(isinstance(recent,(list,tuple)) and all(isinstance(x,str) for x in recent),'Histórico de gêneros inválido')
     candidates=[];seen=set();intent_tokens=set(re.findall(r'\w+',intent.casefold()))

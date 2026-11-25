@@ -4,6 +4,12 @@ on:
     branches: [main]
     paths:
       - 'campaign/inbox/**'
+      - 'campaign/requests/**'
+      - 'campaign/preparations/**'
+      - 'campaign/editorial/**'
+      - 'AGENTS.md'
+      - 'docs/operations/**'
+      - 'schemas/**'
       - 'campaign/current/**'
       - 'campaign/current/HEAD.json'
       - 'src/eidoryn/**'
@@ -33,11 +39,11 @@ jobs:
           python -m unittest discover -s tests_v5 -q
       - name: Aplicar entradas pendentes e validar
         run: |
-          python -m eidoryn.github_store process
+          python -m eidoryn.runtime process
           python -m eidoryn.github_store verify
       - name: Publicar transação Git (sem force push)
         run: |
-          git add -- campaign/current/HEAD.json campaign/current/RESUME.json campaign/drafts campaign/receipts
+          git add -- campaign/current/HEAD.json campaign/current/RESUME.json campaign/drafts campaign/receipts campaign/preparations
           if git diff --cached --quiet; then echo 'Nenhuma entrada pendente'; exit 0; fi
           git config user.name 'eidoryn-autosave[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
