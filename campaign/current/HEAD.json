@@ -30,7 +30,8 @@
     "cap021",
     "cap022",
     "cap023",
-    "cap024"
+    "cap024",
+    "cap025"
   ],
   "canonical": {
     "checkpoint": {
@@ -270,32 +271,32 @@
   },
   "resume_cursor": {
     "classification": "DRAFT_NON_CANON",
-    "chapter": "cap024",
+    "chapter": "cap025",
     "last_scene": {
-      "scene_id": "cap024_scene04",
-      "title": "O povoado das três rodas",
+      "scene_id": "cap025_scene05",
+      "title": "A Roda Serena",
       "fictional_date": "24 de Brotar de 843",
-      "local_time": "12:30",
-      "location": "Quadro público de indicações, entrada, Povoado de Três Moinhos, Valemir, Ildara",
-      "protagonist_state": "Saudável, Armadura da Vontade e anel equipados; espadas guardadas; chegada confirmada, mapa pessoal atualizado; sem hospedagem contratada, sem encontro com Barek; aviso de Isera não confirmado; marca em aberto.",
+      "local_time": "15:25",
+      "location": "Salão da Roda Serena, Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Saudável, Armadura da Vontade e anel evoluído equipados, espadas e equipamento consigo; Barek encontrado, marca sem identificação; pouso comum gratuito autorizado por uma noite na Roda Serena, sem pagamento; aviso ainda não confirmado.",
       "next_scene_not_started": true
     },
     "next_choice": null,
-    "index": {
-      "path": "campaign/drafts/INDICE_CAP024_DIA8.json",
-      "sha256": "73b1f854014ec596624ffc930d99162ba476978e7febe2be4e1c285cb3319847"
+    "prose": {
+      "path": "campaign/drafts/CAP025_RASCUNHO.md",
+      "sha256": "3a2006adcb626b3bb77cf82926248117883d54ff8ce0d7f303e94d29383ddcf6"
     },
     "continuity": {
-      "path": "campaign/drafts/CAP024_CONTINUIDADE.json",
-      "sha256": "7c9e4469c6c9ed50f02f7caf66991693c80101b1e7a6074b2a918944a8f66f75"
+      "path": "campaign/drafts/CAP025_CONTINUIDADE.json",
+      "sha256": "d4c3bc908a0b9a6c297427c239eb15a337ed8e3b3415dcb208587f38a3ec664f"
     },
     "menu": {
-      "path": "campaign/drafts/ESCOLHAS_CAP024_DIA8.json",
-      "sha256": "8ed325574f89cba0ff7482e9b419c6eb91340124897aa8f329b87b824038b61f"
+      "path": "campaign/drafts/ESCOLHAS_CAP025.json",
+      "sha256": "4493aa2f90faf487693b9b1c3e0f8305cbf76015e912e186fa42f23394fa27dd"
     },
-    "prose": {
-      "path": "campaign/drafts/CAP024_RASCUNHO.md",
-      "sha256": "c9ff79e8140b1a8a93e53325af8dc907697151fb6c57ce9b818d9ded420ae750"
+    "index": {
+      "path": "campaign/drafts/INDICE_CAP025.json",
+      "sha256": "db0551faa04d338855968746bf7425902a31c706186b185d9f471de68884b26e"
     }
   },
   "migration": {
@@ -307,7 +308,7 @@
   },
   "wiki_policy": "frozen unless explicit request",
   "autosave": "submission-triggered; no spontaneous chat access",
-  "previous_head_sha256": "dc764ff0b702b77e7143351f33f46a82be237f86fa6a90366a387f929d5be76d",
+  "previous_head_sha256": "f6ae6179404ee75b2345b1ffed90933139808597361edc7c990b919bcbe7d48f",
   "editorial_activation": {
     "chapter_after": "cap024",
     "first_complete_day": 9,
@@ -326,5 +327,5 @@
     "chapter_after": "cap024",
     "canon_advanced": false
   },
-  "head_sha256": "f6ae6179404ee75b2345b1ffed90933139808597361edc7c990b919bcbe7d48f"
+  "head_sha256": "2e943ff9ce1211ef784446fe00fcee35e1cae56f2292ea3fcc74fa9dc2f353c7"
 }

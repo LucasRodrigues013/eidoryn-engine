@@ -1,0 +1,70 @@
+{
+  "runtime_request_sha256": "bd0c5bdc862c09322bd5d72a6366a51c489cd410633431dee921bc7a70650103",
+  "runtime_preparation_record_sha256": "9a9cdc8b38babe6af57e113fb5319deb351a68494d0b379a98e7f5455b6c0fc1",
+  "runtime_execution": {
+    "preparation_sha256": "37d3b65e5afe7aa89a9f6e7dbeaada4347196f30d1b62c73c6e9794dbc78b3d5",
+    "request_sha256": "bd0c5bdc862c09322bd5d72a6366a51c489cd410633431dee921bc7a70650103",
+    "preparation_record_sha256": "9a9cdc8b38babe6af57e113fb5319deb351a68494d0b379a98e7f5455b6c0fc1",
+    "validated_steps": [
+      "recover",
+      "verify",
+      "intent",
+      "context",
+      "world",
+      "characters",
+      "arcane",
+      "conflict",
+      "adventure",
+      "editorial",
+      "prepare",
+      "generate_operator",
+      "audit",
+      "validate"
+    ],
+    "semantic_review": "OPERATOR_ATTESTATION_NOT_INDEPENDENT",
+    "prose_sha256": "3a2006adcb626b3bb77cf82926248117883d54ff8ce0d7f303e94d29383ddcf6"
+  },
+  "status": "VALIDATED_FOR_GIT_COMMIT",
+  "chapter": "cap025",
+  "submission_sha256": "92fd67d340edde76d58e872aaddab9ba5b8f2c7be8d23dd4e71b8bf0b87d9e60",
+  "previous_head_sha256": "f6ae6179404ee75b2345b1ffed90933139808597361edc7c990b919bcbe7d48f",
+  "head_sha256": "2e943ff9ce1211ef784446fe00fcee35e1cae56f2292ea3fcc74fa9dc2f353c7",
+  "canon_advanced": false,
+  "files": {
+    "classification": "DRAFT_NON_CANON",
+    "chapter": "cap025",
+    "last_scene": {
+      "scene_id": "cap025_scene05",
+      "title": "A Roda Serena",
+      "fictional_date": "24 de Brotar de 843",
+      "local_time": "15:25",
+      "location": "Salão da Roda Serena, Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Saudável, Armadura da Vontade e anel evoluído equipados, espadas e equipamento consigo; Barek encontrado, marca sem identificação; pouso comum gratuito autorizado por uma noite na Roda Serena, sem pagamento; aviso ainda não confirmado.",
+      "next_scene_not_started": true
+    },
+    "next_choice": null,
+    "prose": {
+      "path": "campaign/drafts/CAP025_RASCUNHO.md",
+      "sha256": "3a2006adcb626b3bb77cf82926248117883d54ff8ce0d7f303e94d29383ddcf6"
+    },
+    "continuity": {
+      "path": "campaign/drafts/CAP025_CONTINUIDADE.json",
+      "sha256": "d4c3bc908a0b9a6c297427c239eb15a337ed8e3b3415dcb208587f38a3ec664f"
+    },
+    "menu": {
+      "path": "campaign/drafts/ESCOLHAS_CAP025.json",
+      "sha256": "4493aa2f90faf487693b9b1c3e0f8305cbf76015e912e186fa42f23394fa27dd"
+    },
+    "index": {
+      "path": "campaign/drafts/INDICE_CAP025.json",
+      "sha256": "db0551faa04d338855968746bf7425902a31c706186b185d9f471de68884b26e"
+    }
+  },
+  "verification": {
+    "status": "VERIFIED",
+    "head_sha256": "2e943ff9ce1211ef784446fe00fcee35e1cae56f2292ea3fcc74fa9dc2f353c7",
+    "chapter": "cap025",
+    "revision": 1,
+    "drafts": 24
+  }
+}

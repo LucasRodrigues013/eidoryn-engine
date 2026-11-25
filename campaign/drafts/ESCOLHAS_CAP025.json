@@ -1,0 +1,36 @@
+{
+  "status": "PROPOSTA_NAO_SELECIONADA",
+  "selected": null,
+  "free_action": true,
+  "options": [
+    {
+      "id": "registros",
+      "intent": "Procurar o responsável pelas comunicações e verificar se o aviso de Isera chegou.",
+      "gain": "Esclarecer a situação do posto e a solicitação de artífice.",
+      "risk": "O responsável pode estar ocupado ou a mensagem não ser identificável.",
+      "consequence": "Possível avanço documental sem aceitar missão ou atribuir culpa."
+    },
+    {
+      "id": "engenhos",
+      "intent": "Explorar as áreas públicas dos engenhos e solicitar demonstrações autorizadas.",
+      "gain": "Aprender engenharia arcana e testar o potencial analítico do anel.",
+      "risk": "Acesso e tempo dos artífices podem ser limitados.",
+      "consequence": "Conhecimento técnico para futuras invenções, sem apropriar-se de materiais."
+    },
+    {
+      "id": "convivio",
+      "intent": "Conhecer o salão da Roda Serena, conversar com viajantes e moradores e procurar oportunidades culturais ou musicais.",
+      "gain": "Compreender a vida local e iniciar vínculos espontâneos.",
+      "risk": "Conversas podem não render contatos duradouros nem informações úteis.",
+      "consequence": "Possíveis relações sociais e conhecimento cotidiano, sem compromisso automático."
+    },
+    {
+      "id": "margens",
+      "intent": "Percorrer as margens públicas e os arredores próximos, observar natureza e vias de acesso, retornando à Roda Serena.",
+      "gain": "Ampliar cartografia, conhecer paisagens e possíveis rotas futuras.",
+      "risk": "Trechos úmidos ou pouco conhecidos podem limitar a exploração.",
+      "consequence": "Novas referências geográficas e descobertas, sem partir em expedição ou abandonar o pouso."
+    }
+  ],
+  "basis_sha256": "3a2006adcb626b3bb77cf82926248117883d54ff8ce0d7f303e94d29383ddcf6"
+}
