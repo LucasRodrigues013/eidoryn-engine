@@ -1,0 +1,13 @@
+{
+  "schema": "eidoryn/round-request/1.0",
+  "chapter": "cap033",
+  "expected_head_sha256": "144dbc5cf034fa6f9dcb2c06d4c28a2c663b7e48c034ae23d7bc349730f8c8f6",
+  "choice": {
+    "literal": "## **IV — Novos horizontes**\n\nvamos nessa ação, mas elion tambem precisava pensar em como nao revelar que estava com um ovo de dragão, alguma forma de esconder ele, como uma mochila, sincronizar os dados da incubadora com o ocolus para acompanhar e ter as notificações, e procurar enquanto isso um lugar tranquilo, fazendo primeira a opção&#x20;\n\n## **II — O primeiro lar de dois viajantes**\n\n.",
+    "source": "Mensagem real do jogador nesta conversa; ação livre composta, opção II antes de IV, com adaptação discreta e sincronização de dados; captura por operador.",
+    "receipt_type": "OPERATOR_CAPTURE_ONLY",
+    "menu_sha256": "572059228037e036685aab6dd06d9aa39c90c6e6f71693618589829da35615de",
+    "option": "free",
+    "intent": "## **IV — Novos horizontes**\n\nvamos nessa ação, mas elion tambem precisava pensar em como nao revelar que estava com um ovo de dragão, alguma forma de esconder ele, como uma mochila, sincronizar os dados da incubadora com o ocolus para acompanhar e ter as notificações, e procurar enquanto isso um lugar tranquilo, fazendo primeira a opção&#x20;\n\n## **II — O primeiro lar de dois viajantes**\n\n."
+  }
+}
