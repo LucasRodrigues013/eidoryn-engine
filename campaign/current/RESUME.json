@@ -1,6 +1,6 @@
 {
   "schema": "eidoryn/github-resume/1.0",
-  "head_sha256": "dc764ff0b702b77e7143351f33f46a82be237f86fa6a90366a387f929d5be76d",
+  "head_sha256": "63b38bed839e93b15eb4b32f773f2374c610e88de15125b63ead2d4bc0627853",
   "authority": "github:LucasRodrigues013/eidoryn-engine@main",
   "canonical_revision": 1,
   "last_confirmed": "cap001",
@@ -2256,7 +2256,7 @@
     "previous_inventory_sha256": "61861b6e9eb3fe99558c614e54cd5bfece99a0dfaa652bd9041bbf82847a28a2"
   },
   "editorial": {
-    "version": "1.6.2",
+    "version": "1.7.0",
     "status": "AUTHOR_APPROVED_PROSPECTIVE_EPIC_AND_CONTINUITY",
     "base_engine": "5.0.0rc3",
     "author_feedback_literal": "Avançou pouco na história, precisamos de mais capítulos, não tão longos e nem tão curtos. Além disso, o design precisa melhorar e ser um padrão igual apresentou antes. Bem feito. Avalie isso, coloque no head pra seguirmos melhorando. Faça isso após isso continue.",
@@ -2299,12 +2299,15 @@
       "Revisar os sete componentes com evidência literal e avaliação individual; bloquear sinal de nerf, exigir revisão da prosa. Registrar escolha, oportunidades alternativas, transformação e consequências sem convergência obrigatória. Evitar prosa negativa explicando regras: mostrá-las em ação e subtexto.",
       "Preparar oito envelopes de aventuras (dungeons, exploração marítima, torneios, batalhas, maravilhamento e grandes acontecimentos) com origem, acesso, geografia, risco, recompensas, perdas possíveis e múltiplas soluções; sete regiões-sombra existentes continuam privadas. Fixar fatos específicos e tesouros antes da revelação; nunca impor encontro ou recompensa. Validar calendário, janela de episódio e data de inventário; não perder campos de continuidade.",
       "Cada rodada real exige solicitação vinculada ao HEAD e menu, preparação calculada e persistida antes da geração, prosa e auditoria vinculadas à mesma escolha, validação e recibo Git. O narrador executa a geração e a revisão semântica; nenhum chat hook ou API de geração é presumido.",
-      "Reutilizar projeções dos motores de domínio sem segundo ledger; evidência para cada conhecimento, evento, local, viagem, economia e ação tipada; agenda e conflitos com recursos e causas; preservar cinco poderes. O runtime impede bypass estrutural, mas não certifica autenticidade de mensagens ou verdade semântica."
+      "Reutilizar projeções dos motores de domínio sem segundo ledger; evidência para cada conhecimento, evento, local, viagem, economia e ação tipada; agenda e conflitos com recursos e causas; preservar cinco poderes. O runtime impede bypass estrutural, mas não certifica autenticidade de mensagens ou verdade semântica.",
+      "Ativar os oito módulos Legendary Fantasy Experience em toda preparação e auditoria. Revisar com aplicabilidade contextual, sem quotas, sem copiar Arifureta. Integrar invenções, presença, combate, dungeons, maravilhamento, payoff, reputação e companheiros ao runtime.",
+      "Promover oportunidades naturais de amizade, convivência, romance adulto e companhia duradoura, sem impor solidão nem grupo obrigatório. NPCs adultas atraentes têm vida, aparência, personalidade, competência, metas e liberdade próprias. Descrever traços corporais relevantes com naturalidade; preservar fontes e idade desconhecida. Intimidade consensual entre adultos em tom não gráfico; decisões românticas materiais exigem autorização e reciprocidade. Nenhuma alteração retrospectiva de Elion ou vínculos.",
+      "Planejar expedições específicas antes da revelação; registrar invenções, feitos, vínculos, reputação e recompensas com evidência. Preservar mundo independente, quatro camadas e cinco horizontes existentes; O Arquiteto do Impossível é eixo opcional, não fato ou título."
     ],
     "current_player_intent": "Viajar sozinho, aprender caminhos, aventurar-se e conhecer o mundo.",
     "review": "Avaliar a cada rodada avanço material, ritmo, legibilidade, continuidade, escolhas não executadas e integridade; ajustes incrementais.",
     "previous_head_sha256": "60d6bc5fc0908493c101a4d5cb24a59020d705f9e384a2f635b93bf39c902a89",
-    "scope": "Integração prospectiva, preservando 1.6.1 e regras anteriores. Não avança campanha nem promove cânone.",
+    "scope": "Extensão editorial e validação prospectiva, mantém integralmente regras 1.6.2 e anteriores; não promove cânone.",
     "last_application": {
       "chapter": "cap024",
       "status": "PROSPECTIVA_SEM_ESCOLHA_NARRATIVA",
@@ -2362,7 +2365,7 @@
         "application": "agência e mundo em transformação"
       }
     ],
-    "previous_direction_version": "1.4",
+    "previous_direction_version": "1.6.2",
     "previous_direction_bytes_sha256": "be3e54f1fcfdcb85ec3ee0c76d34b943ce027a82551d0258925b5612abba8cd1",
     "approval_literal": "Aprovado, aplicar a nova diretriz, avalie, pesquise, aplique, melhore, audite, teste e retorne com a aplicação oque mudou e oque ganhamos",
     "approval_date": "2026-11-25",
@@ -2519,7 +2522,9 @@
     "architecture_path": "campaign/editorial/ARQUITETURA_EPICA_1_6_1.json",
     "continuity_policy": "Recibos de mudança com antes/depois, evidência literal e razão; memórias cumulativas; valores históricos indeterminados permanecem indeterminados; ledger prospectivo; sete revisões com evidência; nerf sinalizado exige revisão do texto, não autoatestado.",
     "world_policy": "Frentes existentes e canais. Revisar frentes pelo tempo ficcional; avanço somente com causa, ator, registro e visibilidade; resultados não automáticos. Horizonte central revisto em cada rodada, sem exigir progresso diário ou missão obrigatória.",
-    "author_feedback_1_6_2": "Implementar Unified Narrative Runtime, consolidar arquitetura, corrigir nove lacunas, recuperar, verificar, preparar, gerar, auditar, liberar e entregar em conjunto."
+    "author_feedback_1_6_2": "Implementar Unified Narrative Runtime, consolidar arquitetura, corrigir nove lacunas, recuperar, verificar, preparar, gerar, auditar, liberar e entregar em conjunto.",
+    "author_feedback_1_7": "gostei da proposta de evolução, vamos fazer ela, e colocar todos os dados bons que mostrou para nossa historia e aproveitar isso. Tambem precisamos deixar a historia com mulheres legais que vao acompanhar lucas, e tambem como um isekai, precisamos destacar personagens, aparencia, beleza, dados corporais e demais detalhes, estamos falando de um fantasia que pode ser narrada em 18+, então precisamos aproveitar nao so tudo que vimos mas isso tambem. Nao de batalhas viver, mas do dia a dia com mulheres bonitas, companheiros incriveis, batalhas impossiveis e aventuras alem da compreensão, e nao quero viver isso sozinho, a ideia e conseguirmos isso ao longo da historia, igual hajime fez e fazer um grande mundo.",
+    "legendary_experience_path": "campaign/editorial/LEGENDARY_EXPERIENCE_1_7.json"
   },
   "power_contract": {
     "policy_version": "4.2.0",
@@ -2733,8 +2738,8 @@
       "sha256": "9d375a6e1948a07b4ec2bc2e15626c8e49491366b7b94f515e0a1f4d91ae2f17"
     },
     "editorial": {
-      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_6_2.json",
-      "sha256": "18943e541c0e1bf803fd2a2ef5a1e4345bfbbd9a14569c16ae5c0099c941dde5"
+      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_7.json",
+      "sha256": "9afa88ad15892d4d63414a0e5dfcbae9f347b69d7b65bc8bd339dea4e129b9ef"
     },
     "editorial_1_4": {
       "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_4.json",
@@ -2822,11 +2827,11 @@
     },
     "runtime_runtime_module": {
       "path": "src/eidoryn/runtime.py",
-      "sha256": "0d59778f47db8915e3360925f576fb21b75123ec5c1ae49f51111c47f7871e41"
+      "sha256": "0a82aceae21d6f7d4af71049999892315e40f066e12f9421091cda2db79bea80"
     },
     "runtime_store_module": {
       "path": "src/eidoryn/github_store.py",
-      "sha256": "739cc4b1e37addadcec9b8a6f323f782c1cd8e757dfd02c1767353870d5c9334"
+      "sha256": "55f07f1d4542e06dd116849931b3c232f22cd8b5ad256bb1b2007ae4458134f1"
     },
     "runtime_editorial_module": {
       "path": "src/eidoryn/excellence.py",
@@ -2878,15 +2883,35 @@
     },
     "runtime_workflow": {
       "path": ".github/workflows/eidoryn-autosave.yml",
-      "sha256": "f22dc496fc5a7f0f26078164843e4d359a0a994e2d493c90aeb45d814147a249"
+      "sha256": "f19b6119963abde4b5afbdd493c95901c26baffc8ebc4712f64fff3a5e808f47"
     },
     "runtime_instructions": {
       "path": "AGENTS.md",
-      "sha256": "089222401600fe7db8b606fd3e507dddff6e8f06d3a90445d1a671cde2171320"
+      "sha256": "6421a3fb44f3a316596f7cd13625d2a663f8b8ea7ae6489d206b19e70550a262"
     },
     "runtime_schema": {
       "path": "schemas/runtime-round.example.json",
       "sha256": "740426060639fab6227ca0d08a7f0de495bf4fae07e18d5955fe5c30b762f148"
+    },
+    "editorial_1_6_2": {
+      "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_6_2.json",
+      "sha256": "18943e541c0e1bf803fd2a2ef5a1e4345bfbbd9a14569c16ae5c0099c941dde5"
+    },
+    "legendary_code": {
+      "path": "src/eidoryn/legendary.py",
+      "sha256": "abe95d078bb9b50fccb39599261466149b9cf364c96b6e270d29758533fd3985"
+    },
+    "legendary_plan": {
+      "path": "campaign/editorial/LEGENDARY_EXPERIENCE_1_7.json",
+      "sha256": "bf1a9d8b7b33206e12d24431cfced69197dbdeb7ebd947c545df55066b00e0db"
+    },
+    "legendary_operations": {
+      "path": "docs/operations/LEGENDARY_EXPERIENCE_1_7.md",
+      "sha256": "0996b90db15d88c85455d703dbf0cce8130d1d57be00172468c5c1156b5d7882"
+    },
+    "legendary_schema": {
+      "path": "schemas/legendary-round.example.json",
+      "sha256": "f427778af72c12236b9e9196bec08e28a793e27177de1c9ca87d0b38a2524a1e"
     }
   },
   "storage_rule": "GitHub only; snapshot narrado não ratifica cânone. Não execute menu sem escolha.",
@@ -6305,5 +6330,1424 @@
     "preparation_path": "campaign/preparations/",
     "generation": "OPERATOR_ONLY",
     "mandatory_preparation": true
+  },
+  "legendary": {
+    "policy": {
+      "schema": "eidoryn/legendary-experience/1.0",
+      "version": "1.7.0",
+      "title": "Legendary Fantasy Experience — A Era das Grandes Realizações",
+      "classification": "APPROVED_EDITORIAL_DIRECTION_NOT_NARRATED_FACT",
+      "inspiration": {
+        "work": "Arifureta: From Commonplace to World's Strongest",
+        "application": "Técnicas de gênero: invenção, labirinto com identidade e recompensa, contraste de competência, companheiros, consequência e payoff. Não copiar personagens, arsenal, cenas, cosmologia, sete labirintos ou personalidade."
+      },
+      "modules": {
+        "creation_innovation": {
+          "goal": "CREATION: inventividade, engenharia e repertório acumulado, sem nerfs.",
+          "direction": "Mostrar função, aparência, originalidade, uso e efeitos reais; distinguir ideia, protótipo e criação realizada. Conhecimento expande ideias, nunca custo artificial.",
+          "examples": [
+            "Armadura da Vontade e arsenal negro/dourado preservados",
+            "oficina viajante",
+            "embarcações e veículos arcanos",
+            "instrumentos musicais únicos",
+            "infraestrutura e cidade livre"
+          ]
+        },
+        "epic_combat": {
+          "goal": "Batalhas legíveis, espetaculares, inteligência tática e vitória legítima.",
+          "direction": "Estabelecer espaço, objetivo, capacidades e risco; variar escala, iniciativa, clímax e aftermath humano. Não inflar inimigos ou fabricar imunidade; vitória simples e feliz possível.",
+          "examples": [
+            "proteção simultânea de pessoas",
+            "duelo de técnicas",
+            "batalha regional",
+            "criatura colossal"
+          ]
+        },
+        "legendary_presence": {
+          "goal": "Aura por contraste, postura, humor, convicção e competência.",
+          "direction": "Mostrar reações individuais, silêncio, gestos e impacto; sem pontos de aura, obediência automática, sexto poder ou humilhação repetitiva.",
+          "examples": [
+            "autoridade sem título",
+            "inventor diante de mestres",
+            "música, proteção e coragem",
+            "contraste cotidiano/espetáculo"
+          ]
+        },
+        "dungeon_discovery": {
+          "goal": "Expedições com identidade, história ambiental, múltiplas soluções e recompensas.",
+          "direction": "Fixar origem, geografia, atores, acesso, conteúdo, custódia e consequências antes da revelação; explorar com princípio, desenvolvimento e desfecho, não menu a cada sala.",
+          "examples": [
+            "forja de Dravun",
+            "observatório de Asterfall",
+            "ruínas marítimas de Caldria",
+            "câmaras do Colosso da Raiz",
+            "registros de Namar"
+          ]
+        },
+        "wonder_fantasy": {
+          "goal": "Maravilhamento não reduzido à luta: paisagens, cidades, espécies, culturas e fenômenos.",
+          "direction": "Escolher imagens sensoriais específicas, escala e emoção; permitir respirar e viver a beleza. Não explicar toda magia imediatamente.",
+          "examples": [
+            "auroras arcanas",
+            "arquitetura impossível",
+            "vida marítima e dracônica",
+            "festas e artes"
+          ]
+        },
+        "narrative_payoff": {
+          "goal": "Preparações antigas e descobertas recompensadas de forma causal.",
+          "direction": "Guardar promessas e referências; recuperar quando pertinente, combinar conhecimentos; não convergir tudo à Sexta Lei nem adiar toda recompensa.",
+          "examples": [
+            "observação local torna-se invenção futura",
+            "relíquia esclarece história regional",
+            "favor lembrado",
+            "conclusão satisfatória independente"
+          ]
+        },
+        "legend_reputation": {
+          "goal": "Fama e reconhecimento por testemunhas, relatos, ações e impactos.",
+          "direction": "Rumores percorrem rotas e tempo; pessoas reagem de forma diversa, títulos não surgem automaticamente nem tornam Elion onipresente.",
+          "examples": [
+            "convite de artífice",
+            "celebração local",
+            "rivalidade profissional",
+            "reconhecimento em outra cidade com canal comprovado"
+          ]
+        },
+        "companion_development": {
+          "goal": "Companhia, amizades, mulheres adultas marcantes, romance consensual, vida cotidiana e jornadas coletivas.",
+          "direction": "Personagens com corpo, aparência, presença, voz, profissão, metas e limites próprios. Convites e reciprocidade reais; sem recrutamento automático, posse, afeto por pontuação ou romance obrigatório. Alternar aventuras, humor, refeições, música, cuidado, conversas, repouso, saudade e convivência.",
+          "examples": [
+            "amiga navegadora",
+            "inventora independente",
+            "guerreira de objetivos próprios",
+            "historiadora e artista",
+            "companheiros homens e não humanos autônomos",
+            "romance adulto não gráfico"
+          ]
+        }
+      },
+      "personal_axis": {
+        "name": "O Arquiteto do Impossível",
+        "classification": "OPTIONAL_NONLINEAR_EDITORIAL_AXIS",
+        "horizons": [
+          "descoberta e ofícios",
+          "aventura e expedição",
+          "reconhecimento causal",
+          "conflitos por liberdade e conhecimento",
+          "legado escolhido"
+        ],
+        "rule": "Complementar a Sexta Lei, não resolver mistério, não impor ordem, missão, destino ou título. Elion pode ignorar todo eixo."
+      },
+      "life": {
+        "principles": [
+          "Não viver somente de batalhas. Companhia pode ser duradoura, temporária, reencontro ou jornada compartilhada; não forçar grupo imediato.",
+          "Mulheres adultas atraentes e distintas podem ser companheiras, amigas, rivais, aliadas ou interesses românticos; não existem para admirar Elion.",
+          "Homens e outras espécies podem ser companheiros igualmente relevantes; todos têm agendas, competência, vulnerabilidade e objetivos independentes.",
+          "Romances podem evoluir em ritmo natural, inclusive mais de um vínculo somente por escolhas explícitas e acordo livre de todos os envolvidos; sem harém automático, coerção, ciúme obrigatório ou exclusividade presumida.",
+          "Maturidade narrativa 18+: violência ficcional proporcional, conflitos morais, paixão, beijos, tensão romântica e intimidade adulta consensual tratada de modo não gráfico, com transição discreta quando necessário. Personagens menores ou de idade ambígua não são interesses sexuais.",
+          "Preservar identidade Elion, 29 anos, nome já fixado; menção Lucas não autoriza renomear. Não determinar parceira da Terra ou estado conjugal por inferência."
+        ],
+        "appearance_fields": [
+          "age_years",
+          "adult",
+          "species",
+          "origin",
+          "height",
+          "build",
+          "hair",
+          "eyes",
+          "skin",
+          "face",
+          "distinctive_marks",
+          "attire",
+          "bearing",
+          "voice",
+          "personality",
+          "goals",
+          "skills",
+          "boundaries"
+        ],
+        "portrayal": "Traços físicos e corporais visíveis de modo contextual: altura, constituição, postura, rosto, cabelos, olhos, pele, vestuário, voz e gestos; beleza em perspectivas pessoais, não notas, medidas íntimas compulsórias, inventário corporal ou sexualização de menores. Idades exatas desconhecidas ficam null até estabelecidas. Ficha é bastidor; prosa não despeja ficha."
+      },
+      "cadence": {
+        "rule": "Nenhuma quota de romance, batalha, tesouro ou criação. Revisar os oito módulos em cada capítulo: applied ou held com motivo específico. Três dias completos para avaliar variedade, desenvolvimento e recompensa sem forçar acontecimentos.",
+        "daily_life": [
+          "refeições e viagens compartilhadas",
+          "música e celebrações",
+          "banter e humor",
+          "estudo e trabalho em dupla",
+          "conversas privadas e cuidado",
+          "conflitos e reconciliações",
+          "repouso e saudade"
+        ]
+      },
+      "continuity": {
+        "companions": "Somente encontro ativo e convite/aceitação narrados; entrada e saída verificáveis. Candidatos antigos e não encontrados não são presentes.",
+        "romance": "Adultez explícita e consentimento; relação não nasce por cortesia ou companheirismo. Escolha do jogador não é consentimento alheio.",
+        "discovery": "Expedição planejada antes de revelação, vincular plano ao pacote; segredo permanece diretor. Não adquirir prêmio por antecipação.",
+        "knowledge": "Fatos por fonte; payoff remete a registro prévio; sem conhecimento onisciente.",
+        "power": "Cinco poderes intocados; CREATION mantém criação imediata real. Não exigir pesquisa como pedágio de poder.",
+        "world": "Reputação e consequências positivas/negativas causais, não punição obrigatória; frentes continuam independentes."
+      }
+    },
+    "state": {
+      "schema": "eidoryn/legendary-state/1.0",
+      "profiles": {},
+      "company": {},
+      "romance": {},
+      "inventions": {},
+      "expeditions": {},
+      "setups": {},
+      "reputation": [],
+      "moments": [],
+      "history": [],
+      "through_chapter": "cap024"
+    },
+    "candidates": [
+      {
+        "id": "npc_dami",
+        "name": "Dami Suor",
+        "status": "conhecida",
+        "goal": "barco próprio; cartografia, rotas e autonomia",
+        "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+        "classification": "OPPORTUNITY_NOT_COMPANION",
+        "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+        "romance": "NOT_ASSUMED"
+      },
+      {
+        "id": "npc_malvi",
+        "name": "Malvi Copa",
+        "status": "conhecida",
+        "goal": "companhia teatral; arte e contratos",
+        "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+        "classification": "OPPORTUNITY_NOT_COMPANION",
+        "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+        "romance": "NOT_ASSUMED"
+      },
+      {
+        "id": "npc_soren",
+        "name": "Soren",
+        "status": "conhecido",
+        "goal": "música, cautela e compromissos",
+        "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+        "classification": "OPPORTUNITY_NOT_COMPANION",
+        "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+        "romance": "NOT_ASSUMED"
+      },
+      {
+        "id": "npc_isera_vigia_canais",
+        "name": "Isera",
+        "status": "conhecida",
+        "goal": "dever local, defesa e investigação; não abandonar posto por conveniência",
+        "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+        "classification": "OPPORTUNITY_NOT_COMPANION",
+        "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+        "romance": "NOT_ASSUMED"
+      },
+      {
+        "id": "npc_oriana",
+        "name": "Oriana Vale",
+        "status": "conhecida",
+        "goal": "proteger caravanas e direitos de passagem",
+        "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+        "classification": "OPPORTUNITY_NOT_COMPANION",
+        "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+        "romance": "NOT_ASSUMED"
+      },
+      {
+        "id": "npc_seris",
+        "name": "Seris Veylan",
+        "status": "não encontrada",
+        "goal": "buscar irmã desaparecida; mar e investigação",
+        "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+        "classification": "OPPORTUNITY_NOT_COMPANION",
+        "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+        "romance": "NOT_ASSUMED"
+      },
+      {
+        "id": "npc_maera",
+        "name": "Maera Dalen",
+        "status": "não encontrada",
+        "goal": "historiadora; documento fundador alterado",
+        "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+        "classification": "OPPORTUNITY_NOT_COMPANION",
+        "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+        "romance": "NOT_ASSUMED"
+      },
+      {
+        "id": "npc_rinna",
+        "name": "Rinna Quill",
+        "status": "não encontrada",
+        "goal": "inventora; trabalho e financiamento",
+        "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+        "classification": "OPPORTUNITY_NOT_COMPANION",
+        "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+        "romance": "NOT_ASSUMED"
+      },
+      {
+        "id": "npc_halwen",
+        "name": "Halwen",
+        "status": "não encontrado",
+        "goal": "veterano; proteger jovens de guerra",
+        "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+        "classification": "OPPORTUNITY_NOT_COMPANION",
+        "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+        "romance": "NOT_ASSUMED"
+      },
+      {
+        "id": "npc_sariel",
+        "name": "Sariel dos Nove Picos",
+        "status": "não encontrado",
+        "goal": "juramento apagado; dragão autônomo",
+        "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+        "classification": "OPPORTUNITY_NOT_COMPANION",
+        "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+        "romance": "NOT_ASSUMED"
+      },
+      {
+        "id": "npc_lyrath",
+        "name": "Lyrath",
+        "status": "não encontrada",
+        "goal": "tratados e migração marinha",
+        "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+        "classification": "OPPORTUNITY_NOT_COMPANION",
+        "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+        "romance": "NOT_ASSUMED"
+      },
+      {
+        "id": "npc_selka",
+        "name": "Selka Nár",
+        "status": "ramo histórico apenas",
+        "goal": "transportadora; encontro ativo ainda não confirmado",
+        "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+        "classification": "OPPORTUNITY_NOT_COMPANION",
+        "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+        "romance": "NOT_ASSUMED"
+      },
+      {
+        "id": "npc_laira",
+        "name": "Laira Senn",
+        "status": "ramo histórico apenas",
+        "goal": "cartógrafa; encaixe cronológico pendente",
+        "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+        "classification": "OPPORTUNITY_NOT_COMPANION",
+        "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+        "romance": "NOT_ASSUMED"
+      }
+    ],
+    "people_with_provenance": [
+      {
+        "id": "npc_tessa",
+        "name": "Tessa Varn",
+        "records": [
+          {
+            "source": "checkpoint:cap001",
+            "classification": "confirmed",
+            "data": {
+              "npc_id": "npc_tessa",
+              "name": "Tessa Varn",
+              "type": "amizade nascente",
+              "basis": "sopa e pão oferecidos, lavar tigelas, despedida amigável",
+              "known_to_pc": true
+            }
+          },
+          {
+            "source": "social_dossiers_v46",
+            "classification": "canon",
+            "data": {
+              "id": "npc_tessa",
+              "name": "Tessa Varn",
+              "location_context": "loc_tessa_forno",
+              "life_outside_elion": {
+                "goals": [
+                  "proteger os aprendizes do forno"
+                ],
+                "concerns": [
+                  "licença e farinha atrasada"
+                ],
+                "open_obligations": [],
+                "other_relationships": []
+              },
+              "voice_baseline": "afeto prático e respostas rápidas; fala alto quando receosa",
+              "personal_boundaries": [],
+              "relationship_to_elion": {
+                "type": "unformed",
+                "feelings": [
+                  "unknown"
+                ],
+                "expression": "undetermined",
+                "what_npc_knows": [],
+                "what_elion_knows": [],
+                "interaction_history": []
+              },
+              "private_motives": [],
+              "source": {
+                "class": "canon",
+                "source": "capitulo_cap001.md / rev001"
+              },
+              "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+              "no_affinity_score": true,
+              "social_evidence_gate": {
+                "independently_chosen_emotions_required": true,
+                "NPC_may_like_dislike_envy_love_or_ignore": true,
+                "no_implied_romance_from_courtesy": true,
+                "no_affinity_number": true
+              }
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_malvi_copa",
+        "name": "Malvi Copa",
+        "records": [
+          {
+            "source": "checkpoint:cap001",
+            "classification": "confirmed",
+            "data": {
+              "npc_id": "npc_malvi_copa",
+              "name": "Malvi Copa",
+              "type": "colaboração musical inicial",
+              "basis": "tocaram em conjunto, divisão justa de gorjetas e indicação de possibilidade de hospedaria",
+              "known_to_pc": true
+            }
+          },
+          {
+            "source": "social_dossiers_v46",
+            "classification": "canon",
+            "data": {
+              "id": "npc_malvi",
+              "name": "Malvi Copa",
+              "location_context": "loc_praca_copas",
+              "life_outside_elion": {
+                "goals": [
+                  "fundar companhia de teatro pequena"
+                ],
+                "concerns": [
+                  "dinheiro, repertório e contratos de viagem"
+                ],
+                "open_obligations": [],
+                "other_relationships": []
+              },
+              "voice_baseline": "imaginativa, rápida e crítica musical",
+              "personal_boundaries": [],
+              "relationship_to_elion": {
+                "type": "unformed",
+                "feelings": [
+                  "unknown"
+                ],
+                "expression": "undetermined",
+                "what_npc_knows": [],
+                "what_elion_knows": [],
+                "interaction_history": []
+              },
+              "private_motives": [],
+              "source": {
+                "class": "canon",
+                "source": "capitulo_cap001.md / rev001; CAP003_DIA3_RASCUNHO_20261110.md"
+              },
+              "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+              "no_affinity_score": true,
+              "social_evidence_gate": {
+                "independently_chosen_emotions_required": true,
+                "NPC_may_like_dislike_envy_love_or_ignore": true,
+                "no_implied_romance_from_courtesy": true,
+                "no_affinity_number": true
+              }
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_soren_orvald",
+        "name": "Soren",
+        "records": [
+          {
+            "source": "checkpoint:cap001",
+            "classification": "confirmed",
+            "data": {
+              "npc_id": "npc_soren_orvald",
+              "name": "Soren",
+              "type": "conhecido musical",
+              "basis": "flautista que acompanhou Elion e Malvi na praça",
+              "known_to_pc": true
+            }
+          },
+          {
+            "source": "social_dossiers_v46",
+            "classification": "canon",
+            "data": {
+              "id": "npc_soren",
+              "name": "Soren",
+              "location_context": "loc_praca_copas",
+              "life_outside_elion": {
+                "goals": [
+                  "tocar com qualidade e avaliar viagens com cuidado"
+                ],
+                "concerns": [
+                  "contratantes e compromissos prematuros"
+                ],
+                "open_obligations": [],
+                "other_relationships": []
+              },
+              "voice_baseline": "calmo, preciso, musical e menos expansivo",
+              "personal_boundaries": [],
+              "relationship_to_elion": {
+                "type": "unformed",
+                "feelings": [
+                  "unknown"
+                ],
+                "expression": "undetermined",
+                "what_npc_knows": [],
+                "what_elion_knows": [],
+                "interaction_history": []
+              },
+              "private_motives": [],
+              "source": {
+                "class": "canon",
+                "source": "capitulo_cap001.md / rev001; CAP003_DIA3_RASCUNHO_20261110.md"
+              },
+              "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+              "no_affinity_score": true,
+              "social_evidence_gate": {
+                "independently_chosen_emotions_required": true,
+                "NPC_may_like_dislike_envy_love_or_ignore": true,
+                "no_implied_romance_from_courtesy": true,
+                "no_affinity_number": true
+              }
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_brena_salo",
+        "name": "Brena Salo",
+        "records": [
+          {
+            "source": "checkpoint:cap001",
+            "classification": "confirmed",
+            "data": {
+              "npc_id": "npc_brena_salo",
+              "name": "Brena Salo",
+              "type": "hóspede/patroa ocasional",
+              "basis": "pagamento de diária, apresentação em troca de jantar, proposta de conversar sobre shows futuros sem compromisso",
+              "known_to_pc": true
+            }
+          },
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "name": "Brena Salo",
+              "role": "hospedeira",
+              "notable_change": "emitiu comprovante de hospedagem e viu protocolo"
+            }
+          },
+          {
+            "source": "social_dossiers_v46",
+            "classification": "canon",
+            "data": {
+              "id": "npc_brena",
+              "name": "Brena Salo",
+              "location_context": "loc_dois_sinos",
+              "life_outside_elion": {
+                "goals": [
+                  "manter a hospedaria funcionando e as contas claras"
+                ],
+                "concerns": [
+                  "reservas de caravanas e reparos"
+                ],
+                "open_obligations": [],
+                "other_relationships": []
+              },
+              "voice_baseline": "objetiva, fala em termos concretos, humor econômico",
+              "personal_boundaries": [],
+              "relationship_to_elion": {
+                "type": "unformed",
+                "feelings": [
+                  "unknown"
+                ],
+                "expression": "undetermined",
+                "what_npc_knows": [],
+                "what_elion_knows": [],
+                "interaction_history": []
+              },
+              "private_motives": [],
+              "source": {
+                "class": "canon",
+                "source": "capitulo_cap001.md / rev001"
+              },
+              "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+              "no_affinity_score": true,
+              "latest_draft_encounter": {
+                "description": "emitiu comprovante de hospedagem e viu protocolo",
+                "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+                "classification": "draft"
+              },
+              "social_evidence_gate": {
+                "independently_chosen_emotions_required": true,
+                "NPC_may_like_dislike_envy_love_or_ignore": true,
+                "no_implied_romance_from_courtesy": true,
+                "no_affinity_number": true
+              }
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_oriana",
+        "name": "Oriana Vale",
+        "records": [
+          {
+            "source": "checkpoint:cap001",
+            "classification": "confirmed",
+            "data": {
+              "npc_id": "npc_oriana",
+              "name": "Oriana Vale",
+              "type": "avistada, sem relação direta",
+              "basis": "observação do posto de guarda e informação de Tessa",
+              "known_to_pc": true
+            }
+          },
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "name": "Oriana Vale",
+              "role": "guarda da ponte",
+              "notable_change": "atendeu declaração e emitiu via de protocolo; primeiro encontro direto"
+            }
+          },
+          {
+            "source": "social_dossiers_v46",
+            "classification": "canon",
+            "data": {
+              "id": "npc_oriana",
+              "name": "Oriana Vale",
+              "location_context": "loc_postoguarda",
+              "life_outside_elion": {
+                "goals": [
+                  "proteger caravanas e evitar cobrança injusta"
+                ],
+                "concerns": [
+                  "ordens conflitantes"
+                ],
+                "open_obligations": [],
+                "other_relationships": []
+              },
+              "voice_baseline": "firme, prática, escuta antes de decidir",
+              "personal_boundaries": [],
+              "relationship_to_elion": {
+                "type": "unformed",
+                "feelings": [
+                  "unknown"
+                ],
+                "expression": "undetermined",
+                "what_npc_knows": [],
+                "what_elion_knows": [],
+                "interaction_history": []
+              },
+              "private_motives": [],
+              "source": {
+                "class": "canon",
+                "source": "capitulo_cap001.md / rev001; 01_MUNDO_E_CANONE.md §Bairro inicial"
+              },
+              "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+              "no_affinity_score": true,
+              "latest_draft_encounter": {
+                "description": "atendeu declaração e emitiu via de protocolo; primeiro encontro direto",
+                "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+                "classification": "draft"
+              },
+              "social_evidence_gate": {
+                "independently_chosen_emotions_required": true,
+                "NPC_may_like_dislike_envy_love_or_ignore": true,
+                "no_implied_romance_from_courtesy": true,
+                "no_affinity_number": true
+              }
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_rovan",
+        "name": "Rovan Hel",
+        "records": [
+          {
+            "source": "checkpoint:cap001",
+            "classification": "confirmed",
+            "data": {
+              "npc_id": "npc_rovan",
+              "name": "Rovan Hel",
+              "type": "mencionado, não conhecido",
+              "basis": "informação de Tessa",
+              "known_to_pc": true
+            }
+          },
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "name": "Rovan Hel",
+              "role": "capitão da guarda",
+              "notable_change": "avistado, identidade inferida por Elion; sem apresentação formal"
+            }
+          },
+          {
+            "source": "social_dossiers_v46",
+            "classification": "lore",
+            "data": {
+              "id": "npc_rovan",
+              "name": "Rovan Hel",
+              "location_context": "loc_postoguarda",
+              "life_outside_elion": {
+                "goals": [
+                  "evitar violência entre caravaneiros"
+                ],
+                "concerns": [
+                  "ordens contraditórias"
+                ],
+                "open_obligations": [],
+                "other_relationships": []
+              },
+              "voice_baseline": "ponderado sob pressão; obedece procedimentos",
+              "personal_boundaries": [],
+              "relationship_to_elion": {
+                "type": "unformed",
+                "feelings": [
+                  "unknown"
+                ],
+                "expression": "undetermined",
+                "what_npc_knows": [],
+                "what_elion_knows": [],
+                "interaction_history": []
+              },
+              "private_motives": [],
+              "source": {
+                "class": "lore",
+                "source": "01_MUNDO_E_CANONE.md §Bairro inicial"
+              },
+              "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+              "no_affinity_score": true,
+              "latest_draft_encounter": {
+                "description": "avistado, identidade inferida por Elion; sem apresentação formal",
+                "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+                "classification": "draft"
+              },
+              "social_evidence_gate": {
+                "independently_chosen_emotions_required": true,
+                "NPC_may_like_dislike_envy_love_or_ignore": true,
+                "no_implied_romance_from_courtesy": true,
+                "no_affinity_number": true
+              }
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "name_faa2127a785a3a45",
+        "name": "Elion",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "name": "Elion",
+              "role": "protagonista",
+              "notable_change": "Saudável, Armadura da Vontade e anel equipados; espadas guardadas; chegada confirmada, mapa pessoal atualizado; sem hospedagem contratada, sem encontro com Barek; aviso de Isera não confirmado; marca em aberto."
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_oren",
+        "name": "Oren",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "name": "Oren",
+              "role": "irmão de Brena",
+              "notable_change": "continuou reparos e interagiu na noite"
+            }
+          },
+          {
+            "source": "social_dossiers_v46",
+            "classification": "draft",
+            "data": {
+              "id": "npc_oren",
+              "name": "Oren",
+              "location_context": "loc_dois_sinos",
+              "life_outside_elion": {
+                "goals": [
+                  "executar reparos e tarefas da casa"
+                ],
+                "concerns": [
+                  "entrega atrasada de velas e dobradiça"
+                ],
+                "open_obligations": [],
+                "other_relationships": []
+              },
+              "voice_baseline": "provocador familiar; não uma réplica de Brena",
+              "personal_boundaries": [],
+              "relationship_to_elion": {
+                "type": "unformed",
+                "feelings": [
+                  "unknown"
+                ],
+                "expression": "undetermined",
+                "what_npc_knows": [],
+                "what_elion_knows": [],
+                "interaction_history": []
+              },
+              "private_motives": [],
+              "source": {
+                "class": "draft",
+                "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md"
+              },
+              "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+              "no_affinity_score": true,
+              "latest_draft_encounter": {
+                "description": "continuou reparos e interagiu na noite",
+                "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+                "classification": "draft"
+              },
+              "social_evidence_gate": {
+                "independently_chosen_emotions_required": true,
+                "NPC_may_like_dislike_envy_love_or_ignore": true,
+                "no_implied_romance_from_courtesy": true,
+                "no_affinity_number": true
+              }
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_vesla",
+        "name": "Vesla Rio",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "name": "Vesla Rio",
+              "role": "horticultora",
+              "notable_change": "primeiro encontro com Elion, explicou águas e hortas"
+            }
+          },
+          {
+            "source": "social_dossiers_v46",
+            "classification": "lore",
+            "data": {
+              "id": "npc_vesla",
+              "name": "Vesla Rio",
+              "location_context": "loc_horta_varzea",
+              "life_outside_elion": {
+                "goals": [
+                  "proteger horta e água comum"
+                ],
+                "concerns": [
+                  "barragem de hortas e cheia"
+                ],
+                "open_obligations": [],
+                "other_relationships": []
+              },
+              "voice_baseline": "direta, conhece animais de rio por pegadas",
+              "personal_boundaries": [],
+              "relationship_to_elion": {
+                "type": "unformed",
+                "feelings": [
+                  "unknown"
+                ],
+                "expression": "undetermined",
+                "what_npc_knows": [],
+                "what_elion_knows": [],
+                "interaction_history": []
+              },
+              "private_motives": [],
+              "source": {
+                "class": "lore",
+                "source": "01_MUNDO_E_CANONE.md §Bairro inicial"
+              },
+              "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+              "no_affinity_score": true,
+              "latest_draft_encounter": {
+                "description": "primeiro encontro com Elion, explicou águas e hortas",
+                "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+                "classification": "draft"
+              },
+              "social_evidence_gate": {
+                "independently_chosen_emotions_required": true,
+                "NPC_may_like_dislike_envy_love_or_ignore": true,
+                "no_implied_romance_from_courtesy": true,
+                "no_affinity_number": true
+              }
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_dami",
+        "name": "Dami Suor",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "name": "Dami Suor",
+              "role": "barqueira e aprendiz cartógrafa",
+              "notable_change": "primeiro encontro com Elion, explicou perigos do rio"
+            }
+          },
+          {
+            "source": "social_dossiers_v46",
+            "classification": "lore",
+            "data": {
+              "id": "npc_dami",
+              "name": "Dami Suor",
+              "location_context": "loc_ribeira_ninhos",
+              "life_outside_elion": {
+                "goals": [
+                  "comprar barco próprio"
+                ],
+                "concerns": [
+                  "correntezas e riscos de navegação"
+                ],
+                "open_obligations": [],
+                "other_relationships": []
+              },
+              "voice_baseline": "escuta o rio antes de responder",
+              "personal_boundaries": [],
+              "relationship_to_elion": {
+                "type": "unformed",
+                "feelings": [
+                  "unknown"
+                ],
+                "expression": "undetermined",
+                "what_npc_knows": [],
+                "what_elion_knows": [],
+                "interaction_history": []
+              },
+              "private_motives": [],
+              "source": {
+                "class": "lore",
+                "source": "01_MUNDO_E_CANONE.md §Bairro inicial"
+              },
+              "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+              "no_affinity_score": true,
+              "latest_draft_encounter": {
+                "description": "primeiro encontro com Elion, explicou perigos do rio",
+                "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+                "classification": "draft"
+              },
+              "social_evidence_gate": {
+                "independently_chosen_emotions_required": true,
+                "NPC_may_like_dislike_envy_love_or_ignore": true,
+                "no_implied_romance_from_courtesy": true,
+                "no_affinity_number": true
+              }
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_iria",
+        "name": "Iria Fen",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "name": "Iria Fen",
+              "role": "professora de leitura",
+              "notable_change": "ensinou termos no protocolo local e leitura de mapa"
+            }
+          },
+          {
+            "source": "social_dossiers_v46",
+            "classification": "draft",
+            "data": {
+              "id": "npc_iria",
+              "name": "Iria Fen",
+              "location_context": "loc_casa_letras",
+              "life_outside_elion": {
+                "goals": [
+                  "ensinar leitura funcional com rigor"
+                ],
+                "concerns": [
+                  "alunos e pagamentos/tempo de aula"
+                ],
+                "open_obligations": [],
+                "other_relationships": []
+              },
+              "voice_baseline": "educadora direta, observa os erros antes de ironizar",
+              "personal_boundaries": [],
+              "relationship_to_elion": {
+                "type": "unformed",
+                "feelings": [
+                  "unknown"
+                ],
+                "expression": "undetermined",
+                "what_npc_knows": [],
+                "what_elion_knows": [],
+                "interaction_history": []
+              },
+              "private_motives": [],
+              "source": {
+                "class": "draft",
+                "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md"
+              },
+              "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+              "no_affinity_score": true,
+              "latest_draft_encounter": {
+                "description": "ensinou termos no protocolo local e leitura de mapa",
+                "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+                "classification": "draft"
+              },
+              "social_evidence_gate": {
+                "independently_chosen_emotions_required": true,
+                "NPC_may_like_dislike_envy_love_or_ignore": true,
+                "no_implied_romance_from_courtesy": true,
+                "no_affinity_number": true
+              }
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_enni",
+        "name": "Enni Del",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "name": "Enni Del",
+              "role": "escrivã/professora",
+              "notable_change": "orientou consulta de mapas e leituras de geografia"
+            }
+          },
+          {
+            "source": "social_dossiers_v46",
+            "classification": "draft",
+            "data": {
+              "id": "npc_enni",
+              "name": "Enni Del",
+              "location_context": "loc_casa_letras",
+              "life_outside_elion": {
+                "goals": [
+                  "manter escola e registros úteis"
+                ],
+                "concerns": [
+                  "documentação sem fontes e fundos de escola"
+                ],
+                "open_obligations": [],
+                "other_relationships": []
+              },
+              "voice_baseline": "precisa, paciente apenas com perguntas honestas",
+              "personal_boundaries": [],
+              "relationship_to_elion": {
+                "type": "unformed",
+                "feelings": [
+                  "unknown"
+                ],
+                "expression": "undetermined",
+                "what_npc_knows": [],
+                "what_elion_knows": [],
+                "interaction_history": []
+              },
+              "private_motives": [],
+              "source": {
+                "class": "draft",
+                "source": "CAP003_DIA3_RASCUNHO_20261110.md; 01_MUNDO_E_CANONE.md §Bairro inicial"
+              },
+              "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+              "no_affinity_score": true,
+              "latest_draft_encounter": {
+                "description": "orientou consulta de mapas e leituras de geografia",
+                "source": "CAP004_DIA4_CONTINUIDADE_V4_5.json",
+                "classification": "draft"
+              },
+              "social_evidence_gate": {
+                "independently_chosen_emotions_required": true,
+                "NPC_may_like_dislike_envy_love_or_ignore": true,
+                "no_implied_romance_from_courtesy": true,
+                "no_affinity_number": true
+              }
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "name_a1638a86cfcaf922",
+        "name": "Merek",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "name": "Merek",
+              "role": "transportador; proposta condicional para Cevada Alta"
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "name_60461279ddff4657",
+        "name": "Navor",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "name": "Navor",
+              "role": "barqueiro; possibilidade de passagem para Três Moinhos"
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "name_99a461d7e49db2a8",
+        "name": "Maela",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "name": "Maela",
+              "role": "moradora de Cevada Alta",
+              "notable_change": "Contato musical inicial; indicou pouso e mencionou marco."
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_serah_cevada",
+        "name": "Serah",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "id": "npc_serah_cevada",
+              "name": "Serah",
+              "role": "Cuida das trilhas; verifica condições após chuvas; roupas verdes e marrons, cabelos castanhos em trança, bastão; cão Taro; voz prática e seca. Idade/espécie não confirmadas."
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_borun_cevada",
+        "name": "Borun",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "id": "npc_borun_cevada",
+              "name": "Borun",
+              "role": "Dhorin cesteiro; barba grisalha, mãos grossas; filha estuda plantas e águas, neto sonha ser capitão; afável e bem-humorado. Idade não fixada."
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_cael_mensageiro",
+        "name": "Cael",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "id": "npc_cael_mensageiro",
+              "name": "Cael",
+              "role": "Jovem ruivo, mensageiro, lança curta; assustado mas colaborou na defesa e no resgate.",
+              "notable_change": "Escreveu carta ao posto com testemunho de Liora; agradeceu Elion."
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_liora_mensageira",
+        "name": "Liora",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "id": "npc_liora_mensageira",
+              "name": "Liora",
+              "role": "Mensageira; consciente, lesão na perna direita, gravidade não diagnosticada; retirada da carroça.",
+              "notable_change": "Descansa em Cevada Alta segundo carta, testemunhou viajante de capa cinzenta/remendo vermelho na véspera do acidente."
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "name_5263e946e17ad260",
+        "name": "Observador do Limiar",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "name": "Observador do Limiar",
+              "role": "Voz conhecida de Elion; reapareceu privadamente; não afirmou saber a causa do sinal."
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_isera_vigia_canais",
+        "name": "Isera",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "id": "npc_isera_vigia_canais",
+              "name": "Isera",
+              "role": "Vigia de cabelos curtos; sustenta barreira azulada, usa lança; braço dolorido, sem diagnóstico; coordenou retirada de trabalhadores e buscou Neren.",
+              "notable_change": "Despediu-se no posto; mantém custódia das evidências e aguarda artífice; indicou Barek."
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_neren_vigia_canais",
+        "name": "Neren",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "id": "npc_neren_vigia_canais",
+              "name": "Neren",
+              "role": "Rapaz que tocou sino; testa com sangue seco, resgatado de torre; testemunhou homem mexer no peito do guardião.",
+              "notable_change": "Faixa limpa na testa; relatou Darel acordado, ouviu conversa."
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_darel_canais",
+        "name": "Darel",
+        "records": [
+          {
+            "source": "current_story:cap024",
+            "classification": "active_draft",
+            "data": {
+              "id": "npc_darel_canais",
+              "name": "Darel",
+              "role": "Trabalhador resgatado do mecanismo auxiliar, vivo, recebeu cuidados.",
+              "notable_change": "Caminha devagar, conversa sobre recebimentos; não reconhece marca como fornecedor regular; agradece resgate."
+            }
+          }
+        ],
+        "active_contact_record": true
+      },
+      {
+        "id": "npc_hadrik",
+        "name": "Hadrik Tor",
+        "records": [
+          {
+            "source": "social_dossiers_v46",
+            "classification": "draft",
+            "data": {
+              "id": "npc_hadrik",
+              "name": "Hadrik Tor",
+              "location_context": "loc_oficina_roldanas",
+              "life_outside_elion": {
+                "goals": [
+                  "construir elevador de carga acessível"
+                ],
+                "concerns": [
+                  "segurança e materiais inadequados"
+                ],
+                "open_obligations": [],
+                "other_relationships": []
+              },
+              "voice_baseline": "seco, técnico, ensina com demonstração, não se deslumbra",
+              "personal_boundaries": [],
+              "relationship_to_elion": {
+                "type": "unformed",
+                "feelings": [
+                  "unknown"
+                ],
+                "expression": "undetermined",
+                "what_npc_knows": [],
+                "what_elion_knows": [],
+                "interaction_history": []
+              },
+              "private_motives": [],
+              "source": {
+                "class": "draft",
+                "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; 01_MUNDO_E_CANONE.md §Bairro inicial"
+              },
+              "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+              "no_affinity_score": true,
+              "social_evidence_gate": {
+                "independently_chosen_emotions_required": true,
+                "NPC_may_like_dislike_envy_love_or_ignore": true,
+                "no_implied_romance_from_courtesy": true,
+                "no_affinity_number": true
+              }
+            }
+          }
+        ],
+        "active_contact_record": false
+      },
+      {
+        "id": "npc_neli",
+        "name": "Neli",
+        "records": [
+          {
+            "source": "social_dossiers_v46",
+            "classification": "draft",
+            "data": {
+              "id": "npc_neli",
+              "name": "Neli",
+              "location_context": "loc_oficina_roldanas",
+              "life_outside_elion": {
+                "goals": [
+                  "aprender a ajustar mecanismos corretamente"
+                ],
+                "concerns": [
+                  "peças quentes, rebarbas, segurança de bancada"
+                ],
+                "open_obligations": [],
+                "other_relationships": []
+              },
+              "voice_baseline": "franca, observadora, humor espontâneo",
+              "personal_boundaries": [],
+              "relationship_to_elion": {
+                "type": "unformed",
+                "feelings": [
+                  "unknown"
+                ],
+                "expression": "undetermined",
+                "what_npc_knows": [],
+                "what_elion_knows": [],
+                "interaction_history": []
+              },
+              "private_motives": [],
+              "source": {
+                "class": "draft",
+                "source": "CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md; CAP003_DIA3_RASCUNHO_20261110.md"
+              },
+              "status": "DERIVED_BASELINE_NOT_NEW_CANON",
+              "no_affinity_score": true,
+              "social_evidence_gate": {
+                "independently_chosen_emotions_required": true,
+                "NPC_may_like_dislike_envy_love_or_ignore": true,
+                "no_implied_romance_from_courtesy": true,
+                "no_affinity_number": true
+              }
+            }
+          }
+        ],
+        "active_contact_record": false
+      },
+      {
+        "id": "name_9e6061709ff20db4",
+        "name": "Laira Senn",
+        "records": [
+          {
+            "source": "recovery:L2856–3011",
+            "classification": "historical_route_pending",
+            "data": {
+              "description": "cartógrafa elyriana alta, esguia, cabelo claro em trança com couro verde, orelhas alongadas, pele dourada, cicatriz sobrancelha esquerda, olhos verdes, botas com barro, voz clara; trabalha com medições e fontes datadas, conhece Dami, cobra trabalho",
+              "source": "L2856–3011",
+              "status": "encontro original D5 14h46 preservado; encaixe temporal pendente"
+            }
+          }
+        ],
+        "active_contact_record": false
+      },
+      {
+        "id": "name_050c3b9b18264989",
+        "name": "Selka Nár",
+        "records": [
+          {
+            "source": "recovery:L4320–4437; L4775–5132",
+            "classification": "historical_route_pending",
+            "data": {
+              "description": "transportadora ferina, alta, forte, olhos dourados, orelhas felinas com tufos, pelagem escura junto rosto, cauda curta, colete de couro camisa verde, cicatriz antebraço, voz grave; fretes, pragmática; grata pelo resgate, não conhece origem CREATION",
+              "source": "L4320–4437; L4775–5132",
+              "status": "rota histórica, não contato ativo confirmado"
+            }
+          }
+        ],
+        "active_contact_record": false
+      },
+      {
+        "id": "name_52bc66fc8f150845",
+        "name": "Barek Dol",
+        "records": [
+          {
+            "source": "recovery:L5237–5368",
+            "classification": "historical_route_pending",
+            "data": {
+              "description": "dhorin meia-idade, baixo, largo, barba castanho-avermelhada rente, marca nariz, avental couro camisa azul, responsável Terceiro Moinho; explica condução, retorno, desgaste; convite informal fora da manhã seguinte",
+              "source": "L5237–5368",
+              "status": "rota histórica, não contato ativo confirmado"
+            }
+          }
+        ],
+        "active_contact_record": false
+      },
+      {
+        "id": "name_18332b2877330764",
+        "name": "Tarvek",
+        "records": [
+          {
+            "source": "recovery:L2553–2559",
+            "classification": "historical_route_pending",
+            "data": {
+              "description": "jovem dhorin na biblioteca, repreendido por transportar tábuas com uma mão ocupada",
+              "source": "L2553–2559",
+              "status": "preservado como observação original, não relação estabelecida"
+            }
+          }
+        ],
+        "active_contact_record": false
+      }
+    ],
+    "party_current": [],
+    "required_reviews": [
+      "creation_innovation",
+      "epic_combat",
+      "legendary_presence",
+      "dungeon_discovery",
+      "wonder_fantasy",
+      "narrative_payoff",
+      "legend_reputation",
+      "companion_development"
+    ],
+    "classification": "DIRECTOR_ONLY_NOT_PLAYER_KNOWLEDGE"
   }
 }
