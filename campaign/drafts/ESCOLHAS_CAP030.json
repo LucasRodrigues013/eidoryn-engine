@@ -1,0 +1,36 @@
+{
+  "status": "PROPOSTA_NAO_SELECIONADA",
+  "selected": null,
+  "free_action": true,
+  "options": [
+    {
+      "id": "duelo_guardiao",
+      "intent": "Avançar para enfrentar o guardião autômato em combate épico, utilizando a Armadura da Vontade, as armas, os Olhos do Criador e CREATION com estratégia adaptativa, procurando vencer e preservar os circuitos úteis quando possível.",
+      "gain": "Superar a defesa colossal, testar o arsenal e abrir passagem pela arena.",
+      "risk": "Impactos, pulsos arcanos, danos ao ambiente e necessidade de adaptação a um adversário de escala monumental.",
+      "consequence": "Combate real com resultado conforme ações e possibilidade de prosseguir após vencer."
+    },
+    {
+      "id": "conter_guardiao",
+      "intent": "Estudar a ressonância e os mecanismos de defesa visíveis, utilizando engenharia, CREATION e os Olhos do Criador para tentar conter ou desativar o guardião sem destruir sua estrutura.",
+      "gain": "Possível preservação de uma obra antiga e aprendizado sobre sistemas de defesa.",
+      "risk": "O guardião pode reagir durante a aproximação; mecanismo pode exigir adaptação ou recuo.",
+      "consequence": "Tentativa de solução técnica com reações reais e possibilidade de passagem."
+    },
+    {
+      "id": "rota_superior",
+      "intent": "Investigar a passagem elevada e os acessos de serviço, buscando contornar o salão e prosseguir sem enfrentar diretamente o guardião, se houver rota viável.",
+      "gain": "Descobrir a arquitetura por outra perspectiva e conservar o guardião ativo.",
+      "risk": "A passagem pode não levar adiante ou colocar Elion em zonas expostas.",
+      "consequence": "Exploração alternativa condicionada ao acesso e à resposta do ambiente."
+    },
+    {
+      "id": "retirada_levada",
+      "intent": "Retornar pela rota mapeada, conferir os mecanismos deixados em funcionamento e sair à superfície para descansar, informar o encarregado e planejar nova entrada ou outro destino.",
+      "gain": "Preservar os conhecimentos conquistados e reorganizar a expedição com tempo.",
+      "risk": "A construção continuará seu funcionamento; futuras condições de acesso podem mudar.",
+      "consequence": "Retirada da expedição com progresso e descobertas preservados, sem reiniciar a construção."
+    }
+  ],
+  "basis_sha256": "475ab469293f635172759c7235dcd28a1edef1f98c9946b62ad1a31619a313f2"
+}

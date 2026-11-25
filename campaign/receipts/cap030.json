@@ -1,0 +1,70 @@
+{
+  "runtime_request_sha256": "401fda8e932d2ffc4b89c48acdab02ae8b2a633b3c24b765ae653ba1e1561579",
+  "runtime_preparation_record_sha256": "8c4213f646add6d2ab87cfecb2a53c216ceaebfb78a8c16f54db2bd80ce8b9ae",
+  "runtime_execution": {
+    "preparation_sha256": "02f5a044a1a9d17cf67c305cdccc49c0f5517dec60b49267815d053fe95f8f24",
+    "request_sha256": "401fda8e932d2ffc4b89c48acdab02ae8b2a633b3c24b765ae653ba1e1561579",
+    "preparation_record_sha256": "8c4213f646add6d2ab87cfecb2a53c216ceaebfb78a8c16f54db2bd80ce8b9ae",
+    "validated_steps": [
+      "recover",
+      "verify",
+      "intent",
+      "context",
+      "world",
+      "characters",
+      "arcane",
+      "conflict",
+      "adventure",
+      "editorial",
+      "prepare",
+      "generate_operator",
+      "audit",
+      "validate"
+    ],
+    "semantic_review": "OPERATOR_ATTESTATION_NOT_INDEPENDENT",
+    "prose_sha256": "475ab469293f635172759c7235dcd28a1edef1f98c9946b62ad1a31619a313f2"
+  },
+  "status": "VALIDATED_FOR_GIT_COMMIT",
+  "chapter": "cap030",
+  "submission_sha256": "1c72b756d63c1b69d040987506092a410534bc3b47cf88f764db300936cf774c",
+  "previous_head_sha256": "cc7f8cd7e8788500ff0e59c4d36fc87f0b4aa24a0437a3719fab910ce6dd388d",
+  "head_sha256": "084d6f7876efc896042476e0014bc05cba2086d4037c51d2468986b7b622892c",
+  "canon_advanced": false,
+  "files": {
+    "classification": "DRAFT_NON_CANON",
+    "chapter": "cap030",
+    "last_scene": {
+      "scene_id": "cap030_scene07",
+      "title": "O guardião desperto",
+      "fictional_date": "26 de Brotar de 843",
+      "local_time": "15:20",
+      "location": "Antecâmara do Salão das Asas, interior da antiga levada, Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Saudável, alimentado com provisões próprias; Olhos do Criador equipados, mochila com espada negra, uchigatana e refúgio preservados; expedição autorizada aberta, pórtico, galeria, vale e oficina percorridos; guardião autômato colossal despertou e permaneceu além da linha iluminada; Elion está na antecâmara com saída aberta, nenhum combate iniciado; próxima estratégia não escolhida.",
+      "next_scene_not_started": true
+    },
+    "next_choice": null,
+    "prose": {
+      "path": "campaign/drafts/CAP030_RASCUNHO.md",
+      "sha256": "475ab469293f635172759c7235dcd28a1edef1f98c9946b62ad1a31619a313f2"
+    },
+    "continuity": {
+      "path": "campaign/drafts/CAP030_CONTINUIDADE.json",
+      "sha256": "8cf2506c1214a8837eb7cdf1cb44a3a0cc755faa8b9412c6e794c88c33e69e65"
+    },
+    "menu": {
+      "path": "campaign/drafts/ESCOLHAS_CAP030.json",
+      "sha256": "25e2ce1f47adc693dd41554fd86f51d46b53c30b18587ce765e659cf3da95d80"
+    },
+    "index": {
+      "path": "campaign/drafts/INDICE_CAP030.json",
+      "sha256": "02c7efbd12c8c223bbfbcbaad784b68e1f72a66aa38346818a3afb08ae999891"
+    }
+  },
+  "verification": {
+    "status": "VERIFIED",
+    "head_sha256": "084d6f7876efc896042476e0014bc05cba2086d4037c51d2468986b7b622892c",
+    "chapter": "cap030",
+    "revision": 1,
+    "drafts": 29
+  }
+}

@@ -35,7 +35,8 @@
     "cap026",
     "cap027",
     "cap028",
-    "cap029"
+    "cap029",
+    "cap030"
   ],
   "canonical": {
     "checkpoint": {
@@ -275,32 +276,32 @@
   },
   "resume_cursor": {
     "classification": "DRAFT_NON_CANON",
-    "chapter": "cap029",
+    "chapter": "cap030",
     "last_scene": {
-      "scene_id": "cap029_scene06",
-      "title": "Pronto para viajar",
+      "scene_id": "cap030_scene07",
+      "title": "O guardião desperto",
       "fictional_date": "26 de Brotar de 843",
-      "local_time": "07:15",
-      "location": "Recanto de acampamento da margem alta, Três Moinhos, Valemir, Ildara",
-      "protagonist_state": "Saudável, descansado e alimentado; Olhos do Criador equipados e integrados ao anel, Refúgio do Viajante recolhido na mochila, barraca anterior e todos os equipamentos preservados; criação e testes em privacidade, sem pagamento nesta rodada; próxima direção não escolhida; antiga levada exterior conhecida e abertura lateral marcada para eventual investigação; nenhuma expedição iniciada; prazo previsto de Orvald termina nesta manhã, sem renovação confirmada.",
+      "local_time": "15:20",
+      "location": "Antecâmara do Salão das Asas, interior da antiga levada, Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Saudável, alimentado com provisões próprias; Olhos do Criador equipados, mochila com espada negra, uchigatana e refúgio preservados; expedição autorizada aberta, pórtico, galeria, vale e oficina percorridos; guardião autômato colossal despertou e permaneceu além da linha iluminada; Elion está na antecâmara com saída aberta, nenhum combate iniciado; próxima estratégia não escolhida.",
       "next_scene_not_started": true
     },
     "next_choice": null,
     "prose": {
-      "path": "campaign/drafts/CAP029_RASCUNHO.md",
-      "sha256": "923de773856ba95a053f7b873ffa0669dd70f1cfa806c9ee4e4353fa665db913"
+      "path": "campaign/drafts/CAP030_RASCUNHO.md",
+      "sha256": "475ab469293f635172759c7235dcd28a1edef1f98c9946b62ad1a31619a313f2"
     },
     "continuity": {
-      "path": "campaign/drafts/CAP029_CONTINUIDADE.json",
-      "sha256": "58e8016658c0366fefbb2b722ace5116944a083f8c98f43df82f43a9f5f51041"
+      "path": "campaign/drafts/CAP030_CONTINUIDADE.json",
+      "sha256": "8cf2506c1214a8837eb7cdf1cb44a3a0cc755faa8b9412c6e794c88c33e69e65"
     },
     "menu": {
-      "path": "campaign/drafts/ESCOLHAS_CAP029.json",
-      "sha256": "070dfea273d5ba00ddde7e5c3983f448c7f3cc9727bd6d5d6ac35cf1c5cdb9b9"
+      "path": "campaign/drafts/ESCOLHAS_CAP030.json",
+      "sha256": "25e2ce1f47adc693dd41554fd86f51d46b53c30b18587ce765e659cf3da95d80"
     },
     "index": {
-      "path": "campaign/drafts/INDICE_CAP029.json",
-      "sha256": "5a427d6748b18a0c4134d604185496374af1e26440e87e3b766657e49834bd9d"
+      "path": "campaign/drafts/INDICE_CAP030.json",
+      "sha256": "02c7efbd12c8c223bbfbcbaad784b68e1f72a66aa38346818a3afb08ae999891"
     }
   },
   "migration": {
@@ -312,7 +313,7 @@
   },
   "wiki_policy": "frozen unless explicit request",
   "autosave": "submission-triggered; no spontaneous chat access",
-  "previous_head_sha256": "41b04c77f52132e4b70ab18821c15915b17c4732273d144f03fe0bd483beafdb",
+  "previous_head_sha256": "cc7f8cd7e8788500ff0e59c4d36fc87f0b4aa24a0437a3719fab910ce6dd388d",
   "editorial_activation": {
     "chapter_after": "cap024",
     "first_complete_day": 9,
@@ -337,5 +338,5 @@
     "previous_head_sha256": "48e5b2002d488bf73b843b29b2d5ea817aa0366b5be3a61f8b2d350cec54ddfd",
     "canon_advanced": false
   },
-  "head_sha256": "cc7f8cd7e8788500ff0e59c4d36fc87f0b4aa24a0437a3719fab910ce6dd388d"
+  "head_sha256": "084d6f7876efc896042476e0014bc05cba2086d4037c51d2468986b7b622892c"
 }
