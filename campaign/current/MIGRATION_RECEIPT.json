@@ -21,12 +21,31 @@
   "cursor": "cap024",
   "revision": 1,
   "head_sha256": "79a66e60b1865ba6fc18656c38860b32d094e47fe6983ca0978cd94d8836e559",
-  "remote_actions_run": "NOT_YET_VERIFIED",
+  "remote_actions_run": {
+    "status": "SUCCESS_VERIFIED",
+    "run_id": 45597370440,
+    "job_id": 139146897624,
+    "validated_commit": "f0cbc62b05e3880b46a1cff8f9c2fa7d79776276",
+    "tests_passed": 83,
+    "tests_seconds": 4.853,
+    "head_verified": "79a66e60b1865ba6fc18656c38860b32d094e47fe6983ca0978cd94d8836e559",
+    "queue_empty": true,
+    "remote_chapter_write_tested": false,
+    "first_run": {
+      "id": 45597132605,
+      "tests_passed": 83,
+      "conclusion": "failure",
+      "cause": "campaign/receipts directory absent before first save",
+      "fix": "tracked .gitkeep for inbox/receipts and frozen independent test fixture; succeeding run 45597370440"
+    },
+    "url": "https://github.com/LucasRodrigues013/eidoryn-engine/actions/runs/45597370440"
+  },
   "limitations": [
     "No automatic ChatGPT internal chat hook; narrator submits authorized chapter via GitHub.",
     "Existing Drive sources remain historical archive; do not use operationally.",
     "Canonical ratification separate; chapter 2–24 remain drafts.",
     "Local Git integration test used disposable bare remote, not GitHub-hosted runner.",
     "Historical legacy HEAD is frozen; operational HEAD in campaign/current."
-  ]
+  ],
+  "temporary_drive_transfer": "trashed after verified migration; original project files untouched"
 }
