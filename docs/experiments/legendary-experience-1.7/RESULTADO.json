@@ -1,0 +1,46 @@
+{
+  "status": "PASS_EXPERIMENT_ONLY",
+  "chapters": {
+    "A25": {
+      "words": 835,
+      "profiles": 2,
+      "moments": 1,
+      "records": 3,
+      "menu": 0,
+      "front": 0
+    },
+    "A26": {
+      "words": 2127,
+      "profiles": 5,
+      "moments": 2,
+      "records": 8,
+      "menu": 0,
+      "front": 1
+    },
+    "A27": {
+      "words": 2879,
+      "profiles": 9,
+      "moments": 3,
+      "records": 14,
+      "menu": 4,
+      "front": 2
+    },
+    "B25": {
+      "words": 537,
+      "profiles": 1,
+      "moments": 1,
+      "records": 2,
+      "menu": 4,
+      "front": 0
+    }
+  },
+  "words": 6378,
+  "official": {
+    "status": "VERIFIED",
+    "head_sha256": "f6ae6179404ee75b2345b1ffed90933139808597361edc7c990b919bcbe7d48f",
+    "chapter": "cap024",
+    "revision": 1,
+    "drafts": 23
+  },
+  "note": "Exact prose from earlier experiment, no new romance, company, age, campaign facts or literary score. Portraits sourced only from prose. Recovered contacts are not reintroduced."
+}
