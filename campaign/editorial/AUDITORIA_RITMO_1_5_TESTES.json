@@ -1,0 +1,113 @@
+{
+  "status": "LOCAL_POLICY_SCENARIO_TESTS_PASSED",
+  "scope": "Testes de referência do portão de agência em função isolada; não simulam prosa nem executam CLI RC3 completa. Checagens reais de integridade dos arquivos de base.",
+  "scenarios": [
+    {
+      "scenario": "rotina autorizada",
+      "expected": "CONTINUAR",
+      "actual": "CONTINUAR",
+      "pass": true
+    },
+    {
+      "scenario": "caminhada de dois dias autorizada",
+      "expected": "CONTINUAR",
+      "actual": "CONTINUAR",
+      "pass": true
+    },
+    {
+      "scenario": "batalha em escopo",
+      "expected": "CONTINUAR",
+      "actual": "CONTINUAR",
+      "pass": true
+    },
+    {
+      "scenario": "risco novo decisivo",
+      "expected": "PAUSAR",
+      "actual": "PAUSAR",
+      "pass": true
+    },
+    {
+      "scenario": "juramento não autorizado",
+      "expected": "PAUSAR",
+      "actual": "PAUSAR",
+      "pass": true
+    },
+    {
+      "scenario": "revelar CREATION",
+      "expected": "PAUSAR",
+      "actual": "PAUSAR",
+      "pass": true
+    },
+    {
+      "scenario": "estudo autorizado",
+      "expected": "CONTINUAR",
+      "actual": "CONTINUAR",
+      "pass": true
+    },
+    {
+      "scenario": "descanso e maravilhamento",
+      "expected": "CONTINUAR",
+      "actual": "CONTINUAR",
+      "pass": true
+    },
+    {
+      "scenario": "objetivo concluído",
+      "expected": "ENCERRAR",
+      "actual": "ENCERRAR",
+      "pass": true
+    },
+    {
+      "scenario": "ordem de parar",
+      "expected": "PAUSAR",
+      "actual": "PAUSAR",
+      "pass": true
+    },
+    {
+      "scenario": "rumo novo fora do escopo",
+      "expected": "PAUSAR",
+      "actual": "PAUSAR",
+      "pass": true
+    },
+    {
+      "scenario": "escolha não selecionada",
+      "expected": "PAUSAR",
+      "actual": "PAUSAR",
+      "pass": true
+    },
+    {
+      "scenario": "conclusão com risco novo",
+      "expected": "PAUSAR",
+      "actual": "PAUSAR",
+      "pass": true
+    }
+  ],
+  "scenario_passed": 13,
+  "baseline_checks": [
+    "HEAD lógico",
+    "motor bytes",
+    "diretriz anterior bytes e conteúdo",
+    "checkpoint bytes/lógico/revisão",
+    "índice, continuidade e menu bytes",
+    "memória e inventário bytes",
+    "cursor, menu e rascunhos",
+    "58 itens e R1–R4",
+    "prompt bytes",
+    "regras e equipamento anteriores preservados"
+  ],
+  "longitudinal": "PENDENTE_3_DIAS_FICCIONAIS_COMPLETOS",
+  "base_head": "60d6bc5fc0908493c101a4d5cb24a59020d705f9e384a2f635b93bf39c902a89",
+  "checkpoint": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+  "revision": 1,
+  "cursor": {
+    "scene_id": "cap024_scene04",
+    "title": "O povoado das três rodas",
+    "fictional_date": "24 de Brotar de 843",
+    "local_time": "12:30",
+    "location": "Quadro público de indicações, entrada, Povoado de Três Moinhos, Valemir, Ildara",
+    "protagonist_state": "Saudável, Armadura da Vontade e anel equipados; espadas guardadas; chegada confirmada, mapa pessoal atualizado; sem hospedagem contratada, sem encontro com Barek; aviso de Isera não confirmado; marca em aberto.",
+    "next_scene_not_started": true
+  },
+  "choice": null,
+  "rules_added": 9,
+  "rules_preserved": 17
+}
