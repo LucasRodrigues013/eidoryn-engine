@@ -1,6 +1,6 @@
 {
   "schema": "eidoryn/github-resume/1.0",
-  "head_sha256": "48e5b2002d488bf73b843b29b2d5ea817aa0366b5be3a61f8b2d350cec54ddfd",
+  "head_sha256": "4161e256682069efc178c8888cc2a53be575da97a8ea895824d722af3c536864",
   "authority": "github:LucasRodrigues013/eidoryn-engine@main",
   "canonical_revision": 1,
   "last_confirmed": "cap001",
@@ -5019,7 +5019,15 @@
       "Reutilizar projeções dos motores de domínio sem segundo ledger; evidência para cada conhecimento, evento, local, viagem, economia e ação tipada; agenda e conflitos com recursos e causas; preservar cinco poderes. O runtime impede bypass estrutural, mas não certifica autenticidade de mensagens ou verdade semântica.",
       "Ativar os oito módulos Legendary Fantasy Experience em toda preparação e auditoria. Revisar com aplicabilidade contextual, sem quotas, sem copiar Arifureta. Integrar invenções, presença, combate, dungeons, maravilhamento, payoff, reputação e companheiros ao runtime.",
       "Promover oportunidades naturais de amizade, convivência, romance adulto e companhia duradoura, sem impor solidão nem grupo obrigatório. NPCs adultas atraentes têm vida, aparência, personalidade, competência, metas e liberdade próprias. Descrever traços corporais relevantes com naturalidade; preservar fontes e idade desconhecida. Intimidade consensual entre adultos em tom não gráfico; decisões românticas materiais exigem autorização e reciprocidade. Nenhuma alteração retrospectiva de Elion ou vínculos.",
-      "Planejar expedições específicas antes da revelação; registrar invenções, feitos, vínculos, reputação e recompensas com evidência. Preservar mundo independente, quatro camadas e cinco horizontes existentes; O Arquiteto do Impossível é eixo opcional, não fato ou título."
+      "Planejar expedições específicas antes da revelação; registrar invenções, feitos, vínculos, reputação e recompensas com evidência. Preservar mundo independente, quatro camadas e cinco horizontes existentes; O Arquiteto do Impossível é eixo opcional, não fato ou título.",
+      "Narrar a experiência, não a governança. Retirar reafirmações redundantes de limites, hipóteses, permissão, posse, ausência de compromissos ou liberdade quando diálogo/ação já demonstram. Preservar incerteza diegética quando relevante; registrar restrições e fontes no audit, não na voz do narrador. Revisão: Antes de entregar, ler em voz narrativa e remover redundâncias; não cortar informação necessária, intenção ou consequência.",
+      "Uma intenção autorizada deve atravessar preparativos ordinários, percurso e execução até resultado concreto ou bifurcação material. Condensar consultas repetidas, refeições, deslocamentos, compra simples e organização. Evitar novo menu que apenas pede autorização para a mesma etapa já autorizada; respeitar risco/compromisso material e escolha de só consultar. Um resultado pode ser descoberta parcial, solução, alegria, derrota, encontro, obra ou conclusão local. Revisão: Identificar objetivo, mudança material, recompensa ou consequência, e por que a parada é necessária. Se dois capítulos consecutivos só preparam o mesmo objetivo, revisar abertura, compressão e autorização; nunca executar além dela.",
+      "Dar textura a emoções por gesto, diálogo, subtexto, memória, ação compartilhada e repercussão. Criar espaço para conversa pessoal, humor, música, afeto, celebração, descanso, flerte adulto quando cabível e convivência significativa. Não tratar todo NPC como informante; não forçar intimidade, trauma ou romance. Idade adulta precisa de base estabelecida naturalmente; evitar apresentação em formato de ficha. Revisão: Indicar qual interação mudou compreensão, confiança, proximidade ou sentimento e como se manifesta; se nenhuma ocorreu, justificar pelo contexto sem quota.",
+      "Alternar rotina significativa, beleza, descoberta, humor e espetáculo conforme causas e ritmo; não tornar toda refeição cena longa, todo encontro lição ou toda paz prelúdio de ataque. Dramatizar o extraordinário com escala, sentidos, ações claras e consequência humana. Vitória fácil é legítima. Revisão: Checar variação entre cenas e capítulos e conservar os momentos de absorção após feitos.",
+      "Transformar aprendizado em oportunidade de uso real, não apenas memória de mais informações. Demonstrar inventividade, combinação de conhecimentos, teste, utilidade, beleza e repercussão quando autorizado. Usar Memória Autônoma e equipamentos existentes em problemas e lazer; distinguir uso, ideia e nova criação. Nunca condicionar CREATION a custo, treinamento, mana ou desbloqueio artificial. Revisão: Identificar efeito concreto de uso/invenção ou oportunidade futura plausível, sem criar gratuitamente nem confundir possibilidade com fato.",
+      "Buscar reencontros e continuidade de relações conhecidas quando geografia, tempo, agendas e intenção permitirem; evitar substituir sempre pessoas por novos informantes. Companheiros podem surgir por interesses convergentes, não por sorteio. Companhia, amizade, rivalidade, cooperação, brincadeira, confiança e química têm valor mesmo sem recrutamento/romance. Não presumir atração ou consentimento; preservar independência de cada pessoa. Revisão: Companion development applied quando houver evidência literal de convivência significativa, cooperação, química, aproximação, conflito relacional, reconciliação ou reencontro, mesmo sem alteração formal. Held apenas se não houver desenvolvimento pertinente; mera presença não basta. Usar daily_life e/ou relações tipadas já existentes quando cabível; não exigir company/romance.",
+      "Preparar e revisar os seis pontos dentro dos oito módulos e sete revisões existentes. Usar evidência literal para applied; nenhuma quota, nota automática, novo menu ou fato inventado. Não transcrever checklist na prosa. Se problema de composição, revisar antes de persistir. Se autorização limita o capítulo a consulta, oferecer conclusão honesta e caminhos acionáveis.",
+      "Avaliar após três dias completos conforme cadence existente, distinguindo tamanho, avanço, emoções, variedade e satisfação. A avaliação não obriga batalhas, romance, fama nem recompensa material. Capítulos anteriores e notas permanecem intocados."
     ],
     "current_player_intent": "Viajar sozinho, aprender caminhos, aventurar-se e conhecer o mundo.",
     "review": "Avaliar a cada rodada avanço material, ritmo, legibilidade, continuidade, escolhas não executadas e integridade; ajustes incrementais.",
@@ -5241,7 +5249,16 @@
     "world_policy": "Frentes existentes e canais. Revisar frentes pelo tempo ficcional; avanço somente com causa, ator, registro e visibilidade; resultados não automáticos. Horizonte central revisto em cada rodada, sem exigir progresso diário ou missão obrigatória.",
     "author_feedback_1_6_2": "Implementar Unified Narrative Runtime, consolidar arquitetura, corrigir nove lacunas, recuperar, verificar, preparar, gerar, auditar, liberar e entregar em conjunto.",
     "author_feedback_1_7": "gostei da proposta de evolução, vamos fazer ela, e colocar todos os dados bons que mostrou para nossa historia e aproveitar isso. Tambem precisamos deixar a historia com mulheres legais que vao acompanhar lucas, e tambem como um isekai, precisamos destacar personagens, aparencia, beleza, dados corporais e demais detalhes, estamos falando de um fantasia que pode ser narrada em 18+, então precisamos aproveitar nao so tudo que vimos mas isso tambem. Nao de batalhas viver, mas do dia a dia com mulheres bonitas, companheiros incriveis, batalhas impossiveis e aventuras alem da compreensão, e nao quero viver isso sozinho, a ideia e conseguirmos isso ao longo da historia, igual hajime fez e fazer um grande mundo.",
-    "legendary_experience_path": "campaign/editorial/LEGENDARY_EXPERIENCE_1_7.json"
+    "legendary_experience_path": "campaign/editorial/LEGENDARY_EXPERIENCE_1_7.json",
+    "editorial_revision": "1.7.0-r2",
+    "author_feedback_1_7_r2": [
+      "Menos explicações sobre limites e procedimentos na prosa.",
+      "Mais acontecimentos completos e recompensas concretas.",
+      "Mais desenvolvimento emocional e convivência.",
+      "Maior contraste entre cotidiano e espetáculo.",
+      "Exploração efetiva do potencial criativo de Elion.",
+      "Aproveitamento de personagens recorrentes sem relações artificiais."
+    ]
   },
   "power_contract": {
     "policy_version": "4.2.0",
@@ -5456,7 +5473,7 @@
     },
     "editorial": {
       "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_7.json",
-      "sha256": "9afa88ad15892d4d63414a0e5dfcbae9f347b69d7b65bc8bd339dea4e129b9ef"
+      "sha256": "5cbe7268efb940695c06f978b341debaedb33a4772e862123675df3483bee771"
     },
     "editorial_1_4": {
       "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_4.json",
@@ -5604,7 +5621,7 @@
     },
     "runtime_instructions": {
       "path": "AGENTS.md",
-      "sha256": "6421a3fb44f3a316596f7cd13625d2a663f8b8ea7ae6489d206b19e70550a262"
+      "sha256": "dfbd12eb4d1ba374553b0d55bf19ee6238c83a978792342f67568d9f5d6cc3a6"
     },
     "runtime_schema": {
       "path": "schemas/runtime-round.example.json",
@@ -5620,11 +5637,11 @@
     },
     "legendary_plan": {
       "path": "campaign/editorial/LEGENDARY_EXPERIENCE_1_7.json",
-      "sha256": "bf1a9d8b7b33206e12d24431cfced69197dbdeb7ebd947c545df55066b00e0db"
+      "sha256": "2e16f6333e6129a75383b7652db9316ecd315b5f8be7a64348d930fed80af535"
     },
     "legendary_operations": {
       "path": "docs/operations/LEGENDARY_EXPERIENCE_1_7.md",
-      "sha256": "f62cd4ce11b33e9c4a0100822fdec3590c4287d02388e96f67d8d311c67a095f"
+      "sha256": "1938801cdb613366604c1c6c9f1936404d52c7d735ab383a1fb5c9956c5e5192"
     },
     "legendary_schema": {
       "path": "schemas/legendary-round.example.json",
@@ -10800,7 +10817,7 @@
       "modules": {
         "creation_innovation": {
           "goal": "CREATION: inventividade, engenharia e repertório acumulado, sem nerfs.",
-          "direction": "Mostrar função, aparência, originalidade, uso e efeitos reais; distinguir ideia, protótipo e criação realizada. Conhecimento expande ideias, nunca custo artificial.",
+          "direction": "Mostrar função, aparência, originalidade, uso e efeitos reais; distinguir ideia, protótipo e criação realizada. Conhecimento expande ideias, nunca custo artificial. Usar conhecimentos e artefatos acumulados em soluções, lazer, exploração e grandes feitos quando pertinentes, sem depender de nova criação a cada capítulo.",
           "examples": [
             "Armadura da Vontade e arsenal negro/dourado preservados",
             "oficina viajante",
@@ -10852,7 +10869,7 @@
         },
         "narrative_payoff": {
           "goal": "Preparações antigas e descobertas recompensadas de forma causal.",
-          "direction": "Guardar promessas e referências; recuperar quando pertinente, combinar conhecimentos; não convergir tudo à Sexta Lei nem adiar toda recompensa.",
+          "direction": "Guardar promessas e referências; recuperar quando pertinente, combinar conhecimentos; não convergir tudo à Sexta Lei nem adiar toda recompensa. Completar o objetivo autorizado até uma consequência concreta ou bifurcação material; não repetir preparativos que já foram cumpridos.",
           "examples": [
             "observação local torna-se invenção futura",
             "relíquia esclarece história regional",
@@ -10872,7 +10889,7 @@
         },
         "companion_development": {
           "goal": "Companhia, amizades, mulheres adultas marcantes, romance consensual, vida cotidiana e jornadas coletivas.",
-          "direction": "Personagens com corpo, aparência, presença, voz, profissão, metas e limites próprios. Convites e reciprocidade reais; sem recrutamento automático, posse, afeto por pontuação ou romance obrigatório. Alternar aventuras, humor, refeições, música, cuidado, conversas, repouso, saudade e convivência.",
+          "direction": "Personagens com corpo, aparência, presença, voz, profissão, metas e limites próprios. Convites e reciprocidade reais; sem recrutamento automático, posse, afeto por pontuação ou romance obrigatório. Alternar aventuras, humor, refeições, música, cuidado, conversas, repouso, saudade e convivência. A classificação applied abrange também convivência significativa, humor compartilhado, amizade, confiança, cooperação, química, reencontro ou conflito relacional, sem recrutamento ou romance; citar evidência literal. Held não se justifica apenas pela ausência de company/romance.",
           "examples": [
             "amiga navegadora",
             "inventora independente",
@@ -10945,6 +10962,44 @@
         "knowledge": "Fatos por fonte; payoff remete a registro prévio; sem conhecimento onisciente.",
         "power": "Cinco poderes intocados; CREATION mantém criação imediata real. Não exigir pesquisa como pedágio de poder.",
         "world": "Reputação e consequências positivas/negativas causais, não punição obrigatória; frentes continuam independentes."
+      },
+      "editorial_revision": "1.7.0-r2",
+      "editorial_refinement": {
+        "revision": "1.7.0-r2",
+        "status": "APPROVED_PROSPECTIVE_EDITORIAL_REFINEMENT",
+        "basis": {
+          "commit": "c2c2f4203a0862e6f9c6a2427bda2ce25e437e2e",
+          "chapter": "cap027",
+          "finding": "Cap025–027: 6489 palavras, oito revisões por capítulo, nove applied, cinco módulos held em todos. Usuário aprova seis prioridades; não alterar recibos anteriores nem reescrever capítulos."
+        },
+        "priorities": {
+          "invisible_guardrails": {
+            "instruction": "Narrar a experiência, não a governança. Retirar reafirmações redundantes de limites, hipóteses, permissão, posse, ausência de compromissos ou liberdade quando diálogo/ação já demonstram. Preservar incerteza diegética quando relevante; registrar restrições e fontes no audit, não na voz do narrador.",
+            "review": "Antes de entregar, ler em voz narrativa e remover redundâncias; não cortar informação necessária, intenção ou consequência."
+          },
+          "complete_experiences": {
+            "instruction": "Uma intenção autorizada deve atravessar preparativos ordinários, percurso e execução até resultado concreto ou bifurcação material. Condensar consultas repetidas, refeições, deslocamentos, compra simples e organização. Evitar novo menu que apenas pede autorização para a mesma etapa já autorizada; respeitar risco/compromisso material e escolha de só consultar. Um resultado pode ser descoberta parcial, solução, alegria, derrota, encontro, obra ou conclusão local.",
+            "review": "Identificar objetivo, mudança material, recompensa ou consequência, e por que a parada é necessária. Se dois capítulos consecutivos só preparam o mesmo objetivo, revisar abertura, compressão e autorização; nunca executar além dela."
+          },
+          "emotional_life": {
+            "instruction": "Dar textura a emoções por gesto, diálogo, subtexto, memória, ação compartilhada e repercussão. Criar espaço para conversa pessoal, humor, música, afeto, celebração, descanso, flerte adulto quando cabível e convivência significativa. Não tratar todo NPC como informante; não forçar intimidade, trauma ou romance. Idade adulta precisa de base estabelecida naturalmente; evitar apresentação em formato de ficha.",
+            "review": "Indicar qual interação mudou compreensão, confiança, proximidade ou sentimento e como se manifesta; se nenhuma ocorreu, justificar pelo contexto sem quota."
+          },
+          "contrast": {
+            "instruction": "Alternar rotina significativa, beleza, descoberta, humor e espetáculo conforme causas e ritmo; não tornar toda refeição cena longa, todo encontro lição ou toda paz prelúdio de ataque. Dramatizar o extraordinário com escala, sentidos, ações claras e consequência humana. Vitória fácil é legítima.",
+            "review": "Checar variação entre cenas e capítulos e conservar os momentos de absorção após feitos."
+          },
+          "creative_realization": {
+            "instruction": "Transformar aprendizado em oportunidade de uso real, não apenas memória de mais informações. Demonstrar inventividade, combinação de conhecimentos, teste, utilidade, beleza e repercussão quando autorizado. Usar Memória Autônoma e equipamentos existentes em problemas e lazer; distinguir uso, ideia e nova criação. Nunca condicionar CREATION a custo, treinamento, mana ou desbloqueio artificial.",
+            "review": "Identificar efeito concreto de uso/invenção ou oportunidade futura plausível, sem criar gratuitamente nem confundir possibilidade com fato."
+          },
+          "recurring_relationships": {
+            "instruction": "Buscar reencontros e continuidade de relações conhecidas quando geografia, tempo, agendas e intenção permitirem; evitar substituir sempre pessoas por novos informantes. Companheiros podem surgir por interesses convergentes, não por sorteio. Companhia, amizade, rivalidade, cooperação, brincadeira, confiança e química têm valor mesmo sem recrutamento/romance. Não presumir atração ou consentimento; preservar independência de cada pessoa.",
+            "review": "Companion development applied quando houver evidência literal de convivência significativa, cooperação, química, aproximação, conflito relacional, reconciliação ou reencontro, mesmo sem alteração formal. Held apenas se não houver desenvolvimento pertinente; mera presença não basta. Usar daily_life e/ou relações tipadas já existentes quando cabível; não exigir company/romance."
+          }
+        },
+        "pre_delivery": "Preparar e revisar os seis pontos dentro dos oito módulos e sete revisões existentes. Usar evidência literal para applied; nenhuma quota, nota automática, novo menu ou fato inventado. Não transcrever checklist na prosa. Se problema de composição, revisar antes de persistir. Se autorização limita o capítulo a consulta, oferecer conclusão honesta e caminhos acionáveis.",
+        "longitudinal": "Avaliar após três dias completos conforme cadence existente, distinguindo tamanho, avanço, emoções, variedade e satisfação. A avaliação não obriga batalhas, romance, fama nem recompensa material. Capítulos anteriores e notas permanecem intocados."
       }
     },
     "state": {

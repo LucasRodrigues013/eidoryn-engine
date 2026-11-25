@@ -96,7 +96,7 @@
     },
     "editorial": {
       "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_7.json",
-      "sha256": "9afa88ad15892d4d63414a0e5dfcbae9f347b69d7b65bc8bd339dea4e129b9ef"
+      "sha256": "5cbe7268efb940695c06f978b341debaedb33a4772e862123675df3483bee771"
     },
     "editorial_1_4": {
       "path": "campaign/editorial/DIRETRIZ_NARRATIVA_1_4.json",
@@ -244,7 +244,7 @@
     },
     "runtime_instructions": {
       "path": "AGENTS.md",
-      "sha256": "6421a3fb44f3a316596f7cd13625d2a663f8b8ea7ae6489d206b19e70550a262"
+      "sha256": "dfbd12eb4d1ba374553b0d55bf19ee6238c83a978792342f67568d9f5d6cc3a6"
     },
     "runtime_schema": {
       "path": "schemas/runtime-round.example.json",
@@ -260,11 +260,11 @@
     },
     "legendary_plan": {
       "path": "campaign/editorial/LEGENDARY_EXPERIENCE_1_7.json",
-      "sha256": "bf1a9d8b7b33206e12d24431cfced69197dbdeb7ebd947c545df55066b00e0db"
+      "sha256": "2e16f6333e6129a75383b7652db9316ecd315b5f8be7a64348d930fed80af535"
     },
     "legendary_operations": {
       "path": "docs/operations/LEGENDARY_EXPERIENCE_1_7.md",
-      "sha256": "f62cd4ce11b33e9c4a0100822fdec3590c4287d02388e96f67d8d311c67a095f"
+      "sha256": "1938801cdb613366604c1c6c9f1936404d52c7d735ab383a1fb5c9956c5e5192"
     },
     "legendary_schema": {
       "path": "schemas/legendary-round.example.json",
@@ -310,7 +310,7 @@
   },
   "wiki_policy": "frozen unless explicit request",
   "autosave": "submission-triggered; no spontaneous chat access",
-  "previous_head_sha256": "a692cc9af5fe2f9a887fadb525ebd22779112e3369cf9c3af8d6b777691ad346",
+  "previous_head_sha256": "48e5b2002d488bf73b843b29b2d5ea817aa0366b5be3a61f8b2d350cec54ddfd",
   "editorial_activation": {
     "chapter_after": "cap024",
     "first_complete_day": 9,
@@ -329,5 +329,11 @@
     "chapter_after": "cap024",
     "canon_advanced": false
   },
-  "head_sha256": "48e5b2002d488bf73b843b29b2d5ea817aa0366b5be3a61f8b2d350cec54ddfd"
+  "editorial_refinement": {
+    "revision": "1.7.0-r2",
+    "chapter_after": "cap027",
+    "previous_head_sha256": "48e5b2002d488bf73b843b29b2d5ea817aa0366b5be3a61f8b2d350cec54ddfd",
+    "canon_advanced": false
+  },
+  "head_sha256": "4161e256682069efc178c8888cc2a53be575da97a8ea895824d722af3c536864"
 }
