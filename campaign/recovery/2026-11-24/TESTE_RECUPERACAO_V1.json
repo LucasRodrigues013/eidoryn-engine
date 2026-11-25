@@ -1,0 +1,18 @@
+{
+  "base_tests": 67,
+  "base_tests_passed": true,
+  "integration_checks": [
+    "restored_inventory_58",
+    "preserved_16_drafts_and_cursor",
+    "preserved_revision_and_menu",
+    "four_conflicts_exposed",
+    "reject_tampered_MEMORIA_RESTAURADA_V1.json",
+    "reject_missing_MEMORIA_RESTAURADA_V1.json",
+    "reject_tampered_INVENTARIO_ELION_DIA7_V2.json",
+    "reject_missing_INVENTARIO_ELION_DIA7_V2.json",
+    "reject_tampered_EIDORYN_CONVERSA_COMPLETA_E_CONTINUIDADE_V4_6.txt",
+    "reject_missing_EIDORYN_CONVERSA_COMPLETA_E_CONTINUIDADE_V4_6.txt"
+  ],
+  "all_passed": true,
+  "scope": "local RC3 patched loader and actual verified snapshot; no production homologation"
+}
