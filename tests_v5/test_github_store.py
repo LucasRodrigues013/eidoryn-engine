@@ -7,8 +7,17 @@ ROOT=Path(__file__).resolve().parents[1]
 class GitHubStoreTests(unittest.TestCase):
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory(); self.r=Path(self.tmp.name)
-        for p in ('campaign','checkpoints','snapshots','docs','eidoryn-engine/data'):
-            shutil.copytree(ROOT/p,self.r/p)
+        # Use the migration baseline, not the ever-changing live campaign.
+        # This avoids tests depending on the future cursor, pending threads, or inbox.
+        h=obj(ROOT,'campaign/migration/HEAD_GITHUB_BASE.json')
+        c=h['resume_cursor']; idx=json_ref(ROOT,c['index'])
+        refs={r['path'] for r in h['canonical'].values()}|{r['path'] for r in h['sources'].values()}|{c[k]['path'] for k in ('index','menu','continuity','prose')}|{MOTOR}
+        for d in idx['drafts']:
+            for x in (d,d.get('prior_part1',{})):
+                for k in ('file_name','continuity_file_name'):
+                    if k in x: refs.add(DRAFT+x[k])
+        for p in refs: put(self.r,p,read(ROOT,p))
+        put(self.r,HEAD,encode(h)); put(self.r,RESUME,encode(packet(self.r)))
         h,_,_,s,m,_=load_head(self.r); self.h=h; self.s=s; self.m=m
         ch=f'cap{chapter_num(h["resume_cursor"]["chapter"])+1:03}'
         nxt=copy.deepcopy(s); nxt['chapter']['id']=ch; nxt['last_scene']['scene_id']=ch+'_scene01'; nxt['last_scene']['title']='TESTE ISOLADO — NÃO É CÂNONE'

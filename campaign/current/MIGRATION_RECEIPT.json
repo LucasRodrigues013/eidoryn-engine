@@ -1,0 +1,32 @@
+{
+  "status": "GITHUB_ONLY_CUTOVER_VERIFIED",
+  "authority": "github:LucasRodrigues013/eidoryn-engine@main",
+  "migration_commit": "3282460c63494f50bf1b94abb8dcdcdd9069abd6",
+  "baseline_tree": "b999cde744e9541e8e9c2a72d894d1c5dac67a1f",
+  "verified_blob_matches": 269,
+  "tests": {
+    "legacy_rc3": 67,
+    "new_persistence": 16,
+    "total": 83
+  },
+  "isolated_git_integration": {
+    "inbox_commit": true,
+    "validated_save_commit": true,
+    "remote_clone_readback": true,
+    "idempotent": true,
+    "canon_unchanged": true,
+    "nonfastforward_rejected": true,
+    "real_story_untouched": true
+  },
+  "cursor": "cap024",
+  "revision": 1,
+  "head_sha256": "79a66e60b1865ba6fc18656c38860b32d094e47fe6983ca0978cd94d8836e559",
+  "remote_actions_run": "NOT_YET_VERIFIED",
+  "limitations": [
+    "No automatic ChatGPT internal chat hook; narrator submits authorized chapter via GitHub.",
+    "Existing Drive sources remain historical archive; do not use operationally.",
+    "Canonical ratification separate; chapter 2–24 remain drafts.",
+    "Local Git integration test used disposable bare remote, not GitHub-hosted runner.",
+    "Historical legacy HEAD is frozen; operational HEAD in campaign/current."
+  ]
+}
