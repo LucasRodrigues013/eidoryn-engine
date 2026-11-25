@@ -1,0 +1,28 @@
+name: EIDORYN | Replay Legendary Fantasy Experience 1.7
+on:
+  push:
+    branches: ['audit/legendary-experience-1.7-replay']
+permissions:
+  contents: write
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - run: |
+          git worktree add --detach "$RUNNER_TEMP/eidoryn-base" 56b3a4ebff1367ef0c39d7528b1d7e039ecbc4c2
+          python -c "import os; from eidoryn.legendary import activate; print(activate('.',os.environ['RUNNER_TEMP']+'/eidoryn-base'))"
+          python docs/experiments/legendary-experience-1.7/replay_legendary.py
+          python -m eidoryn.runtime verify
+          git diff --exit-code -- campaign/drafts campaign/confirmed checkpoints snapshots campaign/inbox campaign/receipts campaign/requests campaign/preparations
+      - run: |
+          git add docs/experiments/legendary-experience-1.7/RESULTADO.json
+          git config user.name 'eidoryn-audit[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'audit: reapply exact prose through legendary runtime'
+          git push origin HEAD:refs/heads/audit/legendary-experience-1.7-replay
