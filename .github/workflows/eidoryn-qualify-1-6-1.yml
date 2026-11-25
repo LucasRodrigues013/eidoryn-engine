@@ -1,11 +1,11 @@
 name: EIDORYN | Homologar epopeia 1.6.1
 on:
   push:
-    branches: ['release/epopeia-1.6.1']
+    branches: ['release/epopeia-1.6.1-final']
 permissions:
   contents: write
 concurrency:
-  group: eidoryn-release-epopeia-161
+  group: eidoryn-release-epopeia-161-final
   cancel-in-progress: false
 jobs:
   qualify:
@@ -35,4 +35,4 @@ jobs:
           git config user.name 'eidoryn-release[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'release: activate epic direction and continuity guardian 1.6.1'
-          git push origin HEAD:refs/heads/release/epopeia-1.6.1
+          git push origin HEAD:refs/heads/release/epopeia-1.6.1-final

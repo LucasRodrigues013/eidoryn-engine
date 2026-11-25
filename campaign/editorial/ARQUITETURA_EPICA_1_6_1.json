@@ -517,7 +517,8 @@
     "campaign/canon/01_MUNDO_E_CANONE.md",
     "eidoryn-engine/data/fronts_v3.json",
     "eidoryn-engine/data/v46/adventure_arcs.json",
-    "campaign/recovery/2026-11-24/MEMORIA_RESTAURADA_V1.json"
+    "campaign/recovery/2026-11-24/MEMORIA_RESTAURADA_V1.json",
+    "eidoryn-engine/director/ENVELOPES_NAO_EXPLORADOS.json"
   ],
   "research": [
     "https://www.youtube.com/watch?v=jrIogch5DBU",
@@ -525,5 +526,330 @@
     "https://www.thealexandrian.net/creations/misc/node-design/node-design.html",
     "https://bladesinthedark.com/progress-clocks",
     "https://www.dungeonworldsrd.com/gamemastering/fronts/"
+  ],
+  "adventure_envelopes": [
+    {
+      "id": "E01",
+      "node": "deep_mines",
+      "working_title": "A Forja Sob o Inverno",
+      "kind": "dungeon",
+      "origin": "Proposta: um trecho de oficinas subterrâneas dhorin abandonado após crise de abastecimento; não determinar sua idade exata ou relação com a Sexta Lei sem registro.",
+      "approach": "Contrato de reconhecimento, relato de mineiro ou mapa de manutenção legitimamente obtido; acesso em Dravun somente após viagem.",
+      "layout": [
+        "galeria de entrada e poço de ventilação",
+        "oficina desativada com canais de calor",
+        "ponte de serviço sobre cavidade",
+        "câmara de ferramentas e registro dos trabalhadores"
+      ],
+      "hazard": "calor, estrutura, mecanismos remanescentes e ocupantes com território; fixar estado antes de entrada; nenhum mecanismo anula CREATION.",
+      "rewards": "Possíveis peças de ferramentas, liga desconhecida, baú de patrimônio da antiga oficina, caderno de turnos e tecnologia histórica; conteúdo, estado e custódia fixados antes de abrir.",
+      "choices": [
+        "restaurar acesso",
+        "explorar com permissão",
+        "salvar trabalhadores se houver ameaça",
+        "deixar patrimônio aos responsáveis"
+      ],
+      "loss": "Dano estrutural, achado inacessível, perda material ou vidas apenas por causas narradas; recompensa não garantida.",
+      "clue_channels": [
+        "registros mineiros",
+        "inscrições materiais",
+        "tradição de forjadores"
+      ],
+      "non_mythic_payoff": "compreender engenharia antiga e a vida dos trabalhadores, mesmo se não houver pista da Sexta Lei",
+      "status": "DIRECTOR_PREPARATION_ONLY",
+      "optional": true,
+      "freeze_gate": "Antes de revelar/entrar: fixar versão dos fatos específicos, geografia e saques, acesso, atores, riscos e três pistas quando uma revelação for indispensável. Registrar o que foi ou não confirmado. Nenhuma localização exata ou resultado predeterminado."
+    },
+    {
+      "id": "E02",
+      "node": "asterfall",
+      "working_title": "O Observatório Silencioso",
+      "kind": "dungeon",
+      "origin": "Torre dos Vigias Antigos canônica; câmaras e mecanismo astral abaixo são preparação proposta, não descobertas.",
+      "approach": "Fontes de peregrinos, registros da Vigília de Asterfall ou convite de pesquisador; respeitar autoridades e distância.",
+      "layout": [
+        "pátio de observação",
+        "galeria de lentes fraturadas",
+        "escadaria de manutenção",
+        "sala de catálogos e câmara de medição"
+      ],
+      "hazard": "desníveis, mecanismos abandonados, acesso contestado e dados contraditórios; não inventar solução celeste.",
+      "rewards": "Fragmentos datados, instrumento óptico, arquivo selado, eventual relíquia com função testável e origem; definir propriedade e autorização antes de retirada.",
+      "choices": [
+        "medir e comparar",
+        "negociar acesso",
+        "preservar achado",
+        "procurar outro acervo"
+      ],
+      "loss": "arquivo pode estar incompleto ou ter sido removido por causa estabelecida; não resetar local.",
+      "clue_channels": [
+        "catálogo",
+        "observação direta do céu",
+        "testemunho de escola independente"
+      ],
+      "non_mythic_payoff": "determinar uma contradição astronômica concreta sem resolver cosmologia",
+      "status": "DIRECTOR_PREPARATION_ONLY",
+      "optional": true,
+      "freeze_gate": "Antes de revelar/entrar: fixar versão dos fatos específicos, geografia e saques, acesso, atores, riscos e três pistas quando uma revelação for indispensável. Registrar o que foi ou não confirmado. Nenhuma localização exata ou resultado predeterminado."
+    },
+    {
+      "id": "E03",
+      "node": "marsh",
+      "working_title": "O naufrágio sob o Arco das Marés",
+      "kind": "expedition",
+      "origin": "Primeiro Arco das Marés e cartas contraditórias canônicas; naufrágio específico e destroços são proposta.",
+      "approach": "Relato de piloto, mapa de maré ou contrato marítimo voluntário; verificar época e clima.",
+      "layout": [
+        "falésia e caminho de acesso",
+        "zona de corrente e recife",
+        "destroços parcialmente soterrados",
+        "compartimento de carga e cabine"
+      ],
+      "hazard": "correntes, visibilidade, fragilidade da madeira, fauna e direitos de salvamento.",
+      "rewards": "Baú de carga com selo, carta náutica, instrumento de navegação, objetos de tripulação; não confundir resgate de propriedade com posse.",
+      "choices": [
+        "mergulhar ou usar solução criada",
+        "trabalhar com tripulação",
+        "devolver objetos identificados",
+        "não arriscar"
+      ],
+      "loss": "janela de maré, equipamento, carga ou pessoas se causal; acesso pode mudar.",
+      "clue_channels": [
+        "relato de sobrevivente",
+        "registro portuário",
+        "marca e posição do destroço"
+      ],
+      "non_mythic_payoff": "resgate, mapa melhor ou história familiar recuperada",
+      "status": "DIRECTOR_PREPARATION_ONLY",
+      "optional": true,
+      "freeze_gate": "Antes de revelar/entrar: fixar versão dos fatos específicos, geografia e saques, acesso, atores, riscos e três pistas quando uma revelação for indispensável. Registrar o que foi ou não confirmado. Nenhuma localização exata ou resultado predeterminado."
+    },
+    {
+      "id": "E04",
+      "node": "blue_lake",
+      "working_title": "O lago das duas luas",
+      "kind": "wonder",
+      "origin": "Lago do Sono Azul e Khyra canônicos; manifestações específicas de luz e rotas são possibilidades, não fatos.",
+      "approach": "Rota conhecida, conversa com moradores ou expedição voluntária; observar limites de território.",
+      "layout": [
+        "margem pública",
+        "bosque de observação",
+        "área de nidificação a respeitar",
+        "mirante alto se acessível"
+      ],
+      "hazard": "ecologia, terreno, conflito entre viajantes e animais; Khyra não é chefe obrigatório.",
+      "rewards": "Conhecimento de fauna, registro cartográfico, experiência estética; eventual objeto encontrado com origem e custódia.",
+      "choices": [
+        "observar",
+        "ajudar moradores",
+        "defender sem destruir",
+        "seguir outro caminho"
+      ],
+      "loss": "Perturbação de habitat ou confiança; nunca impor tragédia para punir passeio.",
+      "clue_channels": [
+        "moradores",
+        "observação",
+        "registro de naturalista"
+      ],
+      "non_mythic_payoff": "maravilhamento e compreensão de uma criatura sem batalha",
+      "status": "DIRECTOR_PREPARATION_ONLY",
+      "optional": true,
+      "freeze_gate": "Antes de revelar/entrar: fixar versão dos fatos específicos, geografia e saques, acesso, atores, riscos e três pistas quando uma revelação for indispensável. Registrar o que foi ou não confirmado. Nenhuma localização exata ou resultado predeterminado."
+    },
+    {
+      "id": "E05",
+      "node": "vigilia",
+      "working_title": "A relíquia que os veteranos temem",
+      "kind": "battle_or_diplomacy",
+      "origin": "Guerra das Cinzas Frias, Halwen e motivação de Sevra canônicos; relíquia concreta, custódia e plano local devem ser fixados antes do conflito.",
+      "approach": "Notícias de veteranos, convite de autoridade ou encontro causal; não atribuir sabotagem dos canais a Sevra.",
+      "layout": [
+        "via pública e refúgio de civis",
+        "campo ou fortificação a estabelecer",
+        "local de custódia da relíquia",
+        "rota de retirada"
+      ],
+      "hazard": "conflito entre grupos, proteção de civis, risco de artefato de guerra; não criar invulnerabilidade inimiga arbitrária.",
+      "rewards": "Salvamento, reconhecimento verificável, evidência histórica, relíquia apenas se posse legítima.",
+      "choices": [
+        "proteger civis",
+        "negociar destino",
+        "confrontar ameaça",
+        "retirar-se ou recusar missão"
+      ],
+      "loss": "mortes, destruição de bens, rompimento de alianças somente se consequência sustentada; nenhuma perda de poder protegido.",
+      "clue_channels": [
+        "veteranos",
+        "inventário de custódia",
+        "vestígios materiais"
+      ],
+      "non_mythic_payoff": "revelar história humana da guerra e resolver destino local do artefato",
+      "status": "DIRECTOR_PREPARATION_ONLY",
+      "optional": true,
+      "freeze_gate": "Antes de revelar/entrar: fixar versão dos fatos específicos, geografia e saques, acesso, atores, riscos e três pistas quando uma revelação for indispensável. Registrar o que foi ou não confirmado. Nenhuma localização exata ou resultado predeterminado."
+    },
+    {
+      "id": "E06",
+      "node": "arden",
+      "working_title": "O círculo das muitas lâminas",
+      "kind": "tournament",
+      "origin": "Torneios e eleições de guilda existentes em Arden; evento e competidores específicos ainda não agendados.",
+      "approach": "Anúncio local, viagem e inscrição voluntária após conhecer condições; sem aceitar em nome de Elion.",
+      "layout": [
+        "arena",
+        "área de competidores",
+        "público e tribuna",
+        "postos de socorro"
+      ],
+      "hazard": "adversários competentes, regulamento e objetivos diferentes; sem nerf para criar equilíbrio.",
+      "rewards": "Prêmio anunciado, reconhecimento, convite, artes observadas; nenhuma nova técnica automática.",
+      "choices": [
+        "participar",
+        "observar",
+        "ajudar alguém",
+        "recusar e conhecer a cidade"
+      ],
+      "loss": "derrota legítima se regra/decisão sustentarem, ferimentos e reputação proporcionais; não forçar derrota.",
+      "clue_channels": [
+        "inscrição e regulamento",
+        "testemunhas",
+        "resultados registrados"
+      ],
+      "non_mythic_payoff": "combate cinematográfico, rival ou amizade e consequências sociais",
+      "status": "DIRECTOR_PREPARATION_ONLY",
+      "optional": true,
+      "freeze_gate": "Antes de revelar/entrar: fixar versão dos fatos específicos, geografia e saques, acesso, atores, riscos e três pistas quando uma revelação for indispensável. Registrar o que foi ou não confirmado. Nenhuma localização exata ou resultado predeterminado."
+    },
+    {
+      "id": "E07",
+      "node": "roots",
+      "working_title": "As câmaras do Colosso",
+      "kind": "dungeon",
+      "origin": "Colosso da Raiz e tradições de Letha existentes; cavidade interna é hipótese de design, não local conhecido.",
+      "approach": "Autorização de assembleia, guia local ou evidência ambiental; respeitar cultura e ecologia.",
+      "layout": [
+        "caminho sob copas",
+        "antecâmara de raízes",
+        "câmara de água e sementes",
+        "passagem antiga com inscrições"
+      ],
+      "hazard": "raiz viva, organismos territoriais e conflito de preservação; fixar função antes de revelar.",
+      "rewards": "Sementes ou registros de cultivo se obtidos legitimamente, história e conhecimento; não declarar artefato primordial por aparência.",
+      "choices": [
+        "investigar com guia",
+        "restaurar sem apropriar",
+        "defender o lugar",
+        "abandonar"
+      ],
+      "loss": "habitat, acesso, confiança ou vestígio; nada inevitável.",
+      "clue_channels": [
+        "memória oral",
+        "botânica",
+        "estrutura física"
+      ],
+      "non_mythic_payoff": "conhecer relação entre natureza, magia e sociedade",
+      "status": "DIRECTOR_PREPARATION_ONLY",
+      "optional": true,
+      "freeze_gate": "Antes de revelar/entrar: fixar versão dos fatos específicos, geografia e saques, acesso, atores, riscos e três pistas quando uma revelação for indispensável. Registrar o que foi ou não confirmado. Nenhuma localização exata ou resultado predeterminado."
+    },
+    {
+      "id": "E08",
+      "node": "talassar",
+      "working_title": "A travessia do gigante azul",
+      "kind": "large_world_event",
+      "origin": "Leviatãs, Lyrath e migração existentes; encontro, tempestade e crise específicos são condições propostas.",
+      "approach": "Viagem marítima aceita, oportunidade sazonal, relato de tripulação ou comunidade anfíbia.",
+      "layout": [
+        "convés e rota marítima",
+        "corrente e zona de migração",
+        "enseada de refúgio",
+        "comunidade costeira"
+      ],
+      "hazard": "tempestade, colisão, interesses de pesca e criatura colossal; não transformar leviatã em monstro gratuito.",
+      "rewards": "Salvamento de navio, tratado, mapa de correntes, reconhecimento, possível carga recuperada com custódia.",
+      "choices": [
+        "proteger pessoas",
+        "negociar passagem",
+        "buscar rota alternativa",
+        "não participar"
+      ],
+      "loss": "carga, navio, pessoas ou rota alterada apenas se causal e narrada.",
+      "clue_channels": [
+        "pilotos",
+        "comunidades anfíbias",
+        "observação e registro de maré"
+      ],
+      "non_mythic_payoff": "uma aventura de escala continental, com efeitos no comércio e na ecologia",
+      "status": "DIRECTOR_PREPARATION_ONLY",
+      "optional": true,
+      "freeze_gate": "Antes de revelar/entrar: fixar versão dos fatos específicos, geografia e saques, acesso, atores, riscos e três pistas quando uma revelação for indispensável. Registrar o que foi ou não confirmado. Nenhuma localização exata ou resultado predeterminado."
+    }
+  ],
+  "independent_event_seeds": [
+    {
+      "id": "s1",
+      "front": "front_sucessao",
+      "trigger": "ordens e disputas documentadas de casas e conselho",
+      "event": "audiência, mobilização ou negociação; guerra somente se processo causal",
+      "signals": [
+        "edital",
+        "mudança de tarifas",
+        "testemunho de viajantes"
+      ],
+      "consequences": "mercados, rotas, alianças e refugiados; Elion pode não participar",
+      "status": "CONDITIONAL_NOT_SCHEDULED"
+    },
+    {
+      "id": "s2",
+      "front": "front_cartas",
+      "trigger": "medições incompatíveis e acesso documental contestado",
+      "event": "pesquisa concorrente ou disputa de arquivo",
+      "signals": [
+        "catálogo",
+        "publicação",
+        "restrição de acesso"
+      ],
+      "consequences": "conhecimento circula ou permanece restrito; verdade em aberto",
+      "status": "CONDITIONAL_NOT_SCHEDULED"
+    },
+    {
+      "id": "s3",
+      "front": "front_picos",
+      "trigger": "negociação de tratados e direitos de degelo/nidificação",
+      "event": "assembleia ou fechamento de passagem, conforme atores",
+      "signals": [
+        "anexo",
+        "mensageiro",
+        "alteração de rota"
+      ],
+      "consequences": "viagens, abastecimento, relação com dragões",
+      "status": "CONDITIONAL_NOT_SCHEDULED"
+    },
+    {
+      "id": "s4",
+      "front": "front_leviatan",
+      "trigger": "observação de migração ou divergência de rota de pesca",
+      "event": "mudança de rota, salvamento ou negociação",
+      "signals": [
+        "piloto",
+        "registro de pesca",
+        "observação costeira"
+      ],
+      "consequences": "comércio e ecologia",
+      "status": "CONDITIONAL_NOT_SCHEDULED"
+    },
+    {
+      "id": "s5",
+      "front": "front_canais",
+      "trigger": "recebimento verificável do aviso ou ação documentada dos responsáveis",
+      "event": "perícia, atraso, reparo ou resposta, sem exigir presença de Elion",
+      "signals": [
+        "carta",
+        "artífice",
+        "registro de custódia"
+      ],
+      "consequences": "resposta regional, causa pode continuar desconhecida",
+      "status": "CONDITIONAL_NOT_SCHEDULED"
+    }
   ]
 }

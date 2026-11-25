@@ -4,13 +4,14 @@ Structural checks and exact evidence citations are not a semantic oracle.
 from copy import deepcopy
 import re, unicodedata
 from .core import require, nonempty, digest
-from . import excellence
+from . import excellence, chronos
 
 VERSION='1.6.1'
 PLAN='campaign/editorial/ARQUITETURA_EPICA_1_6_1.json'
 POLICY='campaign/editorial/DIRETRIZ_NARRATIVA_1_6_1.json'
 OPS='docs/operations/EPOPEIA_1_6_1.md'
 FRONTS='eidoryn-engine/data/fronts_v3.json'
+ENVELOPES='eidoryn-engine/director/ENVELOPES_NAO_EXPLORADOS.json'
 MODULE='src/eidoryn/guardian.py'
 LAYERS={'ancestral','contemporary','adventure','personal'}
 CHANGE_KINDS={'update','resolve','supersede','custody','consumption','acquisition','loss','correction','learning','author_decision'}
@@ -36,6 +37,8 @@ def definitions(root,h):
     fronts.append({'id':'front_canais','name':'O aviso dos canais','region_id':'reg_valemir','actors':['npc_isera_vigia_canais','npc_neren_vigia_canais','npc_darel_canais','npc_barek','local_artisans'],'progress':0,'total':6,'question':'Recebimento, perícia e causas serão esclarecidos?','clues':['aviso enviado','cunha','placa verde','testemunhos'],'outcomes':['perícia parcial','reparo e esclarecimento','questão aberta'],'source':'CAP024_CONTINUIDADE.json; aviso enviado, sem recebimento confirmado'})
     require(len({x['id'] for x in fronts})==len(fronts),'Frentes duplicadas')
     require({x['layer'] for x in plan['nodes']}<=LAYERS and {x['id'] for x in plan['layers']}==LAYERS,'Arquitetura inválida')
+    require(len({x['id'] for x in plan['nodes']})==len(plan['nodes']),'Nós duplicados')
+    require(all(x['node'] in {n['id'] for n in plan['nodes']} and x['status']=='DIRECTOR_PREPARATION_ONLY' and x['optional'] is True for x in plan['adventure_envelopes']),'Preparação de expedição inválida')
     return plan,{x['id']:x for x in fronts}
 
 def memory_index(cp,snap,mem,inv,social,atlas):
@@ -77,10 +80,11 @@ def director_packet(root,h,cp,snap,mem,inv):
     from . import github_store as g
     plan,fronts=definitions(root,h); state=current_state(h,snap,fronts)
     day=snap['chapter']['narrative_day_index']
-    return {'classification':'DIRECTOR_ONLY_NOT_PLAYER_KNOWLEDGE','architecture':plan,'front_definitions':fronts,'state':state,'due_for_review':due_fronts(state,day),'opportunities':[n['id'] for n in plan['nodes']],'unified_memory':memory_index(cp,snap,mem,inv,g.json_ref(root,h['sources']['social_dossiers']),g.json_ref(root,h['sources']['atlas'])),'note':'Nenhuma oportunidade ou relógio é evento ocorrido. Prosa só apresenta o que Elion pode perceber; segredos e dossiês ficam fora do texto.'}
+    return {'classification':'DIRECTOR_ONLY_NOT_PLAYER_KNOWLEDGE','architecture':plan,'unexplored_envelopes':g.json_ref(root,h['sources']['unexplored_envelopes']),'front_definitions':fronts,'state':state,'due_for_review':due_fronts(state,day),'opportunities':[n['id'] for n in plan['nodes']],'unified_memory':memory_index(cp,snap,mem,inv,g.json_ref(root,h['sources']['social_dossiers']),g.json_ref(root,h['sources']['atlas'])),'note':'Nenhuma oportunidade ou relógio é evento ocorrido. Prosa só apresenta o que Elion pode perceber; segredos e dossiês ficam fora do texto.'}
 
 def validate_changes(prose,old,s,receipts,choice):
     require(isinstance(receipts,list),'Recibos de mudanças ausentes')
+    require(set(old)-{'prose_drive_id','source_chat_url'}<=set(s),'Campo de continuidade perdido')
     expected={}
     def changed(path,a,b,authorized=False):
         if a!=b: expected[path]=(a,b,authorized)
@@ -117,6 +121,7 @@ def validate_changes(prose,old,s,receipts,choice):
         for name,v in s[k].items():
             changed(k+'/'+name,old.get(k,{}).get(name),v,True)
     # Restore metadata such as recovery facts and previous receipt history without silent rewrites.
+    if 'travel_plan' in old: changed('travel_plan',old['travel_plan'],s['travel_plan'])
     for k in ('recovery_context','continuity_correction','prior_choice_receipts'):
         if k in old: require(s.get(k)==old[k],'Fonte histórica reescrita: '+k)
     seen=set()
@@ -140,6 +145,7 @@ def review_quality(prose,audit,extra):
     require(isinstance(reviews,dict) and set(reviews)==set(excellence.MODULES),'Revisão sem evidência dos sete módulos')
     original=audit['excellence']['module_reviews']
     require(len({norm(v) for v in original.values()})==len(excellence.MODULES),'Revisões repetidas ou genéricas')
+    require(len({norm(v.get('assessment')) for v in reviews.values()})==len(excellence.MODULES),'Avaliações repetidas ou genéricas')
     for k,v in reviews.items():
         require(isinstance(v,dict),'Revisão inválida')
         evidence(prose,v.get('quote'))
@@ -217,11 +223,27 @@ def update_economy(prose,state,entries,changes,ch,end):
         state['economy_ledger'].append({**deepcopy(x),'chapter':ch,'day':end})
     require(state['economy_current_balance'] is None,'Não inventar saldo global')
 
+def scene_minute(scene):
+    m=re.fullmatch(r'(\d{1,2}) de (\S+) de (\d{1,6})',scene['fictional_date'])
+    t=re.fullmatch(r'(\d{2}):(\d{2})',scene['local_time'])
+    require(m is not None and t is not None,'Data/hora precisa exigida para cursor prospectivo')
+    return chronos.encode(int(m[3]),m[2],int(m[1]),int(t[1]),int(t[2]))
+
+def validate_calendar(old,s):
+    a=scene_minute(old['last_scene']); b=scene_minute(s['last_scene'])
+    require(b>=a and b//1440-a//1440==s['chapter']['narrative_day_index']-old['chapter']['narrative_day_index'],'Calendário e dia narrativo divergentes')
+    cal=s['chapter']['fictional_calendar']
+    require(chronos.encode(cal['year'],cal['month'],cal['day'])//1440==a//1440,'Data inicial do capítulo divergente')
+    episode=s.get('episode_timing')
+    require(isinstance(episode,dict) and episode.get('opening')==old['last_scene'] and episode.get('closing')==s['last_scene'] and episode.get('day')==s['chapter']['narrative_day_index'] and episode.get('date')==s['last_scene']['fictional_date'],'Janela de episódio divergente')
+    require(s['inventory_and_economy']['current_delta']['day']==s['last_scene']['fictional_date'].replace(' de ',' ')+' '+s['last_scene']['local_time'],'Data do delta de inventário divergente')
+
 def validate(root,h,old,s,submission):
     plan,fronts=definitions(root,h); state=current_state(h,old,fronts)
     require(s.get('guardian_state')==old.get('guardian_state'),'Estado derivado não pode ser fornecido ou reescrito')
     extra=submission['audit'].get('guardian'); require(isinstance(extra,dict),'Auditoria de continuidade 1.6.1 ausente')
     prose=submission['prose']; ch=submission['chapter']; start=old['chapter']['narrative_day_index']; end=s['chapter']['narrative_day_index']
+    validate_calendar(old,s)
     changes=validate_changes(prose,old,s,extra.get('changes'),submission['choice'])
     review_quality(prose,submission['audit'],extra)
     update_economy(prose,state,extra.get('economy'),changes,ch,end)
@@ -239,7 +261,7 @@ def activate(root):
     require(h['editorial_version']=='1.6','Base exigida 1.6')
     before=deepcopy(h)
     h['sources']['editorial_1_6']=h['sources']['editorial']
-    for k,p in [('editorial',POLICY),('epic_architecture',PLAN),('guardian_code',MODULE),('guardian_operations',OPS),('world_fronts',FRONTS)]: h['sources'][k]=g.ref(root,p)
+    for k,p in [('editorial',POLICY),('epic_architecture',PLAN),('guardian_code',MODULE),('guardian_operations',OPS),('world_fronts',FRONTS),('unexplored_envelopes',ENVELOPES)]: h['sources'][k]=g.ref(root,p)
     h['previous_head_sha256']=h['head_sha256']; h['editorial_version']=VERSION
     h['engine_version']='5.0.0rc3+recovery-v1+github-store.3+editorial.1.6.1'
     h['guardian_activation']={'chapter_after':s['chapter']['id'],'day':s['chapter']['narrative_day_index'],'canon_advanced':False}

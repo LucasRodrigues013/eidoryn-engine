@@ -8,16 +8,17 @@ ROOT=Path(__file__).resolve().parents[1]
 class GuardianTests(unittest.TestCase):
     def setUp(self):
         self.f=fixture.GitHubStoreTests(); self.f.setUp(); self.r=self.f.r
-        for p in ('campaign/editorial/DIRETRIZ_NARRATIVA_1_6.json','src/eidoryn/excellence.py','docs/operations/EXCELENCIA_1_6.md',q.PLAN,q.POLICY,q.OPS,q.FRONTS,q.MODULE):
+        for p in ('campaign/editorial/DIRETRIZ_NARRATIVA_1_6.json','src/eidoryn/excellence.py','docs/operations/EXCELENCIA_1_6.md',q.PLAN,q.POLICY,q.OPS,q.FRONTS,q.MODULE,q.ENVELOPES):
             g.put(self.r,p,g.read(ROOT,p))
         e.activate(self.r); q.activate(self.r)
         h,_,_,s,_,_=g.load_head(self.r); self.h=h; self.old=s
         self.sub=copy.deepcopy(self.f.sub); self.sub['expected_head_sha256']=h['head_sha256']; self.sub['audit']['editorial_version']='1.6.1'
         self.sub['snapshot']['chapter']['id']='cap025'; self.sub['snapshot']['last_scene']['scene_id']='cap025_scene01'
+        self.sub['snapshot']['episode_timing'].update(opening=copy.deepcopy(s['last_scene']),closing=copy.deepcopy(self.sub['snapshot']['last_scene']),day=8,date='24 de Brotar de 843')
         self.sub['prose']='Elion observou a correnteza junto às pedras antigas. A água carregava folhas sob a ponte pública. O viajante permaneceu livre para escolher o caminho. Nenhuma ação real ocorreu nesta amostra sintética.'
         self.quote='Elion observou a correnteza junto às pedras antigas.'
         self.sub['audit']['excellence']={'mode':'IMERSAO','day_slices':[{'day':8,'line':1}],'scenes':[{'title':'Teste','objective':'Observar','change':'Observação','repercussion':'Caminho aberto','mode':'IMERSAO'}],'dimensions':['knowledge'],'plot_threads':[],'stop_kind':'material_choice','module_reviews':{k:'Análise específica da cena de observação e liberdade para '+k for k in e.MODULES},'revision_notes':'Amostra sintética para testar a guarda estrutural.'}
-        self.sub['audit']['guardian']={'changes':[],'economy':[],'review_evidence':{k:{'quote':self.quote,'assessment':'Nesta amostra isolada a observação preserva continuidade sem impor decisões ao viajante.'} for k in e.MODULES},'front_reviews':[{'front':'front_canais','decision':'held','reason':'Nenhuma nova evidência nesta amostra.'}],'world_events':[],'plot_reviews':[{'node':'main_horizon','stage':'held','change':'Nenhuma evidência nova','consequence':'Horizonte permanece aberto','evidence':self.quote}],'choice_routes':{o['id']:{'layer':'personal','node':'free_local','distinct_objective':o['intent'],'mandatory':False} for o in self.sub['next_menu']['options']},'big_events':[]}
+        self.sub['audit']['guardian']={'changes':[],'economy':[],'review_evidence':{k:{'quote':self.quote,'assessment':'Nesta amostra isolada a observação preserva continuidade sem impor decisões ao viajante em '+k} for k in e.MODULES},'front_reviews':[{'front':'front_canais','decision':'held','reason':'Nenhuma nova evidência nesta amostra.'}],'world_events':[],'plot_reviews':[{'node':'main_horizon','stage':'held','change':'Nenhuma evidência nova','consequence':'Horizonte permanece aberto','evidence':self.quote}],'choice_routes':{o['id']:{'layer':'personal','node':'free_local','distinct_objective':o['intent'],'mandatory':False} for o in self.sub['next_menu']['options']},'big_events':[]}
     def tearDown(self): self.f.tearDown()
     def blocked(self,fn):
         s=copy.deepcopy(self.sub); fn(s); before=g.read(self.r,g.HEAD)
@@ -56,7 +57,7 @@ class GuardianTests(unittest.TestCase):
         s=copy.deepcopy(self.sub); s['next_menu'].update(status='CONTINUATION_AUTHORIZED',options=[],authorization_literal=s['choice']['literal']); s['audit']['excellence']['stop_kind']='authorized_continuation'; s['audit']['guardian']['choice_routes']={}
         g.apply(self.r,s)
         h,_,_,old,_,_=g.load_head(self.r)
-        self.sub=copy.deepcopy(s); self.sub['expected_head_sha256']=h['head_sha256']; self.sub['chapter']='cap026'; self.sub['snapshot']=copy.deepcopy(old); self.sub['snapshot']['chapter']['id']='cap026'; self.sub['snapshot']['last_scene']['scene_id']='cap026_scene01'; self.sub['choice'].update(option='continue',menu_sha256=h['resume_cursor']['menu']['sha256'],literal='not authorized')
+        self.sub=copy.deepcopy(s); self.sub['expected_head_sha256']=h['head_sha256']; self.sub['chapter']='cap026'; self.sub['snapshot']=copy.deepcopy(old); self.sub['snapshot']['chapter']['id']='cap026'; self.sub['snapshot']['last_scene']['scene_id']='cap026_scene01'; self.sub['choice'].update(option='continue',menu_sha256=h['resume_cursor']['menu']['sha256'],literal='not authorized'); self.sub['snapshot']['episode_timing'].update(opening=copy.deepcopy(old['last_scene']),closing=copy.deepcopy(self.sub['snapshot']['last_scene']))
         self.blocked(lambda s:None)
     def test_valid_short_and_free(self):
         before=g.packet(self.r); g.apply(self.r,self.sub); after=g.packet(self.r)
@@ -105,3 +106,13 @@ class GuardianTests(unittest.TestCase):
     def test_legendary_event_record(self):
         self.sub['audit']['guardian']['big_events']=[{'type':'wonder','node':'ancient_arch','cause':'Teste de registro','outcome':'Amostra sintética','consequence':'Sem fatos canônicos','evidence':self.quote}]
         g.apply(self.r,self.sub); self.assertEqual(g.packet(self.r)['director']['state']['big_events'][0]['type'],'wonder')
+
+    def test_calendar_mismatch(self):
+        self.blocked(lambda s:s['snapshot']['chapter'].update(narrative_day_index=9))
+    def test_travel_plan_lost(self):
+        self.blocked(lambda s:s['snapshot'].update(travel_plan={}))
+    def test_duplicate_assessments(self):
+        self.blocked(lambda s:[v.update(assessment='Esta avaliação repete as mesmas palavras para todos os componentes sem análise.') for v in s['audit']['guardian']['review_evidence'].values()])
+    def test_envelopes_only_preparation(self):
+        d=g.packet(self.r)['director']; self.assertEqual(len(d['architecture']['adventure_envelopes']),8); self.assertEqual(len(d['unexplored_envelopes']['unknown_regional_envelopes']),7)
+        self.assertTrue(all(x['status']=='DIRECTOR_PREPARATION_ONLY' for x in d['architecture']['adventure_envelopes']))
