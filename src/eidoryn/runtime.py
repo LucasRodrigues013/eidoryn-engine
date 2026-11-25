@@ -95,9 +95,34 @@ def build_preparation(root,request):
     result['preparation_sha256']=digest(result)
     return result
 
+def verify_history(root,h,idx):
+    from . import github_store as g
+    activation=g.chapter_num(h['runtime_activation']['chapter_after'])
+    for d in idx['drafts']:
+        ch=d['id']
+        if g.chapter_num(ch)<=activation:continue
+        snap=g.obj(root,g.DRAFT+d['continuity_file_name'],d['continuity_sha256'])
+        x=snap['runtime_state']['last_execution']
+        req=g.obj(root,REQUEST+ch+'.json');prep=g.obj(root,PREP+ch+'.json')
+        require(digest(req)==x['request_sha256'] and digest(prep)==x['preparation_record_sha256'] and prep['preparation_sha256']==x['preparation_sha256'],'Histórico de preparação adulterado: '+ch)
+        require(prep['preparation_sha256']==digest({k:v for k,v in prep.items() if k!='preparation_sha256'}) and prep['request_sha256']==digest(req),'Selo de preparação inválido: '+ch)
+        require(x['prose_sha256']==d['sha256'] and req['choice']==snap['choice_receipt'],'Prosa ou escolha diverge da execução: '+ch)
+        # apply() calls verify before writing its new receipt; allow only the cursor's receipt to
+        # be absent during that private transaction. process/prepare enforce receipts externally.
+        path=Path(root)/g.RECEIPTS/(ch+'.json')
+        if path.exists():
+            receipt=json.loads(path.read_bytes());require(receipt.get('runtime_execution')==x and receipt.get('runtime_request_sha256')==digest(req) and receipt.get('runtime_preparation_record_sha256')==digest(prep),'Recibo de execução adulterado: '+ch)
+        else:require(ch==h['resume_cursor']['chapter'],'Recibo histórico ausente: '+ch)
+
+def check_pending_before_prepare(root):
+    from . import github_store as g
+    for path in sorted((Path(root)/g.INBOX).glob('cap*.json')):
+        if not (Path(root)/g.RECEIPTS/path.name).exists():
+            require((Path(root)/PREP/path.name).is_file(),'Entrada narrativa sem preparação anterior: '+path.name)
+
 def prepare_pending(root):
     from . import github_store as g
-    root=Path(root);g.verify(root);done=[]
+    root=Path(root);g.verify(root);check_pending_before_prepare(root);done=[]
     for path in sorted((root/REQUEST).glob('cap*.json')):
         req=json.loads(path.read_bytes());require(path.name==req['chapter']+'.json','Nome de solicitação divergente')
         target=root/PREP/path.name
@@ -114,7 +139,7 @@ def unique_records(state,kind,records):
     require(isinstance(records,list),'Registros ausentes: '+kind)
     for r in records:
         ident(r.get('id')); require(r['id'] not in state['event_ids'],'Evento duplicado: '+r['id'])
-        fp=digest({'kind':kind,**{k:v for k,v in r.items() if k!='id'}})
+        fp=digest({'kind':kind,**{k:v for k,v in r.items() if k not in ('id','basis')}})
         require(fp not in state['fingerprints'],'Efeito duplicado: '+kind)
         state['event_ids'].append(r['id']);state['fingerprints'].append(fp)
 
@@ -174,7 +199,7 @@ def validate_economy(prose,old,s,extra,state,audit):
         if x['kind'] in ('receive','buy','create','recover','gift','pay','sell','consume','lose') and x['quantity'] is not None:
             delta=x['quantity']*(1 if x['kind'] in ('receive','buy','create','recover','gift') else -1)
             state['known_item_deltas'][key]=state['known_item_deltas'].get(key,0)+delta
-    # Detect duplicates even if IDs differ; legitimate distinct transactions must have distinct evidence.
+    # Detect duplicates even if IDs differ; identical same-round transactions need separate evidence.
     require(len({digest(x) for x in entries})==len(entries),'Transação econômica duplicada')
     relevant={p for p in paths if p in ('inventory/obtained','inventory/new_items','inventory/payment','inventory/current_delta/new_owned_items','inventory/current_delta/removed_items','inventory/current_delta/third_party_documents')}
     require(not relevant or entries,'Delta econômico sem operação')
@@ -186,6 +211,8 @@ def validate_world(prose,extra,state,audit,v,start,end):
     require(len({digest(x) for x in events})==len(events),'Avanço mundial duplicado')
     for i,(x,r) in enumerate(zip(events,records)):
         require(r.get('index')==i and r.get('entry_sha256')==digest(x),'Evento mundial divergente');nonempty(r.get('basis'))
+        fp=digest({'world_effect':{k:x[k] for k in ('front','actor','day','effect')}})
+        require(fp not in state['fingerprints'],'Efeito mundial já contabilizado');state['fingerprints'].append(fp)
     actions=extra.get('agenda_actions');require(isinstance(actions,list),'Agenda sem revisão')
     unique_records(state,'agenda',actions)
     for x in actions:
@@ -229,7 +256,8 @@ def validate_menu(menu,routes):
         r=routes[x['id']]; require(r['distinct_objective']==x['intent'],'Objetivo de rota diverge da alternativa')
         require(not re.search(r'(?i)\b(?:obrigatoriamente|missão obrigatória|sem alternativa)\b',x['intent']+' '+x['consequence']),'Alternativa compulsória')
     if routes:
-        require(len({r['node'] for r in routes.values()})>=2 or all(r['node']=='free_local' for r in routes.values()),'Rotas convergem no mesmo nó; alternativas locais livres permitidas')
+        # Different material objectives may occur at the same location/node. A common place is not a common mission.
+        require(len({q.norm(r['distinct_objective']) for r in routes.values()})==len(routes),'Alternativas repetidas')
 
 def validate(root,h,old,s,submission):
     from . import github_store as g
@@ -242,7 +270,7 @@ def validate(root,h,old,s,submission):
     require(extra.get('review_steps')==STEPS[11:14],'Etapas de geração/auditoria ausentes')
     prose=submission['prose'];require(not LEAK_TERMS.search(prose),'Possível nerf fora do vocabulário legado; revisar a prosa')
     require(s.get('runtime_state')==old.get('runtime_state'),'Estado derivado de runtime adulterado')
-    state=fresh_state(old);v=projection(g.packet(root))
+    state=fresh_state(old);require(state['through_chapter']==old['chapter']['id'],'Estado de runtime fora de sequência');v=projection(g.packet(root))
     start=q.scene_minute(old['last_scene']);end=q.scene_minute(s['last_scene'])
     for r in submission['audit']['guardian']['changes']:
         if r['path'].startswith('characters/') and r['path'].rsplit('/',1)[-1] in IDENTITY:

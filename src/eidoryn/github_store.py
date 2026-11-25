@@ -91,12 +91,13 @@ def packet(root):
     return p
 
 def verify(root):
-    h,*_=load_head(root); require(obj(root,RESUME)==packet(root),'Pacote de retomada divergente')
+    h,_,idx,*_=load_head(root); require(obj(root,RESUME)==packet(root),'Pacote de retomada divergente')
     m=obj(root,MOTOR); require(m['head_path']==HEAD and m['resume_path']==RESUME and m['authority']==h['authority'],'Motor aponta para fonte incorreta')
     require(m['editorial_version']==h['editorial_version'] and m['engine_version']==h['engine_version'],'Versão do motor divergente')
     if h['editorial_version']=='1.6.2':
         from . import runtime
         runtime.verify_manifest(root,m,h)
+        runtime.verify_history(root,h,idx)
     return {'status':'VERIFIED','head_sha256':h['head_sha256'],'chapter':h['resume_cursor']['chapter'],'revision':h['revision'],'drafts':len(h['drafts_not_canon'])}
 
 def put(root,path,raw,overwrite=False):

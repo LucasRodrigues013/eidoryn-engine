@@ -109,3 +109,29 @@ class RuntimeTests(unittest.TestCase):
         v=r.projection(g.packet(self.root))
         with self.assertRaises(RuleError):direction.prepare(v,intent='teste',location='current',storylets=[])
         self.assertEqual(direction.prepare_campaign_projection(v,intent='teste',location='current',storylets=[])['classification'],'PROPOSTA')
+
+    def test_preparation_not_created_with_inbox(self):
+        (self.root/r.PREP/(self.s['chapter']+'.json')).unlink()
+        g.put(self.root,g.INBOX+self.s['chapter']+'.json',g.encode(self.s))
+        with self.assertRaises(RuleError):r.prepare_pending(self.root)
+        self.assertFalse((self.root/r.PREP/(self.s['chapter']+'.json')).exists())
+    def test_historical_preparation_tamper(self):
+        g.apply(self.root,self.s)
+        p=g.obj(self.root,r.PREP+self.s['chapter']+'.json');p['brief']['intent']='alterado'
+        g.put(self.root,r.PREP+self.s['chapter']+'.json',g.encode(p),True)
+        with self.assertRaises(RuleError):g.verify(self.root)
+    def test_agenda_legacy(self):
+        s=self.s;actor='npc_isera_vigia_canais'
+        s['audit']['runtime']['agenda_actions']=[dict(id='schedule_test',kind='schedule',actor=actor,at=self.at,basis='Providência local experimental',data=dict(id='agenda_test',actor=actor,at=self.at,domain='infrastructure',cause='Aviso',effect='Conferência de registro')),dict(id='effect_test',kind='world_effect',actor=actor,at=self.at,basis='Conclusão sintética',data=dict(agenda_id='agenda_test'))]
+        g.apply(self.root,s);self.assertEqual(g.packet(self.root)['runtime']['state']['agenda']['agenda_test']['status'],'done')
+    def test_conflict_legacy(self):
+        s=self.s;s['prose']+=' Elion afastou o perigo para proteger os trabalhadores.'
+        s['audit']['runtime']['domain_actions']=[dict(id='conflict_test',kind='conflict',actor='player',at=self.at,evidence='Elion afastou o perigo para proteger os trabalhadores.',basis='Conflito sintético',demonstrated_advantage=True,strategies=[dict(name='proteger',resources=[],available=[],risk=1,goal_fit=3)],data=dict(id='battle_test',participants=['player','npc_isera_vigia_canais'],objective='proteger',environment='local',strategy='proteger',outcome='proteção',consequences='segurança'))]
+        g.apply(self.root,s);self.assertIn('battle_test',g.packet(self.root)['runtime']['state']['conflicts'])
+    def test_two_rounds(self):
+        g.apply(self.root,self.s);h,_,_,old,menu,_=g.load_head(self.root)
+        s=copy.deepcopy(self.s);s['chapter']='cap026';s['expected_head_sha256']=h['head_sha256'];s['choice'].update(menu_sha256=h['resume_cursor']['menu']['sha256'],literal='Ação livre de segunda rodada',intent='Ação livre de segunda rodada')
+        s['snapshot']=copy.deepcopy(old);s['snapshot']['chapter']['id']='cap026';s['snapshot']['last_scene']['scene_id']='cap026_scene01';s['snapshot']['episode_timing'].update(opening=copy.deepcopy(old['last_scene']),closing=copy.deepcopy(s['snapshot']['last_scene']))
+        req=dict(schema='eidoryn/round-request/1.0',chapter='cap026',expected_head_sha256=h['head_sha256'],choice=s['choice']);g.put(self.root,r.REQUEST+'cap026.json',g.encode(req))
+        self.assertEqual(len(r.prepare_pending(self.root)),1);s['audit']['runtime']['preparation_sha256']=g.obj(self.root,r.PREP+'cap026.json')['preparation_sha256']
+        g.apply(self.root,s);self.assertEqual(g.verify(self.root)['chapter'],'cap026');self.assertEqual(r.prepare_pending(self.root),[])
