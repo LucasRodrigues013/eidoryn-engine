@@ -1,0 +1,13 @@
+{
+  "schema": "eidoryn/round-request/1.0",
+  "chapter": "cap028",
+  "expected_head_sha256": "4161e256682069efc178c8888cc2a53be575da97a8ea895824d722af3c536864",
+  "choice": {
+    "literal": "guia_levada",
+    "source": "Mensagem real do jogador nesta conversa; seleção por ID do menu oficial; captura por operador.",
+    "receipt_type": "OPERATOR_CAPTURE_ONLY",
+    "menu_sha256": "f7ce04ee1b3b45ff61b6016149deb9459e1be5a1d58ee83500004dbbb5b66755",
+    "option": "guia_levada",
+    "intent": "Procurar Talia Venn, combinar condições de orientação e preparar uma visita à antiga levada, se houver disponibilidade e acesso seguro."
+  }
+}
