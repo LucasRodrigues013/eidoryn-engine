@@ -135,3 +135,16 @@ class RuntimeTests(unittest.TestCase):
         req=dict(schema='eidoryn/round-request/1.0',chapter='cap026',expected_head_sha256=h['head_sha256'],choice=s['choice']);g.put(self.root,r.REQUEST+'cap026.json',g.encode(req))
         self.assertEqual(len(r.prepare_pending(self.root)),1);s['audit']['runtime']['preparation_sha256']=g.obj(self.root,r.PREP+'cap026.json')['preparation_sha256']
         g.apply(self.root,s);self.assertEqual(g.verify(self.root)['chapter'],'cap026');self.assertEqual(r.prepare_pending(self.root),[])
+
+    def test_latest_receipt_missing(self):
+        g.apply(self.root,self.s)
+        (self.root/g.RECEIPTS/(self.s['chapter']+'.json')).unlink()
+        with self.assertRaises(RuleError):g.verify(self.root)
+    def test_temporary_custody(self):
+        s=self.s;s['prose']+=' Tomel emprestou o instrumento de cordas. Elion devolveu o instrumento de cordas.'
+        entries=[dict(kind=kind,item='instrumento de cordas',quantity=1,unit='instrumento',party='Tomel',custody=custody,evidence=ev) for kind,custody,ev in [('borrow','temporária','Tomel emprestou o instrumento de cordas.'),('return','devolvido','Elion devolveu o instrumento de cordas.')]]
+        s['audit']['guardian']['economy']=entries
+        s['audit']['runtime']['economy_links']=[dict(id='custody_'+str(i),index=i,entry_sha256=digest(x),basis='Custódia na mesma cena',item_id='instrumento_test',path='temporary_custody') for i,x in enumerate(entries)]
+        g.apply(self.root,s);self.assertEqual(g.packet(self.root)['runtime']['state']['known_item_deltas'],{})
+    def test_battle_requires_typed_conflict(self):
+        self.blocked(lambda s:s['audit']['guardian'].update(big_events=[dict(type='battle',node='canals',cause='teste',outcome='teste',consequence='teste',evidence=self.quote)]))

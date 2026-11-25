@@ -13,3 +13,5 @@ O contrato prova correspondência estrutural e execução da validação, não p
 
 ## Barreiras adicionais
 Entrada no inbox sem preparação já existente é rejeitada antes de qualquer preparação automática. A integridade de solicitações, preparações e recibos históricos é reavaliada em verify; efeitos mundiais duplicados no mesmo dia/ator/frente são bloqueados. Alternativas materialmente diferentes podem ocorrer no mesmo local. Não confundir nó geográfico com objetivo de missão.
+
+Custódia temporária de item emprestado e devolvido no mesmo capítulo: economy_links.path=temporary_custody, mesmo item_id e party, empréstimo antes de devolução. Não exige posse final inventada. Registro de batalha exige domain_actions.kind=conflict. Verificação externa exige inclusive recibo do cursor mais recente; somente a transação interna antes de criar recibo permite ausência temporária.

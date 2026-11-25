@@ -90,14 +90,14 @@ def packet(root):
         p['runtime']={'steps':runtime.STEPS,'state':runtime.fresh_state(snap),'request_path':runtime.REQUEST,'preparation_path':runtime.PREP,'generation':'OPERATOR_ONLY','mandatory_preparation':True}
     return p
 
-def verify(root):
+def verify(root,allow_unreceipted=False):
     h,_,idx,*_=load_head(root); require(obj(root,RESUME)==packet(root),'Pacote de retomada divergente')
     m=obj(root,MOTOR); require(m['head_path']==HEAD and m['resume_path']==RESUME and m['authority']==h['authority'],'Motor aponta para fonte incorreta')
     require(m['editorial_version']==h['editorial_version'] and m['engine_version']==h['engine_version'],'Versão do motor divergente')
     if h['editorial_version']=='1.6.2':
         from . import runtime
         runtime.verify_manifest(root,m,h)
-        runtime.verify_history(root,h,idx)
+        runtime.verify_history(root,h,idx,allow_unreceipted)
     return {'status':'VERIFIED','head_sha256':h['head_sha256'],'chapter':h['resume_cursor']['chapter'],'revision':h['revision'],'drafts':len(h['drafts_not_canon'])}
 
 def put(root,path,raw,overwrite=False):
@@ -168,11 +168,12 @@ def apply(root, submission):
     idx['latest_narrated_scene_id']=ch; idx['next_canon_close_sequence']=[d['id'] for d in idx['drafts']]; idx['previous_index_sha256']=h['resume_cursor']['index']['sha256']; idx['head_field_drafts_not_canon_is_stale']=False; idx['source']='GitHub transaction, no canon advancement'
     put(root,paths['index'],encode(idx)); previous=h['head_sha256']; h['drafts_not_canon'].append(ch); h['previous_head_sha256']=previous
     h['resume_cursor']={'classification':'DRAFT_NON_CANON','chapter':ch,'last_scene':s['last_scene'],'next_choice':None,**{k:ref(root,p) for k,p in paths.items()}}
-    h=sealed(h); put(root,HEAD,encode(h),True); put(root,RESUME,encode(packet(root)),True); result=verify(root)
+    h=sealed(h); put(root,HEAD,encode(h),True); put(root,RESUME,encode(packet(root)),True); result=verify(root,allow_unreceipted=True)
     runtime_receipt={}
     if h['editorial_version']=='1.6.2':
         x=s['runtime_state']['last_execution'];runtime_receipt={'runtime_request_sha256':x['request_sha256'],'runtime_preparation_record_sha256':x['preparation_record_sha256'],'runtime_execution':x}
     put(root,receipt_path,encode({**runtime_receipt,'status':'VALIDATED_FOR_GIT_COMMIT','chapter':ch,'submission_sha256':digest(submission),'previous_head_sha256':previous,'head_sha256':h['head_sha256'],'canon_advanced':False,'files':h['resume_cursor'],'verification':result}))
+    if h['editorial_version']=='1.6.2':verify(root)
     return result
 
 def process(root):

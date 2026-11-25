@@ -95,7 +95,7 @@ def build_preparation(root,request):
     result['preparation_sha256']=digest(result)
     return result
 
-def verify_history(root,h,idx):
+def verify_history(root,h,idx,allow_unreceipted=False):
     from . import github_store as g
     activation=g.chapter_num(h['runtime_activation']['chapter_after'])
     for d in idx['drafts']:
@@ -112,7 +112,7 @@ def verify_history(root,h,idx):
         path=Path(root)/g.RECEIPTS/(ch+'.json')
         if path.exists():
             receipt=json.loads(path.read_bytes());require(receipt.get('runtime_execution')==x and receipt.get('runtime_request_sha256')==digest(req) and receipt.get('runtime_preparation_record_sha256')==digest(prep),'Recibo de execução adulterado: '+ch)
-        else:require(ch==h['resume_cursor']['chapter'],'Recibo histórico ausente: '+ch)
+        else:require(allow_unreceipted and ch==h['resume_cursor']['chapter'],'Recibo histórico ausente: '+ch)
 
 def check_pending_before_prepare(root):
     from . import github_store as g
@@ -185,20 +185,24 @@ def validate_moves(prose,old,s,extra,state,v,start,end):
 def validate_economy(prose,old,s,extra,state,audit):
     entries=audit['guardian']['economy']; records=extra.get('economy_links');require(isinstance(records,list) and len(records)==len(entries),'Cada operação econômica exige ID e vínculo')
     unique_records(state,'economy',records)
-    paths={x['path'] for x in audit['guardian']['changes']}; used=set()
+    paths={x['path'] for x in audit['guardian']['changes']}; used=set(); temporary={}
     for i,(x,r) in enumerate(zip(entries,records)):
         require(r.get('index')==i and r.get('entry_sha256')==digest(x),'Operação econômica divergente')
-        require(r.get('path') in paths or (r.get('path')=='consumption_only' and x['kind']=='consume'),'Operação sem alteração de inventário correspondente')
+        path=r.get('path'); require(path in paths or (path=='consumption_only' and x['kind']=='consume') or (path=='temporary_custody' and x['kind'] in ('borrow','return')),'Operação sem alteração de inventário correspondente')
+        if path=='temporary_custody':
+            k=(r.get('item_id'),x['party']);old_count=temporary.get(k,0);require(x['kind']=='borrow' or old_count>0,'Devolução sem empréstimo correspondente');temporary[k]=old_count+(1 if x['kind']=='borrow' else -1)
         used.add(r.get('path'));q.evidence(prose,x['evidence']);nonempty(r.get('basis'))
         # For explicitly quantified transactions, require the quantity to appear in the literal evidence.
         if x['quantity'] is not None:
             n=x['quantity']; words={1:('um','uma'),2:('dois','duas'),3:('três','tres'),4:('quatro',),5:('cinco',),6:('seis',),7:('sete',),8:('oito',),9:('nove',),10:('dez',)}
             tokens=set(re.findall(r'\w+',x['evidence'].casefold()))
-            require(str(n) in tokens or bool(tokens&set(words.get(n,()))),'Quantidade não consta na evidência')
+            singular_custody=n==1 and x['kind'] in ('borrow','return') and bool(tokens&{'o','a','um','uma'}) and bool(tokens&set(re.findall(r'\w+',x['item'].casefold())))
+            require(str(n) in tokens or bool(tokens&set(words.get(n,()))) or singular_custody,'Quantidade não consta na evidência')
         key=nonempty(r.get('item_id'));ident(key)
         if x['kind'] in ('receive','buy','create','recover','gift','pay','sell','consume','lose') and x['quantity'] is not None:
             delta=x['quantity']*(1 if x['kind'] in ('receive','buy','create','recover','gift') else -1)
             state['known_item_deltas'][key]=state['known_item_deltas'].get(key,0)+delta
+    require(all(v==0 for v in temporary.values()),'Custódia temporária sem devolução: registre posse atual')
     # Detect duplicates even if IDs differ; identical same-round transactions need separate evidence.
     require(len({digest(x) for x in entries})==len(entries),'Transação econômica duplicada')
     relevant={p for p in paths if p in ('inventory/obtained','inventory/new_items','inventory/payment','inventory/current_delta/new_owned_items','inventory/current_delta/removed_items','inventory/current_delta/third_party_documents')}
@@ -280,6 +284,7 @@ def validate(root,h,old,s,submission):
     validate_economy(prose,old,s,extra,state,submission['audit'])
     validate_world(prose,extra,state,submission['audit'],v,start,end)
     validate_domain(prose,old,s,extra,state,v,start,end,submission['choice'])
+    if any(x['type']=='battle' for x in submission['audit']['guardian']['big_events']):require(any(x['kind']=='conflict' for x in extra['domain_actions']),'Batalha sem registro tipado de conflito')
     validate_menu(submission['next_menu'],submission['audit']['guardian']['choice_routes'])
     state['through_chapter']=ch
     state['last_execution']={'preparation_sha256':prep['preparation_sha256'],'request_sha256':digest(req),'preparation_record_sha256':digest(prep),'validated_steps':STEPS[:14],'semantic_review':'OPERATOR_ATTESTATION_NOT_INDEPENDENT','prose_sha256':g.bytes_hash(prose.encode('utf-8'))}
