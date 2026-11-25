@@ -1,0 +1,13 @@
+{
+  "schema": "eidoryn/round-request/1.0",
+  "chapter": "cap031",
+  "expected_head_sha256": "084d6f7876efc896042476e0014bc05cba2086d4037c51d2468986b7b622892c",
+  "choice": {
+    "literal": "duelo_guardiao",
+    "source": "Mensagem real do jogador nesta conversa; seleção por ID do menu oficial, captura por operador.",
+    "receipt_type": "OPERATOR_CAPTURE_ONLY",
+    "menu_sha256": "25e2ce1f47adc693dd41554fd86f51d46b53c30b18587ce765e659cf3da95d80",
+    "option": "duelo_guardiao",
+    "intent": "Avançar para enfrentar o guardião autômato em combate épico, utilizando a Armadura da Vontade, as armas, os Olhos do Criador e CREATION com estratégia adaptativa, procurando vencer e preservar os circuitos úteis quando possível."
+  }
+}

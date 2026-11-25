@@ -1,9 +1,9 @@
 {
   "schema": "eidoryn/round-preparation/1.0",
   "chapter": "cap031",
-  "head_sha256": "084d6f7876efc896042476e0014bc05cba2086d4037c51d2468986b7b622892c",
-  "request_sha256": "50ddfe704af872b4a84324bfd8a869213bdf4a01f7990910094bfacb84485359",
-  "source_manifest_sha256": "053c8f567383e3915e5c46a9972ea5ecf631f66cdb64b63a175ad5ca47a60308",
+  "head_sha256": "a9c8d08cdfff5a9973487083d834ddb339a8a2d58ba7b0670ebbf17b887f609f",
+  "request_sha256": "bcb5f35a42effab1ff9195434b2d7645ccc5181553c34d4eeeac8d7c76201782",
+  "source_manifest_sha256": "38086d124884732013990d452c0a8146a6d59ef8a61ba2300883d620449d32fa",
   "brief": {
     "classification": "PREPARATION_NOT_NARRATED_FACT",
     "cursor": {
@@ -48,6 +48,16 @@
       "front_canais"
     ],
     "npc_profiles_not_presence": [
+      {
+        "actor": "exp_ffa73da400be5c5cf19de9d4",
+        "profile": {
+          "name": "guardião em forma de dragão de basalto e metal"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
       {
         "actor": "fac_auren",
         "profile": {
@@ -1459,5 +1469,5 @@
       "expedition_plans": []
     }
   },
-  "preparation_sha256": "9cb333e99bf595bda8837fa6dc64201391fa3d5bfbfcb0ba4af76001eba31a00"
+  "preparation_sha256": "7d76c0544c39c3d0761ba8c1a261c16fb1a74995a02b6b0ae1e79f31b66e184d"
 }

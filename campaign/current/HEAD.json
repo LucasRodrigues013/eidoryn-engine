@@ -187,7 +187,7 @@
     },
     "runtime_runtime_module": {
       "path": "src/eidoryn/runtime.py",
-      "sha256": "0a82aceae21d6f7d4af71049999892315e40f066e12f9421091cda2db79bea80"
+      "sha256": "2fbca2c9a1350c1451224e4ebf244b1e1ec62524cef0b99738cff44c3672c6b3"
     },
     "runtime_store_module": {
       "path": "src/eidoryn/github_store.py",
@@ -313,7 +313,7 @@
   },
   "wiki_policy": "frozen unless explicit request",
   "autosave": "submission-triggered; no spontaneous chat access",
-  "previous_head_sha256": "cc7f8cd7e8788500ff0e59c4d36fc87f0b4aa24a0437a3719fab910ce6dd388d",
+  "previous_head_sha256": "084d6f7876efc896042476e0014bc05cba2086d4037c51d2468986b7b622892c",
   "editorial_activation": {
     "chapter_after": "cap024",
     "first_complete_day": 9,
@@ -338,5 +338,12 @@
     "previous_head_sha256": "48e5b2002d488bf73b843b29b2d5ea817aa0366b5be3a61f8b2d350cec54ddfd",
     "canon_advanced": false
   },
-  "head_sha256": "084d6f7876efc896042476e0014bc05cba2086d4037c51d2468986b7b622892c"
+  "runtime_hotfix": {
+    "issue": 3,
+    "revision": "expedition-conflicts.1",
+    "chapter_after": "cap030",
+    "previous_head_sha256": "084d6f7876efc896042476e0014bc05cba2086d4037c51d2468986b7b622892c",
+    "canon_advanced": false
+  },
+  "head_sha256": "a9c8d08cdfff5a9973487083d834ddb339a8a2d58ba7b0670ebbf17b887f609f"
 }

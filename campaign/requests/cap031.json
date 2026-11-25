@@ -1,7 +1,7 @@
 {
   "schema": "eidoryn/round-request/1.0",
   "chapter": "cap031",
-  "expected_head_sha256": "084d6f7876efc896042476e0014bc05cba2086d4037c51d2468986b7b622892c",
+  "expected_head_sha256": "a9c8d08cdfff5a9973487083d834ddb339a8a2d58ba7b0670ebbf17b887f609f",
   "choice": {
     "literal": "duelo_guardiao",
     "source": "Mensagem real do jogador nesta conversa; seleção por ID do menu oficial, captura por operador.",

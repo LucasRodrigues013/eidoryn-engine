@@ -1,6 +1,6 @@
 {
   "schema": "eidoryn/github-resume/1.0",
-  "head_sha256": "084d6f7876efc896042476e0014bc05cba2086d4037c51d2468986b7b622892c",
+  "head_sha256": "a9c8d08cdfff5a9973487083d834ddb339a8a2d58ba7b0670ebbf17b887f609f",
   "authority": "github:LucasRodrigues013/eidoryn-engine@main",
   "canonical_revision": 1,
   "last_confirmed": "cap001",
@@ -8262,7 +8262,7 @@
     },
     "runtime_runtime_module": {
       "path": "src/eidoryn/runtime.py",
-      "sha256": "0a82aceae21d6f7d4af71049999892315e40f066e12f9421091cda2db79bea80"
+      "sha256": "2fbca2c9a1350c1451224e4ebf244b1e1ec62524cef0b99738cff44c3672c6b3"
     },
     "runtime_store_module": {
       "path": "src/eidoryn/github_store.py",

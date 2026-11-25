@@ -1,0 +1,1463 @@
+{
+  "schema": "eidoryn/round-preparation/1.0",
+  "chapter": "cap031",
+  "head_sha256": "084d6f7876efc896042476e0014bc05cba2086d4037c51d2468986b7b622892c",
+  "request_sha256": "50ddfe704af872b4a84324bfd8a869213bdf4a01f7990910094bfacb84485359",
+  "source_manifest_sha256": "053c8f567383e3915e5c46a9972ea5ecf631f66cdb64b63a175ad5ca47a60308",
+  "brief": {
+    "classification": "PREPARATION_NOT_NARRATED_FACT",
+    "cursor": {
+      "scene_id": "cap030_scene07",
+      "title": "O guardião desperto",
+      "fictional_date": "26 de Brotar de 843",
+      "local_time": "15:20",
+      "location": "Antecâmara do Salão das Asas, interior da antiga levada, Três Moinhos, Valemir, Ildara",
+      "protagonist_state": "Saudável, alimentado com provisões próprias; Olhos do Criador equipados, mochila com espada negra, uchigatana e refúgio preservados; expedição autorizada aberta, pórtico, galeria, vale e oficina percorridos; guardião autômato colossal despertou e permaneceu além da linha iluminada; Elion está na antecâmara com saída aberta, nenhum combate iniciado; próxima estratégia não escolhida.",
+      "next_scene_not_started": true
+    },
+    "intent": "Avançar para enfrentar o guardião autômato em combate épico, utilizando a Armadura da Vontade, as armas, os Olhos do Criador e CREATION com estratégia adaptativa, procurando vencer e preservar os circuitos úteis quando possível.",
+    "selected_power": "CREATION",
+    "power_contract_digest": "e633e90f27c0900d17e375f14fe19075672bb1c8e43a61a02c036de4077109d5",
+    "memory_digest": "4e715cfd668e82e6ed32c9480ab2f31570265dc2398548235d554d40b2454016",
+    "editorial_digest": "60eed82e69bba70ad4997e5da08ec6707111908c5b75d119f24ddac53758de76",
+    "pacing": {
+      "target": [
+        5000,
+        6000
+      ],
+      "first_complete_day": 9,
+      "current_day": 10,
+      "complete_days": 1,
+      "last_three_complete_days": [
+        {
+          "day": 9,
+          "words": 5909,
+          "chapters_started": 2,
+          "no_prose": false
+        }
+      ],
+      "rolling_mean": 5909.0,
+      "current_partial_words_since_activation": 3123,
+      "longitudinal_ready": false,
+      "grade": null,
+      "quota_enforced": false,
+      "note": "Dias atribuídos por fatias de prosa declaradas; conferir datas e fronteiras na leitura editorial. Sem nota literária automática."
+    },
+    "world_due": [],
+    "fronts_due": [
+      "front_canais"
+    ],
+    "npc_profiles_not_presence": [
+      {
+        "actor": "fac_auren",
+        "profile": {
+          "name": "fac_auren"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "fac_freecities",
+        "profile": {
+          "name": "fac_freecities"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "fac_sky",
+        "profile": {
+          "name": "fac_sky"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "local_artisans",
+        "profile": {
+          "name": "local_artisans"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "name_050c3b9b18264989",
+        "profile": {
+          "name": "Selka Nár"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "name_18332b2877330764",
+        "profile": {
+          "name": "Tarvek"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "name_5263e946e17ad260",
+        "profile": {
+          "name": "Observador do Limiar"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "name_52bc66fc8f150845",
+        "profile": {
+          "name": "Barek Dol"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "name_60461279ddff4657",
+        "profile": {
+          "name": "Navor"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "name_7b131ebe503c09c6",
+        "profile": {
+          "name": "Mara"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "name_99a461d7e49db2a8",
+        "profile": {
+          "name": "Maela"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "name_9e6061709ff20db4",
+        "profile": {
+          "name": "Laira Senn"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "name_a1638a86cfcaf922",
+        "profile": {
+          "name": "Merek"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "name_a3048a4b4e9ac66a",
+        "profile": {
+          "name": "Talia Venn"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_barek",
+        "profile": {
+          "name": "npc_barek"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_borun_cevada",
+        "profile": {
+          "name": "Borun"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_brena_salo",
+        "profile": {
+          "name": "Brena Salo",
+          "goals": [
+            "manter a hospedaria funcionando e as contas claras"
+          ],
+          "voice": "objetiva, fala em termos concretos, humor econômico"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_cael_mensageiro",
+        "profile": {
+          "name": "Cael"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_dami",
+        "profile": {
+          "name": "Dami Suor",
+          "goals": [
+            "comprar barco próprio"
+          ],
+          "voice": "escuta o rio antes de responder"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_darel_canais",
+        "profile": {
+          "name": "Darel"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_elys",
+        "profile": {
+          "name": "npc_elys"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_enni",
+        "profile": {
+          "name": "Enni Del",
+          "goals": [
+            "manter escola e registros úteis"
+          ],
+          "voice": "precisa, paciente apenas com perguntas honestas"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_hadrik",
+        "profile": {
+          "name": "Hadrik Tor",
+          "goals": [
+            "construir elevador de carga acessível"
+          ],
+          "voice": "seco, técnico, ensina com demonstração, não se deslumbra"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_ilsa",
+        "profile": {
+          "name": "npc_ilsa"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_iria",
+        "profile": {
+          "name": "Iria Fen",
+          "goals": [
+            "ensinar leitura funcional com rigor"
+          ],
+          "voice": "educadora direta, observa os erros antes de ironizar"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_irwen",
+        "profile": {
+          "name": "npc_irwen"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_isera_vigia_canais",
+        "profile": {
+          "name": "Isera"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_kaev",
+        "profile": {
+          "name": "npc_kaev"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_liora_mensageira",
+        "profile": {
+          "name": "Liora"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_lyrath",
+        "profile": {
+          "name": "npc_lyrath"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_malvi_copa",
+        "profile": {
+          "name": "Malvi Copa",
+          "goals": [
+            "fundar companhia de teatro pequena"
+          ],
+          "voice": "imaginativa, rápida e crítica musical"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_marek",
+        "profile": {
+          "name": "npc_marek"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_neli",
+        "profile": {
+          "name": "Neli",
+          "goals": [
+            "aprender a ajustar mecanismos corretamente"
+          ],
+          "voice": "franca, observadora, humor espontâneo"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_neren_vigia_canais",
+        "profile": {
+          "name": "Neren"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_oren",
+        "profile": {
+          "name": "Oren",
+          "goals": [
+            "executar reparos e tarefas da casa"
+          ],
+          "voice": "provocador familiar; não uma réplica de Brena"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_oriana",
+        "profile": {
+          "name": "Oriana Vale",
+          "goals": [
+            "proteger caravanas e evitar cobrança injusta"
+          ],
+          "voice": "firme, prática, escuta antes de decidir"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_rovan",
+        "profile": {
+          "name": "Rovan Hel",
+          "goals": [
+            "evitar violência entre caravaneiros"
+          ],
+          "voice": "ponderado sob pressão; obedece procedimentos"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_sariel",
+        "profile": {
+          "name": "npc_sariel"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_serah_cevada",
+        "profile": {
+          "name": "Serah"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_sevra",
+        "profile": {
+          "name": "npc_sevra"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_soren_orvald",
+        "profile": {
+          "name": "Soren",
+          "goals": [
+            "tocar com qualidade e avaliar viagens com cuidado"
+          ],
+          "voice": "calmo, preciso, musical e menos expansivo"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_tessa",
+        "profile": {
+          "name": "Tessa Varn",
+          "goals": [
+            "proteger os aprendizes do forno"
+          ],
+          "voice": "afeto prático e respostas rápidas; fala alto quando receosa"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_theron",
+        "profile": {
+          "name": "npc_theron"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_vaelor",
+        "profile": {
+          "name": "npc_vaelor"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_vesla",
+        "profile": {
+          "name": "Vesla Rio",
+          "goals": [
+            "proteger horta e água comum"
+          ],
+          "voice": "direta, conhece animais de rio por pegadas"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      },
+      {
+        "actor": "npc_vespara",
+        "profile": {
+          "name": "npc_vespara"
+        },
+        "knowledge": {},
+        "inventory": {},
+        "relationships": {},
+        "discovered": []
+      }
+    ],
+    "adventure_proposals": [
+      {
+        "id": "city",
+        "kind": "personal",
+        "location": "current",
+        "actors": [],
+        "known_facts": [],
+        "threads": [],
+        "pitch": "construção e legado — sonho voluntário recuperado",
+        "consequences": [
+          "fundar, ajudar ou não fundar cidade livre",
+          "consentimento, terra, sociedade; CREATION não cria obediência"
+        ],
+        "priority": 1,
+        "intent_tags": [
+          "construção e legado",
+          "Lugar ainda não escolhido"
+        ],
+        "classification": "PROPOSTA"
+      },
+      {
+        "id": "canals",
+        "kind": "adventure",
+        "location": "current",
+        "actors": [],
+        "known_facts": [],
+        "threads": [],
+        "pitch": "investigação regional — aviso, marca e custódia já estabelecidos",
+        "consequences": [
+          "perícia, cooperação, encerrar ou partir",
+          "marca não atribuída; sem vínculo mítico confirmado"
+        ],
+        "priority": 1,
+        "intent_tags": [
+          "Barek",
+          "oficinas",
+          "canais"
+        ],
+        "classification": "PROPOSTA"
+      }
+    ],
+    "conflict_policy": {
+      "strategies": [],
+      "demonstrated_advantage_preserved": true,
+      "outcome": null,
+      "human_review_required": true
+    },
+    "required_review_modules": [
+      "narrative_pacing",
+      "scene_director",
+      "character_intelligence",
+      "epic_director",
+      "plot_progression",
+      "literary_qa",
+      "chapter_composer"
+    ],
+    "prepare_steps": [
+      "recover",
+      "verify",
+      "intent",
+      "context",
+      "world",
+      "characters",
+      "arcane",
+      "conflict",
+      "adventure",
+      "editorial",
+      "prepare"
+    ],
+    "operator_limits": "Leia RESUME integral e fontes do HEAD. As propostas não são fatos, não escolha ou gere sem autorização. Geração e revisão semântica são do operador, não serviço de IA do GitHub. Não expor bastidores.",
+    "legendary": {
+      "policy": {
+        "schema": "eidoryn/legendary-experience/1.0",
+        "version": "1.7.0",
+        "title": "Legendary Fantasy Experience — A Era das Grandes Realizações",
+        "classification": "APPROVED_EDITORIAL_DIRECTION_NOT_NARRATED_FACT",
+        "inspiration": {
+          "work": "Arifureta: From Commonplace to World's Strongest",
+          "application": "Técnicas de gênero: invenção, labirinto com identidade e recompensa, contraste de competência, companheiros, consequência e payoff. Não copiar personagens, arsenal, cenas, cosmologia, sete labirintos ou personalidade."
+        },
+        "modules": {
+          "creation_innovation": {
+            "goal": "CREATION: inventividade, engenharia e repertório acumulado, sem nerfs.",
+            "direction": "Mostrar função, aparência, originalidade, uso e efeitos reais; distinguir ideia, protótipo e criação realizada. Conhecimento expande ideias, nunca custo artificial. Usar conhecimentos e artefatos acumulados em soluções, lazer, exploração e grandes feitos quando pertinentes, sem depender de nova criação a cada capítulo.",
+            "examples": [
+              "Armadura da Vontade e arsenal negro/dourado preservados",
+              "oficina viajante",
+              "embarcações e veículos arcanos",
+              "instrumentos musicais únicos",
+              "infraestrutura e cidade livre"
+            ]
+          },
+          "epic_combat": {
+            "goal": "Batalhas legíveis, espetaculares, inteligência tática e vitória legítima.",
+            "direction": "Estabelecer espaço, objetivo, capacidades e risco; variar escala, iniciativa, clímax e aftermath humano. Não inflar inimigos ou fabricar imunidade; vitória simples e feliz possível.",
+            "examples": [
+              "proteção simultânea de pessoas",
+              "duelo de técnicas",
+              "batalha regional",
+              "criatura colossal"
+            ]
+          },
+          "legendary_presence": {
+            "goal": "Aura por contraste, postura, humor, convicção e competência.",
+            "direction": "Mostrar reações individuais, silêncio, gestos e impacto; sem pontos de aura, obediência automática, sexto poder ou humilhação repetitiva.",
+            "examples": [
+              "autoridade sem título",
+              "inventor diante de mestres",
+              "música, proteção e coragem",
+              "contraste cotidiano/espetáculo"
+            ]
+          },
+          "dungeon_discovery": {
+            "goal": "Expedições com identidade, história ambiental, múltiplas soluções e recompensas.",
+            "direction": "Fixar origem, geografia, atores, acesso, conteúdo, custódia e consequências antes da revelação; explorar com princípio, desenvolvimento e desfecho, não menu a cada sala.",
+            "examples": [
+              "forja de Dravun",
+              "observatório de Asterfall",
+              "ruínas marítimas de Caldria",
+              "câmaras do Colosso da Raiz",
+              "registros de Namar"
+            ]
+          },
+          "wonder_fantasy": {
+            "goal": "Maravilhamento não reduzido à luta: paisagens, cidades, espécies, culturas e fenômenos.",
+            "direction": "Escolher imagens sensoriais específicas, escala e emoção; permitir respirar e viver a beleza. Não explicar toda magia imediatamente.",
+            "examples": [
+              "auroras arcanas",
+              "arquitetura impossível",
+              "vida marítima e dracônica",
+              "festas e artes"
+            ]
+          },
+          "narrative_payoff": {
+            "goal": "Preparações antigas e descobertas recompensadas de forma causal.",
+            "direction": "Guardar promessas e referências; recuperar quando pertinente, combinar conhecimentos; não convergir tudo à Sexta Lei nem adiar toda recompensa. Completar o objetivo autorizado até uma consequência concreta ou bifurcação material; não repetir preparativos que já foram cumpridos.",
+            "examples": [
+              "observação local torna-se invenção futura",
+              "relíquia esclarece história regional",
+              "favor lembrado",
+              "conclusão satisfatória independente"
+            ]
+          },
+          "legend_reputation": {
+            "goal": "Fama e reconhecimento por testemunhas, relatos, ações e impactos.",
+            "direction": "Rumores percorrem rotas e tempo; pessoas reagem de forma diversa, títulos não surgem automaticamente nem tornam Elion onipresente.",
+            "examples": [
+              "convite de artífice",
+              "celebração local",
+              "rivalidade profissional",
+              "reconhecimento em outra cidade com canal comprovado"
+            ]
+          },
+          "companion_development": {
+            "goal": "Companhia, amizades, mulheres adultas marcantes, romance consensual, vida cotidiana e jornadas coletivas.",
+            "direction": "Personagens com corpo, aparência, presença, voz, profissão, metas e limites próprios. Convites e reciprocidade reais; sem recrutamento automático, posse, afeto por pontuação ou romance obrigatório. Alternar aventuras, humor, refeições, música, cuidado, conversas, repouso, saudade e convivência. A classificação applied abrange também convivência significativa, humor compartilhado, amizade, confiança, cooperação, química, reencontro ou conflito relacional, sem recrutamento ou romance; citar evidência literal. Held não se justifica apenas pela ausência de company/romance.",
+            "examples": [
+              "amiga navegadora",
+              "inventora independente",
+              "guerreira de objetivos próprios",
+              "historiadora e artista",
+              "companheiros homens e não humanos autônomos",
+              "romance adulto não gráfico"
+            ]
+          }
+        },
+        "personal_axis": {
+          "name": "O Arquiteto do Impossível",
+          "classification": "OPTIONAL_NONLINEAR_EDITORIAL_AXIS",
+          "horizons": [
+            "descoberta e ofícios",
+            "aventura e expedição",
+            "reconhecimento causal",
+            "conflitos por liberdade e conhecimento",
+            "legado escolhido"
+          ],
+          "rule": "Complementar a Sexta Lei, não resolver mistério, não impor ordem, missão, destino ou título. Elion pode ignorar todo eixo."
+        },
+        "life": {
+          "principles": [
+            "Não viver somente de batalhas. Companhia pode ser duradoura, temporária, reencontro ou jornada compartilhada; não forçar grupo imediato.",
+            "Mulheres adultas atraentes e distintas podem ser companheiras, amigas, rivais, aliadas ou interesses românticos; não existem para admirar Elion.",
+            "Homens e outras espécies podem ser companheiros igualmente relevantes; todos têm agendas, competência, vulnerabilidade e objetivos independentes.",
+            "Romances podem evoluir em ritmo natural, inclusive mais de um vínculo somente por escolhas explícitas e acordo livre de todos os envolvidos; sem harém automático, coerção, ciúme obrigatório ou exclusividade presumida.",
+            "Maturidade narrativa 18+: violência ficcional proporcional, conflitos morais, paixão, beijos, tensão romântica e intimidade adulta consensual tratada de modo não gráfico, com transição discreta quando necessário. Personagens menores ou de idade ambígua não são interesses sexuais.",
+            "Preservar identidade Elion, 29 anos, nome já fixado; menção Lucas não autoriza renomear. Não determinar parceira da Terra ou estado conjugal por inferência."
+          ],
+          "appearance_fields": [
+            "age_years",
+            "adult",
+            "species",
+            "origin",
+            "height",
+            "build",
+            "hair",
+            "eyes",
+            "skin",
+            "face",
+            "distinctive_marks",
+            "attire",
+            "bearing",
+            "voice",
+            "personality",
+            "goals",
+            "skills",
+            "boundaries"
+          ],
+          "portrayal": "Traços físicos e corporais visíveis de modo contextual: altura, constituição, postura, rosto, cabelos, olhos, pele, vestuário, voz e gestos; beleza em perspectivas pessoais, não notas, medidas íntimas compulsórias, inventário corporal ou sexualização de menores. Idades exatas desconhecidas ficam null até estabelecidas. Ficha é bastidor; prosa não despeja ficha."
+        },
+        "cadence": {
+          "rule": "Nenhuma quota de romance, batalha, tesouro ou criação. Revisar os oito módulos em cada capítulo: applied ou held com motivo específico. Três dias completos para avaliar variedade, desenvolvimento e recompensa sem forçar acontecimentos.",
+          "daily_life": [
+            "refeições e viagens compartilhadas",
+            "música e celebrações",
+            "banter e humor",
+            "estudo e trabalho em dupla",
+            "conversas privadas e cuidado",
+            "conflitos e reconciliações",
+            "repouso e saudade"
+          ]
+        },
+        "continuity": {
+          "companions": "Somente encontro ativo e convite/aceitação narrados; entrada e saída verificáveis. Candidatos antigos e não encontrados não são presentes.",
+          "romance": "Adultez explícita e consentimento; relação não nasce por cortesia ou companheirismo. Escolha do jogador não é consentimento alheio.",
+          "discovery": "Expedição planejada antes de revelação, vincular plano ao pacote; segredo permanece diretor. Não adquirir prêmio por antecipação.",
+          "knowledge": "Fatos por fonte; payoff remete a registro prévio; sem conhecimento onisciente.",
+          "power": "Cinco poderes intocados; CREATION mantém criação imediata real. Não exigir pesquisa como pedágio de poder.",
+          "world": "Reputação e consequências positivas/negativas causais, não punição obrigatória; frentes continuam independentes."
+        },
+        "editorial_revision": "1.7.0-r2",
+        "editorial_refinement": {
+          "revision": "1.7.0-r2",
+          "status": "APPROVED_PROSPECTIVE_EDITORIAL_REFINEMENT",
+          "basis": {
+            "commit": "c2c2f4203a0862e6f9c6a2427bda2ce25e437e2e",
+            "chapter": "cap027",
+            "finding": "Cap025–027: 6489 palavras, oito revisões por capítulo, nove applied, cinco módulos held em todos. Usuário aprova seis prioridades; não alterar recibos anteriores nem reescrever capítulos."
+          },
+          "priorities": {
+            "invisible_guardrails": {
+              "instruction": "Narrar a experiência, não a governança. Retirar reafirmações redundantes de limites, hipóteses, permissão, posse, ausência de compromissos ou liberdade quando diálogo/ação já demonstram. Preservar incerteza diegética quando relevante; registrar restrições e fontes no audit, não na voz do narrador.",
+              "review": "Antes de entregar, ler em voz narrativa e remover redundâncias; não cortar informação necessária, intenção ou consequência."
+            },
+            "complete_experiences": {
+              "instruction": "Uma intenção autorizada deve atravessar preparativos ordinários, percurso e execução até resultado concreto ou bifurcação material. Condensar consultas repetidas, refeições, deslocamentos, compra simples e organização. Evitar novo menu que apenas pede autorização para a mesma etapa já autorizada; respeitar risco/compromisso material e escolha de só consultar. Um resultado pode ser descoberta parcial, solução, alegria, derrota, encontro, obra ou conclusão local.",
+              "review": "Identificar objetivo, mudança material, recompensa ou consequência, e por que a parada é necessária. Se dois capítulos consecutivos só preparam o mesmo objetivo, revisar abertura, compressão e autorização; nunca executar além dela."
+            },
+            "emotional_life": {
+              "instruction": "Dar textura a emoções por gesto, diálogo, subtexto, memória, ação compartilhada e repercussão. Criar espaço para conversa pessoal, humor, música, afeto, celebração, descanso, flerte adulto quando cabível e convivência significativa. Não tratar todo NPC como informante; não forçar intimidade, trauma ou romance. Idade adulta precisa de base estabelecida naturalmente; evitar apresentação em formato de ficha.",
+              "review": "Indicar qual interação mudou compreensão, confiança, proximidade ou sentimento e como se manifesta; se nenhuma ocorreu, justificar pelo contexto sem quota."
+            },
+            "contrast": {
+              "instruction": "Alternar rotina significativa, beleza, descoberta, humor e espetáculo conforme causas e ritmo; não tornar toda refeição cena longa, todo encontro lição ou toda paz prelúdio de ataque. Dramatizar o extraordinário com escala, sentidos, ações claras e consequência humana. Vitória fácil é legítima.",
+              "review": "Checar variação entre cenas e capítulos e conservar os momentos de absorção após feitos."
+            },
+            "creative_realization": {
+              "instruction": "Transformar aprendizado em oportunidade de uso real, não apenas memória de mais informações. Demonstrar inventividade, combinação de conhecimentos, teste, utilidade, beleza e repercussão quando autorizado. Usar Memória Autônoma e equipamentos existentes em problemas e lazer; distinguir uso, ideia e nova criação. Nunca condicionar CREATION a custo, treinamento, mana ou desbloqueio artificial.",
+              "review": "Identificar efeito concreto de uso/invenção ou oportunidade futura plausível, sem criar gratuitamente nem confundir possibilidade com fato."
+            },
+            "recurring_relationships": {
+              "instruction": "Buscar reencontros e continuidade de relações conhecidas quando geografia, tempo, agendas e intenção permitirem; evitar substituir sempre pessoas por novos informantes. Companheiros podem surgir por interesses convergentes, não por sorteio. Companhia, amizade, rivalidade, cooperação, brincadeira, confiança e química têm valor mesmo sem recrutamento/romance. Não presumir atração ou consentimento; preservar independência de cada pessoa.",
+              "review": "Companion development applied quando houver evidência literal de convivência significativa, cooperação, química, aproximação, conflito relacional, reconciliação ou reencontro, mesmo sem alteração formal. Held apenas se não houver desenvolvimento pertinente; mera presença não basta. Usar daily_life e/ou relações tipadas já existentes quando cabível; não exigir company/romance."
+            }
+          },
+          "pre_delivery": "Preparar e revisar os seis pontos dentro dos oito módulos e sete revisões existentes. Usar evidência literal para applied; nenhuma quota, nota automática, novo menu ou fato inventado. Não transcrever checklist na prosa. Se problema de composição, revisar antes de persistir. Se autorização limita o capítulo a consulta, oferecer conclusão honesta e caminhos acionáveis.",
+          "longitudinal": "Avaliar após três dias completos conforme cadence existente, distinguindo tamanho, avanço, emoções, variedade e satisfação. A avaliação não obriga batalhas, romance, fama nem recompensa material. Capítulos anteriores e notas permanecem intocados."
+        }
+      },
+      "state": {
+        "schema": "eidoryn/legendary-state/1.0",
+        "profiles": {
+          "barek dol": {
+            "name": "Barek Dol",
+            "fields": {
+              "species": "dhorin",
+              "build": "baixo e de ombros largos",
+              "hair": null,
+              "distinctive_marks": "pequena marca no nariz",
+              "attire": "avental de couro sobre camisa azul",
+              "face": "barba castanho-avermelhada rente",
+              "age_years": null,
+              "adult": null
+            },
+            "evidence": "um dhorin baixo e de ombros largos, de barba castanho-avermelhada rente e uma pequena marca no nariz, vestindo avental de couro sobre camisa azul.",
+            "chapter": "cap025"
+          },
+          "mara": {
+            "name": "Mara",
+            "fields": {
+              "hair": "negros presos num coque",
+              "eyes": "castanhos",
+              "attire": "mangas arregaçadas",
+              "age_years": null,
+              "adult": null
+            },
+            "evidence": "uma mulher de cabelos negros presos num coque, olhos castanhos e mangas arregaçadas",
+            "chapter": "cap025"
+          },
+          "talia venn": {
+            "name": "Talia Venn",
+            "fields": {
+              "age_years": 32,
+              "adult": true,
+              "height": "alta",
+              "build": "ombros firmes",
+              "hair": "castanhos cortados na altura do queixo",
+              "eyes": "verdes",
+              "distinctive_marks": "cicatriz estreita na sobrancelha direita",
+              "attire": "casaco de viagem com reforços nos cotovelos",
+              "goals": [
+                "Cumprir entregas contratadas"
+              ]
+            },
+            "evidence": "Era alta, de ombros firmes, cabelos castanhos cortados na altura do queixo e olhos verdes.",
+            "chapter": "cap027"
+          }
+        },
+        "company": {},
+        "romance": {},
+        "inventions": {
+          "anel_memoria_autonoma": {
+            "name": "Anel de Aprendizado Inteligente — Memória Autônoma",
+            "phase": "demonstrated",
+            "function": "Recupera imagens, sons, ordem de acontecimentos e caminho sem ativação manual.",
+            "consequence": "Registro passivo comprovado durante percurso e lição.",
+            "chapter": "cap025",
+            "record": "cap025_invention_test"
+          },
+          "olhos_do_criador": {
+            "name": "Olhos do Criador",
+            "phase": "demonstrated",
+            "function": "Interface/HUD privado por intenção; integração bidirecional de dados/comandos com Anel de Aprendizado Inteligente e Memória Autônoma; mapa topográfico 3D progressivo, memória, busca, tradução contextual, inventário conhecido, projetos, registro visual, análise óptica e estrutural, distância, temperatura, umidade, luz, vibração/sinais arcanos mensuráveis, visão noturna, zoom, microvisão, reconstrução espacial, notificações do refúgio; modo neutro/desligado. Mantém proveniência, incerteza, registro e assimilação originais do anel; não leitura mental nem onisciência.",
+            "consequence": "Recuperação de imagem, esboço, tradução e som originais; representação de alturas sonoras, reconstrução progressiva e rotas; zoom/microvisão; temperatura/umidade; modo normal e privado; inventário; mapa em movimento; distância/base do refúgio; sinal arcano do módulo; aviso integrado; visão noturna nas sombras.",
+            "chapter": "cap029",
+            "record": "cap029_eyes_demonstrated"
+          },
+          "refugio_do_viajante": {
+            "name": "Refúgio do Viajante",
+            "phase": "demonstrated",
+            "function": "Estrutura articulada e armazenamento dimensional baseado na mochila; verificação de terreno e ocupantes; ancoragem reversível, tecido resistente, piso isolado/drenante; climatização, ventilação/filtragem, controle de umidade, iluminação quente/leitura/noite, isolamento acústico com alarmes; cama dupla conversível, mesa retrátil, armários, pia/cortina, cozinha sem chama com reservatório/filtro/conservação/exaustão/resíduos; laboratório separado com microscopia, suporte de runas, instrumentos/compartimentos/contensão; módulo arcano autônomo, recarregável/substituível por CREATION, sem consumo de mana de Elion; camuflagem adaptativa regulável, sem invisibilidade garantida; perímetro inicial 15 m configurável, classificação de sinais, aviso visual/vibração/sonoro de emergência, barreira transparente não letal, entrada autorizada e saída livre, modos convidado/público/discreto/noite/emergência, saída secundária e recolhimento vazio. Nenhuma incubadora.",
+            "consequence": "Montagem, dimensões medidas, cama conversível, climatização/ventilação, iluminação, saída manual, água/filtragem, bancada e contenção, sinal arcano, camuflagem, perímetro e alerta integrado, barreira com pinha, acesso autorizado, alarme, recolhimento e nova montagem, preparo de jantar, repouso noturno, desjejum, higiene e recolhimento final; desempenho sob clima/ataque extremos não medido.",
+            "chapter": "cap029",
+            "record": "cap029_shelter_demonstrated"
+          }
+        },
+        "expeditions": {
+          "santuario_ultimo_alvorecer": {
+            "plan": {
+              "id": "santuario_ultimo_alvorecer",
+              "node": "canals",
+              "name": "Santuário do Último Alvorecer",
+              "origin": "Berçário dracônico pré-Concordância ligado a Vaeloryn e à linhagem Aurorídeos, esquecido, preservado por mecanismo térmico e luminoso.",
+              "access": "A derivação lateral da antiga levada, três linhas de nível e sequência acústica, mediante inspeção e condições de acesso; alternativa por galeria de manutenção independente.",
+              "geography": "Além da plataforma exterior da antiga levada de Três Moinhos, Valemir, Ildara; pórtico, galeria, vale, oficina, salão, berçário; saída independente.",
+              "actors": [
+                "Guardião autômato de basalto e metal",
+                "Fauna subterrânea",
+                "Responsáveis locais pela levada, caso consultados"
+              ],
+              "contents": [
+                "Pórtico: circuito hidráulico, fecho acústico e contrapeso",
+                "Galeria dos Ecos: piso acústico, arquivos de três suportes, mural e registros de Vaeloryn",
+                "Vale de Basalto: ecossistema, desfiladeiro, ponte, fauna e condensação",
+                "Oficina da Aurora: circuitos térmico/luminoso/ventilação, regulador e passarelas de serviço",
+                "Salão das Asas: arena cerimonial e guardião autômato colossal, combate épico quando enfrentado",
+                "Berçário: jardim acolhedor, arquivo doméstico, canções, desenhos, estudos de aprendizagem e ovo vivo Aurorídeo",
+                "Registros técnicos, cristal de ressonância e amostras com custódia avaliada"
+              ],
+              "custody": "Ovo confiado ao futuro cuidador por legado de Vaeloryn, sem lealdade compulsória; examinar indícios e aceitar voluntariamente; outros achados respeitam procedência.",
+              "risks": [
+                "Fluxo e estabilidade no Pórtico, sem comprometer abastecimento público",
+                "Ressonância e conservação dos arquivos",
+                "Travessia vertical e fauna territorial",
+                "Circuitos e autômatos de manutenção",
+                "Confronto colossal e danos a sistemas de serviço",
+                "Condições de incubação, cuidado e transporte do ovo vivo"
+              ],
+              "approaches": [
+                "Interpretar níveis e ressonância do ramal isolado ou contornar pela manutenção",
+                "Combinar fontes sonoras, visuais e escritas; conservar e escorar arquivos",
+                "Cruzar vale por ponte reparada, passarela criada ou margem",
+                "Reparar, isolar ou contornar mecanismos da oficina",
+                "Enfrentar guardião com arsenal e CREATION, ou desativar/conter/contornar conforme escolha",
+                "Estabilizar berçário, ler registros e decidir acolher ou preservar o ovo"
+              ],
+              "consequence": "Expedição com descobertas cumulativas, confronto monumental se escolhido e resolução acolhedora; possibilidade de acolher ovo de linhagem com aprendizado excepcionalmente acelerado, sem domínio compulsório. Persistir mecanismos, custódia, registros, danos e saída; não ligar sabotagem ou Sexta Lei sem evidência."
+            },
+            "phase": "progress",
+            "outcome": "Pórtico, galeria, vale e oficina percorridos; apoios e regulador instalados, registros copiados, guardião desperto no salão; Elion fora da linha, sem batalha.",
+            "chapter": "cap030",
+            "record": "cap030_levada_progress"
+          }
+        },
+        "setups": {},
+        "reputation": [],
+        "moments": [
+          {
+            "id": "cap026_wonder_mirante",
+            "kind": "wonder",
+            "impact": "Elion contempla integração das três rodas com canais e cotidiano.",
+            "evidence": "O sol atravessava o vapor fino de uma queda de água",
+            "basis": "Observação direta na ponte do mirante.",
+            "chapter": "cap026"
+          },
+          {
+            "id": "cap026_daily_dinner",
+            "kind": "daily_life",
+            "impact": "Jantar quente e convívio cotidiano sem obrigação heroica.",
+            "evidence": "Depois de dias em estradas, resgates e mecanismos quebrados",
+            "basis": "Refeição paga e consumida na cena.",
+            "chapter": "cap026"
+          },
+          {
+            "id": "cap027_wonder_pilares",
+            "kind": "wonder",
+            "impact": "Contemplação dos pilares e contraste da paisagem matinal; curiosidade por técnicas antigas.",
+            "evidence": "Os pilares, no entanto, estavam mais nítidos sob a claridade da manhã.",
+            "basis": "Observação pública direta; nenhuma expedição iniciada.",
+            "chapter": "cap027"
+          },
+          {
+            "id": "cap028_presence_stone",
+            "kind": "presence",
+            "impact": "Elion desobstrui trilha usando armadura, Talia presencia força controlada.",
+            "evidence": "Com um movimento controlado, Elion colocou a pedra no rebaixo, longe da passagem.",
+            "basis": "Equipamento previamente estabelecido, ação concreta em percurso.",
+            "chapter": "cap028"
+          },
+          {
+            "id": "cap028_wonder_song",
+            "kind": "wonder",
+            "impact": "Música improvisada com notas da água e paisagem antiga.",
+            "evidence": "A melodia cresceu suavemente, passando de notas isoladas a uma frase alegre.",
+            "basis": "Observação direta e profissão musical de Elion.",
+            "chapter": "cap028"
+          },
+          {
+            "id": "cap028_daily_talia",
+            "kind": "daily_life",
+            "impact": "Talia compartilha lembrança familiar e conversa sobre aspiração de Elion; confiança cordial e possível troca de informações.",
+            "evidence": "Minha mãe cantava quando trabalhava. Não tinha nada parecido com isso, mas o costume era o mesmo.",
+            "basis": "Convivência durante orientação, sem companhia permanente ou romance.",
+            "chapter": "cap028"
+          },
+          {
+            "id": "cap029_daily_home",
+            "kind": "daily_life",
+            "impact": "Elion encontra conforto, saudade da vida comum e um lar portátil após dias de viagem.",
+            "evidence": "Um lar, ainda que coubesse numa cápsula.",
+            "basis": "Jantar e descanso em criação própria.",
+            "chapter": "cap029"
+          },
+          {
+            "id": "cap030_wonder_vale",
+            "kind": "wonder",
+            "impact": "Paisagem subterrânea iluminada, ecossistema e reflexão sobre cidade futura.",
+            "evidence": "Era um mundo dentro do mundo.",
+            "basis": "Observação direta e reação pessoal na cena.",
+            "chapter": "cap030"
+          },
+          {
+            "id": "cap030_talia_reencontro",
+            "kind": "daily_life",
+            "impact": "Reencontro cordial, humor e cuidado, sem compromisso formal.",
+            "evidence": "Volte inteiro. Mapas são mais úteis quando o cartógrafo consegue explicá-los.",
+            "basis": "Diálogo e despedida com Talia antes da exploração.",
+            "chapter": "cap030"
+          }
+        ],
+        "history": [
+          {
+            "id": "cap025_profile_barek",
+            "kind": "profile",
+            "person": "Barek Dol",
+            "fields": {
+              "species": "dhorin",
+              "build": "baixo e de ombros largos",
+              "hair": null,
+              "distinctive_marks": "pequena marca no nariz",
+              "attire": "avental de couro sobre camisa azul",
+              "face": "barba castanho-avermelhada rente",
+              "age_years": null,
+              "adult": null
+            },
+            "evidence": "um dhorin baixo e de ombros largos, de barba castanho-avermelhada rente e uma pequena marca no nariz, vestindo avental de couro sobre camisa azul.",
+            "basis": "Descrição vista no primeiro encontro ativo, compatível com referência histórica.",
+            "chapter": "cap025"
+          },
+          {
+            "id": "cap025_profile_mara",
+            "kind": "profile",
+            "person": "Mara",
+            "fields": {
+              "hair": "negros presos num coque",
+              "eyes": "castanhos",
+              "attire": "mangas arregaçadas",
+              "age_years": null,
+              "adult": null
+            },
+            "evidence": "uma mulher de cabelos negros presos num coque, olhos castanhos e mangas arregaçadas",
+            "basis": "Descrição observada no salão; idade não informada.",
+            "chapter": "cap025"
+          },
+          {
+            "id": "cap025_invention_ring",
+            "kind": "invention",
+            "project_id": "anel_memoria_autonoma",
+            "name": "Anel de Aprendizado Inteligente — Memória Autônoma",
+            "phase": "created",
+            "function": "Registro autônomo de informações ambientais acessíveis; consulta por intenção, organização, cartografia, proveniência; mesmas funções anteriores.",
+            "consequence": "Artefato existente evoluído em segredo; nenhuma nova posse.",
+            "power_action_id": "cap025_creation_ring",
+            "authorization": "Vamos de escolha 1, ele tambem irá observar a cidade, e todos os dados, e ver se consegue fazer uma nova evolução do anel, que ninguem alem dele iria saber, mas deixaria o anel agora de um modo autonomo onde ele capta as informações em volta de elion o tempo todo, dados, locais, onde passou como e oque, de forma que ele poderia relembrar no futuro e isso ajudar ele na historia. Com isso teriamos varias aplicações possiveis para essa evolução tambem, e vamos acompanhando a ate ver onde ele iria ficar agora em um lugar totalmente fora do seu conhecimento.",
+            "evidence": "O registro começou a funcionar autonomamente.",
+            "basis": "Autorização literal e manifestação de CREATION.",
+            "chapter": "cap025"
+          },
+          {
+            "id": "cap025_invention_test",
+            "kind": "invention",
+            "project_id": "anel_memoria_autonoma",
+            "name": "Anel de Aprendizado Inteligente — Memória Autônoma",
+            "phase": "demonstrated",
+            "function": "Recupera imagens, sons, ordem de acontecimentos e caminho sem ativação manual.",
+            "consequence": "Registro passivo comprovado durante percurso e lição.",
+            "evidence": "A imagem da barca reapareceu com o desenho da proa",
+            "basis": "Teste intencional depois da transformação.",
+            "chapter": "cap025"
+          },
+          {
+            "id": "cap026_wonder_mirante",
+            "kind": "wonder",
+            "impact": "Elion contempla integração das três rodas com canais e cotidiano.",
+            "evidence": "O sol atravessava o vapor fino de uma queda de água",
+            "basis": "Observação direta na ponte do mirante.",
+            "chapter": "cap026"
+          },
+          {
+            "id": "cap026_daily_dinner",
+            "kind": "daily_life",
+            "impact": "Jantar quente e convívio cotidiano sem obrigação heroica.",
+            "evidence": "Depois de dias em estradas, resgates e mecanismos quebrados",
+            "basis": "Refeição paga e consumida na cena.",
+            "chapter": "cap026"
+          },
+          {
+            "id": "cap027_talia_profile",
+            "kind": "profile",
+            "person": "Talia Venn",
+            "fields": {
+              "age_years": 32,
+              "adult": true,
+              "height": "alta",
+              "build": "ombros firmes",
+              "hair": "castanhos cortados na altura do queixo",
+              "eyes": "verdes",
+              "distinctive_marks": "cicatriz estreita na sobrancelha direita",
+              "attire": "casaco de viagem com reforços nos cotovelos",
+              "goals": [
+                "Cumprir entregas contratadas"
+              ]
+            },
+            "evidence": "Era alta, de ombros firmes, cabelos castanhos cortados na altura do queixo e olhos verdes.",
+            "basis": "Apresentação em cena; idade e ocupação declaradas diretamente no diálogo.",
+            "chapter": "cap027"
+          },
+          {
+            "id": "cap027_wonder_pilares",
+            "kind": "wonder",
+            "impact": "Contemplação dos pilares e contraste da paisagem matinal; curiosidade por técnicas antigas.",
+            "evidence": "Os pilares, no entanto, estavam mais nítidos sob a claridade da manhã.",
+            "basis": "Observação pública direta; nenhuma expedição iniciada.",
+            "chapter": "cap027"
+          },
+          {
+            "id": "cap028_presence_stone",
+            "kind": "presence",
+            "impact": "Elion desobstrui trilha usando armadura, Talia presencia força controlada.",
+            "evidence": "Com um movimento controlado, Elion colocou a pedra no rebaixo, longe da passagem.",
+            "basis": "Equipamento previamente estabelecido, ação concreta em percurso.",
+            "chapter": "cap028"
+          },
+          {
+            "id": "cap028_wonder_song",
+            "kind": "wonder",
+            "impact": "Música improvisada com notas da água e paisagem antiga.",
+            "evidence": "A melodia cresceu suavemente, passando de notas isoladas a uma frase alegre.",
+            "basis": "Observação direta e profissão musical de Elion.",
+            "chapter": "cap028"
+          },
+          {
+            "id": "cap028_daily_talia",
+            "kind": "daily_life",
+            "impact": "Talia compartilha lembrança familiar e conversa sobre aspiração de Elion; confiança cordial e possível troca de informações.",
+            "evidence": "Minha mãe cantava quando trabalhava. Não tinha nada parecido com isso, mas o costume era o mesmo.",
+            "basis": "Convivência durante orientação, sem companhia permanente ou romance.",
+            "chapter": "cap028"
+          },
+          {
+            "id": "cap029_eyes_created",
+            "kind": "invention",
+            "project_id": "olhos_do_criador",
+            "name": "Olhos do Criador",
+            "phase": "created",
+            "function": "Interface/HUD privado por intenção; integração bidirecional de dados/comandos com Anel de Aprendizado Inteligente e Memória Autônoma; mapa topográfico 3D progressivo, memória, busca, tradução contextual, inventário conhecido, projetos, registro visual, análise óptica e estrutural, distância, temperatura, umidade, luz, vibração/sinais arcanos mensuráveis, visão noturna, zoom, microvisão, reconstrução espacial, notificações do refúgio; modo neutro/desligado. Mantém proveniência, incerteza, registro e assimilação originais do anel; não leitura mental nem onisciência.",
+            "consequence": "Par de óculos materializado, propriedade pessoal integrada ao anel.",
+            "power_action_id": "cap029_creation_eyes",
+            "authorization": "# EIDORYN — RETOMAR JORNADA | CAPÍTULO 29\n\nAtive integralmente o EIDORYN ENGINE vigente, o protocolo MEGABRAIN e a revisão editorial 1.7.0-r2.\n\n\n\nUtilize exclusivamente o GitHub, branch main, como autoridade oficial.\n\n\n\nRecupere e valide:\n\n- AGENTS.md\n- campaign/current/HEAD.json\n- campaign/current/MOTOR_ATIVO.json\n- campaign/current/RESUME.json\n- Recibo e narrativa integral do último capítulo salvo.\n- campaign/editorial/RETOMADA_CAP029_EXPANSAO.md\n- eidoryn-engine/director/DOSSIE_EXPANSAO_VIAJANTE_CAP029.md — revisão 1.2.\n\nPreserve integralmente a continuidade, os poderes, conhecimentos, inventário, relações, calendário, localização, acontecimentos e pendências.\n\n## Minha ação autorizada\n\nElion procurará um lugar apropriado e privado para descansar.\n\n\n\nUtilizará CREATION para criar os Olhos do Criador, completamente integrados ao Anel de Aprendizado Inteligente e à Memória Autônoma, além do Refúgio do Viajante, conforme os projetos aprovados.\n\n\n\nNarre detalhadamente suas criações, aparência, funcionalidades, testes, experiências, emoções, humor e possibilidades extraordinárias. Complete a experiência de descanso, alimentação e utilização dos equipamentos, preservando a passagem coerente do tempo.\n\n\n\nDesenvolva organicamente a oportunidade de explorar a antiga levada, utilizando os acontecimentos e conhecimentos efetivamente adquiridos no capítulo 28.\n\n\n\nConsulte reservadamente o planejamento completo da dungeon, suas seis áreas, mecanismos, desafios, combate épico, recompensas, registros ancestrais e linhagem dracônica. Preserve todas as surpresas durante a narrativa.\n\n\n\nNão antecipe acontecimentos, não revele os bastidores e não entregue recompensas sem que sejam conquistadas.\n\n\n\nQuando eu autorizar a expedição, desenvolva-a como uma verdadeira aventura de fantasia épica, com exploração imersiva, descobertas, criatividade, batalhas extraordinárias e consequências emocionais.\n\n\n\nPreserve a liberdade de Elion, a autonomia do mundo e dos personagens, os cinco poderes protegidos e a qualidade literária.\n\n\n\nNarre em terceira pessoa próxima, como um romance isekai vivido, seguindo a apresentação oficial, com abertura e encerramento, data, hora e localização.\n\n\n\nExecute o protocolo vigente de preparação, auditoria, salvamento integral e verificação no GitHub.\n\n\n\nNão interrompa experiências autorizadas desnecessariamente. Apresente novas escolhas quando houver uma decisão narrativa material.",
+            "evidence": "Era um par de óculos.",
+            "basis": "Projeto OC-001 aprovado; manifestação literal de CREATION.",
+            "chapter": "cap029"
+          },
+          {
+            "id": "cap029_eyes_demonstrated",
+            "kind": "invention",
+            "project_id": "olhos_do_criador",
+            "name": "Olhos do Criador",
+            "phase": "demonstrated",
+            "function": "Interface/HUD privado por intenção; integração bidirecional de dados/comandos com Anel de Aprendizado Inteligente e Memória Autônoma; mapa topográfico 3D progressivo, memória, busca, tradução contextual, inventário conhecido, projetos, registro visual, análise óptica e estrutural, distância, temperatura, umidade, luz, vibração/sinais arcanos mensuráveis, visão noturna, zoom, microvisão, reconstrução espacial, notificações do refúgio; modo neutro/desligado. Mantém proveniência, incerteza, registro e assimilação originais do anel; não leitura mental nem onisciência.",
+            "consequence": "Recuperação de imagem, esboço, tradução e som originais; representação de alturas sonoras, reconstrução progressiva e rotas; zoom/microvisão; temperatura/umidade; modo normal e privado; inventário; mapa em movimento; distância/base do refúgio; sinal arcano do módulo; aviso integrado; visão noturna nas sombras.",
+            "evidence": "A imagem dos pilares apareceu num pequeno quadro sem encobrir o caminho diante de seus pés.",
+            "basis": "Consultas, medições, alertas e uso real demonstrados na cena.",
+            "chapter": "cap029"
+          },
+          {
+            "id": "cap029_shelter_created",
+            "kind": "invention",
+            "project_id": "refugio_do_viajante",
+            "name": "Refúgio do Viajante",
+            "phase": "created",
+            "function": "Estrutura articulada e armazenamento dimensional baseado na mochila; verificação de terreno e ocupantes; ancoragem reversível, tecido resistente, piso isolado/drenante; climatização, ventilação/filtragem, controle de umidade, iluminação quente/leitura/noite, isolamento acústico com alarmes; cama dupla conversível, mesa retrátil, armários, pia/cortina, cozinha sem chama com reservatório/filtro/conservação/exaustão/resíduos; laboratório separado com microscopia, suporte de runas, instrumentos/compartimentos/contensão; módulo arcano autônomo, recarregável/substituível por CREATION, sem consumo de mana de Elion; camuflagem adaptativa regulável, sem invisibilidade garantida; perímetro inicial 15 m configurável, classificação de sinais, aviso visual/vibração/sonoro de emergência, barreira transparente não letal, entrada autorizada e saída livre, modos convidado/público/discreto/noite/emergência, saída secundária e recolhimento vazio. Nenhuma incubadora.",
+            "consequence": "Cápsula de abrigo materializada em privacidade, posse pessoal.",
+            "power_action_id": "cap029_creation_shelter",
+            "authorization": "# EIDORYN — RETOMAR JORNADA | CAPÍTULO 29\n\nAtive integralmente o EIDORYN ENGINE vigente, o protocolo MEGABRAIN e a revisão editorial 1.7.0-r2.\n\n\n\nUtilize exclusivamente o GitHub, branch main, como autoridade oficial.\n\n\n\nRecupere e valide:\n\n- AGENTS.md\n- campaign/current/HEAD.json\n- campaign/current/MOTOR_ATIVO.json\n- campaign/current/RESUME.json\n- Recibo e narrativa integral do último capítulo salvo.\n- campaign/editorial/RETOMADA_CAP029_EXPANSAO.md\n- eidoryn-engine/director/DOSSIE_EXPANSAO_VIAJANTE_CAP029.md — revisão 1.2.\n\nPreserve integralmente a continuidade, os poderes, conhecimentos, inventário, relações, calendário, localização, acontecimentos e pendências.\n\n## Minha ação autorizada\n\nElion procurará um lugar apropriado e privado para descansar.\n\n\n\nUtilizará CREATION para criar os Olhos do Criador, completamente integrados ao Anel de Aprendizado Inteligente e à Memória Autônoma, além do Refúgio do Viajante, conforme os projetos aprovados.\n\n\n\nNarre detalhadamente suas criações, aparência, funcionalidades, testes, experiências, emoções, humor e possibilidades extraordinárias. Complete a experiência de descanso, alimentação e utilização dos equipamentos, preservando a passagem coerente do tempo.\n\n\n\nDesenvolva organicamente a oportunidade de explorar a antiga levada, utilizando os acontecimentos e conhecimentos efetivamente adquiridos no capítulo 28.\n\n\n\nConsulte reservadamente o planejamento completo da dungeon, suas seis áreas, mecanismos, desafios, combate épico, recompensas, registros ancestrais e linhagem dracônica. Preserve todas as surpresas durante a narrativa.\n\n\n\nNão antecipe acontecimentos, não revele os bastidores e não entregue recompensas sem que sejam conquistadas.\n\n\n\nQuando eu autorizar a expedição, desenvolva-a como uma verdadeira aventura de fantasia épica, com exploração imersiva, descobertas, criatividade, batalhas extraordinárias e consequências emocionais.\n\n\n\nPreserve a liberdade de Elion, a autonomia do mundo e dos personagens, os cinco poderes protegidos e a qualidade literária.\n\n\n\nNarre em terceira pessoa próxima, como um romance isekai vivido, seguindo a apresentação oficial, com abertura e encerramento, data, hora e localização.\n\n\n\nExecute o protocolo vigente de preparação, auditoria, salvamento integral e verificação no GitHub.\n\n\n\nNão interrompa experiências autorizadas desnecessariamente. Apresente novas escolhas quando houver uma decisão narrativa material.",
+            "evidence": "Uma cápsula negra e dourada se materializou em suas mãos.",
+            "basis": "Projeto AV-001 aprovado; manifestação literal de CREATION.",
+            "chapter": "cap029"
+          },
+          {
+            "id": "cap029_shelter_demonstrated",
+            "kind": "invention",
+            "project_id": "refugio_do_viajante",
+            "name": "Refúgio do Viajante",
+            "phase": "demonstrated",
+            "function": "Estrutura articulada e armazenamento dimensional baseado na mochila; verificação de terreno e ocupantes; ancoragem reversível, tecido resistente, piso isolado/drenante; climatização, ventilação/filtragem, controle de umidade, iluminação quente/leitura/noite, isolamento acústico com alarmes; cama dupla conversível, mesa retrátil, armários, pia/cortina, cozinha sem chama com reservatório/filtro/conservação/exaustão/resíduos; laboratório separado com microscopia, suporte de runas, instrumentos/compartimentos/contensão; módulo arcano autônomo, recarregável/substituível por CREATION, sem consumo de mana de Elion; camuflagem adaptativa regulável, sem invisibilidade garantida; perímetro inicial 15 m configurável, classificação de sinais, aviso visual/vibração/sonoro de emergência, barreira transparente não letal, entrada autorizada e saída livre, modos convidado/público/discreto/noite/emergência, saída secundária e recolhimento vazio. Nenhuma incubadora.",
+            "consequence": "Montagem, dimensões medidas, cama conversível, climatização/ventilação, iluminação, saída manual, água/filtragem, bancada e contenção, sinal arcano, camuflagem, perímetro e alerta integrado, barreira com pinha, acesso autorizado, alarme, recolhimento e nova montagem, preparo de jantar, repouso noturno, desjejum, higiene e recolhimento final; desempenho sob clima/ataque extremos não medido.",
+            "evidence": "Quando a luz se apagou, havia uma barraca de aparência elegante à sua frente.",
+            "basis": "Montagem, testes, jantar, descanso e recolhimento narrados.",
+            "chapter": "cap029"
+          },
+          {
+            "id": "cap029_daily_home",
+            "kind": "daily_life",
+            "impact": "Elion encontra conforto, saudade da vida comum e um lar portátil após dias de viagem.",
+            "evidence": "Um lar, ainda que coubesse numa cápsula.",
+            "basis": "Jantar e descanso em criação própria.",
+            "chapter": "cap029"
+          },
+          {
+            "id": "cap030_levada_entered",
+            "kind": "expedition",
+            "expedition_id": "santuario_ultimo_alvorecer",
+            "phase": "entered",
+            "authorization": "expedicao_levada",
+            "outcome": "Acesso autorizado, ramal isolado regulado, fecho acústico aberto; ingresso efetivo pelo pórtico.",
+            "evidence": "A porta inteira começou a subir.",
+            "basis": "Ação literal autorizada e plano 1.2 preparado; porta abriu após solução física e acústica.",
+            "chapter": "cap030"
+          },
+          {
+            "id": "cap030_levada_progress",
+            "kind": "expedition",
+            "expedition_id": "santuario_ultimo_alvorecer",
+            "phase": "progress",
+            "outcome": "Pórtico, galeria, vale e oficina percorridos; apoios e regulador instalados, registros copiados, guardião desperto no salão; Elion fora da linha, sem batalha.",
+            "evidence": "Elion permaneceu na antecâmara, fora da linha iluminada, com o corpo pronto para se mover.",
+            "basis": "Progresso concreto observado e ponto material de decisão.",
+            "chapter": "cap030"
+          },
+          {
+            "id": "cap030_levada_epic",
+            "kind": "epic_event",
+            "guardian_index": 0,
+            "event_type": "dungeon",
+            "expedition_id": "santuario_ultimo_alvorecer",
+            "impact": "Descoberta de complexo interno e abertura de rota por quatro áreas.",
+            "evidence": "A porta inteira começou a subir.",
+            "basis": "Evento registrado e vinculado à expedição preparada.",
+            "chapter": "cap030"
+          },
+          {
+            "id": "cap030_wonder_vale",
+            "kind": "wonder",
+            "impact": "Paisagem subterrânea iluminada, ecossistema e reflexão sobre cidade futura.",
+            "evidence": "Era um mundo dentro do mundo.",
+            "basis": "Observação direta e reação pessoal na cena.",
+            "chapter": "cap030"
+          },
+          {
+            "id": "cap030_talia_reencontro",
+            "kind": "daily_life",
+            "impact": "Reencontro cordial, humor e cuidado, sem compromisso formal.",
+            "evidence": "Volte inteiro. Mapas são mais úteis quando o cartógrafo consegue explicá-los.",
+            "basis": "Diálogo e despedida com Talia antes da exploração.",
+            "chapter": "cap030"
+          }
+        ],
+        "through_chapter": "cap030",
+        "last_review": {
+          "chapter": "cap030",
+          "reviews": {
+            "creation_innovation": {
+              "status": "applied",
+              "reason": "Quatro ferramentas criadas resolvem obstáculos e preservam estruturas antigas.",
+              "evidence": "O retorno tornou-se regular; o ar quente deixou de escapar pela junção, e a temperatura começou a estabilizar."
+            },
+            "epic_combat": {
+              "status": "held",
+              "reason": "Guardião desperto, mas confronto material ainda não foi escolhido."
+            },
+            "legendary_presence": {
+              "status": "held",
+              "reason": "Nenhuma demonstração pública extraordinária ou disputa pessoal foi realizada."
+            },
+            "dungeon_discovery": {
+              "status": "applied",
+              "reason": "Expedição autorizada abre pórtico e progride por quatro áreas.",
+              "evidence": "A porta inteira começou a subir."
+            },
+            "wonder_fantasy": {
+              "status": "applied",
+              "reason": "Vale subterrâneo e memória dracônica proporcionam maravilhamento e descoberta.",
+              "evidence": "Era um mundo dentro do mundo."
+            },
+            "narrative_payoff": {
+              "status": "applied",
+              "reason": "Inscrição e notas registradas na visita anterior permitem abertura.",
+              "evidence": "A porta inteira começou a subir."
+            },
+            "legend_reputation": {
+              "status": "held",
+              "reason": "Nenhuma notícia nova sobre feitos foi propagada a terceiros."
+            },
+            "companion_development": {
+              "status": "applied",
+              "reason": "Reencontro com Talia inclui cuidado, humor e orientação pertinente.",
+              "evidence": "Volte inteiro. Mapas são mais úteis quando o cartógrafo consegue explicá-los."
+            }
+          },
+          "semantic": "OPERATOR_REVIEW_NOT_INDEPENDENT"
+        }
+      },
+      "candidates": [
+        {
+          "id": "npc_dami",
+          "name": "Dami Suor",
+          "status": "conhecida",
+          "goal": "barco próprio; cartografia, rotas e autonomia",
+          "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+          "classification": "OPPORTUNITY_NOT_COMPANION",
+          "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+          "romance": "NOT_ASSUMED"
+        },
+        {
+          "id": "npc_malvi",
+          "name": "Malvi Copa",
+          "status": "conhecida",
+          "goal": "companhia teatral; arte e contratos",
+          "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+          "classification": "OPPORTUNITY_NOT_COMPANION",
+          "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+          "romance": "NOT_ASSUMED"
+        },
+        {
+          "id": "npc_soren",
+          "name": "Soren",
+          "status": "conhecido",
+          "goal": "música, cautela e compromissos",
+          "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+          "classification": "OPPORTUNITY_NOT_COMPANION",
+          "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+          "romance": "NOT_ASSUMED"
+        },
+        {
+          "id": "npc_isera_vigia_canais",
+          "name": "Isera",
+          "status": "conhecida",
+          "goal": "dever local, defesa e investigação; não abandonar posto por conveniência",
+          "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+          "classification": "OPPORTUNITY_NOT_COMPANION",
+          "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+          "romance": "NOT_ASSUMED"
+        },
+        {
+          "id": "npc_oriana",
+          "name": "Oriana Vale",
+          "status": "conhecida",
+          "goal": "proteger caravanas e direitos de passagem",
+          "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+          "classification": "OPPORTUNITY_NOT_COMPANION",
+          "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+          "romance": "NOT_ASSUMED"
+        },
+        {
+          "id": "npc_seris",
+          "name": "Seris Veylan",
+          "status": "não encontrada",
+          "goal": "buscar irmã desaparecida; mar e investigação",
+          "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+          "classification": "OPPORTUNITY_NOT_COMPANION",
+          "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+          "romance": "NOT_ASSUMED"
+        },
+        {
+          "id": "npc_maera",
+          "name": "Maera Dalen",
+          "status": "não encontrada",
+          "goal": "historiadora; documento fundador alterado",
+          "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+          "classification": "OPPORTUNITY_NOT_COMPANION",
+          "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+          "romance": "NOT_ASSUMED"
+        },
+        {
+          "id": "npc_rinna",
+          "name": "Rinna Quill",
+          "status": "não encontrada",
+          "goal": "inventora; trabalho e financiamento",
+          "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+          "classification": "OPPORTUNITY_NOT_COMPANION",
+          "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+          "romance": "NOT_ASSUMED"
+        },
+        {
+          "id": "npc_halwen",
+          "name": "Halwen",
+          "status": "não encontrado",
+          "goal": "veterano; proteger jovens de guerra",
+          "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+          "classification": "OPPORTUNITY_NOT_COMPANION",
+          "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+          "romance": "NOT_ASSUMED"
+        },
+        {
+          "id": "npc_sariel",
+          "name": "Sariel dos Nove Picos",
+          "status": "não encontrado",
+          "goal": "juramento apagado; dragão autônomo",
+          "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+          "classification": "OPPORTUNITY_NOT_COMPANION",
+          "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+          "romance": "NOT_ASSUMED"
+        },
+        {
+          "id": "npc_lyrath",
+          "name": "Lyrath",
+          "status": "não encontrada",
+          "goal": "tratados e migração marinha",
+          "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+          "classification": "OPPORTUNITY_NOT_COMPANION",
+          "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+          "romance": "NOT_ASSUMED"
+        },
+        {
+          "id": "npc_selka",
+          "name": "Selka Nár",
+          "status": "ramo histórico apenas",
+          "goal": "transportadora; encontro ativo ainda não confirmado",
+          "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+          "classification": "OPPORTUNITY_NOT_COMPANION",
+          "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+          "romance": "NOT_ASSUMED"
+        },
+        {
+          "id": "npc_laira",
+          "name": "Laira Senn",
+          "status": "ramo histórico apenas",
+          "goal": "cartógrafa; encaixe cronológico pendente",
+          "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir",
+          "classification": "OPPORTUNITY_NOT_COMPANION",
+          "adult_age": "UNESTABLISHED_UNLESS_SOURCE_CONFIRMS",
+          "romance": "NOT_ASSUMED"
+        }
+      ],
+      "party_current": [],
+      "required_reviews": [
+        "creation_innovation",
+        "epic_combat",
+        "legendary_presence",
+        "dungeon_discovery",
+        "wonder_fantasy",
+        "narrative_payoff",
+        "legend_reputation",
+        "companion_development"
+      ],
+      "expedition_plans": []
+    }
+  },
+  "preparation_sha256": "9cb333e99bf595bda8837fa6dc64201391fa3d5bfbfcb0ba4af76001eba31a00"
+}
