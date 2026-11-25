@@ -1,0 +1,26 @@
+name: EIDORYN | Diagnóstico de integração
+on:
+  push:
+    branches: ['audit/integracao-1.6.1-20261125']
+permissions:
+  contents: write
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          python -m eidoryn.github_store verify
+          python docs/experiments/integracao-1.6.1/diagnose.py
+          python -m eidoryn.github_store verify
+          git diff --exit-code -- campaign checkpoints snapshots
+      - run: |
+          git add docs/experiments/integracao-1.6.1/RESULTADO.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'eidoryn-audit[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'audit: record integration diagnostics only'
+          git push origin HEAD:refs/heads/audit/integracao-1.6.1-20261125
