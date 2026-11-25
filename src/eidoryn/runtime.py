@@ -49,6 +49,46 @@ def choice_intent(menu,choice):
 def fresh_state(old):
     return deepcopy(old.get('runtime_state',{'schema':'eidoryn/runtime-state/1.0','event_ids':[],'fingerprints':[],'facts':{},'knowledge':{},'relations':{},'powers':{},'agenda':{},'world_history':[],'conflicts':{},'routes':{},'known_item_deltas':{},'expeditions':{},'through_chapter':old['chapter']['id']}))
 
+# Issue #3: a prepared opponent is not a witnessed opponent.
+# Bridge the already-sealed observation in cap030 without rewriting it.
+LEGACY_EXPEDITION_ADVERSARIES={
+    'cap030_fact_12': {
+        'expedition_id':'santuario_ultimo_alvorecer',
+        'actor_name':'Guardião autômato de basalto e metal',
+        'observed_name':'guardião em forma de dragão de basalto e metal',
+        'observation_sha256':'6b5407d58105d4aa97c1d5922bc7c27c50e335ce281326b1be6781f9db2b1a69'
+    }
+}
+
+def expedition_adversary_id(expedition_id,actor_name):
+    return 'exp_'+digest({'expedition_id':expedition_id,'actor_name':actor_name})[:24]
+
+def expedition_adversaries(rs):
+    """Only confirmed, witnessed facts in an entered expedition grant a participant ID.
+    No actor's current location, intention, or sapience is inferred from the plan.
+    """
+    expeditions=rs.get('legendary',{}).get('expeditions',{})
+    result={}
+    for fid,f in rs.get('facts',{}).items():
+        meta=f.get('expedition_adversary')
+        legacy=LEGACY_EXPEDITION_ADVERSARIES.get(fid)
+        if meta is None and legacy and digest(f.get('text'))==legacy['observation_sha256']:
+            meta={k:v for k,v in legacy.items() if k!='observation_sha256'}
+        if meta is None:continue
+        exact_keys(meta,('expedition_id','actor_name','observed_name'))
+        exp=expeditions.get(meta['expedition_id'])
+        k=rs.get('knowledge',{}).get('player',{}).get(fid,{})
+        require(exp and exp.get('phase') in ('entered','progress','completed','withdrawn')
+                and meta['actor_name'] in exp['plan']['actors'],'Adversário sem expedição efetivamente aberta')
+        require(f.get('classification')=='observation' and f.get('audience')==['player']
+                and k.get('classification')=='observation' and k.get('channel')=='witness'
+                and k.get('text')==f.get('text')
+                and q.norm(nonempty(meta['observed_name'])) in q.norm(f['text']),
+                'Adversário sem observação testemunhada')
+        aid=expedition_adversary_id(meta['expedition_id'],meta['actor_name'])
+        result[aid]=characters.profile({'name':meta['observed_name']})
+    return result
+
 def projection(packet):
     old=packet['current_story']; rs=fresh_state(old); loc=old['last_scene']['location']; time=q.scene_minute(old['last_scene'])
     places={'current':{'name':loc}}
@@ -66,6 +106,7 @@ def projection(packet):
         actors[row['id']]=characters.profile(profile)
     for f in packet['director']['front_definitions'].values():
         for a in f['actors']:actors.setdefault(a,characters.profile({'name':a}))
+    actors.update(expedition_adversaries(rs))
     return dict(mode='campaign_projection',time=time,actors=actors,locations=places,routes=deepcopy(rs['routes']),institutions={},protagonist={'name':actors['player']['name'],'skill':packet['protagonist_base']['selected_skill']},facts=deepcopy(rs['facts']),knowledge=deepcopy(rs['knowledge']),relations=deepcopy(rs['relations']),powers=deepcopy(rs['powers']),agenda=deepcopy(rs['agenda']),world_history=deepcopy(rs['world_history']),conflicts=deepcopy(rs['conflicts']),inventory={},threads={},discovered={'player':['current']},status='ACTIVE',observer={},events_seen=list(rs['event_ids']),available_at={})
 
 def brief(packet,choice):
@@ -159,7 +200,12 @@ def validate_append(prose,old,s,extra,state,v,start,end):
         factid=r['id'];characters.fact(v,dict(id=factid,text=r['text'],classification=classification,audience=['player']),dict(id=factid,actor='director',at=at))
         characters.learn(v,dict(knower='player',fact=factid,channel='witness',classification=classification,confidence=r.get('confidence')),dict(id=factid,actor='player',at=at))
         nonempty(r.get('source')); nonempty(r.get('basis'))
+        if 'expedition_adversary' in r:
+            meta=r['expedition_adversary']; exact_keys(meta,('expedition_id','actor_name','observed_name'))
+            require(q.norm(nonempty(meta['observed_name'])) in q.norm(quote),'Adversário sem evidência literal de identidade')
+            v['facts'][factid]['expedition_adversary']=deepcopy(meta)
     for k in ('facts','knowledge'):state[k]=v[k]
+    v['actors'].update(expedition_adversaries(state))
 
 def validate_moves(prose,old,s,extra,state,v,start,end):
     moves=extra.get('moves');require(isinstance(moves,list),'Registro de deslocamento ausente')

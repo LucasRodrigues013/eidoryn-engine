@@ -1,0 +1,3 @@
+# Issue #3 — reconhecimento de adversários de expedição
+
+Correção aprovada pelo autor nesta conversa. Projeção de participantes deriva de fatos observados por Elion, vinculados a expedições efetivamente abertas; não promove candidatos de plano nem atribui presença. Ponte de compatibilidade para cap030_fact_12 por digest da observação selada. Novas observações podem usar `expedition_adversary` (expedition_id, actor_name, observed_name), nome observado na evidência literal, ator previsto no plano aberto e conhecimento de testemunha. Mantém _conflict e controles de batalha intactos. A migração preserva bytes históricos, arquiva preparação anterior e reaproveita escolha literal, sem promover cânone. Não declara vitória nem novo capítulo.

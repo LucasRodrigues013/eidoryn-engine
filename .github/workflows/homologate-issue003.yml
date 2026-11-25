@@ -1,0 +1,36 @@
+name: Issue 3 | Homologar conflitos de expedição
+on:
+  push:
+    branches: ['fix/issue-3-expedition-conflicts']
+permissions:
+  contents: write
+concurrency:
+  group: eidoryn-issue003
+  cancel-in-progress: false
+jobs:
+  homologate:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Conferir base histórica original
+        run: |
+          git worktree add --detach "$RUNNER_TEMP/eidoryn-base" 5aed912f1a39a840b750bce7c12cd21a3951e494
+          cd "$RUNNER_TEMP/eidoryn-base"
+          PYTHONPATH=src python -m eidoryn.github_store verify
+      - name: Migrar prospectivamente e verificar
+        run: python scripts/activate_expedition_conflicts_issue003.py . "$RUNNER_TEMP/eidoryn-base"
+      - name: Testes de regressão completos
+        run: python -m unittest discover -s tests_v5 -q
+      - name: Publicar somente na branch de homologação
+        run: |
+          python -m eidoryn.github_store verify
+          git add campaign/current/HEAD.json campaign/current/RESUME.json campaign/requests/cap031.json campaign/preparations/cap031.json campaign/rejected
+          git config user.name 'eidoryn-homologation[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Homologar Issue 3: preservar histórico e repreparar duelo'
+          git push origin HEAD:refs/heads/fix/issue-3-expedition-conflicts
