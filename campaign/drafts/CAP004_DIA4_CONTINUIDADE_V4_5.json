@@ -1,0 +1,359 @@
+{
+  "schema": "eidoryn/noncanonical-session-snapshot/4.5",
+  "source_of_truth": "Google Drive canonical HEAD rev001; session prose is DRAFT only",
+  "snapshot_type": "FECHAR_SESSAO",
+  "status": "DRAFT_NON_CANON",
+  "base_canon_revision": 1,
+  "base_checkpoint_logical_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+  "engine": "EIDORYN MODO JORNADA V4.5 / Diretor Central v4.5",
+  "chapter": {
+    "id": "cap004",
+    "title": "O Mundo Além das Muralhas",
+    "narrative_day_index": 4,
+    "fictional_calendar": {
+      "day": 20,
+      "month": "Brotar",
+      "year": 843,
+      "season": "Primavera"
+    },
+    "prose_file": "CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+    "prose_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+    "source": "respostas narrativas da sessão corrente do Projeto EIDORYN, após usuário selecionar as três primeiras opções e invocar RETOMAR v4.5",
+    "editorial_note": "Transcrição editorial da prosa fornecida na conversa; opções da interface interativa registradas abaixo como texto equivalente, sem nenhuma nova seleção."
+  },
+  "scene_sequence": [
+    {
+      "id": "cap004_scene01",
+      "title": "O valor de um nome",
+      "local_time": "07:12",
+      "location": "Hospedaria dos Dois Sinos, quarto superior",
+      "evidence": "narrated_in_conversation"
+    },
+    {
+      "id": "cap004_scene02",
+      "title": "Uma assinatura vale o que realmente conhece",
+      "local_time": "07:46",
+      "location": "Hospedaria dos Dois Sinos, salão principal",
+      "evidence": "narrated_in_conversation"
+    },
+    {
+      "id": "cap004_scene03",
+      "title": "Duas penas e um posto de guarda",
+      "local_time": "09:07",
+      "location": "Posto da Guarda das Pontes, Ponte de Orvald",
+      "evidence": "narrated_in_conversation"
+    },
+    {
+      "id": "cap004_scene04",
+      "title": "Onde a cidade terminava",
+      "local_time": "10:43",
+      "location": "Pátio das Caravanas, saída rural de Orvald",
+      "evidence": "narrated_in_conversation"
+    },
+    {
+      "id": "cap004_scene05",
+      "title": "A mulher que conhecia o rio pelo cheiro",
+      "local_time": "11:52",
+      "location": "Horta da Várzea, zona rural",
+      "evidence": "narrated_in_conversation"
+    },
+    {
+      "id": "cap004_scene06",
+      "title": "O Veyra não era uma estrada imóvel",
+      "local_time": "13:36",
+      "location": "Caminho ribeirinho, Ribeira dos Ninhos",
+      "evidence": "narrated_in_conversation"
+    },
+    {
+      "id": "cap004_scene07",
+      "title": "As pedras que ninguém sabia explicar",
+      "local_time": "14:21",
+      "location": "Arco da Ponte Antiga",
+      "evidence": "narrated_in_conversation"
+    },
+    {
+      "id": "cap004_scene08",
+      "title": "Os livros começam a abrir suas portas",
+      "local_time": "15:18",
+      "location": "Casa das Letras, sala de estudos",
+      "evidence": "narrated_in_conversation"
+    },
+    {
+      "id": "cap004_scene09",
+      "title": "O peso de uma biblioteca",
+      "local_time": "16:26",
+      "location": "Casa das Letras, sala de consulta",
+      "evidence": "narrated_in_conversation"
+    },
+    {
+      "id": "cap004_scene10",
+      "title": "O quarto dia termina",
+      "local_time": "20:47",
+      "location": "Hospedaria dos Dois Sinos, quarto superior",
+      "evidence": "narrated_in_conversation"
+    }
+  ],
+  "last_scene": {
+    "scene_id": "cap004_scene10",
+    "title": "O quarto dia termina",
+    "fictional_date": "20 de Brotar de 843",
+    "local_time": "20:47",
+    "location": "Hospedaria dos Dois Sinos, quarto superior, Orvald, Valemir, Ildara",
+    "protagonist_state": "Elion adormeceu depois de jantar e mostrar o protocolo a Brena",
+    "next_scene_not_started": true
+  },
+  "elapsed_time_from_arrival": {
+    "arrival": "17 de Brotar de 843 07:20",
+    "last_narrated": "20 de Brotar de 843 20:47",
+    "elapsed": "3 dias e 13h27"
+  },
+  "authorized_actions_in_order": [
+    "regularizar identificação",
+    "conhecer arredores de Orvald",
+    "aprofundar estudos e conhecer mais pessoas"
+  ],
+  "player_directive_reference": "O leitor escolheu as três primeiras opções propostas após o Dia 3. Não escolheu opções para o Dia 5.",
+  "events": [
+    {
+      "id": "cap004_evt001",
+      "type": "wake",
+      "summary": "Elion acordou no quarto na manhã de 20 de Brotar; permaneceu hospedado na segunda noite da reserva semanal.",
+      "source_scene_id": "cap004_scene01",
+      "evidence_class": "draft",
+      "canonical": false
+    },
+    {
+      "id": "cap004_evt002",
+      "type": "hostelry_document",
+      "summary": "Brena entregou comprovante escrito de estadia a partir de 17 de Brotar e de reserva paga até manhã de 26 de Brotar; deixou claro que não atesta nascimento ou procedência.",
+      "source_scene_id": "cap004_scene02",
+      "evidence_class": "draft",
+      "canonical": false
+    },
+    {
+      "id": "cap004_evt003",
+      "type": "local_registration",
+      "summary": "Elion declarou extravio de documentos e procedência distante; Oriana Vale registrou declaração e dados declarados, com comprovação de hospedagem; ele recebeu via com protocolo. NÃO equivale a cidadania ou identificação universal.",
+      "source_scene_id": "cap004_scene03",
+      "evidence_class": "draft",
+      "canonical": false
+    },
+    {
+      "id": "cap004_evt004",
+      "type": "guard_sighting",
+      "summary": "Elion observou passagem do capitão e inferiu tratar-se de Rovan Hel, sem apresentação formal. Discussão de tarifas permaneceu assunto ativo dos guardas.",
+      "source_scene_id": "cap004_scene03",
+      "evidence_class": "draft",
+      "canonical": false
+    },
+    {
+      "id": "cap004_evt005",
+      "type": "local_exploration",
+      "summary": "Elion caminhou pelo Pátio das Caravanas e pela saída rural de Orvald, observou ofícios de trato de animais e a paisagem do vale do rio Veyra.",
+      "source_scene_id": "cap004_scene04",
+      "evidence_class": "draft",
+      "canonical": false
+    },
+    {
+      "id": "cap004_evt006",
+      "type": "vesla_encounter",
+      "summary": "Elion conheceu Vesla Rio na Horta da Várzea e aprendeu sobre comportas, gravidade, acordos de água compartilhada, marcas de cheias e rotas rurais. Convite informal para retornar, sem emprego nem obrigação.",
+      "source_scene_id": "cap004_scene05",
+      "evidence_class": "draft",
+      "canonical": false
+    },
+    {
+      "id": "cap004_evt007",
+      "type": "river_observation",
+      "summary": "Elion usou discretamente comida e água da mochila para almoçar e observou a correnteza variável do Veyra. CREATION não foi revelado.",
+      "source_scene_id": "cap004_scene06",
+      "evidence_class": "draft",
+      "canonical": false
+    },
+    {
+      "id": "cap004_evt008",
+      "type": "dami_encounter",
+      "summary": "Elion conheceu Dami Suor, barqueira/cartógrafa aprendiz; conversaram sobre correntezas, embarcações e mapas. Ela retomou seu trabalho após o encontro.",
+      "source_scene_id": "cap004_scene06",
+      "evidence_class": "draft",
+      "canonical": false
+    },
+    {
+      "id": "cap004_evt009",
+      "type": "arch_research",
+      "summary": "Elion examinou, sem tocar ou alterar, o Arco da Ponte Antiga. Ouviu de um pescador interpretações divergentes de suas marcas, sem conclusão factual definitiva.",
+      "source_scene_id": "cap004_scene07",
+      "evidence_class": "draft",
+      "canonical": false
+    },
+    {
+      "id": "cap004_evt010",
+      "type": "language_study",
+      "summary": "Elion estudou leitura de documentos com Iria Fen e reconheceu termos relevantes ao seu protocolo, incluindo diferença entre procedência declarada e comprovada.",
+      "source_scene_id": "cap004_scene08",
+      "evidence_class": "draft",
+      "canonical": false
+    },
+    {
+      "id": "cap004_evt011",
+      "type": "world_geography_study",
+      "summary": "Elion consultou com Enni Del mapas e livros sobre Valemir, rotas, rios, Ildara, Névora, Talassar e diversidade cultural, avançando lentamente na leitura.",
+      "source_scene_id": "cap004_scene09",
+      "evidence_class": "draft",
+      "canonical": false
+    },
+    {
+      "id": "cap004_evt012",
+      "type": "day_end",
+      "summary": "Elion voltou à hospedaria, contou a Brena do protocolo e adormeceu no quarto; Dia 4 terminou às 20:47. Nenhuma escolha do Dia 5 foi executada.",
+      "source_scene_id": "cap004_scene10",
+      "evidence_class": "draft",
+      "canonical": false
+    }
+  ],
+  "characters": [
+    {
+      "name": "Elion",
+      "role": "protagonista",
+      "notable_change": "declaração de extravio registrada, maior conhecimento de campo/rios e leitura; não recebeu cidadania"
+    },
+    {
+      "name": "Brena Salo",
+      "role": "hospedeira",
+      "notable_change": "emitiu comprovante de hospedagem e viu protocolo"
+    },
+    {
+      "name": "Oren",
+      "role": "irmão de Brena",
+      "notable_change": "continuou reparos e interagiu na noite"
+    },
+    {
+      "name": "Oriana Vale",
+      "role": "guarda da ponte",
+      "notable_change": "atendeu declaração e emitiu via de protocolo; primeiro encontro direto"
+    },
+    {
+      "name": "Rovan Hel",
+      "role": "capitão da guarda",
+      "notable_change": "avistado, identidade inferida por Elion; sem apresentação formal"
+    },
+    {
+      "name": "Vesla Rio",
+      "role": "horticultora",
+      "notable_change": "primeiro encontro com Elion, explicou águas e hortas"
+    },
+    {
+      "name": "Dami Suor",
+      "role": "barqueira e aprendiz cartógrafa",
+      "notable_change": "primeiro encontro com Elion, explicou perigos do rio"
+    },
+    {
+      "name": "Iria Fen",
+      "role": "professora de leitura",
+      "notable_change": "ensinou termos no protocolo local e leitura de mapa"
+    },
+    {
+      "name": "Enni Del",
+      "role": "escrivã/professora",
+      "notable_change": "orientou consulta de mapas e leituras de geografia"
+    }
+  ],
+  "inventory_and_economy": {
+    "retained": [
+      "mochila dimensional de CREATION (segredo)",
+      "traje preto/dourado de proteção ainda não testada",
+      "manual introdutório de valar",
+      "mapa/cópias de consulta",
+      "chave do quarto"
+    ],
+    "obtained": [
+      "comprovante escrito de hospedagem por Brena",
+      "via com número de protocolo de declaração/registro local (NÃO identidade definitiva)"
+    ],
+    "stay": "sete noites/cafés já pagos no Dia 3; reserva até a manhã de 26 de Brotar; não houve novo pagamento de sete noites no Dia 4",
+    "creation_usage": "nenhuma criação explícita nova; Elion retirou comida e água discretamente da mochila; segredo mantido",
+    "monetary_exact_amounts": "não definidos em fonte; não inventar valores"
+  },
+  "open_threads": [
+    "Identificação civil/registro mais amplo ainda não concluído",
+    "tarifas de cargas na ponte em discussão",
+    "marcas do Arco da Ponte Antiga sem interpretação definitiva",
+    "aprendizado de valar em progresso",
+    "vínculo com Vesla e Dami, sem compromissos formais",
+    "trajetos para Cevada Alta e Três Moinhos ainda não percorridos"
+  ],
+  "observer": {
+    "state_as_at_session_end": "Não apareceu nem falou no Capítulo 4; nenhuma missão foi oferecida, aceita, rejeitada ou resolvida neste capítulo.",
+    "mission_ledger": {
+      "missions": {}
+    },
+    "proposal_not_shown_to_player": [
+      {
+        "id": "observador_pertencimento",
+        "title": "Um lugar no mundo",
+        "status": "PROPOSAL_NOT_PRESENTED",
+        "accepted_by_player": false
+      },
+      {
+        "id": "observador_identidade",
+        "title": "Um nome diante da cidade",
+        "status": "PROPOSAL_NOT_PRESENTED",
+        "accepted_by_player": false
+      }
+    ],
+    "historical_confirmed_appearance": "cap001; Observador comentou CREATION/mochila",
+    "policy": "offers_optional; no coercion; partial knowledge; no retcon of past silence",
+    "xp": false,
+    "source_registry": "REGISTRO_MUNDO_V4_5.json (derivado, não checkpoint)"
+  },
+  "next_choices": {
+    "fictional_date": "21 de Brotar de 843",
+    "status": "PRESENTED_UNSELECTED_UNCHANGED",
+    "options": [
+      {
+        "id": "arco",
+        "title": "Os segredos da Ponte Antiga",
+        "possible_gains": "Conhecer o passado de Orvald, suas construções antigas e as interpretações das inscrições misteriosas.",
+        "possible_risks": "Informações contraditórias, acesso restrito a certas estruturas e conclusões precipitadas sobre o que as marcas significam."
+      },
+      {
+        "id": "rota",
+        "title": "As estradas além do vale",
+        "possible_gains": "Planejar e talvez iniciar uma visita a Três Moinhos ou Cevada Alta, conhecer novos povos, paisagens e modos de vida.",
+        "possible_risks": "Terreno variável, custos de viagem e necessidade de informações recentes sobre as rotas."
+      },
+      {
+        "id": "agua",
+        "title": "Água, engenharia e vidas reais",
+        "possible_gains": "Reencontrar Vesla, explorar ideias de irrigação e compreender como a engenharia e a magia podem ajudar comunidades.",
+        "possible_risks": "Interesses de diferentes moradores, decisões sobre água comum e responsabilidade por alterações que venham a ser propostas."
+      },
+      {
+        "id": "livre",
+        "title": "Ação livre — Sua decisão",
+        "possible_gains": null,
+        "possible_risks": null,
+        "description": "Descreva qualquer outra decisão, conversa, exploração ou criação de Elion."
+      }
+    ],
+    "user_selection": [],
+    "custom_text": "",
+    "instruction": "Não alterar opções nem narrar Dia 5 sem escolha do leitor"
+  },
+  "persistence": {
+    "checkpoint_untouched": true,
+    "head_untouched": true,
+    "wiki_untouched": true,
+    "previous_drafts_untouched": true
+  },
+  "sources": [
+    "Conversa corrente: três segmentos finais narrativos do Capítulo 4, após RETOMAR v4.5",
+    "00_CONTROLE/MOTOR_ATIVO.json, versão 4.5.0",
+    "00_CONTROLE/HEAD.json, revisão 001",
+    "02_ESTADO_ATUAL/09_CHECKPOINT_CANONICO.json, revisão 001",
+    "03_CAPITULOS/rascunhos/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+    "03_CAPITULOS/rascunhos/CAP003_DIA3_RASCUNHO_20261110.md",
+    "05_FICHAS_E_ATLAS/REGISTRO_MUNDO_V4_5.json",
+    "00_CONTROLE/09_PADRAO_DE_APRESENTACAO_TEMPO_E_ESCOLHAS_V4_4.md"
+  ]
+}

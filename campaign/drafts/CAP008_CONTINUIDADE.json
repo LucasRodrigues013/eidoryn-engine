@@ -1,0 +1,281 @@
+{
+  "status": "DRAFT_NON_CANON",
+  "base_canon_revision": 1,
+  "base_checkpoint_logical_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+  "chapter": {
+    "id": "cap008",
+    "title": "Aquilo que a floresta ensina",
+    "prose_file": "CAP008_RASCUNHO.md",
+    "prose_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+    "narrative_day_index": 6,
+    "fictional_calendar": {
+      "day": 22,
+      "month": "Brotar",
+      "year": 843,
+      "season": "Primavera"
+    }
+  },
+  "last_scene": {
+    "scene_id": "cap008_scene01",
+    "title": "Aquilo que a floresta ensina",
+    "fictional_date": "22 de Brotar de 843",
+    "local_time": "manhã após 08:12; minuto final não fixado",
+    "location": "Trilha pública do bosque da nascente, Cevada Alta, Valemir, Ildara",
+    "protagonist_state": "Recebeu orientação de Serah e segue sozinho à nascente",
+    "next_scene_not_started": false
+  },
+  "choice_receipt": {
+    "option": "campo",
+    "literal": "Vamos de escolha 4.\n\nPrecisamos narrar Elion interagindo com o mundo, com as pessoas falando, estamos falando de uma história em 3 pessoa sendo vivida, precisa ser sentida e narrada.",
+    "source": "Mensagem real do jogador; captura por operador, ID de plataforma não exposto",
+    "receipt_type": "OPERATOR_CAPTURE_ONLY",
+    "menu_hash": "014877e4d0294c0269481a97899dc58014a89a0357a305500b2446beca565ecc",
+    "menu_bytes_sha256": "f59d8b416d52099a0dbe7f23673044dc8e177da4510478d036f5789de1cf0a96",
+    "base_head_logical_sha256": "6fdaf03d4620a9e2acd68e48a0c5f9f2c390be616f5c4d5fc88eca891df06d14",
+    "base_revision": 1,
+    "approval_of_prior_chapters": false,
+    "canon_advanced": false
+  },
+  "characters_new": [
+    {
+      "id": "npc_serah_cevada",
+      "name": "Serah",
+      "role": "Cuida das trilhas; verifica condições após chuvas; roupas verdes e marrons, cabelos castanhos em trança, bastão; cão Taro; voz prática e seca. Idade/espécie não confirmadas."
+    }
+  ],
+  "new_knowledge": [
+    "Relato de estrada utilizável com lama; não verificado diretamente",
+    "Retorno fluvial depende de cargas e disponibilidade",
+    "Grupo a pé para Cevada Alta aceita conversar sobre companhia",
+    "Percorreu estrada Orvald–Cevada Alta, registrou marcos e desvios; primeiro trajeto solo.",
+    "Cervo de bruma observado diretamente; identificação e sazonalidade segundo viajante.",
+    "Canção de trabalho em Cevada Alta aprendida por contato com Maela.",
+    "Relatos de rotas para Três Moinhos, Poço da Gansa e marco na colina ainda não verificados.",
+    "Melva: fruta amarela, doce e ácida, identificada por Maela. Marca de passagem pública e acesso de coleta reservado ensinados por Serah."
+  ],
+  "inventory_and_economy": {
+    "retained": [
+      "mochila dimensional de CREATION (segredo)",
+      "traje preto/dourado de proteção ainda não testada",
+      "manual introdutório de valar",
+      "mapa/cópias de consulta",
+      "chave do quarto",
+      "barraca compacta, isolante e manta, guardados na mochila",
+      "mapa pessoal com rota Orvald–Cevada Alta e referências da trilha do bosque"
+    ],
+    "obtained": [
+      "comprovante escrito de hospedagem por Brena",
+      "via com número de protocolo de declaração/registro local (NÃO identidade definitiva)"
+    ],
+    "stay": "Reserva em Orvald até manhã de 26 Brotar preservada; acampou gratuitamente na área comum de Cevada Alta na noite 21.",
+    "creation_usage": "Nenhuma criação nova; segredo mantido.",
+    "monetary_exact_amounts": "não definidos em fonte; não inventar valores",
+    "new_items": [],
+    "payment": null
+  },
+  "pending": [
+    "Continuar a exploração autorizada."
+  ],
+  "canon_advanced": false,
+  "prior_drafts_promoted": false,
+  "schema": "eidoryn/noncanonical-session-snapshot/5.0rc3",
+  "characters": [
+    {
+      "name": "Elion",
+      "role": "protagonista",
+      "notable_change": "declaração de extravio registrada, maior conhecimento de campo/rios e leitura; não recebeu cidadania"
+    },
+    {
+      "name": "Brena Salo",
+      "role": "hospedeira",
+      "notable_change": "emitiu comprovante de hospedagem e viu protocolo"
+    },
+    {
+      "name": "Oren",
+      "role": "irmão de Brena",
+      "notable_change": "continuou reparos e interagiu na noite"
+    },
+    {
+      "name": "Oriana Vale",
+      "role": "guarda da ponte",
+      "notable_change": "atendeu declaração e emitiu via de protocolo; primeiro encontro direto"
+    },
+    {
+      "name": "Rovan Hel",
+      "role": "capitão da guarda",
+      "notable_change": "avistado, identidade inferida por Elion; sem apresentação formal"
+    },
+    {
+      "name": "Vesla Rio",
+      "role": "horticultora",
+      "notable_change": "primeiro encontro com Elion, explicou águas e hortas"
+    },
+    {
+      "name": "Dami Suor",
+      "role": "barqueira e aprendiz cartógrafa",
+      "notable_change": "primeiro encontro com Elion, explicou perigos do rio"
+    },
+    {
+      "name": "Iria Fen",
+      "role": "professora de leitura",
+      "notable_change": "ensinou termos no protocolo local e leitura de mapa"
+    },
+    {
+      "name": "Enni Del",
+      "role": "escrivã/professora",
+      "notable_change": "orientou consulta de mapas e leituras de geografia"
+    },
+    {
+      "name": "Merek",
+      "role": "transportador; proposta condicional para Cevada Alta"
+    },
+    {
+      "name": "Navor",
+      "role": "barqueiro; possibilidade de passagem para Três Moinhos"
+    },
+    {
+      "name": "Maela",
+      "role": "moradora de Cevada Alta",
+      "notable_change": "Contato musical inicial; indicou pouso e mencionou marco."
+    },
+    {
+      "id": "npc_serah_cevada",
+      "name": "Serah",
+      "role": "Cuida das trilhas; verifica condições após chuvas; roupas verdes e marrons, cabelos castanhos em trança, bastão; cão Taro; voz prática e seca. Idade/espécie não confirmadas."
+    }
+  ],
+  "open_threads": [
+    "Identificação civil/registro mais amplo ainda não concluído",
+    "tarifas de cargas na ponte em discussão",
+    "marcas do Arco da Ponte Antiga sem interpretação definitiva",
+    "aprendizado de valar em progresso",
+    "vínculo com Vesla e Dami, sem compromissos formais",
+    "Três Moinhos e Poço da Gansa ainda não visitados",
+    "Marco de pedra citado por Maela, ainda não observado",
+    "Mapa pessoal em progresso",
+    "Reserva de Orvald até manhã de 26 Brotar; Brena informada de ausência possível.",
+    "Conhecer filha de Borun, se desejado; verificar condições das trilhas e canais."
+  ],
+  "authorized_actions_in_order": [
+    "Negociar com viajantes e barqueiros uma jornada rumo a Três Moinhos ou Cevada Alta",
+    "Viajar sozinho, aprender caminhos, aventurar-se e conhecer o mundo.",
+    "Caminho da natureza: percorrer trilhas públicas próximas, observar fauna e desenhar referências de orientação."
+  ],
+  "scene_sequence": [
+    {
+      "id": "cap005_scene01",
+      "title": "Além do horizonte",
+      "local_time": "07:08",
+      "location": "Hospedaria dos Dois Sinos"
+    },
+    {
+      "id": "cap005_scene02",
+      "title": "As estradas dos homens",
+      "local_time": "08:36",
+      "location": "Pátio das Caravanas"
+    },
+    {
+      "id": "cap005_scene03",
+      "title": "A estrada que corria",
+      "local_time": "09:24",
+      "location": "Ribeira dos Ninhos"
+    },
+    {
+      "scene_id": "cap005_scene04",
+      "title": "Um mundo que não cabia na mochila",
+      "fictional_date": "21 de Brotar de 843",
+      "local_time": "manhã, após 09:24; minuto final não fixado",
+      "location": "Ribeira dos Ninhos, Orvald, Valemir, Ildara",
+      "protagonist_state": "No cais, avaliando propostas de transporte; não partiu, não pagou, não firmou contrato",
+      "next_scene_not_started": true
+    },
+    {
+      "id": "cap005_scene05",
+      "title": "Partida por conta própria",
+      "local_time": "21 Brotar 09h45–10h40",
+      "location": "Orvald, saída rural"
+    },
+    {
+      "id": "cap006_scene01",
+      "title": "O caminho dos sinos distantes",
+      "local_time": "21 Brotar 13h18–fim da tarde",
+      "location": "Estrada Orvald–Cevada Alta"
+    },
+    {
+      "id": "cap007_scene01",
+      "title": "Onde a terra guarda canções",
+      "local_time": "21 Brotar 17h46",
+      "location": "Cevada Alta"
+    },
+    {
+      "id": "cap007_scene02",
+      "title": "Sob duas luas",
+      "local_time": "21 Brotar noite",
+      "location": "Área de pouso de Cevada Alta"
+    },
+    {
+      "scene_id": "cap007_scene03",
+      "title": "O horizonte era um convite",
+      "fictional_date": "22 de Brotar de 843",
+      "local_time": "manhã, após 07:35; minuto final não fixado",
+      "location": "Cevada Alta, Valemir, Ildara",
+      "protagonist_state": "Elion acordado, acampamento desmontado, coletou indicações sobre rotas, nenhuma próxima escolha executada",
+      "next_scene_not_started": true
+    },
+    {
+      "scene_id": "cap008_scene01",
+      "title": "Aquilo que a floresta ensina",
+      "fictional_date": "22 de Brotar de 843",
+      "local_time": "manhã após 08:12; minuto final não fixado",
+      "location": "Trilha pública do bosque da nascente, Cevada Alta, Valemir, Ildara",
+      "protagonist_state": "Recebeu orientação de Serah e segue sozinho à nascente",
+      "next_scene_not_started": false
+    }
+  ],
+  "previous_draft": "cap007",
+  "previous_draft_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+  "prose_drive_id": "154rEKgVKrNqbqGiBqR0kw3xCXCzLCA8-",
+  "source_chat_url": null,
+  "prior_choice_receipts": [
+    {
+      "option": "rota",
+      "literal": "EIDORYN — Dia 5. Escolho Além do horizonte. Negociar com viajantes e barqueiros uma jornada rumo a Três Moinhos ou Cevada Alta. Continuar a narrativa sem promover automaticamente os rascunhos.",
+      "source": "Mensagem do usuário nesta conversa; ID de plataforma não exposto; captura por operador",
+      "menu_hash": "2a85251a0b2bc16261d443e68fa4e819d083f6f64b69dd0c92a3fec6f110bd83",
+      "receipt_type": "OPERATOR_CAPTURE_ONLY",
+      "approval_of_prior_chapters": false,
+      "canon_advanced": false,
+      "menu_bytes_sha256": "19771e7e20e3a91c43d3fa45b43a4c40ca6b9f6de9f6390140ef9ed7f34bbee4",
+      "base_head_logical_sha256": "a3523034d00f642a1f701d1f28b0a3c4822b5d63005781647ae471a87c0180de",
+      "base_revision": 1
+    },
+    {
+      "option": "free",
+      "literal": "Avançou pouco na história, precisamos de mais capítulos, não tão longos e nem tão curtos. Além disso, o design precisa melhorar e ser um padrão igual apresentou antes. Bem feito. Avalie isso, coloque no head pra seguirmos melhorando. Faça isso após isso continue.\n\nContinuar história: escolha livre: Elion quer aprender a viajar sozinho e aprender os caminhos e se aventurar. Agora era sobre conhecer o mundo…",
+      "source": "Mensagem real do usuário nesta conversa; ID de plataforma não exposto; captura por operador",
+      "receipt_type": "OPERATOR_CAPTURE_ONLY",
+      "menu_hash": "3f8298160f1e2fc545e7fe3d7b317b6b0d1e14ccea4569e51f0d274b046cf196",
+      "menu_bytes_sha256": "541172ec3cfd82777795b045afbc8b45bb3d6a6f0a39443ebf2c3666a5028efd",
+      "base_head_logical_sha256": "180d99f946d8782648adb2ecd501bce7356b4d8f3754bd27507f3f7c52f7baa3",
+      "editorial_head_logical_sha256": "a04836a080e85694b5723fea4d3fe79ae88426a6dffb21521c79df3eefcc0804",
+      "base_revision": 1,
+      "approval_of_prior_chapters": false,
+      "canon_advanced": false
+    }
+  ],
+  "discovered_locations": [
+    "Cevada Alta",
+    "estrada rural Orvald–Cevada Alta",
+    "área de pouso comum de Cevada Alta",
+    "trilha pública do bosque da nascente"
+  ],
+  "events": [
+    "Dispensou ofertas de transporte, avisou Brena de possível ausência, confirmou circulação pela via comum a pé.",
+    "Saiu de Orvald às 10h40 do dia 21, sozinho.",
+    "Observou cervo de bruma e filhotes sem interferir; ajudou carroceiro a retirar roda da valeta; chegou a Cevada Alta às 17h46.",
+    "Cantou com moradores e conheceu Maela; criou discretamente barraca, isolante e manta; acampou na área comum.",
+    "Dia 22 desmontou acampamento e guardou equipamentos; recolheu indicações sobre destinos e marco; nenhuma escolha seguinte.",
+    "Maela deu uma melva a Elion e indicou Serah. Serah, acompanhada do cão Taro, orientou a trilha pública e separou acesso de coleta reservado. Elion anotou referência e seguiu sozinho."
+  ],
+  "editorial_direction_sha256": "83db85ab02f602ec0261d779c951df26cd4195e7e4827d306e1193b9942e4c2e"
+}
