@@ -51,7 +51,7 @@
     ]
   },
   "audit": {
-    "editorial_version": "1.6",
+    "editorial_version": "1.6.1",
     "powers_preserved": true,
     "agency_preserved": true,
     "intent": "intenção autorizada",
@@ -102,6 +102,84 @@
         "chapter_composer": "evidência concreta de revisão, não texto genérico"
       },
       "revision_notes": "Correções realizadas ou motivo para manter texto; alertas revisados."
+    },
+    "guardian": {
+      "changes": [],
+      "economy": [],
+      "review_evidence": {
+        "narrative_pacing": {
+          "quote": "trecho literal real da prosa (mínimo quatro palavras)",
+          "assessment": "avaliação específica e fundamentada, com oito palavras distintas ou mais"
+        },
+        "scene_director": {
+          "quote": "trecho literal real da prosa (mínimo quatro palavras)",
+          "assessment": "avaliação específica e fundamentada, com oito palavras distintas ou mais"
+        },
+        "character_intelligence": {
+          "quote": "trecho literal real da prosa (mínimo quatro palavras)",
+          "assessment": "avaliação específica e fundamentada, com oito palavras distintas ou mais"
+        },
+        "epic_director": {
+          "quote": "trecho literal real da prosa (mínimo quatro palavras)",
+          "assessment": "avaliação específica e fundamentada, com oito palavras distintas ou mais"
+        },
+        "plot_progression": {
+          "quote": "trecho literal real da prosa (mínimo quatro palavras)",
+          "assessment": "avaliação específica e fundamentada, com oito palavras distintas ou mais"
+        },
+        "literary_qa": {
+          "quote": "trecho literal real da prosa (mínimo quatro palavras)",
+          "assessment": "avaliação específica e fundamentada, com oito palavras distintas ou mais"
+        },
+        "chapter_composer": {
+          "quote": "trecho literal real da prosa (mínimo quatro palavras)",
+          "assessment": "avaliação específica e fundamentada, com oito palavras distintas ou mais"
+        }
+      },
+      "front_reviews": [
+        {
+          "front": "front_canais",
+          "decision": "held",
+          "reason": "razão causal real; incluir demais frentes devidas no RESUME"
+        }
+      ],
+      "world_events": [],
+      "plot_reviews": [
+        {
+          "node": "main_horizon",
+          "stage": "held",
+          "change": "razão real para manter horizonte latente",
+          "consequence": "consequência ou continuidade",
+          "evidence": "trecho literal real da prosa"
+        }
+      ],
+      "choice_routes": {
+        "a": {
+          "layer": "personal",
+          "node": "orvald",
+          "distinct_objective": "intenção",
+          "mandatory": false
+        },
+        "b": {
+          "layer": "adventure",
+          "node": "blue_lake",
+          "distinct_objective": "intenção distinta",
+          "mandatory": false
+        },
+        "c": {
+          "layer": "ancestral",
+          "node": "ancient_arch",
+          "distinct_objective": "terceira intenção",
+          "mandatory": false
+        },
+        "d": {
+          "layer": "contemporary",
+          "node": "prisma",
+          "distinct_objective": "quarta intenção",
+          "mandatory": false
+        }
+      },
+      "big_events": []
     }
   }
 }

@@ -1,0 +1,529 @@
+{
+  "schema": "eidoryn/epic-direction/1.6.1",
+  "classification": "DIRECTOR_DESIGN_NOT_NARRATED_FACT",
+  "title": "A memória de um mundo partido",
+  "main": {
+    "promise": "Elion descobrirá, se escolher procurar, por que o mundo guarda registros incompatíveis de seu passado e o que a existência de uma exceção às leis pode significar para pessoas livres. A jornada oferece descobertas e consequências concretas, não uma obrigação de salvar Eidoryn.",
+    "central_question": "O que pode ser verdadeiro sobre a Sexta Lei e a Grande Ruptura, e quem decide o destino do conhecimento que pode transformar civilizações?",
+    "truth_status": "UNRESOLVED_AUTHOR_APPROVAL_REQUIRED",
+    "not_fixed": [
+      "origem do Observador",
+      "natureza da Sexta Lei",
+      "causa da Grande Ruptura",
+      "identidade dos Sete Guardiões",
+      "ligação entre marcas dos canais e Sexta Lei"
+    ],
+    "routes": [
+      "história material: Arco Antigo, fontes de Namar, Asterfall",
+      "história viva: tradições orais, juramentos dracônicos, tratados",
+      "história política: disputa de arquivos, relíquias e direitos de acesso"
+    ],
+    "payoff_ladder": [
+      "identificar o que uma pista realmente prova",
+      "encontrar testemunhos independentes e contradições",
+      "obter respostas regionais verificáveis, mesmo sem resolver mistério maior",
+      "confrontar consequências do conhecimento e interesses incompatíveis",
+      "formular e testar hipóteses, fixar revelação apenas com evidência e aprovação editorial"
+    ],
+    "rule": "Três vias independentes quando uma descoberta necessária a um arco escolhido pode ser perdida. Nunca todas as aventuras convergem à mesma pista. Sem vínculo comprovado entre canais e trama mítica."
+  },
+  "layers": [
+    {
+      "id": "ancestral",
+      "name": "Memória das eras",
+      "anchors": [
+        "Primeiros Nomes",
+        "Grande Ruptura",
+        "Cisma dos Observadores",
+        "Guerra dos Sete Estuários"
+      ],
+      "promise": "ruínas, mitos, artefatos, história disputada",
+      "mechanism": "dossiê de pista com data, fonte, hipótese, evidência e confiança; verdade final aberta"
+    },
+    {
+      "id": "contemporary",
+      "name": "O mundo em movimento",
+      "anchors": [
+        "sucessão de Auren",
+        "Acordo de Vigília de Asterfall",
+        "cristais verdes",
+        "Tratados dos Picos",
+        "rotas marítimas"
+      ],
+      "promise": "política, guerras possíveis, pactos, calamidades, economia",
+      "mechanism": "frentes autônomas, dependências, causalidade, notícias e consequências"
+    },
+    {
+      "id": "adventure",
+      "name": "Os caminhos do extraordinário",
+      "anchors": [
+        "Valemir",
+        "Novácria",
+        "Letha",
+        "Dravun",
+        "Caldria",
+        "Namar",
+        "Asterfall",
+        "Talassar"
+      ],
+      "promise": "dungeons, caça, expedições, torneios, tesouros, feitos, perdas",
+      "mechanism": "nós independentes, objetivos e descobertas; geografia e custódia"
+    },
+    {
+      "id": "personal",
+      "name": "A vida de Elion",
+      "anchors": [
+        "Tessa",
+        "Brena",
+        "Malvi",
+        "Soren",
+        "Dami",
+        "Vesla",
+        "Isera",
+        "cidade livre possível"
+      ],
+      "promise": "amizades, companheiros, arte, escolhas, pertencimento e criação",
+      "mechanism": "vínculos sem pontuação; pessoas podem partir, recusar, mudar, reencontrar"
+    }
+  ],
+  "horizons": [
+    {
+      "id": "H1",
+      "name": "Além dos canais",
+      "scope": "Valemir; atual",
+      "question": "Quem retirou/interveio nas peças e por quê? O que a região oferece além dessa investigação?",
+      "milestones": [
+        "recebimento e perícia do aviso se ocorrerem",
+        "conhecer ofícios e tradições",
+        "oportunidade de aventura ou rota independente"
+      ],
+      "outcome": "aberto"
+    },
+    {
+      "id": "H2",
+      "name": "As cidades de muitas vozes",
+      "scope": "Ildara, múltiplas rotas",
+      "question": "Como instituições, pessoas e arte disputam o direito de decidir?",
+      "milestones": [
+        "torneio ou expedição se escolhido",
+        "conflitos entre conselhos e guildas",
+        "primeira grande descoberta material independente"
+      ],
+      "outcome": "aberto"
+    },
+    {
+      "id": "H3",
+      "name": "Os juramentos esquecidos",
+      "scope": "Dravun, Letha, Caldria ou outras rotas plausíveis",
+      "question": "O que sobreviventes e tratados preservaram?",
+      "milestones": [
+        "ruína ou tradição examinada",
+        "aliança, oposição ou perda consequente",
+        "feito de alcance regional se causal"
+      ],
+      "outcome": "aberto"
+    },
+    {
+      "id": "H4",
+      "name": "O céu que não concorda",
+      "scope": "Namar, Asterfall, Talassar",
+      "question": "Por que fontes históricas e celestes discordam?",
+      "milestones": [
+        "pistas independentes comparadas",
+        "conflito sobre acesso ou preservação",
+        "respostas parciais e hipóteses testáveis"
+      ],
+      "outcome": "aberto"
+    },
+    {
+      "id": "H5",
+      "name": "A liberdade de criar",
+      "scope": "qualquer lugar; sem ordem obrigatória",
+      "question": "O que Elion quer construir, proteger ou deixar para trás?",
+      "milestones": [
+        "decisão autoral sobre obra ou comunidade",
+        "efeitos sociais e políticos",
+        "consequências e legado"
+      ],
+      "outcome": "aberto"
+    }
+  ],
+  "antagonists": [
+    {
+      "id": "npc_sevra",
+      "name": "Sevra, Cantora de Cinzas",
+      "status": "canon_possible_antagonist",
+      "goal": "impedir reutilização de relíquia de guerra",
+      "methods": "roubo, sabotagem, memória dos sobreviventes",
+      "limits": "não conhece Elion automaticamente; pode tornar-se aliada; não imputar culpa pelos canais",
+      "stakes": "destruição de acervo ou arma, segurança e memória"
+    },
+    {
+      "id": "npc_vespara",
+      "name": "Vespera IX",
+      "status": "canon_possible_opposition",
+      "goal": "preservar ordem provincial e cartografia astral",
+      "methods": "controle de arquivos, diplomacia e instituições",
+      "limits": "não é vilã automática; não sabe a verdade final",
+      "stakes": "acesso ao saber, liberdade e legitimidade"
+    },
+    {
+      "id": "pressure_patents",
+      "name": "Interesses de monopólio em Novácria",
+      "status": "canon_pressure_new_conflicts_proposed",
+      "goal": "controlar patentes e produção",
+      "methods": "contratos, pressão econômica, rivalidade",
+      "limits": "individualizar responsáveis antes de revelar; não inventar culpados passados",
+      "stakes": "invenções, trabalhadores, acidentes"
+    },
+    {
+      "id": "pressure_war",
+      "name": "Casas rivais e oportunistas",
+      "status": "canon_pressure_new_conflicts_proposed",
+      "goal": "obter vantagem sucessória, tarifas e passagens",
+      "methods": "negociação, propaganda, confronto se causal",
+      "limits": "não decidir guerra mundial nem tratar povo como maligno",
+      "stakes": "refugiados, liberdade de circulação, alianças"
+    },
+    {
+      "id": "pressure_ecology",
+      "name": "Criaturas, ruínas e forças naturais",
+      "status": "canon_hazards_new_encounters_proposed",
+      "goal": "ecologia ou funcionamento próprios, não maldade",
+      "methods": "território, mecanismo, migração, desastre",
+      "limits": "não escalar inimigos para neutralizar poderes",
+      "stakes": "proteção de pessoas, descoberta, sobrevivência"
+    }
+  ],
+  "companions": [
+    {
+      "id": "npc_dami",
+      "name": "Dami Suor",
+      "status": "conhecida",
+      "goal": "barco próprio; cartografia, rotas e autonomia",
+      "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir"
+    },
+    {
+      "id": "npc_malvi",
+      "name": "Malvi Copa",
+      "status": "conhecida",
+      "goal": "companhia teatral; arte e contratos",
+      "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir"
+    },
+    {
+      "id": "npc_soren",
+      "name": "Soren",
+      "status": "conhecido",
+      "goal": "música, cautela e compromissos",
+      "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir"
+    },
+    {
+      "id": "npc_isera_vigia_canais",
+      "name": "Isera",
+      "status": "conhecida",
+      "goal": "dever local, defesa e investigação; não abandonar posto por conveniência",
+      "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir"
+    },
+    {
+      "id": "npc_oriana",
+      "name": "Oriana Vale",
+      "status": "conhecida",
+      "goal": "proteger caravanas e direitos de passagem",
+      "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir"
+    },
+    {
+      "id": "npc_seris",
+      "name": "Seris Veylan",
+      "status": "não encontrada",
+      "goal": "buscar irmã desaparecida; mar e investigação",
+      "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir"
+    },
+    {
+      "id": "npc_maera",
+      "name": "Maera Dalen",
+      "status": "não encontrada",
+      "goal": "historiadora; documento fundador alterado",
+      "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir"
+    },
+    {
+      "id": "npc_rinna",
+      "name": "Rinna Quill",
+      "status": "não encontrada",
+      "goal": "inventora; trabalho e financiamento",
+      "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir"
+    },
+    {
+      "id": "npc_halwen",
+      "name": "Halwen",
+      "status": "não encontrado",
+      "goal": "veterano; proteger jovens de guerra",
+      "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir"
+    },
+    {
+      "id": "npc_sariel",
+      "name": "Sariel dos Nove Picos",
+      "status": "não encontrado",
+      "goal": "juramento apagado; dragão autônomo",
+      "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir"
+    },
+    {
+      "id": "npc_lyrath",
+      "name": "Lyrath",
+      "status": "não encontrada",
+      "goal": "tratados e migração marinha",
+      "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir"
+    },
+    {
+      "id": "npc_selka",
+      "name": "Selka Nár",
+      "status": "ramo histórico apenas",
+      "goal": "transportadora; encontro ativo ainda não confirmado",
+      "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir"
+    },
+    {
+      "id": "npc_laira",
+      "name": "Laira Senn",
+      "status": "ramo histórico apenas",
+      "goal": "cartógrafa; encaixe cronológico pendente",
+      "join_rule": "encontro plausível, interesse mútuo, convite/aceitação; pode recusar, discordar ou partir"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "canals",
+      "layer": "adventure",
+      "place": "Três Moinhos e posto dos canais",
+      "kind": "investigação regional",
+      "anchor": "aviso, marca e custódia já estabelecidos",
+      "actors": "Barek/Isera e responsáveis locais",
+      "rewards": "perícia, cooperação, encerrar ou partir",
+      "limit": "marca não atribuída; sem vínculo mítico confirmado",
+      "status": "OPPORTUNITY_NOT_OCCURRED",
+      "optional": true
+    },
+    {
+      "id": "orvald",
+      "layer": "personal",
+      "place": "Orvald / Dois Sinos / Praça das Copas",
+      "kind": "reencontro e música",
+      "anchor": "reserva e contatos confirmados; chave a devolver",
+      "actors": "Brena, Tessa, Malvi, Soren",
+      "rewards": "amizades, apresentação, notícias, estudo",
+      "limit": "reserva termina em 26 Brotar; sem encontro presumido",
+      "status": "OPPORTUNITY_NOT_OCCURRED",
+      "optional": true
+    },
+    {
+      "id": "ancient_arch",
+      "layer": "ancestral",
+      "place": "Arco da Ponte Antiga",
+      "kind": "história e ruína",
+      "anchor": "marcas sem interpretação definitiva",
+      "actors": "Enni e fontes públicas",
+      "rewards": "cópia, comparação, pistas independentes",
+      "limit": "não decifrar por conveniência",
+      "status": "OPPORTUNITY_NOT_OCCURRED",
+      "optional": true
+    },
+    {
+      "id": "blue_lake",
+      "layer": "adventure",
+      "place": "Lago do Sono Azul",
+      "kind": "maravilhamento e exploração",
+      "anchor": "ecologia particular e Khyra no cânone",
+      "actors": "fauna e habitantes",
+      "rewards": "observação, defesa, possível descoberta material",
+      "limit": "Khyra é mãe, não chefe obrigatório",
+      "status": "OPPORTUNITY_NOT_OCCURRED",
+      "optional": true
+    },
+    {
+      "id": "arden",
+      "layer": "adventure",
+      "place": "Arden",
+      "kind": "torneio e guildas",
+      "anchor": "torneios e eleições existentes",
+      "actors": "competidores e guildas",
+      "rewards": "duelo voluntário, prêmio, reputação",
+      "limit": "regras anunciadas; sem nerf, prêmio não garantido",
+      "status": "OPPORTUNITY_NOT_OCCURRED",
+      "optional": true
+    },
+    {
+      "id": "havendre",
+      "layer": "contemporary",
+      "place": "Havendre",
+      "kind": "intriga e arquivos",
+      "anchor": "capital dos Sete Sinos; sucessão",
+      "actors": "Elys, Marek, conselho",
+      "rewards": "audiência, arquivos, investigação, alianças",
+      "limit": "não iniciar guerra ou audiência automaticamente",
+      "status": "OPPORTUNITY_NOT_OCCURRED",
+      "optional": true
+    },
+    {
+      "id": "prisma",
+      "layer": "contemporary",
+      "place": "Cidade do Prisma",
+      "kind": "ciência arcana e patentes",
+      "anchor": "crise de 837, Maera e Rinna",
+      "actors": "academias, inventores, trabalhadores",
+      "rewards": "descoberta, laboratório, construção",
+      "limit": "acesso depende de consentimento; sem técnica grátis",
+      "status": "OPPORTUNITY_NOT_OCCURRED",
+      "optional": true
+    },
+    {
+      "id": "roots",
+      "layer": "adventure",
+      "place": "Colosso da Raiz / Coroal",
+      "kind": "exploração ecológica",
+      "anchor": "monumento e assembleias estabelecidos",
+      "actors": "Irwen, Anelis, moradores",
+      "rewards": "ruína viva, pacto, descoberta de cultura",
+      "limit": "subterrâneo/tesouro é proposta não confirmada",
+      "status": "OPPORTUNITY_NOT_OCCURRED",
+      "optional": true
+    },
+    {
+      "id": "picos",
+      "layer": "contemporary",
+      "place": "Khazar / Dravun",
+      "kind": "dragões e tratado",
+      "anchor": "Sariel, Vaelor e tratados",
+      "actors": "forjadores, dragões e delegados",
+      "rewards": "encontro mítico, resgate, negociação",
+      "limit": "sem lealdade compulsória",
+      "status": "OPPORTUNITY_NOT_OCCURRED",
+      "optional": true
+    },
+    {
+      "id": "deep_mines",
+      "layer": "adventure",
+      "place": "Dravun, arcos subterrâneos abandonados",
+      "kind": "dungeon proposta",
+      "anchor": "cânone menciona arcos e memória de fome",
+      "actors": "mineiros, linhagens locais",
+      "rewards": "explorar câmaras, mecanismo antigo, relíquia",
+      "limit": "planta, guardiões e tesouros devem ser fixados antes da exploração",
+      "status": "OPPORTUNITY_NOT_OCCURRED",
+      "optional": true
+    },
+    {
+      "id": "vigilia",
+      "layer": "adventure",
+      "place": "Vigília do Sul",
+      "kind": "batalha, memória e relíquias",
+      "anchor": "Halwen e rumor de Sevra",
+      "actors": "veteranos, facções",
+      "rewards": "proteção, confronto, investigar relíquia",
+      "limit": "relíquia concreta e culpados ainda indefinidos",
+      "status": "OPPORTUNITY_NOT_OCCURRED",
+      "optional": true
+    },
+    {
+      "id": "marsh",
+      "layer": "adventure",
+      "place": "Caldria / Primeiro Arco das Marés",
+      "kind": "navegação e ruína costeira",
+      "anchor": "marca contradiz cartas",
+      "actors": "Seris se encontro ocorrer; navegadores",
+      "rewards": "pista, resgate, mapa, destroço",
+      "limit": "marés e deslocamentos plausíveis",
+      "status": "OPPORTUNITY_NOT_OCCURRED",
+      "optional": true
+    },
+    {
+      "id": "namar",
+      "layer": "ancestral",
+      "place": "Sete Poços de Ravia / Lago das Estrelas Presas",
+      "kind": "expedição e registro",
+      "anchor": "poços, tradições e cartas truncadas",
+      "actors": "guias, caravanas, estudiosos",
+      "rewards": "resgate, ruína, objetos históricos",
+      "limit": "sem atribuir solução universal",
+      "status": "OPPORTUNITY_NOT_OCCURRED",
+      "optional": true
+    },
+    {
+      "id": "asterfall",
+      "layer": "ancestral",
+      "place": "Torre dos Vigias Antigos / Jardim dos Cometas",
+      "kind": "mistério astral e dungeon proposta",
+      "anchor": "torre silenciosa, inscrição desaparecida, cartas divergentes",
+      "actors": "Vespera, estudiosos, peregrinos",
+      "rewards": "comparar medidas, explorar se acesso plausível, relíquia",
+      "limit": "causa e interior não determinados",
+      "status": "OPPORTUNITY_NOT_OCCURRED",
+      "optional": true
+    },
+    {
+      "id": "talassar",
+      "layer": "adventure",
+      "place": "Catedral das Águas Azuis / Talassar",
+      "kind": "aventura marítima",
+      "anchor": "Lyrath, leviatãs, rotas e naufrágios",
+      "actors": "capitães, comunidades anfíbias",
+      "rewards": "mergulho, resgate, exploração, tratados",
+      "limit": "não predeterminar combate ou tesouro",
+      "status": "OPPORTUNITY_NOT_OCCURRED",
+      "optional": true
+    },
+    {
+      "id": "city",
+      "layer": "personal",
+      "place": "Lugar ainda não escolhido",
+      "kind": "construção e legado",
+      "anchor": "sonho voluntário recuperado",
+      "actors": "moradores, artesãos, instituições",
+      "rewards": "fundar, ajudar ou não fundar cidade livre",
+      "limit": "consentimento, terra, sociedade; CREATION não cria obediência",
+      "status": "OPPORTUNITY_NOT_OCCURRED",
+      "optional": true
+    }
+  ],
+  "events": [
+    {
+      "type": "battle",
+      "rule": "Objetivo legível, espaço, adversário com causa, magia visível, clímax e consequências; vitórias rápidas são legítimas."
+    },
+    {
+      "type": "dungeon",
+      "rule": "Fixar origem histórica, geografia, acessos, perigo, pistas, ecologia, proprietários e conteúdo do tesouro antes de entrar; múltiplas soluções; não regenerar saques."
+    },
+    {
+      "type": "treasure",
+      "rule": "Baús, relíquias, armas, dinheiro e documentos têm origem, proprietário/custódia, condição, propriedades demonstradas, registro de aquisição e destino; não confundir com poder inaugural."
+    },
+    {
+      "type": "quest",
+      "rule": "Convite concreto com proponente, motivo, recompensa/condições conhecidas, prazo somente se existente; aceitar, recusar, negociar ou abandonar com consequências."
+    },
+    {
+      "type": "wonder",
+      "rule": "Lugares extraordinários e culturas vivem sem precisar de combate; apresentar sensação, escala, história e experiência."
+    },
+    {
+      "type": "achievement",
+      "rule": "Feito material observado; reputação circula por testemunhos e demora; sem nível ou recompensa automática."
+    },
+    {
+      "type": "loss",
+      "rule": "Perdas reais por causas, não por punição por liberdade; dignidade, luto, consequência, possibilidade de reconstrução; poderes protegidos não são removidos."
+    }
+  ],
+  "cadence": "Revisar horizonte central a cada rodada, variar escala; a cada três dias completos avaliar diversidade de grandes acontecimentos, promessas, progresso e recompensas. A ausência de oportunidade épica causal provoca revisão de direção, nunca fabricação de crise ou missão. Nenhuma obrigação de fechar arcos por dia.",
+  "sources": [
+    "campaign/canon/01_MUNDO_E_CANONE.md",
+    "eidoryn-engine/data/fronts_v3.json",
+    "eidoryn-engine/data/v46/adventure_arcs.json",
+    "campaign/recovery/2026-11-24/MEMORIA_RESTAURADA_V1.json"
+  ],
+  "research": [
+    "https://www.youtube.com/watch?v=jrIogch5DBU",
+    "https://thealexandrian.net/wordpress/4147/roleplaying-games/dont-prep-plots",
+    "https://www.thealexandrian.net/creations/misc/node-design/node-design.html",
+    "https://bladesinthedark.com/progress-clocks",
+    "https://www.dungeonworldsrd.com/gamemastering/fronts/"
+  ]
+}

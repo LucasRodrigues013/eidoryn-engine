@@ -4,7 +4,7 @@ import argparse, copy, json, re, sys
 from pathlib import Path
 from .core import digest, bytes_hash, require, nonempty
 from .story import validate_new_options, literary_review
-from . import excellence
+from . import excellence, guardian
 
 HEAD='campaign/current/HEAD.json'
 RESUME='campaign/current/RESUME.json'
@@ -73,7 +73,7 @@ def load_head(root, full=True):
     require(mem['inventory_sha256']==h['sources']['inventory_baseline']['sha256'] and len({i['id'] for i in inv['items']})==len(inv['items']),'Inventário divergente')
     require({x['id'] for x in mem['route_conflicts']}=={'R1','R2','R3','R4'},'Conflitos perdidos')
     require(mem['source']['sha256']==h['sources']['recovery_source']['sha256'],'Fonte recuperada divergente')
-    require(h['editorial_version'] in ('1.5','1.6') and json_ref(root,h['sources']['editorial'])['version']==h['editorial_version'],'Diretriz divergente')
+    require(h['editorial_version'] in ('1.5','1.6','1.6.1') and json_ref(root,h['sources']['editorial'])['version']==h['editorial_version'],'Diretriz divergente')
     return h,cp,idx,snap,menu,prose
 
 def packet(root):
@@ -81,8 +81,10 @@ def packet(root):
     legacy=json_ref(root,h['sources']['migration_head'])
     p={'schema':'eidoryn/github-resume/1.0','head_sha256':h['head_sha256'],'authority':h['authority'],'canonical_revision':h['revision'],'last_confirmed':h['last_committed_chapter'],'current_cursor':h['resume_cursor']['last_scene'],'chapter':h['resume_cursor']['chapter'],'last_literal':prose.decode('utf-8'),'current_story':snap,'menu':menu,'protagonist_base':cp['state']['protagonist'],'canonical_context':cp['state'],'recovered_memory':json_ref(root,h['sources']['recovery_memory']),'inventory_baseline':json_ref(root,h['sources']['inventory_baseline']),'editorial':json_ref(root,h['sources']['editorial']),'power_contract':json_ref(root,h['sources']['power_contract']),'presentation':{'v1':legacy['presentation_addendum'],'v2':legacy['presentation_v2'],'rule':'Regras de estilo vigentes; referências antigas de armazenamento/cursor são históricas. HEAD atual governa.'},'source_refs':h['sources'],'storage_rule':'GitHub only; snapshot narrado não ratifica cânone. Não execute menu sem escolha.'}
 
-    if h['editorial_version']=='1.6':
+    if h['editorial_version'] in ('1.6','1.6.1'):
         p['pacing']=excellence.pacing_summary(idx,h['editorial_activation']['first_complete_day'],snap['chapter']['narrative_day_index'])
+    if h['editorial_version']=='1.6.1':
+        p['director']=guardian.director_packet(root,h,cp['state'],snap,p['recovered_memory'],p['inventory_baseline'])
     return p
 
 def verify(root):
@@ -133,8 +135,10 @@ def validate_submission(root, submission):
     for k in ('inventory_changes','knowledge_changes','relationship_changes','world_changes','resolved_threads'): require(isinstance(audit[k],list),'Delta ausente: '+k)
     require(set(old['open_threads'])-set(s['open_threads'])<=set(audit['resolved_threads']),'Pendência removida sem registro de resolução')
     review=literary_review(submission['prose']); require(not review['flags'] or audit.get('reviewed_flags')==review['flags'],'Revisão literária sinalizou problema: '+str(review['flags']))
-    if h['editorial_version']=='1.6':
+    if h['editorial_version'] in ('1.6','1.6.1'):
         s['editorial_metrics']=excellence.validate_excellence(submission['prose'],audit,old,s,submission['next_menu'])
+    if h['editorial_version']=='1.6.1':
+        s['guardian_state']=guardian.validate(root,h,old,s,submission)
     s['chapter']['prose_file']=ch.upper()+'_RASCUNHO.md'; s['chapter']['prose_sha256']=bytes_hash(raw)
     s['previous_draft']=h['resume_cursor']['chapter']; s['previous_draft_sha256']=bytes_hash(prose); s['choice_receipt']=receipt; s['editorial_audit']=audit
     # Historical transport IDs are not carried into new snapshots.
@@ -150,7 +154,7 @@ def apply(root, submission):
     receipt_path=RECEIPTS+ch+'.json'; require(all(not (Path(root)/p).exists() for p in [*paths.values(),receipt_path]),'Colisão de arquivo')
     put(root,paths['prose'],raw); put(root,paths['continuity'],encode(s)); put(root,paths['menu'],encode(menu))
     idx['drafts'].append({'id':ch,'chapter':ch,'day':s['chapter']['fictional_calendar']['day'],'month':s['chapter']['fictional_calendar']['month'],'year':s['chapter']['fictional_calendar']['year'],'base_revision':h['revision'],'status':'DRAFT_NON_CANON','file_name':Path(paths['prose']).name,'sha256':bytes_hash(raw),'continuity_file_name':Path(paths['continuity']).name,'continuity_sha256':ref(root,paths['continuity'])['sha256'],'end_scene':s['last_scene']['fictional_date']+' '+s['last_scene']['local_time']+'; '+s['last_scene']['location']})
-    if h['editorial_version']=='1.6': idx['drafts'][-1]['editorial_metrics']=s['editorial_metrics']
+    if h['editorial_version'] in ('1.6','1.6.1'): idx['drafts'][-1]['editorial_metrics']=s['editorial_metrics']
     idx['latest_narrated_scene_id']=ch; idx['next_canon_close_sequence']=[d['id'] for d in idx['drafts']]; idx['previous_index_sha256']=h['resume_cursor']['index']['sha256']; idx['head_field_drafts_not_canon_is_stale']=False; idx['source']='GitHub transaction, no canon advancement'
     put(root,paths['index'],encode(idx)); previous=h['head_sha256']; h['drafts_not_canon'].append(ch); h['previous_head_sha256']=previous
     h['resume_cursor']={'classification':'DRAFT_NON_CANON','chapter':ch,'last_scene':s['last_scene'],'next_choice':None,**{k:ref(root,p) for k,p in paths.items()}}

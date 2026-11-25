@@ -1,0 +1,38 @@
+name: EIDORYN | Homologar epopeia 1.6.1
+on:
+  push:
+    branches: ['release/epopeia-1.6.1']
+permissions:
+  contents: write
+concurrency:
+  group: eidoryn-release-epopeia-161
+  cancel-in-progress: false
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Verify baseline and run regression tests
+        run: |
+          python -m eidoryn.github_store verify
+          python -m unittest discover -s tests_v5 -q
+      - name: Activate in isolated checkout and verify
+        run: |
+          python -c "from eidoryn.guardian import activate; print(activate('.'))"
+          python -m eidoryn.github_store verify
+          python -m unittest discover -s tests_v5 -q
+          python -m eidoryn.github_store process
+          python -m eidoryn.github_store verify
+          git diff --exit-code -- campaign/drafts campaign/confirmed checkpoints snapshots campaign/inbox campaign/receipts
+      - name: Publish verified candidate only to release branch
+        run: |
+          git add -- campaign/current/HEAD.json campaign/current/MOTOR_ATIVO.json campaign/current/RESUME.json
+          git config user.name 'eidoryn-release[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'release: activate epic direction and continuity guardian 1.6.1'
+          git push origin HEAD:refs/heads/release/epopeia-1.6.1
