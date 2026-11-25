@@ -1,0 +1,55 @@
+{
+  "schema": "eidoryn/round-request/1.0",
+  "chapter": "cap030",
+  "expected_head_sha256": "cc7f8cd7e8788500ff0e59c4d36fc87f0b4aa24a0437a3719fab910ce6dd388d",
+  "choice": {
+    "literal": "expedicao_levada",
+    "source": "Seleção real do jogador na conversa imediatamente anterior, reiterada na mensagem atual; captura por operador.",
+    "receipt_type": "OPERATOR_CAPTURE_ONLY",
+    "menu_sha256": "070dfea273d5ba00ddde7e5c3983f448c7f3cc9727bd6d5d6ac35cf1c5cdb9b9",
+    "option": "expedicao_levada",
+    "intent": "Autorizar a expedição à antiga levada: retornar à plataforma, verificar o acesso com os responsáveis e investigar a abertura lateral e os mecanismos com os Olhos do Criador, entrando e explorando se houver condições e autorização apropriadas."
+  },
+  "legendary_plans": [
+    {
+      "id": "santuario_ultimo_alvorecer",
+      "node": "canals",
+      "name": "Santuário do Último Alvorecer",
+      "origin": "Berçário dracônico pré-Concordância ligado a Vaeloryn e à linhagem Aurorídeos, esquecido, preservado por mecanismo térmico e luminoso.",
+      "access": "A derivação lateral da antiga levada, três linhas de nível e sequência acústica, mediante inspeção e condições de acesso; alternativa por galeria de manutenção independente.",
+      "geography": "Além da plataforma exterior da antiga levada de Três Moinhos, Valemir, Ildara; pórtico, galeria, vale, oficina, salão, berçário; saída independente.",
+      "actors": [
+        "Guardião autômato de basalto e metal",
+        "Fauna subterrânea",
+        "Responsáveis locais pela levada, caso consultados"
+      ],
+      "contents": [
+        "Pórtico: circuito hidráulico, fecho acústico e contrapeso",
+        "Galeria dos Ecos: piso acústico, arquivos de três suportes, mural e registros de Vaeloryn",
+        "Vale de Basalto: ecossistema, desfiladeiro, ponte, fauna e condensação",
+        "Oficina da Aurora: circuitos térmico/luminoso/ventilação, regulador e passarelas de serviço",
+        "Salão das Asas: arena cerimonial e guardião autômato colossal, combate épico quando enfrentado",
+        "Berçário: jardim acolhedor, arquivo doméstico, canções, desenhos, estudos de aprendizagem e ovo vivo Aurorídeo",
+        "Registros técnicos, cristal de ressonância e amostras com custódia avaliada"
+      ],
+      "custody": "Ovo confiado ao futuro cuidador por legado de Vaeloryn, sem lealdade compulsória; examinar indícios e aceitar voluntariamente; outros achados respeitam procedência.",
+      "risks": [
+        "Fluxo e estabilidade no Pórtico, sem comprometer abastecimento público",
+        "Ressonância e conservação dos arquivos",
+        "Travessia vertical e fauna territorial",
+        "Circuitos e autômatos de manutenção",
+        "Confronto colossal e danos a sistemas de serviço",
+        "Condições de incubação, cuidado e transporte do ovo vivo"
+      ],
+      "approaches": [
+        "Interpretar níveis e ressonância do ramal isolado ou contornar pela manutenção",
+        "Combinar fontes sonoras, visuais e escritas; conservar e escorar arquivos",
+        "Cruzar vale por ponte reparada, passarela criada ou margem",
+        "Reparar, isolar ou contornar mecanismos da oficina",
+        "Enfrentar guardião com arsenal e CREATION, ou desativar/conter/contornar conforme escolha",
+        "Estabilizar berçário, ler registros e decidir acolher ou preservar o ovo"
+      ],
+      "consequence": "Expedição com descobertas cumulativas, confronto monumental se escolhido e resolução acolhedora; possibilidade de acolher ovo de linhagem com aprendizado excepcionalmente acelerado, sem domínio compulsório. Persistir mecanismos, custódia, registros, danos e saída; não ligar sabotagem ou Sexta Lei sem evidência."
+    }
+  ]
+}
