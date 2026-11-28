@@ -1,0 +1,284 @@
+{
+  "schema": "eidoryn/qualification-private-runner-pilot-ci/1.0",
+  "tested_commit": "ea03c78fba380e23b81db54139d559cdb05848c4",
+  "frozen_candidate_commit": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "run": {
+    "id": 46146053241,
+    "job": 140982253591,
+    "conclusion": "success",
+    "tests": 8,
+    "test_names": [
+      "test_binding",
+      "test_future_and_overlap_input",
+      "test_gold_hidden",
+      "test_labels_not_ranked",
+      "test_private_no_overwrite",
+      "test_scope_and_literal",
+      "test_scope_receipt",
+      "test_seals"
+    ],
+    "steps": [
+      {
+        "name": "Set up job",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify frozen code and protected files",
+        "conclusion": "success"
+      },
+      {
+        "name": "Private runner synthetic tests only",
+        "conclusion": "success"
+      },
+      {
+        "name": "Public noncanonical paired timing",
+        "conclusion": "success"
+      },
+      {
+        "name": "Read-only verification",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "scripts/engine6_private_review_runner.py",
+      "blob_sha": "d091c8b71082f8c2a08bcefe1f77bb1607e5f263"
+    },
+    {
+      "path": "scripts/test_engine6_private_review_runner.py",
+      "blob_sha": "78d8942344bd733fe4a6d2066c21fd93f168c8b4"
+    },
+    {
+      "path": "scripts/engine6_public_lab_paired_pilot.py",
+      "blob_sha": "aca987698cf7ff027fd663eb2e363ccd5f296168"
+    },
+    {
+      "path": "docs/operations/ENGINE_6_PRIVATE_RUNNER.md",
+      "blob_sha": "5e9562a64f310fef64b95d11a78865737db91c1d"
+    },
+    {
+      "path": ".github/workflows/engine6-private-runner.yml",
+      "blob_sha": "be66fb0c40d5b965ff3dc3db39c55a2339f77d4a"
+    }
+  ],
+  "pilot": {
+    "activated": false,
+    "certified": false,
+    "contract": {
+      "budget": 12000,
+      "cache": 512,
+      "limit": 10,
+      "mode": "exact_mix"
+    },
+    "cpu_count": 4,
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "python": "3.14.4",
+    "repetitions": 5,
+    "reserved_accessed": false,
+    "results": {
+      "concept": {
+        "cases": 5,
+        "characters": 8266,
+        "hits": 5,
+        "median_cold_ns": 18302112,
+        "median_process_total_ns": 146463609,
+        "median_rss_peak_kib": 21988,
+        "median_warm_ns": 16501247,
+        "observations": [
+          {
+            "cases": 5,
+            "characters": 8266,
+            "cold_ns": 18629245,
+            "hits": 5,
+            "manifest_sha256": "41a50b8d228f7460a1ad41940d2b4c8dcfe1d371756fcbc093b56a329cdaed54",
+            "output_digest": "d5d12ae4ff37145b00ea9e44a6bd91511e4b790a425939c9be8d2dc39760ee70",
+            "process_total_ns": 144413059,
+            "rss_peak_kib": 21996,
+            "source_count": 5,
+            "warm_median_ns": 16303192
+          },
+          {
+            "cases": 5,
+            "characters": 8266,
+            "cold_ns": 18543435,
+            "hits": 5,
+            "manifest_sha256": "41a50b8d228f7460a1ad41940d2b4c8dcfe1d371756fcbc093b56a329cdaed54",
+            "output_digest": "d5d12ae4ff37145b00ea9e44a6bd91511e4b790a425939c9be8d2dc39760ee70",
+            "process_total_ns": 146463609,
+            "rss_peak_kib": 21988,
+            "source_count": 5,
+            "warm_median_ns": 16564582
+          },
+          {
+            "cases": 5,
+            "characters": 8266,
+            "cold_ns": 18186368,
+            "hits": 5,
+            "manifest_sha256": "41a50b8d228f7460a1ad41940d2b4c8dcfe1d371756fcbc093b56a329cdaed54",
+            "output_digest": "d5d12ae4ff37145b00ea9e44a6bd91511e4b790a425939c9be8d2dc39760ee70",
+            "process_total_ns": 148364469,
+            "rss_peak_kib": 21988,
+            "source_count": 5,
+            "warm_median_ns": 16625885
+          },
+          {
+            "cases": 5,
+            "characters": 8266,
+            "cold_ns": 18302112,
+            "hits": 5,
+            "manifest_sha256": "41a50b8d228f7460a1ad41940d2b4c8dcfe1d371756fcbc093b56a329cdaed54",
+            "output_digest": "d5d12ae4ff37145b00ea9e44a6bd91511e4b790a425939c9be8d2dc39760ee70",
+            "process_total_ns": 147197316,
+            "rss_peak_kib": 21864,
+            "source_count": 5,
+            "warm_median_ns": 16501247
+          },
+          {
+            "cases": 5,
+            "characters": 8266,
+            "cold_ns": 18232056,
+            "hits": 5,
+            "manifest_sha256": "41a50b8d228f7460a1ad41940d2b4c8dcfe1d371756fcbc093b56a329cdaed54",
+            "output_digest": "d5d12ae4ff37145b00ea9e44a6bd91511e4b790a425939c9be8d2dc39760ee70",
+            "process_total_ns": 144043611,
+            "rss_peak_kib": 21904,
+            "source_count": 5,
+            "warm_median_ns": 16273926
+          }
+        ]
+      },
+      "exact_mix": {
+        "cases": 5,
+        "characters": 40151,
+        "hits": 5,
+        "median_cold_ns": 68433678,
+        "median_process_total_ns": 180544386,
+        "median_rss_peak_kib": 25568,
+        "median_warm_ns": 13218158,
+        "observations": [
+          {
+            "cases": 5,
+            "characters": 40151,
+            "cold_ns": 68828036,
+            "hits": 5,
+            "manifest_sha256": "41a50b8d228f7460a1ad41940d2b4c8dcfe1d371756fcbc093b56a329cdaed54",
+            "output_digest": "64b0112262e1b91c4be0f656b81efbb16fe5c64cdfbcd46b639162fb21090031",
+            "process_total_ns": 180544386,
+            "rss_peak_kib": 25480,
+            "source_count": 5,
+            "warm_median_ns": 13137858
+          },
+          {
+            "cases": 5,
+            "characters": 40151,
+            "cold_ns": 67666702,
+            "hits": 5,
+            "manifest_sha256": "41a50b8d228f7460a1ad41940d2b4c8dcfe1d371756fcbc093b56a329cdaed54",
+            "output_digest": "64b0112262e1b91c4be0f656b81efbb16fe5c64cdfbcd46b639162fb21090031",
+            "process_total_ns": 180399418,
+            "rss_peak_kib": 25500,
+            "source_count": 5,
+            "warm_median_ns": 13175545
+          },
+          {
+            "cases": 5,
+            "characters": 40151,
+            "cold_ns": 67865885,
+            "hits": 5,
+            "manifest_sha256": "41a50b8d228f7460a1ad41940d2b4c8dcfe1d371756fcbc093b56a329cdaed54",
+            "output_digest": "64b0112262e1b91c4be0f656b81efbb16fe5c64cdfbcd46b639162fb21090031",
+            "process_total_ns": 180537319,
+            "rss_peak_kib": 25676,
+            "source_count": 5,
+            "warm_median_ns": 13348283
+          },
+          {
+            "cases": 5,
+            "characters": 40151,
+            "cold_ns": 68615480,
+            "hits": 5,
+            "manifest_sha256": "41a50b8d228f7460a1ad41940d2b4c8dcfe1d371756fcbc093b56a329cdaed54",
+            "output_digest": "64b0112262e1b91c4be0f656b81efbb16fe5c64cdfbcd46b639162fb21090031",
+            "process_total_ns": 182762980,
+            "rss_peak_kib": 25616,
+            "source_count": 5,
+            "warm_median_ns": 13523687
+          },
+          {
+            "cases": 5,
+            "characters": 40151,
+            "cold_ns": 68433678,
+            "hits": 5,
+            "manifest_sha256": "41a50b8d228f7460a1ad41940d2b4c8dcfe1d371756fcbc093b56a329cdaed54",
+            "output_digest": "64b0112262e1b91c4be0f656b81efbb16fe5c64cdfbcd46b639162fb21090031",
+            "process_total_ns": 180940353,
+            "rss_peak_kib": 25568,
+            "source_count": 5,
+            "warm_median_ns": 13218158
+          }
+        ]
+      }
+    },
+    "scope": "five existing lab episodes, five preexisting manifest queries; same corpus and k/budget, not same production output or request preparation; cold includes source loading, verification, index/build, batch; process total includes startup plus warm work; RSS peak includes entire child process; no independent relevance assessment",
+    "status": "PUBLIC_LAB_PAIRED_PILOT_NOT_OPERATIONAL_GATE"
+  },
+  "comparisons": {
+    "cold_change_fraction": 2.7391137154007144,
+    "warm_reduction_fraction": 0.19896005435225594,
+    "process_total_change_fraction": 0.23269109120477838,
+    "rss_change_fraction": 0.1628160814989994,
+    "context_chars_ratio": 4.857367529639487,
+    "all_five_known_quotes_recovered_both": true
+  },
+  "preserved": {
+    "author_approvals": 20,
+    "author_sample_population": 20,
+    "development_hits": "33/33",
+    "anchors": "36/36",
+    "original_tests": 369,
+    "replays": 9,
+    "semantic_tests": 82,
+    "instrument_tests": 13,
+    "previous_tests_rerun": false
+  },
+  "decision": {
+    "status": "HOLD",
+    "official_metrics_missing": 10,
+    "official_metrics_passed": 0,
+    "independent_reviewer": "MISSING",
+    "private_channel": "MISSING",
+    "private_package": "MISSING",
+    "independent_review_executed": false,
+    "author_agreement": "MISSING_REPRESENTATIVE_EVALUATION",
+    "blind_preference": "MISSING_NO_EQUIVALENT_PAIRS",
+    "recurrence": "MISSING_NO_MATCHED_COHORTS",
+    "latency": "MISSING_NO_EQUIVALENT_OPERATIONAL_PIPELINE",
+    "pilot_result": "Both modes 5/5 known literal quotes; exact_mix lower warm median but slower cold, startup-inclusive total and higher RSS, returns more context. Neither result certifies official recall, precision, or 25% latency reduction. No tuning.",
+    "production_activated": false,
+    "canon_promoted": false,
+    "narrative_generated": false,
+    "embedding": "MISSING_NOT_EXECUTED",
+    "reserved_accessed": false
+  },
+  "limitations": [
+    "Synthetic tests only for runner; no real private package executed, no reviewer appointed, no private environment provisioned. Tests exercise functions rather than full private CLI invocation, checkout identity check or filesystem isolation. Runner does not enforce network isolation; trusted environment and secure directory needed.",
+    "Seals and scope receipts verify binding/format, not independent custody or source authority. Human validates corpus provenance, complete gold, classification, claims, truth, and independence. Output digest must be checked by custodian before judging; bind_judgments checks exact returned span ordering/scope, not authenticity of external judgments.",
+    "Pilot five pre-existing lab queries, exact known quote not exhaustive recall; both modes same corpus/k/budget, not equivalent output size, no persisted request, codex or full preparation. Cold measured inside process after import; whole process total includes five warm runs, not pure startup cold. RSS high-water, not incremental memory. No extrapolation to production.",
+    "No repeated benchmark on original 33 queries. No comparisons of narrative versions or longitudinal cohorts; no new claims about factual/identity/time accuracy. No changes to src, config, campaign or frozen implementation."
+  ],
+  "next": "Author chooses distinct evaluator and restricted channel, send handoff plus private runner doc; evaluator seals corpus and cases outside checkout and executes with trusted local environment. Add CLI end-to-end synthetic verification if needed without exposing reserved data. Obtain aggregated human review, representative author sample, actual paired narrative materials, recurrence cohorts and comparable full operational baseline. No further handpicked author rounds or public ranking tuning."
+}
