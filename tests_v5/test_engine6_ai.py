@@ -63,3 +63,9 @@ class AITests(unittest.TestCase):
     def test_positive_id_positions_balanced(self):
         val=[c for c in cases() if c["partition"]=="validation"]
         self.assertEqual(sorted(c["relevant"][0].split("_")[-1] for c in val),["0","0","1","1","2","2"])
+
+    def test_rotated_label_points_to_actual_positive_text(self):
+        from eidoryn.engine6_ai_benchmark import ROWS
+        for case,row in zip(cases(),ROWS):
+            actual=[r.text for r in case["index"].visible("player",0) if r.id in case["relevant"]]
+            self.assertEqual(actual,[row[3]])

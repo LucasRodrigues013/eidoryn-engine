@@ -48,13 +48,15 @@ def features(index,query,audience,at,kinds=None,entities=(),hints=()):
     cq=_concepts(q);graph=_graph(rows)
     related=hints|{b for a in hints for b in graph.get(a,())}
     out=[]
+    ordered_query=sorted(q)
     for r,c in zip(rows,counts):
         bm=0.0
-        for w in q:
+        length=sum(c.values())
+        for w in ordered_query:
             tf=c[w]
             if tf:
                 idf=log(1+(n-df[w]+.5)/(df[w]+.5))
-                bm+=idf*tf*2.2/(tf+1.2*(.25+.75*sum(c.values())/max(avg,1)))
+                bm+=idf*tf*2.2/(tf+1.2*(.25+.75*length/max(avg,1)))
         values=(len(q&set(c))/len(q),bm/(1+bm),
                 len(cq&_concepts(c))/max(1,len(cq)),
                 len(related&set(r.entities))/max(1,len(related)))

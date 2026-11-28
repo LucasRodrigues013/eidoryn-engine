@@ -25,8 +25,8 @@ def cases():
         # Rotate the positive ID position: a tie must not always favor the label.
         shift=(int(cid[1:])-1)%len(texts)
         sources={cid+"_"+str((i+shift)%len(texts)):s for i,s in enumerate(texts)}
-        rows=[Evidence(cid+"_"+str(i),key,text_hash(s),0,len(s),s,"draft","episodic",("player",))
-              for i,(key,s) in enumerate(sources.items())]
+        rows=[Evidence(key,key,text_hash(s),0,len(s),s,"draft","episodic",("player",))
+              for key,s in sources.items()]
         result.append({"id":cid,"partition":part,"lineage":cid,"query":query,
                        "audience":"player","at":0,"index":EvidenceIndex(rows,sources),"relevant":[cid+"_"+str(shift)]})
     return result
