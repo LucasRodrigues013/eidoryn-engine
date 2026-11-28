@@ -1,0 +1,3328 @@
+{
+  "schema": "eidoryn/semantic-indexed-evidence/1.0",
+  "qualification": "HOLD",
+  "records": [
+    {
+      "run": 46093986944,
+      "job": 140821061297,
+      "commit": "1a55af53c9f9b661c70ed434f60d6ec6058e75fe",
+      "conclusion": "success",
+      "tests": [
+        4,
+        7,
+        9
+      ],
+      "result": {
+        "status": "DEVELOPMENT_INDEXED_EXPERIMENT",
+        "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+        "sources": 11,
+        "queries": 11,
+        "limit": 10,
+        "repeats": 3,
+        "results": {
+          "3000": {
+            "legacy_line": {
+              "hit1": 6,
+              "hit5": 7,
+              "hit10": 7,
+              "mean_chars": 909.5454545454545,
+              "median_query_batch_seconds": 0.39177538400000245,
+              "index_build_seconds": 0,
+              "build_plus_median_batch_seconds": 0.39177538400000245,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 500,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 788,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 1737,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 779,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 1119,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": null,
+                  "chars": 885,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 615,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 930,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 897,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 938,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 817,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": [
+                "hist006"
+              ]
+            },
+            "legacy_passage": {
+              "hit1": 7,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 2758.818181818182,
+              "median_query_batch_seconds": 1.3270469150000075,
+              "index_build_seconds": 0.026847877999998104,
+              "build_plus_median_batch_seconds": 1.3538947930000056,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 2289,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 2,
+                  "chars": 2723,
+                  "records": 8
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 2841,
+                  "records": 3
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 2497,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 2917,
+                  "records": 6
+                },
+                {
+                  "id": "hist006",
+                  "rank": 1,
+                  "chars": 2974,
+                  "records": 6
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2831,
+                  "records": 6
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2742,
+                  "records": 6
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 2877,
+                  "records": 5
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2830,
+                  "records": 7
+                },
+                {
+                  "id": "hist011",
+                  "rank": 1,
+                  "chars": 2826,
+                  "records": 8
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "legacy_hybrid": {
+              "hit1": 6,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 2397.3636363636365,
+              "median_query_batch_seconds": 1.7263903459999987,
+              "index_build_seconds": 0.026847877999998104,
+              "build_plus_median_batch_seconds": 1.7532382239999968,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 1270,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 2024,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 2997,
+                  "records": 9
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 1362,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 2902,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 2,
+                  "chars": 2621,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2943,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2883,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 2994,
+                  "records": 9
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2206,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 2169,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "exact_line": {
+              "hit1": 6,
+              "hit5": 7,
+              "hit10": 7,
+              "mean_chars": 909.5454545454545,
+              "median_query_batch_seconds": 0.009486172000002568,
+              "index_build_seconds": 0.03347952800000087,
+              "build_plus_median_batch_seconds": 0.04296570000000344,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 500,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 788,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 1737,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 779,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 1119,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": null,
+                  "chars": 885,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 615,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 930,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 897,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 938,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 817,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": [
+                "hist006"
+              ]
+            },
+            "exact_passage": {
+              "hit1": 7,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 2758.818181818182,
+              "median_query_batch_seconds": 0.020255902000005932,
+              "index_build_seconds": 0.16594663399999732,
+              "build_plus_median_batch_seconds": 0.18620253600000325,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 2289,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 2,
+                  "chars": 2723,
+                  "records": 8
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 2841,
+                  "records": 3
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 2497,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 2917,
+                  "records": 6
+                },
+                {
+                  "id": "hist006",
+                  "rank": 1,
+                  "chars": 2974,
+                  "records": 6
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2831,
+                  "records": 6
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2742,
+                  "records": 6
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 2877,
+                  "records": 5
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2830,
+                  "records": 7
+                },
+                {
+                  "id": "hist011",
+                  "rank": 1,
+                  "chars": 2826,
+                  "records": 8
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "exact_hybrid": {
+              "hit1": 6,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 2397.3636363636365,
+              "median_query_batch_seconds": 0.026907235999999557,
+              "index_build_seconds": 0.19942616199999819,
+              "build_plus_median_batch_seconds": 0.22633339799999774,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 1270,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 2024,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 2997,
+                  "records": 9
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 1362,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 2902,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 2,
+                  "chars": 2621,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2943,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2883,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 2994,
+                  "records": 9
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2206,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 2169,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "morph_line": {
+              "hit1": 5,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 843.8181818181819,
+              "median_query_batch_seconds": 0.002941221999989807,
+              "index_build_seconds": 0.03490782000000081,
+              "build_plus_median_batch_seconds": 0.03784904199999062,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 810,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 306,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 1301,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 1254,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 2,
+                  "chars": 671,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 3,
+                  "chars": 999,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 800,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 735,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 960,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 686,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 760,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "morph_passage": {
+              "hit1": 7,
+              "hit5": 9,
+              "hit10": 9,
+              "mean_chars": 2816.7272727272725,
+              "median_query_batch_seconds": 0.008624964999995655,
+              "index_build_seconds": 0.15513011499999863,
+              "build_plus_median_batch_seconds": 0.16375507999999428,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 2741,
+                  "records": 8
+                },
+                {
+                  "id": "hist002",
+                  "rank": 3,
+                  "chars": 2883,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 2841,
+                  "records": 3
+                },
+                {
+                  "id": "hist004",
+                  "rank": 1,
+                  "chars": 2867,
+                  "records": 6
+                },
+                {
+                  "id": "hist005",
+                  "rank": 3,
+                  "chars": 2862,
+                  "records": 7
+                },
+                {
+                  "id": "hist006",
+                  "rank": 1,
+                  "chars": 2724,
+                  "records": 6
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2822,
+                  "records": 5
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2736,
+                  "records": 6
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 2877,
+                  "records": 5
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2689,
+                  "records": 8
+                },
+                {
+                  "id": "hist011",
+                  "rank": 1,
+                  "chars": 2942,
+                  "records": 9
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "morph_hybrid": {
+              "hit1": 5,
+              "hit5": 9,
+              "hit10": 9,
+              "mean_chars": 2534.3636363636365,
+              "median_query_batch_seconds": 0.010734567000000084,
+              "index_build_seconds": 0.19003793499999944,
+              "build_plus_median_batch_seconds": 0.20077250199999952,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 2037,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 2008,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 2772,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": 2,
+                  "chars": 2973,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 3,
+                  "chars": 2263,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 2,
+                  "chars": 2600,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2909,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2695,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 2984,
+                  "records": 8
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2119,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 2518,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "fusion": {
+              "hit1": 6,
+              "hit5": 9,
+              "hit10": 9,
+              "mean_chars": 2325.7272727272725,
+              "median_query_batch_seconds": 0.037192466999993457,
+              "index_build_seconds": 0.3626162189999995,
+              "build_plus_median_batch_seconds": 0.399808685999993,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 1606,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 1989,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 2921,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": 4,
+                  "chars": 2459,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 2726,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 3,
+                  "chars": 2511,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2740,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 1885,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 2548,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 1881,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 2317,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            }
+          },
+          "12000": {
+            "legacy_line": {
+              "hit1": 6,
+              "hit5": 7,
+              "hit10": 7,
+              "mean_chars": 909.5454545454545,
+              "median_query_batch_seconds": 0.3910759750000068,
+              "index_build_seconds": 0,
+              "build_plus_median_batch_seconds": 0.3910759750000068,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 500,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 788,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 1737,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 779,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 1119,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": null,
+                  "chars": 885,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 615,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 930,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 897,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 938,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 817,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": [
+                "hist006"
+              ]
+            },
+            "legacy_passage": {
+              "hit1": 7,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 4458,
+              "median_query_batch_seconds": 1.336674787000021,
+              "index_build_seconds": 0.026847877999998104,
+              "build_plus_median_batch_seconds": 1.3635226650000192,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 2289,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 2,
+                  "chars": 3466,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 8160,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 2497,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 5502,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 1,
+                  "chars": 4990,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 4803,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 4613,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 5370,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 3968,
+                  "records": 9
+                },
+                {
+                  "id": "hist011",
+                  "rank": 1,
+                  "chars": 3380,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "legacy_hybrid": {
+              "hit1": 6,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 2657.4545454545455,
+              "median_query_batch_seconds": 1.7205416529999908,
+              "index_build_seconds": 0.026847877999998104,
+              "build_plus_median_batch_seconds": 1.747389530999989,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 1270,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 2024,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 5016,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 1362,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 3121,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 2,
+                  "chars": 2621,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2943,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2883,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 3617,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2206,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 2169,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "exact_line": {
+              "hit1": 6,
+              "hit5": 7,
+              "hit10": 7,
+              "mean_chars": 909.5454545454545,
+              "median_query_batch_seconds": 0.009313266999988912,
+              "index_build_seconds": 0.03347952800000087,
+              "build_plus_median_batch_seconds": 0.04279279499998978,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 500,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 788,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 1737,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 779,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 1119,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": null,
+                  "chars": 885,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 615,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 930,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 897,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 938,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 817,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": [
+                "hist006"
+              ]
+            },
+            "exact_passage": {
+              "hit1": 7,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 4458,
+              "median_query_batch_seconds": 0.01990428900000296,
+              "index_build_seconds": 0.16594663399999732,
+              "build_plus_median_batch_seconds": 0.18585092300000028,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 2289,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 2,
+                  "chars": 3466,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 8160,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 2497,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 5502,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 1,
+                  "chars": 4990,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 4803,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 4613,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 5370,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 3968,
+                  "records": 9
+                },
+                {
+                  "id": "hist011",
+                  "rank": 1,
+                  "chars": 3380,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "exact_hybrid": {
+              "hit1": 6,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 2657.4545454545455,
+              "median_query_batch_seconds": 0.0264782680000053,
+              "index_build_seconds": 0.19942616199999819,
+              "build_plus_median_batch_seconds": 0.2259044300000035,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 1270,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 2024,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 5016,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 1362,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 3121,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 2,
+                  "chars": 2621,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2943,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2883,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 3617,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2206,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 2169,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "morph_line": {
+              "hit1": 5,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 843.8181818181819,
+              "median_query_batch_seconds": 0.002908759999996846,
+              "index_build_seconds": 0.03490782000000081,
+              "build_plus_median_batch_seconds": 0.03781657999999766,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 810,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 306,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 1301,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 1254,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 2,
+                  "chars": 671,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 3,
+                  "chars": 999,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 800,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 735,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 960,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 686,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 760,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "morph_passage": {
+              "hit1": 7,
+              "hit5": 9,
+              "hit10": 9,
+              "mean_chars": 4542.818181818182,
+              "median_query_batch_seconds": 0.008702620999990529,
+              "index_build_seconds": 0.15513011499999863,
+              "build_plus_median_batch_seconds": 0.16383273599998915,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 3158,
+                  "records": 9
+                },
+                {
+                  "id": "hist002",
+                  "rank": 3,
+                  "chars": 2883,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 8181,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": 1,
+                  "chars": 4689,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 3,
+                  "chars": 3946,
+                  "records": 9
+                },
+                {
+                  "id": "hist006",
+                  "rank": 1,
+                  "chars": 4771,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 5388,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 5226,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 5194,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 3019,
+                  "records": 9
+                },
+                {
+                  "id": "hist011",
+                  "rank": 1,
+                  "chars": 3516,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "morph_hybrid": {
+              "hit1": 5,
+              "hit5": 9,
+              "hit10": 9,
+              "mean_chars": 2929.6363636363635,
+              "median_query_batch_seconds": 0.01041562099999993,
+              "index_build_seconds": 0.19003793499999944,
+              "build_plus_median_batch_seconds": 0.20045355599999937,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 2037,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 2008,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 4978,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": 2,
+                  "chars": 3537,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 3,
+                  "chars": 2263,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 2,
+                  "chars": 3093,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 3340,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2695,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 3638,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2119,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 2518,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "fusion": {
+              "hit1": 6,
+              "hit5": 9,
+              "hit10": 9,
+              "mean_chars": 2557.2727272727275,
+              "median_query_batch_seconds": 0.036801429999997026,
+              "index_build_seconds": 0.3626162189999995,
+              "build_plus_median_batch_seconds": 0.39941764899999654,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 1606,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 1989,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 4253,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": 4,
+                  "chars": 2459,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 3114,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 3,
+                  "chars": 2511,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 3013,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 1885,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 3102,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 1881,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 2317,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            }
+          }
+        },
+        "index_build": {
+          "exact_line": 0.03347952800000087,
+          "morph_line": 0.03490782000000081,
+          "exact_passage": 0.1390987559999992,
+          "morph_passage": 0.12828223700000052
+        },
+        "passage_build_seconds": 0.026847877999998104,
+        "exact_parity": true,
+        "diagnostics": [
+          {
+            "id": "hist001",
+            "exact_shared": [],
+            "morph_shared": [],
+            "source": "campaign/confirmed/capitulo_cap001.md",
+            "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+            "span": [
+              10221,
+              10254
+            ]
+          },
+          {
+            "id": "hist004",
+            "exact_shared": [
+              "e"
+            ],
+            "morph_shared": [
+              "escre",
+              "hospe"
+            ],
+            "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+            "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+            "span": [
+              4335,
+              4499
+            ]
+          },
+          {
+            "id": "hist007",
+            "exact_shared": [
+              "creation",
+              "de"
+            ],
+            "morph_shared": [
+              "acamp",
+              "creat"
+            ],
+            "source": "campaign/drafts/CAP007_RASCUNHO.md",
+            "sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+            "span": [
+              1506,
+              1792
+            ]
+          }
+        ],
+        "validation_scored": false,
+        "reserved_scored": false,
+        "integrated": false,
+        "activated": false
+      }
+    },
+    {
+      "run": 46094079025,
+      "job": 140821347243,
+      "commit": "7695836b76674c3b10123750a94c1c9172a46ee3",
+      "conclusion": "success",
+      "tests": [
+        4,
+        7,
+        13
+      ],
+      "result": {
+        "status": "DEVELOPMENT_INDEXED_EXPERIMENT",
+        "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+        "sources": 11,
+        "queries": 11,
+        "limit": 10,
+        "repeats": 3,
+        "results": {
+          "3000": {
+            "legacy_line": {
+              "hit1": 6,
+              "hit5": 7,
+              "hit10": 7,
+              "mean_chars": 909.5454545454545,
+              "median_query_batch_seconds": 0.4016263750000064,
+              "index_build_seconds": 0,
+              "build_plus_median_batch_seconds": 0.4016263750000064,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 500,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 788,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 1737,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 779,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 1119,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": null,
+                  "chars": 885,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 615,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 930,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 897,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 938,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 817,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": [
+                "hist006"
+              ]
+            },
+            "legacy_passage": {
+              "hit1": 7,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 2758.818181818182,
+              "median_query_batch_seconds": 1.383698848999984,
+              "index_build_seconds": 0.026804641000012452,
+              "build_plus_median_batch_seconds": 1.4105034899999964,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 2289,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 2,
+                  "chars": 2723,
+                  "records": 8
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 2841,
+                  "records": 3
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 2497,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 2917,
+                  "records": 6
+                },
+                {
+                  "id": "hist006",
+                  "rank": 1,
+                  "chars": 2974,
+                  "records": 6
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2831,
+                  "records": 6
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2742,
+                  "records": 6
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 2877,
+                  "records": 5
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2830,
+                  "records": 7
+                },
+                {
+                  "id": "hist011",
+                  "rank": 1,
+                  "chars": 2826,
+                  "records": 8
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "legacy_hybrid": {
+              "hit1": 6,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 2397.3636363636365,
+              "median_query_batch_seconds": 1.7699392049999574,
+              "index_build_seconds": 0.026804641000012452,
+              "build_plus_median_batch_seconds": 1.7967438459999698,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 1270,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 2024,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 2997,
+                  "records": 9
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 1362,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 2902,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 2,
+                  "chars": 2621,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2943,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2883,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 2994,
+                  "records": 9
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2206,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 2169,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "exact_line": {
+              "hit1": 6,
+              "hit5": 7,
+              "hit10": 7,
+              "mean_chars": 909.5454545454545,
+              "median_query_batch_seconds": 0.009545285000001513,
+              "index_build_seconds": 0.03328606600000228,
+              "build_plus_median_batch_seconds": 0.04283135100000379,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 500,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 788,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 1737,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 779,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 1119,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": null,
+                  "chars": 885,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 615,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 930,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 897,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 938,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 817,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": [
+                "hist006"
+              ]
+            },
+            "exact_passage": {
+              "hit1": 7,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 2758.818181818182,
+              "median_query_batch_seconds": 0.020764626999991265,
+              "index_build_seconds": 0.1538410270000128,
+              "build_plus_median_batch_seconds": 0.17460565400000405,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 2289,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 2,
+                  "chars": 2723,
+                  "records": 8
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 2841,
+                  "records": 3
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 2497,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 2917,
+                  "records": 6
+                },
+                {
+                  "id": "hist006",
+                  "rank": 1,
+                  "chars": 2974,
+                  "records": 6
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2831,
+                  "records": 6
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2742,
+                  "records": 6
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 2877,
+                  "records": 5
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2830,
+                  "records": 7
+                },
+                {
+                  "id": "hist011",
+                  "rank": 1,
+                  "chars": 2826,
+                  "records": 8
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "exact_hybrid": {
+              "hit1": 6,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 2397.3636363636365,
+              "median_query_batch_seconds": 0.029739080999988232,
+              "index_build_seconds": 0.18712709300001507,
+              "build_plus_median_batch_seconds": 0.2168661740000033,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 1270,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 2024,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 2997,
+                  "records": 9
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 1362,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 2902,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 2,
+                  "chars": 2621,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2943,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2883,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 2994,
+                  "records": 9
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2206,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 2169,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "morph_line": {
+              "hit1": 5,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 843.8181818181819,
+              "median_query_batch_seconds": 0.003031623999987687,
+              "index_build_seconds": 0.0364556649999912,
+              "build_plus_median_batch_seconds": 0.03948728899997889,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 810,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 306,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 1301,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 1254,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 2,
+                  "chars": 671,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 3,
+                  "chars": 999,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 800,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 735,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 960,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 686,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 760,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "morph_passage": {
+              "hit1": 7,
+              "hit5": 9,
+              "hit10": 9,
+              "mean_chars": 2816.7272727272725,
+              "median_query_batch_seconds": 0.008776358999980971,
+              "index_build_seconds": 0.1525461080000099,
+              "build_plus_median_batch_seconds": 0.16132246699999087,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 2741,
+                  "records": 8
+                },
+                {
+                  "id": "hist002",
+                  "rank": 3,
+                  "chars": 2883,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 2841,
+                  "records": 3
+                },
+                {
+                  "id": "hist004",
+                  "rank": 1,
+                  "chars": 2867,
+                  "records": 6
+                },
+                {
+                  "id": "hist005",
+                  "rank": 3,
+                  "chars": 2862,
+                  "records": 7
+                },
+                {
+                  "id": "hist006",
+                  "rank": 1,
+                  "chars": 2724,
+                  "records": 6
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2822,
+                  "records": 5
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2736,
+                  "records": 6
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 2877,
+                  "records": 5
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2689,
+                  "records": 8
+                },
+                {
+                  "id": "hist011",
+                  "rank": 1,
+                  "chars": 2942,
+                  "records": 9
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "morph_hybrid": {
+              "hit1": 5,
+              "hit5": 9,
+              "hit10": 9,
+              "mean_chars": 2534.3636363636365,
+              "median_query_batch_seconds": 0.011553199000005065,
+              "index_build_seconds": 0.1890017730000011,
+              "build_plus_median_batch_seconds": 0.20055497200000616,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 2037,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 2008,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 2772,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": 2,
+                  "chars": 2973,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 3,
+                  "chars": 2263,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 2,
+                  "chars": 2600,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2909,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2695,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 2984,
+                  "records": 8
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2119,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 2518,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "fusion": {
+              "hit1": 6,
+              "hit5": 9,
+              "hit10": 9,
+              "mean_chars": 2325.7272727272725,
+              "median_query_batch_seconds": 0.044056082000025754,
+              "index_build_seconds": 0.3493242250000037,
+              "build_plus_median_batch_seconds": 0.39338030700002946,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 1606,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 1989,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 2921,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": 4,
+                  "chars": 2459,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 2726,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 3,
+                  "chars": 2511,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2740,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 1885,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 2548,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 1881,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 2317,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            }
+          },
+          "12000": {
+            "legacy_line": {
+              "hit1": 6,
+              "hit5": 7,
+              "hit10": 7,
+              "mean_chars": 909.5454545454545,
+              "median_query_batch_seconds": 0.3872394770000227,
+              "index_build_seconds": 0,
+              "build_plus_median_batch_seconds": 0.3872394770000227,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 500,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 788,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 1737,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 779,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 1119,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": null,
+                  "chars": 885,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 615,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 930,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 897,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 938,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 817,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": [
+                "hist006"
+              ]
+            },
+            "legacy_passage": {
+              "hit1": 7,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 4458,
+              "median_query_batch_seconds": 1.364689432999981,
+              "index_build_seconds": 0.026804641000012452,
+              "build_plus_median_batch_seconds": 1.3914940739999935,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 2289,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 2,
+                  "chars": 3466,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 8160,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 2497,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 5502,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 1,
+                  "chars": 4990,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 4803,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 4613,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 5370,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 3968,
+                  "records": 9
+                },
+                {
+                  "id": "hist011",
+                  "rank": 1,
+                  "chars": 3380,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "legacy_hybrid": {
+              "hit1": 6,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 2657.4545454545455,
+              "median_query_batch_seconds": 1.7572339069999856,
+              "index_build_seconds": 0.026804641000012452,
+              "build_plus_median_batch_seconds": 1.784038547999998,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 1270,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 2024,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 5016,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 1362,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 3121,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 2,
+                  "chars": 2621,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2943,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2883,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 3617,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2206,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 2169,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "exact_line": {
+              "hit1": 6,
+              "hit5": 7,
+              "hit10": 7,
+              "mean_chars": 909.5454545454545,
+              "median_query_batch_seconds": 0.009406616000006807,
+              "index_build_seconds": 0.03328606600000228,
+              "build_plus_median_batch_seconds": 0.042692682000009086,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 500,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 788,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 1737,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 779,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 1119,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": null,
+                  "chars": 885,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 615,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 930,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 897,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 938,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 817,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": [
+                "hist006"
+              ]
+            },
+            "exact_passage": {
+              "hit1": 7,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 4458,
+              "median_query_batch_seconds": 0.02019784899999877,
+              "index_build_seconds": 0.1538410270000128,
+              "build_plus_median_batch_seconds": 0.17403887600001156,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 2289,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 2,
+                  "chars": 3466,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 8160,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 2497,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 5502,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 1,
+                  "chars": 4990,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 4803,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 4613,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 5370,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 3968,
+                  "records": 9
+                },
+                {
+                  "id": "hist011",
+                  "rank": 1,
+                  "chars": 3380,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "exact_hybrid": {
+              "hit1": 6,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 2657.4545454545455,
+              "median_query_batch_seconds": 0.027492950999985055,
+              "index_build_seconds": 0.18712709300001507,
+              "build_plus_median_batch_seconds": 0.21462004400000012,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 1270,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 2024,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 5016,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 1362,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 3121,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 2,
+                  "chars": 2621,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 2943,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2883,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 3617,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2206,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 2169,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "morph_line": {
+              "hit1": 5,
+              "hit5": 8,
+              "hit10": 8,
+              "mean_chars": 843.8181818181819,
+              "median_query_batch_seconds": 0.0030677029999850447,
+              "index_build_seconds": 0.0364556649999912,
+              "build_plus_median_batch_seconds": 0.039523367999976244,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 810,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 306,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 1301,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": null,
+                  "chars": 1254,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 2,
+                  "chars": 671,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 3,
+                  "chars": 999,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 800,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 735,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 960,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 686,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 760,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "morph_passage": {
+              "hit1": 7,
+              "hit5": 9,
+              "hit10": 9,
+              "mean_chars": 4542.818181818182,
+              "median_query_batch_seconds": 0.00882868699999051,
+              "index_build_seconds": 0.1525461080000099,
+              "build_plus_median_batch_seconds": 0.1613747950000004,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 3158,
+                  "records": 9
+                },
+                {
+                  "id": "hist002",
+                  "rank": 3,
+                  "chars": 2883,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 8181,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": 1,
+                  "chars": 4689,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 3,
+                  "chars": 3946,
+                  "records": 9
+                },
+                {
+                  "id": "hist006",
+                  "rank": 1,
+                  "chars": 4771,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 5388,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 5226,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 5194,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 3019,
+                  "records": 9
+                },
+                {
+                  "id": "hist011",
+                  "rank": 1,
+                  "chars": 3516,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "morph_hybrid": {
+              "hit1": 5,
+              "hit5": 9,
+              "hit10": 9,
+              "mean_chars": 2929.6363636363635,
+              "median_query_batch_seconds": 0.01127362400001175,
+              "index_build_seconds": 0.1890017730000011,
+              "build_plus_median_batch_seconds": 0.20027539700001284,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 2037,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 2008,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 4978,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": 2,
+                  "chars": 3537,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 3,
+                  "chars": 2263,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 2,
+                  "chars": 3093,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 3340,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 2695,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 3638,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 2119,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 2518,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            },
+            "fusion": {
+              "hit1": 6,
+              "hit5": 9,
+              "hit10": 9,
+              "mean_chars": 2557.2727272727275,
+              "median_query_batch_seconds": 0.04277784399999973,
+              "index_build_seconds": 0.3493242250000037,
+              "build_plus_median_batch_seconds": 0.39210206900000344,
+              "cases": [
+                {
+                  "id": "hist001",
+                  "rank": null,
+                  "chars": 1606,
+                  "records": 10
+                },
+                {
+                  "id": "hist002",
+                  "rank": 1,
+                  "chars": 1989,
+                  "records": 10
+                },
+                {
+                  "id": "hist003",
+                  "rank": 1,
+                  "chars": 4253,
+                  "records": 10
+                },
+                {
+                  "id": "hist004",
+                  "rank": 4,
+                  "chars": 2459,
+                  "records": 10
+                },
+                {
+                  "id": "hist005",
+                  "rank": 1,
+                  "chars": 3114,
+                  "records": 10
+                },
+                {
+                  "id": "hist006",
+                  "rank": 3,
+                  "chars": 2511,
+                  "records": 10
+                },
+                {
+                  "id": "hist007",
+                  "rank": null,
+                  "chars": 3013,
+                  "records": 10
+                },
+                {
+                  "id": "hist008",
+                  "rank": 1,
+                  "chars": 1885,
+                  "records": 10
+                },
+                {
+                  "id": "hist009",
+                  "rank": 1,
+                  "chars": 3102,
+                  "records": 10
+                },
+                {
+                  "id": "hist010",
+                  "rank": 1,
+                  "chars": 1881,
+                  "records": 10
+                },
+                {
+                  "id": "hist011",
+                  "rank": 2,
+                  "chars": 2317,
+                  "records": 10
+                }
+              ],
+              "lost_hit10_vs_hybrid": []
+            }
+          }
+        },
+        "index_build": {
+          "exact_line": 0.03328606600000228,
+          "morph_line": 0.0364556649999912,
+          "exact_passage": 0.12703638600000033,
+          "morph_passage": 0.12574146699999744
+        },
+        "passage_build_seconds": 0.026804641000012452,
+        "exact_parity": true,
+        "diagnostics": [
+          {
+            "id": "hist001",
+            "exact_shared": [],
+            "morph_shared": [],
+            "source": "campaign/confirmed/capitulo_cap001.md",
+            "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+            "span": [
+              10221,
+              10254
+            ]
+          },
+          {
+            "id": "hist004",
+            "exact_shared": [
+              "e"
+            ],
+            "morph_shared": [
+              "escre",
+              "hospe"
+            ],
+            "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+            "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+            "span": [
+              4335,
+              4499
+            ]
+          },
+          {
+            "id": "hist007",
+            "exact_shared": [
+              "creation",
+              "de"
+            ],
+            "morph_shared": [
+              "acamp",
+              "creat"
+            ],
+            "source": "campaign/drafts/CAP007_RASCUNHO.md",
+            "sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+            "span": [
+              1506,
+              1792
+            ]
+          }
+        ],
+        "validation_scored": false,
+        "reserved_scored": false,
+        "integrated": false,
+        "activated": false
+      }
+    }
+  ],
+  "decision": {
+    "status": "HOLD",
+    "preferred_development_candidate": "morph_passage",
+    "reason": "Highest development Hit@1 and Hit@10 jointly; compare other candidates on expanded development corpus before freezing. Exact indexed modes preserve old rankings. Prefix heuristic may collide; no semantic certification.",
+    "remaining": [
+      "hist001",
+      "hist007"
+    ],
+    "limitations": [
+      "11 development anchors only; no exhaustive relevance judgments, independent evaluation, production latency, or author certification.",
+      "Prefix normalization is approximate and not a full Portuguese stemmer or semantic embedding.",
+      "Both budgets have equal caps, not equal actual character consumption. Query timings are medians of 3 batches, index build measured once; common source-loading overhead excluded for all modes.",
+      "Guard refuses mixed audience, cursor, classification, source hash and normalization; original suite preserved, not repeated."
+    ],
+    "reserved_scored": false,
+    "production_activated": false,
+    "campaign_changed": false
+  },
+  "handoff": "docs/operations/ENGINE_6_INDEPENDENT_REVIEW_HANDOFF.md",
+  "next": "Expand independent development questions from CAP001–011, test established Portuguese stemming and general semantic retrieval alternatives without touching reserved questions, measure quality and resource cost, freeze candidate before external independent review. Always deliver continuity prompt."
+}
