@@ -1,0 +1,304 @@
+{
+  "schema": "eidoryn/qualification-execution-handoff/1.0",
+  "status": "HOLD_AWAITING_REAL_EVIDENCE",
+  "source_checkpoint": "b020cdad8a3e7e0fab26bae3b8bd0d074a4a919d",
+  "frozen": {
+    "implementation_commit": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+    "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+    "mode": "exact_mix",
+    "character_budget": 12000,
+    "record_limit": 10,
+    "cache_capacity": 512,
+    "review_tools_checkout": "b020cdad8a3e7e0fab26bae3b8bd0d074a4a919d"
+  },
+  "references": [
+    {
+      "path": "evidence/engine6/qualification-review-lock.json",
+      "blob_sha": "d2fe36b3b06ed22f3c2c6143cbfd0ad4ae31d331"
+    },
+    {
+      "path": "evidence/engine6/qualification-private-cli-ci.json",
+      "blob_sha": "667dc1613f12ee02b1f4f4d32d9b45aa05c8b42f"
+    },
+    {
+      "path": "evidence/engine6/qualification-author-review-progress-02.json",
+      "blob_sha": "f4410d914699e4d7934d31180486f5f5a5708a6e"
+    },
+    {
+      "path": "evidence/engine6/qualification-private-runner-pilot-ci.json",
+      "blob_sha": "30f483901838dac16af524dce0c3990ebaa5122f"
+    },
+    {
+      "path": "evidence/engine6/qualification-author-operational-readiness.json",
+      "blob_sha": "366725b475edd7aafc95b2e8f43d36ed3501e9bb"
+    },
+    {
+      "path": "docs/operations/ENGINE_6_EVALUATOR_DELIVERY.md",
+      "blob_sha": "25b06961a10c751ef01cd81f4e1a0178677f593f"
+    },
+    {
+      "path": "docs/operations/ENGINE_6_PRIVATE_CLI_VALIDATION.md",
+      "blob_sha": "c6fd847c2ca59e4ace3457bcb72d393a30aeabc6"
+    },
+    {
+      "path": "docs/operations/ENGINE_6_QUALIFICATION_INSTRUMENTS.md",
+      "blob_sha": "31d7ebbff83c0971289a8a520f00d55e12a37af5"
+    },
+    {
+      "path": "docs/operations/ENGINE_6_CYCLE_09.md",
+      "blob_sha": "d9de46bcc114c47e5fdfd2e47cd4f026c9e9edab"
+    },
+    {
+      "path": "scripts/engine6_private_review_runner.py",
+      "blob_sha": "25fdb87ee85282a541784db0dcdeea2887e79cc9"
+    },
+    {
+      "path": "scripts/engine6_aggregate_export.py",
+      "blob_sha": "350c3333773d2f9fb04e7e7886d492fde77bc3cd"
+    },
+    {
+      "path": "scripts/engine6_qualification_instruments.py",
+      "blob_sha": "881339c97b196851ae85e2417fd3c42d029d4623"
+    },
+    {
+      "path": "evidence/engine6/qualification-aggregate-empty.json",
+      "blob_sha": "c853067ed5b727c8e2b63d69def3ecb5d2141689"
+    },
+    {
+      "path": "src/eidoryn/engine6_operational.py",
+      "blob_sha": "7ee1d88edceab4e3d5e243526a2987ce7bd94bda"
+    },
+    {
+      "path": "config/ENGINE_6_CANDIDATE.json",
+      "blob_sha": "e2b2de9e9afc46fcc362f861561919c3ee11f693"
+    },
+    {
+      "path": "src/eidoryn/engine6_adaptive.py",
+      "blob_sha": "1827eb8958a86e0647025550fdc9577f040b6838"
+    }
+  ],
+  "preserved": {
+    "author_sample_approvals": 20,
+    "author_sample_population": 20,
+    "author_pending": 0,
+    "development_queries": 33,
+    "development_hits": 33,
+    "development_anchors": 36,
+    "development_covered": 36,
+    "original_tests": 369,
+    "semantic_tests": 82,
+    "instrument_tests": 13,
+    "runner_tests": 8,
+    "cli_tests": 12,
+    "total_distinct_tests": 484,
+    "replays": 9,
+    "rerun_in_this_cycle": false
+  },
+  "authorization": {
+    "evaluator": {
+      "status": "MISSING",
+      "options": [
+        {
+          "id": "E1",
+          "description": "Independent human reviewer with private POSIX local machine",
+          "recommended": true
+        },
+        {
+          "id": "E2",
+          "description": "Independent human reviewer with private isolated VM",
+          "recommended": false
+        },
+        {
+          "id": "E3",
+          "description": "Independent reviewer assisted by AI under reviewer custody; AI is not itself proof of independence",
+          "recommended": false
+        }
+      ]
+    },
+    "private_channel": {
+      "status": "MISSING",
+      "recommendation": "Evaluator-controlled local restricted directory; do not transmit private package or case labels to developer/public repo."
+    },
+    "operational_disposable_adapter": {
+      "status": "MISSING_SEPARATE_AUTHORIZATION",
+      "scope": "Read-only equivalent advisory adapter in isolated copy, no change frozen src or active motor, real existing authorized request/preparation only."
+    },
+    "blind_pairs": {
+      "status": "MISSING",
+      "scope": "Search existing authorized variants privately; no new prose under current instructions."
+    },
+    "recurrence_observation": {
+      "status": "MISSING",
+      "scope": "Comparable genuine historical or prospective cohorts under explicit authorization, no invented exposures."
+    }
+  },
+  "stages": [
+    {
+      "id": "Q1",
+      "owner": "author + reviewer",
+      "requires": [
+        "Distinct evaluator appointment",
+        "Private custody authorization",
+        "Conflict declaration"
+      ],
+      "deliverables": [
+        "Private acceptance and independence/custody attestation",
+        "Public nonidentifying digest only after approval"
+      ],
+      "state": "BLOCKED"
+    },
+    {
+      "id": "Q2",
+      "owner": "independent reviewer",
+      "requires": [
+        "Q1",
+        "Verified snapshot/cursor/audience projection",
+        "Representative stratified population and sealed private package"
+      ],
+      "deliverables": [
+        "All gold spans, negatives, ambiguity, multi-evidence and critical cases privately",
+        "Aggregate retrieval recall and evidence pertinence",
+        "Claim-level factual, identity, time and epistemic adjudications only where actual observed outputs support them"
+      ],
+      "state": "BLOCKED"
+    },
+    {
+      "id": "Q3",
+      "owner": "author + independent reviewer",
+      "requires": [
+        "Q1",
+        "Representative predeclared decision population"
+      ],
+      "deliverables": [
+        "Explicit author votes; retain 20/20 descriptive samples separately",
+        "Author agreement numerator/denominator and coverage"
+      ],
+      "state": "BLOCKED"
+    },
+    {
+      "id": "Q4",
+      "owner": "independent custodian + blind judges",
+      "requires": [
+        "Distinct already-existing baseline/candidate narrative versions of identical task/source",
+        "Comparable generation conditions and provenance",
+        "Hidden allocation and preregistered denominator"
+      ],
+      "deliverables": [
+        "Blind pair judgments and aggregate preference; ties retained"
+      ],
+      "state": "BLOCKED"
+    },
+    {
+      "id": "Q5",
+      "owner": "reviewer + engineer",
+      "requires": [
+        "Separate disposable adapter authorization",
+        "Real authorized request and persisted preparation",
+        "Identical output contract, baseline versions and workload"
+      ],
+      "deliverables": [
+        "Read-only authority comparison before/after",
+        "Paired cold/warm full costs and RSS; actual quality comparison"
+      ],
+      "state": "BLOCKED"
+    },
+    {
+      "id": "Q6",
+      "owner": "independent adjudicator",
+      "requires": [
+        "Frozen error taxonomy and baseline/current equal exposure cohorts",
+        "Comparable periods/tasks, actual incidents and baseline nonzero"
+      ],
+      "deliverables": [
+        "Deduplicated longitudinal error count and reduction"
+      ],
+      "state": "BLOCKED"
+    },
+    {
+      "id": "Q7",
+      "owner": "independent reviewer + author",
+      "requires": [
+        "All ten official metrics evidence",
+        "Incident counters, complete population coverage, signed/verified review",
+        "Separate explicit activation authorization if eligible"
+      ],
+      "deliverables": [
+        "Approved aggregate screening plus human release review; separate migration and rollback proposal"
+      ],
+      "state": "BLOCKED"
+    }
+  ],
+  "metrics": {
+    "critical_integrity": {
+      "target": 1,
+      "status": "MISSING"
+    },
+    "fact_accuracy": {
+      "target": 0.99,
+      "status": "MISSING"
+    },
+    "identity_accuracy": {
+      "target": 0.99,
+      "status": "MISSING"
+    },
+    "time_accuracy": {
+      "target": 0.99,
+      "status": "MISSING"
+    },
+    "retrieval_recall": {
+      "target": 0.95,
+      "status": "MISSING"
+    },
+    "evidence_accuracy": {
+      "target": 0.98,
+      "status": "MISSING"
+    },
+    "author_agreement": {
+      "target": 0.9,
+      "status": "MISSING"
+    },
+    "blind_preference": {
+      "target": 0.65,
+      "status": "MISSING"
+    },
+    "recurrence_reduction": {
+      "target": 0.8,
+      "status": "MISSING"
+    },
+    "latency_reduction": {
+      "target": 0.25,
+      "status": "MISSING"
+    }
+  },
+  "critical_regressions": null,
+  "unauthorized_promotions": null,
+  "operational_check": {
+    "tree_complete": true,
+    "missing_next_paths": [
+      "campaign/requests/cap034.json",
+      "campaign/preparations/cap034.json"
+    ],
+    "config_retrieval": "concept",
+    "review_view_integrated": false,
+    "pilot_warm_reduction": 0.19896005435225594,
+    "pilot_cold_increase": 2.7391137154007144,
+    "pilot_qualification": false,
+    "new_measurement": false
+  },
+  "limitations": [
+    "This is a dispatch and acceptance plan, not appointment, private environment provision, new benchmark, or substantive evaluation.",
+    "Exact Mix returns evidence, not narrative or independent claim answers. Retrieval hits alone cannot score facts, identities, temporal claims or narrative preference. Need actual comparable outputs and judgments; if absent remain MISSING.",
+    "Current candidate configuration still uses concept and the existing operational adapter has no Exact Mix switch. No authorized CAP034 request/preparation in inspected tree; no fabrication. Historical metadata only, reserved questions not accessed.",
+    "No confirmed comparable narrative pairs, longitudinal cohorts, or operational baseline. No new stories or synthetic tests this cycle.",
+    "Private runner assumes trusted POSIX environment; no guarantee of network isolation, authenticity, or statistical representativeness. No independent verification or author approval inferred."
+  ],
+  "effects": {
+    "reserved_accessed": false,
+    "narrative_generated": false,
+    "policy_changed": false,
+    "canon_promoted": false,
+    "production_activated": false,
+    "embedding": "MISSING_NOT_EXECUTED"
+  },
+  "next": "Obtain actual author designation of distinct evaluator and private channel, plus separate disposable comparison scope if authorized. Without new external evidence, retain HOLD; do not create further no-op checkpoints."
+}
