@@ -1,0 +1,29 @@
+name: Engine 6 | internal shadow bridge trial
+on:
+  push:
+    branches: ['audit/engine6-semantic-20261127']
+    paths: ['scripts/engine7_shadow_bridge.py','scripts/engine7_shadow_bridge_drill.py','.github/workflows/engine7-shadow-bridge.yml']
+permissions:
+  contents: read
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONPATH: src:scripts
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Protected diff
+        run: |
+          git diff --exit-code ec8fd8176d2dba653f548a40268725b66b2bd8c3 HEAD -- . ':!scripts/engine7_shadow_bridge.py' ':!scripts/engine7_shadow_bridge_drill.py' ':!docs/operations/ENGINE_7_INTERNAL_SHADOW_BRIDGE.md' ':!.github/workflows/engine7-shadow-bridge.yml'
+          git diff --exit-code 4fe04eb69d0c84bf0d8016f94589374c753e0ee9 HEAD -- src config campaign tests_v5
+      - name: Historical authorized preparation shadow and rollback
+        run: python -B scripts/engine7_shadow_bridge_drill.py --root . --target "$RUNNER_TEMP/eidoryn-internal-bridge"
+      - name: Primary read-only verification
+        run: |
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
