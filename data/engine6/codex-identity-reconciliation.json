@@ -1,0 +1,39 @@
+{
+  "schema": "eidoryn/codex-identity-reconciliation/1.0",
+  "classification": "OPERATOR_REVIEW_LOOKUP_ONLY",
+  "reconciliations": [
+    {
+      "name": "Malvi Copa",
+      "canonical_id": "npc_malvi_copa",
+      "alias": "npc_malvi",
+      "checkpoint_index": 1,
+      "dossier_index": 7,
+      "quote": "— Responde bastante. Sou Malvi Copa. Aquele é o Soren.",
+      "checkpoint_sha256": "711c726a7c82cbd604a1de83b664eee32881f93e8da33bdb04da1f9e39b84779",
+      "dossier_sha256": "de5e4faecdcba03a8ab8c72760e33b75bf29ecae8fe7190af653c3c086cf93ba",
+      "prose_sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63"
+    },
+    {
+      "name": "Soren",
+      "canonical_id": "npc_soren_orvald",
+      "alias": "npc_soren",
+      "checkpoint_index": 2,
+      "dossier_index": 8,
+      "quote": "— Responde bastante. Sou Malvi Copa. Aquele é o Soren.",
+      "checkpoint_sha256": "711c726a7c82cbd604a1de83b664eee32881f93e8da33bdb04da1f9e39b84779",
+      "dossier_sha256": "de5e4faecdcba03a8ab8c72760e33b75bf29ecae8fe7190af653c3c086cf93ba",
+      "prose_sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63"
+    },
+    {
+      "name": "Brena Salo",
+      "canonical_id": "npc_brena_salo",
+      "alias": "npc_brena",
+      "checkpoint_index": 3,
+      "dossier_index": 1,
+      "quote": "— Brena Salo. Cuido da hospedaria com meu irmão.",
+      "checkpoint_sha256": "711c726a7c82cbd604a1de83b664eee32881f93e8da33bdb04da1f9e39b84779",
+      "dossier_sha256": "de5e4faecdcba03a8ab8c72760e33b75bf29ecae8fe7190af653c3c086cf93ba",
+      "prose_sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63"
+    }
+  ]
+}

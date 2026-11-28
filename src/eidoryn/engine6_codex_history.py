@@ -50,9 +50,35 @@ def enrich(root,h,idx,c):
         for f,claims in p["fields"].items():p["fields"][f]=list({digest(v):v for v in claims}.values())
         p["unknown_fields"]=[f for f in FIELDS if not p["fields"][f]]
         validate_profile(p)
+    reconcile(root,h,c,docs["cap001"][1])
     c.update(literary_coverage=coverage,literal_mentions=occurrences,curated_extractions=len(seen),
              held_extractions=len(data["held"]),unresolved_anonymous_candidates=[{"chapter":"cap003","label":"jovem elyriana na Casa das Letras","identity":"UNESTABLISHED","merge_forbidden":True}])
     return c
+
+IDENTITIES="data/engine6/codex-identity-reconciliation.json"
+
+def reconcile(root,h,c,prose):
+    registry=g.obj(root,IDENTITIES)
+    cp=g.json_ref(root,h["canonical"]["state"])
+    dossier=g.json_ref(root,h["sources"]["social_dossiers"])
+    resolved={}
+    for x in registry["reconciliations"]:
+        a=cp["player_relationships"][x["checkpoint_index"]]
+        b=dossier["npcs"][x["dossier_index"]]
+        require(x["checkpoint_sha256"]==h["canonical"]["state"]["sha256"] and x["dossier_sha256"]==h["sources"]["social_dossiers"]["sha256"] and x["prose_sha256"]==h["canonical"]["confirmed_prose"]["sha256"],"Identity source pin mismatch")
+        require(a["name"]==b["name"]==x["name"] and a["npc_id"]==x["canonical_id"] and b["id"]==x["alias"],"Identity evidence mismatch")
+        require(a["known_to_pc"] is True and b["source"]["class"]=="canon" and "capitulo_cap001.md / rev001" in b["source"]["source"] and prose.count(x["quote"])==1,"Identity not supported by common source")
+        p=c["characters"][norm(x["name"])]
+        # If new evidence introduces another identifier, retain conflict rather than override.
+        if set(p["identifiers"])!={x["canonical_id"],x["alias"]} or any(i in c["identity_collisions"] for i in p["identifiers"]):continue
+        p["identity_status"]="RECONCILED_CODEX_ALIAS_OPERATOR_REVIEW"
+        p["canonical_lookup_id"]=x["canonical_id"]
+        p["legacy_alias_ids"]=[x["alias"]]
+        resolved[norm(x["name"])]=deepcopy(x)
+    c["identity_reconciliations"]=resolved
+    # Alias resolution is for lookup only; no old IDs or relationships are rewritten.
+    return resolved
+
 
 def transition(before,after):
     require(before["head_sha256"]!=after["head_sha256"] or before==after,"Same HEAD changed Codex")

@@ -24,3 +24,15 @@ class HistoricalCodexTests(unittest.TestCase):
         with self.assertRaises(RuleError):transition(self.c,b)
     def test_original_checkout_not_writer(self):
         with self.assertRaises(RuleError):process_checked(ROOT)
+
+    def test_three_identity_aliases_source_bound(self):
+        self.assertEqual(set(self.c["identity_reconciliations"]),{"malvi copa","soren","brena salo"})
+        for k,v in self.c["identity_reconciliations"].items():
+            p=self.c["characters"][k]
+            self.assertEqual(p["canonical_lookup_id"],v["canonical_id"])
+            self.assertIn(v["alias"],p["identifiers"])
+    def test_individual_knowledge_current_source(self):
+        p=self.c["characters"]["elion"]
+        refs=[x for x in p["fields"]["knowledge"] if x["source"]["path"].endswith("CAP033_CONTINUIDADE.json") and x["pointer"].startswith("/runtime_state/knowledge/player/")]
+        self.assertEqual(len(refs),153)
+        self.assertTrue(all(x["value"]["knower"]=="player" for x in refs))

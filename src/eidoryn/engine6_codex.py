@@ -160,6 +160,16 @@ def from_campaign(root):
             for k,f in (("location","location_agenda"),("protagonist_state","physical_emotional")):
                 if k in s["last_scene"]:c.add_field(hero_group,f,path,["last_scene",k],cls)
         rt=s.get("runtime_state",{});leg=rt.get("legendary",{})
+        # The runtime explicitly reserves actor 'player' for the protagonist.
+        # Preserve all typed individual records at each historical snapshot.
+        for fid in sorted(rt.get("knowledge",{}).get("player",{})):
+            row=rt["knowledge"]["player"][fid]
+            require(row["knower"]=="player" and row["fact"]==fid,"Player knowledge identity mismatch")
+            c.add_field(hero_group,"knowledge",path,["runtime_state","knowledge","player",fid],cls)
+        for key in ("wearing","carrying","new_owned_items","removed_items","third_party_documents","pending_location"):
+            delta=s.get("inventory_and_economy",{}).get("current_delta",{})
+            if key in delta:c.records("inventory",path,["inventory_and_economy","current_delta",key],cls)
+
         for key,profile in sorted(leg.get("profiles",{}).items()):
             p=c.person(profile["name"],path,["runtime_state","legendary","profiles",key],cls,False)
             c.add_field(p,"name",path,["runtime_state","legendary","profiles",key,"name"],cls)
@@ -218,7 +228,8 @@ def summary(root):
             "collections":{k:len(v) for k,v in c["collections"].items()},"source_count":c["source_count"],
             "historical_snapshots":c["historical_snapshots"],"drafts_without_structured_snapshot":c["drafts_without_structured_snapshot"],
             "prose_chapters_read":len(c["literary_coverage"]),"literal_mentions":sum(x["mentions"] for x in c["literary_coverage"]),
-            "curated_extractions":c["curated_extractions"],"held_extractions":c["held_extractions"],"semantic_extraction_complete":False,
+            "curated_extractions":c["curated_extractions"],"held_extractions":c["held_extractions"],
+            "reconciled_identity_groups":len(c["identity_reconciliations"]),"semantic_extraction_complete":False,
             "campaign_changed":False,"semantic_review_required":True}
 
 if __name__=="__main__":
