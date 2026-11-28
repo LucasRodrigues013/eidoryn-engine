@@ -1,0 +1,1000 @@
+{
+  "schema": "eidoryn/convergence7-curation-batch/1.0",
+  "id": "historical-lot-004",
+  "basis_checkpoint": "eca04fc70e13c1931cfef9fbefd862065a2ebb1d",
+  "basis_head": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "classification": "OPERATOR_REVIEW_NOT_INDEPENDENT",
+  "sources": [
+    {
+      "chapter": "cap009",
+      "path": "campaign/drafts/CAP009_RASCUNHO.md",
+      "sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "git_blob_sha": "1c4b6666a515e3cefaf4d06101432f501943c683"
+    },
+    {
+      "chapter": "cap010",
+      "path": "campaign/drafts/CAP010_RASCUNHO.md",
+      "sha256": "2699445c14bb4bd4d2688c304987fe55d4619958a8a322dac0f15a545bc55dd5",
+      "git_blob_sha": "981e774cadf9491859f4093996a603c9c9bb9517"
+    },
+    {
+      "chapter": "cap011",
+      "path": "campaign/drafts/CAP011_RASCUNHO.md",
+      "sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "git_blob_sha": "7f3dff8e3e0e5343b975f849f57e65dcec08c2ac"
+    }
+  ],
+  "old_annotations": 240,
+  "added": 46,
+  "held": [
+    {
+      "chapter": "cap009",
+      "person": "Borun",
+      "field": "relationships",
+      "quote": "Minha filha estuda essas coisas.",
+      "status": "AMBIGUOUS",
+      "reason": "nome e identidade da filha não estabelecidos",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "span": [
+        1211,
+        1243
+      ]
+    },
+    {
+      "chapter": "cap009",
+      "person": "Borun",
+      "field": "relationships",
+      "quote": "— Essa era a parte que minha esposa cantava!",
+      "status": "UNESTABLISHED_IN_SPAN",
+      "reason": "não estabelece situação atual da esposa",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "span": [
+        2565,
+        2609
+      ]
+    },
+    {
+      "chapter": "cap009",
+      "person": null,
+      "field": null,
+      "quote": "Mas não beba só porque a água parece limpa.",
+      "status": "UNESTABLISHED_IN_SPAN",
+      "reason": "potabilidade não demonstrada",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "span": [
+        1754,
+        1797
+      ]
+    },
+    {
+      "chapter": "cap010",
+      "person": "Serah",
+      "field": "inventory_resources",
+      "quote": "— Ele trabalha para mim, não o contrário! — protestou Serah.",
+      "status": "AMBIGUOUS",
+      "reason": "não prova propriedade de Taro",
+      "source_sha256": "2699445c14bb4bd4d2688c304987fe55d4619958a8a322dac0f15a545bc55dd5",
+      "span": [
+        1049,
+        1109
+      ]
+    },
+    {
+      "chapter": "cap010",
+      "person": "Elion",
+      "field": "ambitions",
+      "quote": "— Minha carreira de aventureiro.",
+      "status": "AMBIGUOUS",
+      "reason": "declaração bem-humorada; não prova profissão estabelecida",
+      "source_sha256": "2699445c14bb4bd4d2688c304987fe55d4619958a8a322dac0f15a545bc55dd5",
+      "span": [
+        467,
+        499
+      ]
+    },
+    {
+      "chapter": "cap011",
+      "person": "Cael",
+      "field": "age_years",
+      "quote": "um jovem de cabelos ruivos",
+      "status": "UNESTABLISHED_IN_SPAN",
+      "reason": "idade exata não informada",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "span": [
+        313,
+        339
+      ]
+    },
+    {
+      "chapter": "cap011",
+      "person": "Liora",
+      "field": "physical_emotional",
+      "quote": "Ela assentiu.",
+      "status": "UNESTABLISHED_IN_SPAN",
+      "reason": "resposta sobre sensibilidade do pé; não diagnóstico ou recuperação",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "span": [
+        2944,
+        2957
+      ]
+    },
+    {
+      "chapter": "cap011",
+      "person": null,
+      "field": null,
+      "quote": "Alguém tirou a madeira que fechava a passagem.",
+      "status": "AMBIGUOUS",
+      "reason": "testemunho sem autor, motivo ou confirmação independente",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "span": [
+        4159,
+        4205
+      ]
+    },
+    {
+      "chapter": "cap011",
+      "person": "Elion",
+      "field": "inventory_resources",
+      "quote": "Depois, fora da visão dos dois, criou uma pequena alavanca metálica adequada ao peso que precisava deslocar.",
+      "status": "UNESTABLISHED_IN_SPAN",
+      "reason": "não estabelece destino posterior da alavanca nem conhecimento do poder pelos viajantes",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "span": [
+        3330,
+        3438
+      ]
+    },
+    {
+      "chapter": "cap011",
+      "person": "Elion",
+      "field": "inventory_resources",
+      "quote": "Com a ajuda do jovem, estabilizou a estrutura junto a uma árvore firme.",
+      "status": "UNESTABLISHED_IN_SPAN",
+      "reason": "não estabelece recolhimento posterior da corda",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "span": [
+        3258,
+        3329
+      ]
+    }
+  ],
+  "scope": "CAP009–011, revisão dirigida, sem promoção canônica; identidades anônimas preservadas; testemunhos atribuídos, intenção e custódia posterior não inferidas.",
+  "unknown_investigation": {
+    "baseline_unknown": 918,
+    "classification": "RECOVERABLE_CANDIDATES vs AMBIGUOUS vs UNESTABLISHED_IN_SPAN vs NOT_REVIEWED",
+    "recoverable_candidates": "review; ganho real de slots depende da projeção nativa",
+    "ambiguous_passages": 4,
+    "unestablished_passages": 6,
+    "unreviewed": "todos os demais slots sem revisão individual; sem contagem de ausência global"
+  },
+  "review": [
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "environment",
+      "person": null,
+      "field": null,
+      "quote": "Sob as raízes de uma árvore, uma nascente alimentava um riacho estreito.",
+      "value": "nascente sob raízes alimentava riacho estreito naquele local",
+      "span": [
+        164,
+        236
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "environment",
+      "person": null,
+      "field": null,
+      "quote": "Tinha o tamanho de um cão pequeno, duas depressões onde Elion esperaria encontrar olhos e um corpo que mudava de forma a cada movimento.",
+      "value": "aparência observada; depressões não identificadas como olhos confirmados",
+      "span": [
+        428,
+        564
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "knowledge",
+      "person": "Borun",
+      "field": "knowledge",
+      "quote": "— Está se alimentando. Não sei explicar como a vida começa dentro da lama.",
+      "value": "atribuiu a atividade à alimentação e declarou desconhecer a origem da vida na lama",
+      "span": [
+        1136,
+        1210
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "knowledge",
+      "person": "Borun",
+      "field": "knowledge",
+      "quote": "— Os que vivem neste trecho, sim — respondeu Borun. — Quando a corrente cresce demais, costumam aparecer mais para baixo. Minha filha diz que ajudam a manter o riacho limpo. Mas não beba só porque a água parece limpa.",
+      "value": "relato localizado de deslocamento com corrente alta; limpeza atribuída à filha; advertência contra presumir potabilidade",
+      "span": [
+        1580,
+        1797
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "characters",
+      "person": "Borun",
+      "field": "competencies",
+      "quote": "Sobre os joelhos, consertava uma alça rompida.",
+      "value": "reparava alça de cesta",
+      "span": [
+        992,
+        1038
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "characters",
+      "person": "Borun",
+      "field": "history",
+      "quote": "Borun contou que aprendera a fabricar cestos com o pai, que sua filha trabalhava com plantas e águas e que seu neto estava convencido de que se tornaria capitão de um navio, embora nunca tivesse visto o mar.",
+      "value": "relatou aprendizagem com o pai, trabalho da filha e aspiração do neto; familiares sem nome",
+      "span": [
+        2685,
+        2892
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "relationships",
+      "person": "Borun",
+      "field": "relationships",
+      "quote": "— Essa era a parte que minha esposa cantava!",
+      "value": "referiu esposa associada à melodia; situação atual desconhecida",
+      "span": [
+        2565,
+        2609
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "relationships",
+      "person": "Borun",
+      "field": "relationships",
+      "quote": "— Borun. E não jogue comida nele. Meu neto tentou dar pão a um desses.",
+      "value": "relatou tentativa do neto de alimentar criatura; neto anônimo",
+      "span": [
+        1325,
+        1395
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "relationships",
+      "person": "Borun",
+      "field": "relationships",
+      "quote": "O dhorin não insistiu. Puxou a alça da cesta para testar o reparo e ofereceu ao viajante um pedaço de queijo, que Elion aceitou.",
+      "value": "não pressionou sobre origem e ofereceu queijo a Elion",
+      "span": [
+        2002,
+        2130
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "inventory",
+      "person": "Elion",
+      "field": "inventory_resources",
+      "quote": "Em retribuição, dividiu um pouco do alimento que trazia consigo, retirado discretamente da mochila.",
+      "value": "compartilhou parte do alimento da mochila; quantidade não estabelecida",
+      "span": [
+        2131,
+        2230
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "characters",
+      "person": "Elion",
+      "field": "competencies",
+      "quote": "Elion devolveu a frase, acrescentando uma segunda voz com um assobio mais grave.",
+      "value": "reproduziu frase musical com segunda voz mais grave",
+      "span": [
+        2431,
+        2511
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "characters",
+      "person": "Elion",
+      "field": "goals",
+      "quote": "Quero ver cidades, florestas, montanhas... talvez o mar. Quero ouvir as músicas de cada lugar.",
+      "value": "expressou vontade de explorar e ouvir músicas locais; não itinerário concluído",
+      "span": [
+        2266,
+        2360
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "characters",
+      "person": "Elion",
+      "field": "competencies",
+      "quote": "Elion permaneceu junto à nascente, desenhando a curva do riacho e as pedras que marcavam a trilha.",
+      "value": "desenhou referências locais da trilha",
+      "span": [
+        3248,
+        3346
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "knowledge",
+      "person": "Elion",
+      "field": "knowledge",
+      "quote": "Reconheceu, com esforço, o nome de Cevada Alta. A outra inscrição escapou-lhe.",
+      "value": "reconheceu um topônimo escrito; outra inscrição não compreendida",
+      "span": [
+        3427,
+        3505
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "events",
+      "person": "Serah",
+      "field": "location_agenda",
+      "quote": "— A passagem de baixo está alagada — dizia ela. — Avise sua mãe para não mandar os animais por lá.",
+      "value": "avisou rapaz anônimo sobre alagamento e pediu transmissão do aviso à mãe",
+      "span": [
+        3617,
+        3715
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "routes",
+      "person": "Serah",
+      "field": "knowledge",
+      "quote": "— É a continuação da trilha para a região dos canais. Não confunda com a estrada de Três Moinhos. Posso indicar o ponto de encontro das duas, mas ainda preciso verificar o trecho alagado.",
+      "value": "distinguiu trilha dos canais da estrada de Três Moinhos; inspeção do trecho alagado pendente",
+      "span": [
+        4129,
+        4316
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap009",
+      "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+      "category": "relationships",
+      "person": "Serah",
+      "field": "relationships",
+      "quote": "Borun mora por aqui. Se quiser entender melhor aquelas criaturas, a filha dele costuma estudar as águas.",
+      "value": "indicou Borun e a filha anônima como contatos locais; não estabelece intimidade",
+      "span": [
+        3935,
+        4039
+      ],
+      "scene": [
+        "## Capítulo 9 — O coração de lama",
+        "*22 de Brotar de 843 · 11h06 · Bosque da nascente, arredores de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap010",
+      "source_sha256": "2699445c14bb4bd4d2688c304987fe55d4619958a8a322dac0f15a545bc55dd5",
+      "category": "routes",
+      "person": "Serah",
+      "field": "knowledge",
+      "quote": "— Pastagens, bosques, um antigo caminho de vigia. Se subir pela trilha das pedras brancas, conseguirá ver boa parte do vale.",
+      "value": "descreveu paisagem e acesso a vista do vale pela trilha das pedras brancas",
+      "span": [
+        280,
+        404
+      ],
+      "scene": [
+        "## Capítulo 10 — O vale além dos campos",
+        "*22 de Brotar de 843 · 13h26 · Trilha das colinas, Cevada Alta, Valemir · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap010",
+      "source_sha256": "2699445c14bb4bd4d2688c304987fe55d4619958a8a322dac0f15a545bc55dd5",
+      "category": "knowledge",
+      "person": "Serah",
+      "field": "knowledge",
+      "quote": "Não desça pelas encostas de terra solta. As chuvas deixaram o terreno instável.",
+      "value": "advertiu Elion sobre instabilidade das encostas após chuvas",
+      "span": [
+        887,
+        966
+      ],
+      "scene": [
+        "## Capítulo 10 — O vale além dos campos",
+        "*22 de Brotar de 843 · 13h26 · Trilha das colinas, Cevada Alta, Valemir · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap010",
+      "source_sha256": "2699445c14bb4bd4d2688c304987fe55d4619958a8a322dac0f15a545bc55dd5",
+      "category": "routes",
+      "person": null,
+      "field": null,
+      "quote": "— Siga por ali. A passagem é pública. Depois das pedras brancas, encontrará uma velha torre de vigia.",
+      "value": "indicação de Serah sobre passagem pública e torre; não autoriza toda rota a carroças",
+      "span": [
+        785,
+        886
+      ],
+      "scene": [
+        "## Capítulo 10 — O vale além dos campos",
+        "*22 de Brotar de 843 · 13h26 · Trilha das colinas, Cevada Alta, Valemir · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap010",
+      "source_sha256": "2699445c14bb4bd4d2688c304987fe55d4619958a8a322dac0f15a545bc55dd5",
+      "category": "relationships",
+      "person": "Serah",
+      "field": "relationships",
+      "quote": "— Ele trabalha para mim, não o contrário! — protestou Serah.",
+      "value": "afirmou em tom de protesto que Taro trabalha para ela; não prova propriedade",
+      "span": [
+        1049,
+        1109
+      ],
+      "scene": [
+        "## Capítulo 10 — O vale além dos campos",
+        "*22 de Brotar de 843 · 13h26 · Trilha das colinas, Cevada Alta, Valemir · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap010",
+      "source_sha256": "2699445c14bb4bd4d2688c304987fe55d4619958a8a322dac0f15a545bc55dd5",
+      "category": "environment",
+      "person": null,
+      "field": null,
+      "quote": "Conforme ganhou altitude, as árvores tornaram-se menores, retorcidas pela força dos ventos.",
+      "value": "árvores menores e retorcidas na subida exposta aos ventos",
+      "span": [
+        1234,
+        1325
+      ],
+      "scene": [
+        "## Capítulo 10 — O vale além dos campos",
+        "*22 de Brotar de 843 · 13h26 · Trilha das colinas, Cevada Alta, Valemir · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap010",
+      "source_sha256": "2699445c14bb4bd4d2688c304987fe55d4619958a8a322dac0f15a545bc55dd5",
+      "category": "environment",
+      "person": null,
+      "field": null,
+      "quote": "A certa altura, dezenas de andorinhas passaram abaixo dele, mergulhando em direção ao vale.",
+      "value": "observou dezenas de andorinhas em direção ao vale; espécie específica não identificada",
+      "span": [
+        1327,
+        1418
+      ],
+      "scene": [
+        "## Capítulo 10 — O vale além dos campos",
+        "*22 de Brotar de 843 · 13h26 · Trilha das colinas, Cevada Alta, Valemir · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap010",
+      "source_sha256": "2699445c14bb4bd4d2688c304987fe55d4619958a8a322dac0f15a545bc55dd5",
+      "category": "points",
+      "person": null,
+      "field": null,
+      "quote": "Parte de suas paredes havia desabado, e raízes grossas atravessavam as antigas pedras. O lugar dominava uma passagem estreita entre duas elevações.",
+      "value": "torre parcialmente desabada com raízes entre pedras, sobre passagem estreita",
+      "span": [
+        2104,
+        2251
+      ],
+      "scene": [
+        "## Capítulo 10 — O vale além dos campos",
+        "*22 de Brotar de 843 · 13h26 · Trilha das colinas, Cevada Alta, Valemir · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap010",
+      "source_sha256": "2699445c14bb4bd4d2688c304987fe55d4619958a8a322dac0f15a545bc55dd5",
+      "category": "events",
+      "person": "Elion",
+      "field": "history",
+      "quote": "O sorriso desapareceu de seu rosto.\n\nGuardou o mapa e correu.",
+      "value": "mudou de exploração para resposta ao pedido de socorro",
+      "span": [
+        2368,
+        2429
+      ],
+      "scene": [
+        "## Capítulo 10 — O vale além dos campos",
+        "*22 de Brotar de 843 · 13h26 · Trilha das colinas, Cevada Alta, Valemir · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "environment",
+      "person": null,
+      "field": null,
+      "quote": "Havia sangue na perna da mula, marcas recentes de deslizamento e pouco espaço para os animais e os viajantes se afastarem uns dos outros.",
+      "value": "observação de ferimento, marcas de deslizamento e espaço limitado; não estabelece autoria do acidente",
+      "span": [
+        642,
+        779
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "inventory",
+      "person": "Elion",
+      "field": "inventory_resources",
+      "quote": "Concebeu um escudo resistente, de aço leve e empunhadura firme, e um bastão de combate reforçado. Os dois objetos materializaram-se imediatamente em suas mãos.",
+      "value": "criou escudo de aço leve e bastão reforçado; custódia naquele instante, destino posterior não demonstrado",
+      "span": [
+        1042,
+        1201
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "characters",
+      "person": "Elion",
+      "field": "competencies",
+      "quote": "Elion girou, mantendo-se entre os animais e os viajantes.",
+      "value": "posicionou-se defensivamente entre lobos e viajantes",
+      "span": [
+        1702,
+        1759
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "characters",
+      "person": "Cael",
+      "field": "competencies",
+      "quote": "O jovem recuperou a posição e ergueu a lança ao lado dele.",
+      "value": "reorganizou-se e apoiou Elion com a lança durante defesa",
+      "span": [
+        1900,
+        1958
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "events",
+      "person": null,
+      "field": null,
+      "quote": "O maior permaneceu imóvel até que Elion avançasse mais um passo. Finalmente, desapareceu entre as pedras, seguindo os demais.\n\nElion não os perseguiu.",
+      "value": "três lobos recuaram; Elion não os perseguiu; não há morte narrada",
+      "span": [
+        2157,
+        2307
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "characters",
+      "person": "Elion",
+      "field": "personality",
+      "quote": "Elion não os perseguiu.",
+      "value": "conduta naquele encontro: cessou perseguição após recuo; não traço universal",
+      "span": [
+        2284,
+        2307
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "characters",
+      "person": "Liora",
+      "field": "physical_emotional",
+      "quote": "A mulher estava consciente, mas sua perna direita permanecia presa sob parte da estrutura da carroça.",
+      "value": "consciente e perna direita presa antes do resgate",
+      "span": [
+        2624,
+        2725
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "characters",
+      "person": "Cael",
+      "field": "physical_emotional",
+      "quote": "— Eu consigo! Ela não!",
+      "value": "declarou conseguir andar e que a mulher não conseguia naquele momento",
+      "span": [
+        1430,
+        1452
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "characters",
+      "person": "Elion",
+      "field": "competencies",
+      "quote": "Ele examinou a madeira e percebeu que tentar erguê-la diretamente poderia fazer o restante da carroça deslizar pela encosta.",
+      "value": "avaliou risco de deslocamento da carroça antes de elevar",
+      "span": [
+        2959,
+        3083
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "inventory",
+      "person": "Elion",
+      "field": "inventory_resources",
+      "quote": "Elion recuperou da mochila a corda que já possuía.",
+      "value": "retirou corda preexistente da mochila; não criada naquele momento",
+      "span": [
+        3207,
+        3257
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "events",
+      "person": "Cael",
+      "field": "history",
+      "quote": "Com a ajuda do jovem, estabilizou a estrutura junto a uma árvore firme.",
+      "value": "ajudou a estabilizar carroça com Elion antes de elevar",
+      "span": [
+        3258,
+        3329
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "events",
+      "person": null,
+      "field": null,
+      "quote": "Voltou, encaixou a ferramenta e começou a erguer a madeira.",
+      "value": "Elion aplicou alavanca para elevar madeira; sem prova de transferência",
+      "span": [
+        3440,
+        3499
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "relationships",
+      "person": "Liora",
+      "field": "relationships",
+      "quote": "— Obrigada... De verdade.",
+      "value": "agradeceu após retirada de sob a carroça; não implica vínculo duradouro",
+      "span": [
+        3683,
+        3708
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "characters",
+      "person": "Elion",
+      "field": "competencies",
+      "quote": "Elion improvisou uma proteção para manter a perna estável e verificou a mula.",
+      "value": "improvisou estabilização da perna e verificou animal; sem diagnóstico formal",
+      "span": [
+        3754,
+        3831
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "environment",
+      "person": null,
+      "field": null,
+      "quote": "O animal estava assustado e ferido, mas ainda respirava.",
+      "value": "mula ainda viva, assustada e ferida após resgate de Liora",
+      "span": [
+        3832,
+        3888
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "relationships",
+      "person": "Cael",
+      "field": "relationships",
+      "quote": "— Meu pai vai me matar.",
+      "value": "referiu pai anônimo e expressou temor de reação; não ameaça literal confirmada",
+      "span": [
+        3923,
+        3946
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "knowledge",
+      "person": "Cael",
+      "field": "knowledge",
+      "quote": "— Não era para acontecer isso! Nós fazemos esse caminho desde pequenos!",
+      "value": "afirmou familiaridade com o caminho desde a infância; não prova condições seguras",
+      "span": [
+        4011,
+        4082
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "knowledge",
+      "person": "Liora",
+      "field": "knowledge",
+      "quote": "— A barreira estava aberta, Cael. Alguém tirou a madeira que fechava a passagem.",
+      "value": "relatou barreira aberta e atribuiu retirada a pessoa não identificada; autoria e intenção não verificadas",
+      "span": [
+        4125,
+        4205
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "knowledge",
+      "person": "Liora",
+      "field": "knowledge",
+      "quote": "— A que colocaram depois das chuvas. O caminho principal estava interditado para carroças. Quando chegamos, a madeira não estava mais lá. Achamos que tinham liberado.",
+      "value": "testemunho de interdição após chuvas, ausência de madeira e interpretação dos viajantes; liberação oficial não comprovada",
+      "span": [
+        4248,
+        4414
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "knowledge",
+      "person": "Cael",
+      "field": "knowledge",
+      "quote": "— A roda afundou. O chão inteiro cedeu.",
+      "value": "relatou afundamento da roda e cedimento do solo",
+      "span": [
+        4446,
+        4485
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap011",
+      "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+      "category": "events",
+      "person": "Elion",
+      "field": "knowledge",
+      "quote": "Elion voltou os olhos para a trilha. Lembrou-se das advertências de Serah.\n\nAquilo não parecia mais um simples encontro com animais selvagens.",
+      "value": "associou testemunhos à advertência de Serah e suspeitou de circunstâncias adicionais; não conclusão causal",
+      "span": [
+        4487,
+        4629
+      ],
+      "scene": [
+        "## Capítulo 11 — Presas entre as pedras",
+        "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    }
+  ]
+}
