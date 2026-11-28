@@ -1,0 +1,33 @@
+name: Engine 6 | Convergence 7 historical lot 004
+on:
+  push:
+    branches: ['audit/engine6-convergence-7']
+    paths: ['scripts/engine6_convergence7_lot004.py','.github/workflows/engine6-convergence7-lot004.yml']
+permissions:
+  contents: read
+jobs:
+  lot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      PYTHONPATH: src:scripts
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Protected diff
+        run: |
+          git diff --exit-code eca04fc70e13c1931cfef9fbefd862065a2ebb1d HEAD -- campaign checkpoints snapshots config src tests_v5 scripts/engine7_shadow_bridge.py
+          git diff --exit-code eca04fc70e13c1931cfef9fbefd862065a2ebb1d HEAD -- data ':!data/engine6/codex-literary-extraction.json'
+      - name: Native Codex regressions
+        run: |
+          python -B -m unittest discover -s tests_v5 -p 'test_engine6_codex*.py' -v
+          python -B scripts/test_engine6_convergence7.py -v
+      - name: Real source coverage, conflict and preservation comparison
+        run: python -B scripts/engine6_convergence7_lot004.py
+      - name: Read-only verification
+        run: |
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
