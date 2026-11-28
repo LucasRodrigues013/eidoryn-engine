@@ -1,0 +1,679 @@
+{
+  "schema": "eidoryn/convergence7-cycle/1.0",
+  "cycle": 5,
+  "engine_name": "EIDORYN Engine 6",
+  "status": "HISTORICAL_LOT_004_PASS_SHADOW_ONLY",
+  "class7": "HOLD",
+  "source_checkpoint": "eca04fc70e13c1931cfef9fbefd862065a2ebb1d",
+  "tested_commit": "10219a9d9f2fcf97b6ac41c3d00f12f0e68b0177",
+  "branch": "audit/engine6-convergence-7",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "rubric": "docs/operations/ENGINE_6_CONVERGENCE_7_RUBRIC.md",
+  "lot": {
+    "id": "historical-lot-004",
+    "chapters": [
+      "cap009",
+      "cap010",
+      "cap011"
+    ],
+    "classification": "OPERATOR_REVIEW_NOT_INDEPENDENT",
+    "annotation_count": 46,
+    "held": 10,
+    "source_count": 3,
+    "subjects": [
+      "Borun",
+      "Elion",
+      "Serah",
+      "Cael",
+      "Liora"
+    ],
+    "artifacts": [
+      {
+        "path": "data/engine6/codex-literary-extraction.json",
+        "blob": "abf554cc75a22d9e982746ab6b46107a491ae4ce"
+      },
+      {
+        "path": "evidence/engine6/convergence7-historical-lot-004.json",
+        "blob": "b929763b26470de521a2113b868a7ae14eb131a6"
+      },
+      {
+        "path": "scripts/engine6_convergence7_lot004.py",
+        "blob": "b322187f552d3dadea6a8e1e2777e5f775514848"
+      },
+      {
+        "path": ".github/workflows/engine6-convergence7-lot004.yml",
+        "blob": "542f67699d50428a4ec7599a512084a10c13888e"
+      }
+    ]
+  },
+  "ci": {
+    "run": 46152840397,
+    "job": 141002987076,
+    "conclusion": "success",
+    "tests": [
+      32,
+      6
+    ],
+    "total": 38,
+    "steps": [
+      {
+        "name": "Set up job",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Protected diff",
+        "conclusion": "success"
+      },
+      {
+        "name": "Native Codex regressions",
+        "conclusion": "success"
+      },
+      {
+        "name": "Real source coverage, conflict and preservation comparison",
+        "conclusion": "success"
+      },
+      {
+        "name": "Read-only verification",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "conclusion": "success"
+      }
+    ],
+    "prior_same_cycle_run": 46152765095,
+    "editorial_refinements": 2
+  },
+  "comparison": {
+    "after_annotations": 286,
+    "after_audit_ns": 1069415392,
+    "after_collection_records": 5451,
+    "after_field_records": 2961,
+    "after_unknown": 909,
+    "before_annotations": 240,
+    "before_audit_ns": 1111275829,
+    "before_collection_records": 5417,
+    "before_field_records": 2925,
+    "before_unknown": 918,
+    "canon_changed": false,
+    "certified": false,
+    "collection_gains": {
+      "environment": 6,
+      "events": 6,
+      "inventory": 3,
+      "knowledge": 8,
+      "points": 1,
+      "relationships": 7,
+      "routes": 3
+    },
+    "conflicts": [],
+    "enriched": [
+      {
+        "added_claims": 1,
+        "field": "personality",
+        "person": "Elion"
+      },
+      {
+        "added_claims": 1,
+        "field": "goals",
+        "person": "Elion"
+      },
+      {
+        "added_claims": 1,
+        "field": "history",
+        "person": "Elion"
+      },
+      {
+        "added_claims": 5,
+        "field": "competencies",
+        "person": "Elion"
+      },
+      {
+        "added_claims": 2,
+        "field": "knowledge",
+        "person": "Elion"
+      },
+      {
+        "added_claims": 3,
+        "field": "inventory_resources",
+        "person": "Elion"
+      },
+      {
+        "added_claims": 3,
+        "field": "knowledge",
+        "person": "Serah"
+      },
+      {
+        "added_claims": 2,
+        "field": "relationships",
+        "person": "Serah"
+      },
+      {
+        "added_claims": 1,
+        "field": "location_agenda",
+        "person": "Serah"
+      },
+      {
+        "added_claims": 3,
+        "field": "relationships",
+        "person": "Borun"
+      },
+      {
+        "added_claims": 1,
+        "field": "history",
+        "person": "Cael"
+      },
+      {
+        "added_claims": 1,
+        "field": "physical_emotional",
+        "person": "Liora"
+      }
+    ],
+    "field_claim_labels": {
+      "COMPOSITE_HISTORICAL_DESCRIPTION_NOT_FIELD_VERIFIED": 4,
+      "DOSSIER_NOT_CURRENT_PRESENCE": 78,
+      "HISTORICAL_ROUTE_PENDING": 35,
+      "LITERAL_OPERATOR_INTERPRETATION": 216,
+      "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 2628
+    },
+    "gained": [
+      {
+        "added_claims": 1,
+        "field": "history",
+        "person": "Borun"
+      },
+      {
+        "added_claims": 1,
+        "field": "competencies",
+        "person": "Borun"
+      },
+      {
+        "added_claims": 2,
+        "field": "knowledge",
+        "person": "Borun"
+      },
+      {
+        "added_claims": 1,
+        "field": "competencies",
+        "person": "Cael"
+      },
+      {
+        "added_claims": 2,
+        "field": "knowledge",
+        "person": "Cael"
+      },
+      {
+        "added_claims": 1,
+        "field": "relationships",
+        "person": "Cael"
+      },
+      {
+        "added_claims": 1,
+        "field": "physical_emotional",
+        "person": "Cael"
+      },
+      {
+        "added_claims": 2,
+        "field": "knowledge",
+        "person": "Liora"
+      },
+      {
+        "added_claims": 1,
+        "field": "relationships",
+        "person": "Liora"
+      }
+    ],
+    "groups": 31,
+    "held": 10,
+    "history_preserved": true,
+    "identity_reconciliations": 3,
+    "slots": 1240,
+    "source_count": 69,
+    "status": "PASS",
+    "unknown_by_subject": {
+      "Borun": {
+        "after": [
+          "aliases",
+          "age_years",
+          "adult",
+          "origin",
+          "height",
+          "build",
+          "hair",
+          "eyes",
+          "skin",
+          "face",
+          "distinctive_marks",
+          "attire",
+          "bearing",
+          "personality",
+          "temperament",
+          "values",
+          "beliefs",
+          "goals",
+          "ambitions",
+          "fears",
+          "vulnerabilities",
+          "desires",
+          "contradictions",
+          "mannerisms",
+          "vocabulary",
+          "voice",
+          "abilities",
+          "boundaries",
+          "inventory_resources",
+          "location_agenda",
+          "physical_emotional"
+        ],
+        "before": [
+          "aliases",
+          "age_years",
+          "adult",
+          "origin",
+          "height",
+          "build",
+          "hair",
+          "eyes",
+          "skin",
+          "face",
+          "distinctive_marks",
+          "attire",
+          "bearing",
+          "personality",
+          "temperament",
+          "values",
+          "beliefs",
+          "goals",
+          "ambitions",
+          "fears",
+          "vulnerabilities",
+          "desires",
+          "contradictions",
+          "history",
+          "mannerisms",
+          "vocabulary",
+          "voice",
+          "competencies",
+          "abilities",
+          "boundaries",
+          "knowledge",
+          "inventory_resources",
+          "location_agenda",
+          "physical_emotional"
+        ]
+      },
+      "Cael": {
+        "after": [
+          "aliases",
+          "age_years",
+          "adult",
+          "species",
+          "origin",
+          "appearance",
+          "height",
+          "build",
+          "eyes",
+          "skin",
+          "face",
+          "distinctive_marks",
+          "attire",
+          "bearing",
+          "personality",
+          "temperament",
+          "values",
+          "beliefs",
+          "goals",
+          "ambitions",
+          "fears",
+          "vulnerabilities",
+          "desires",
+          "contradictions",
+          "mannerisms",
+          "vocabulary",
+          "voice",
+          "abilities",
+          "boundaries",
+          "location_agenda"
+        ],
+        "before": [
+          "aliases",
+          "age_years",
+          "adult",
+          "species",
+          "origin",
+          "appearance",
+          "height",
+          "build",
+          "eyes",
+          "skin",
+          "face",
+          "distinctive_marks",
+          "attire",
+          "bearing",
+          "personality",
+          "temperament",
+          "values",
+          "beliefs",
+          "goals",
+          "ambitions",
+          "fears",
+          "vulnerabilities",
+          "desires",
+          "contradictions",
+          "mannerisms",
+          "vocabulary",
+          "voice",
+          "competencies",
+          "abilities",
+          "boundaries",
+          "knowledge",
+          "relationships",
+          "location_agenda",
+          "physical_emotional"
+        ]
+      },
+      "Elion": {
+        "after": [
+          "aliases",
+          "identifiers",
+          "adult",
+          "species",
+          "build",
+          "hair",
+          "eyes",
+          "skin",
+          "face",
+          "distinctive_marks",
+          "bearing",
+          "temperament",
+          "beliefs",
+          "ambitions",
+          "fears",
+          "vulnerabilities",
+          "desires",
+          "contradictions",
+          "mannerisms",
+          "vocabulary",
+          "voice",
+          "boundaries"
+        ],
+        "before": [
+          "aliases",
+          "identifiers",
+          "adult",
+          "species",
+          "build",
+          "hair",
+          "eyes",
+          "skin",
+          "face",
+          "distinctive_marks",
+          "bearing",
+          "temperament",
+          "beliefs",
+          "ambitions",
+          "fears",
+          "vulnerabilities",
+          "desires",
+          "contradictions",
+          "mannerisms",
+          "vocabulary",
+          "voice",
+          "boundaries"
+        ]
+      },
+      "Liora": {
+        "after": [
+          "aliases",
+          "age_years",
+          "adult",
+          "species",
+          "origin",
+          "appearance",
+          "height",
+          "build",
+          "hair",
+          "eyes",
+          "skin",
+          "face",
+          "distinctive_marks",
+          "attire",
+          "bearing",
+          "personality",
+          "temperament",
+          "values",
+          "beliefs",
+          "goals",
+          "ambitions",
+          "fears",
+          "vulnerabilities",
+          "desires",
+          "contradictions",
+          "mannerisms",
+          "vocabulary",
+          "voice",
+          "competencies",
+          "abilities",
+          "boundaries",
+          "inventory_resources",
+          "location_agenda"
+        ],
+        "before": [
+          "aliases",
+          "age_years",
+          "adult",
+          "species",
+          "origin",
+          "appearance",
+          "height",
+          "build",
+          "hair",
+          "eyes",
+          "skin",
+          "face",
+          "distinctive_marks",
+          "attire",
+          "bearing",
+          "personality",
+          "temperament",
+          "values",
+          "beliefs",
+          "goals",
+          "ambitions",
+          "fears",
+          "vulnerabilities",
+          "desires",
+          "contradictions",
+          "mannerisms",
+          "vocabulary",
+          "voice",
+          "competencies",
+          "abilities",
+          "boundaries",
+          "knowledge",
+          "relationships",
+          "inventory_resources",
+          "location_agenda"
+        ]
+      },
+      "Serah": {
+        "after": [
+          "aliases",
+          "age_years",
+          "adult",
+          "species",
+          "origin",
+          "appearance",
+          "height",
+          "build",
+          "eyes",
+          "skin",
+          "face",
+          "distinctive_marks",
+          "bearing",
+          "personality",
+          "temperament",
+          "values",
+          "beliefs",
+          "goals",
+          "ambitions",
+          "fears",
+          "vulnerabilities",
+          "desires",
+          "contradictions",
+          "history",
+          "vocabulary",
+          "voice",
+          "abilities",
+          "physical_emotional"
+        ],
+        "before": [
+          "aliases",
+          "age_years",
+          "adult",
+          "species",
+          "origin",
+          "appearance",
+          "height",
+          "build",
+          "eyes",
+          "skin",
+          "face",
+          "distinctive_marks",
+          "bearing",
+          "personality",
+          "temperament",
+          "values",
+          "beliefs",
+          "goals",
+          "ambitions",
+          "fears",
+          "vulnerabilities",
+          "desires",
+          "contradictions",
+          "history",
+          "vocabulary",
+          "voice",
+          "abilities",
+          "physical_emotional"
+        ]
+      }
+    }
+  },
+  "coverage": {
+    "before_known": 322,
+    "after_known": 331,
+    "before_percent": 25.967741935483872,
+    "after_percent": 26.693548387096772,
+    "gain_percentage_points": 0.7258064516129032,
+    "unknown_reduced": 9,
+    "by_person": {
+      "Borun": 3,
+      "Cael": 4,
+      "Liora": 2
+    },
+    "field_claim_records_before": 2925,
+    "field_claim_records_after": 2961,
+    "collection_claim_records_before": 5417,
+    "collection_claim_records_after": 5451,
+    "remaining_unknown_status": "UNKNOWN_UNREVIEWED_OR_UNESTABLISHED; no global absence assertion",
+    "cumulative": {
+      "baseline_known": 252,
+      "known_added": 79,
+      "annotations_added": 152,
+      "collection_claims_added": 66,
+      "field_claims_added": 124
+    }
+  },
+  "unknown_investigation": {
+    "baseline_unknown": 918,
+    "classification": "RECOVERABLE_CANDIDATES vs AMBIGUOUS vs UNESTABLISHED_IN_SPAN vs NOT_REVIEWED",
+    "recoverable_candidates": "review; ganho real de slots depende da projeção nativa",
+    "ambiguous_passages": 4,
+    "unestablished_passages": 6,
+    "unreviewed": "todos os demais slots sem revisão individual; sem contagem de ausência global"
+  },
+  "prefix_replay": {
+    "baseline_reference": "evidence/engine6/convergence7-cycle-04-ci.json",
+    "last_verified_checkpoint": "eca04fc70e13c1931cfef9fbefd862065a2ebb1d",
+    "transitions": 32,
+    "status": "PRESERVED_PREVIOUS_PASS_NOT_RERUN_FOR_NEW_PROJECTION",
+    "new_projection_replayed": false,
+    "reason": "Targeted same-HEAD audit and preservation comparison sufficient for this bounded lot; defer full prefix replay until additional material expansion or release gate."
+  },
+  "performance": {
+    "single_comparison_before_ns": 1111275829,
+    "single_comparison_after_ns": 1069415392,
+    "relative_change": -0.037668809045967255,
+    "official_latency": false
+  },
+  "preserved": {
+    "distinct_tests": 490,
+    "new_test_methods": 0,
+    "reexecuted_existing_tests": 38,
+    "historical_prefix_transitions": 32,
+    "original_replays": 9,
+    "replayed_full_prefix_history_this_cycle": false,
+    "runtime_replays_reexecuted": false,
+    "author_approvals": 20,
+    "development_hits": "33/33",
+    "anchors": "36/36",
+    "frozen_exact_mix": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+    "authorized_shadow_checkpoint": "0609ae2b0bff52b971058d4c41e4308ae0d1922a",
+    "identity_alias_reconciliations": 3
+  },
+  "matrix": {
+    "historical_memory": {
+      "before": 6,
+      "after": 6,
+      "reason": "Increased source-bound coverage and native same-HEAD historical preservation; semantic evaluation not independent, no operational integration."
+    },
+    "adaptation": {
+      "before": 6,
+      "after": 6,
+      "reason": "No adaptive experiment."
+    },
+    "other_dimensions": "N/E",
+    "mean": null
+  },
+  "official_gates": {
+    "passed": 0,
+    "missing": 10,
+    "independent_review": false
+  },
+  "readback": {
+    "original_annotations_preserved": true,
+    "original_held_preserved": true,
+    "protected_diff_pass": true,
+    "changed_paths": [
+      ".github/workflows/engine6-convergence7-lot004.yml",
+      "data/engine6/codex-literary-extraction.json",
+      "evidence/engine6/convergence7-historical-lot-004.json",
+      "scripts/engine6_convergence7_lot004.py"
+    ]
+  },
+  "limitations": [
+    "Targeted CAP009–011 review, not exhaustive review of 918 unknown slots; held passages are not counts of distinct unknown slots.",
+    "Operator semantic interpretations, not independent review; local source bounds; no inference of anonymous identity, motive, current possession or current actor knowledge.",
+    "No new full prefix replay; 32/32 belongs to prior projection. Nine original replays retained, not reexecuted.",
+    "No new literary or adaptive evaluation; 38 existing tests reexecuted twice (same 38 methods). No increase in distinct-test count.",
+    "GitHub cloud only; no paid dependency added; actual account quota and billing unverified."
+  ],
+  "effects": {
+    "canon_changed": false,
+    "main_changed": false,
+    "policy_changed": false,
+    "narrative_generated": false,
+    "production_activated": false,
+    "reserved_questions_accessed": false
+  },
+  "next": "Cycle 06: prioritize CAP012–014, preserve 286 annotations, 331 known slots, 909 unknown slots, 2961 field records, 5451 collections, 31 groups and 490 distinct tests; review held cases using only authorized sources; no promotion. Consolidated prefix replay only with justified additional expansion or release gate."
+}
