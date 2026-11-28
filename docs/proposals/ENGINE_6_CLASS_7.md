@@ -1,0 +1,23 @@
+# EIDORYN ENGINE 6 — objetivo Classe 7
+
+Data: 2026-11-27. Status: direção autoral aprovada; planejamento técnico inicial, não release nem homologação. 
+Decisão literal: “Muito bom, mas o nome tá muito difícil, vamos ficar de engine 6. Quero evoluir até um motor de classe 7 aqui.”
+
+## Autoridade e invariantes
+Nome público: EIDORYN ENGINE 6. Classe 7 é a meta de maturidade, não a versão ou uma certificação existente. Baseline main: 48cd6ccefa86c38d4f74c11c2a30f1e8e9c8ddbf; motor 5.0.0rc3+recovery-v1+github-store.4+editorial.1.7.0. HEAD revisão 1, CAP001 confirmado; cursor CAP033 DRAFT_NON_CANON; head_sha256 a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053. GitHub único; Drive histórico. Revalidar pins e HEAD a cada ciclo. Preservar os cinco poderes v4.2, todas as políticas aprovadas, terceira pessoa próxima, autonomia, quatro escolhas equilibradas + ação livre quando material, calendário, inventário, conhecimento, relações, prosa literal, rascunhos, segredos e wiki congelada. Nenhuma geração/ratificação por manutenção. Não importar cânone, fichas, símbolos, texto narrativo, nomes ou banco de Crônicas. Somente métodos de engenharia e avaliação, adaptados aos módulos existentes. Não criar segundo ledger, não adicionar serviços pagos por padrão, não presumir chat hook. 
+
+## Roadmap (proposta técnica; parâmetros sujeitos a validação)
+1. Baseline: verificar hashes e pins, suíte legada e atual, workflow e recibos, correção prospectiva de README desatualizado, benchmark inicial e rollback. 
+2. Memória contextual: recuperar fontes literais por entidade, episódio, tempo, voz e relação; citar evidência, marcar conflitos/lacunas e distinguir fato, rumor, segredo, rascunho, ratificação; reconciliar sem promoção automática.
+3. Personagens vivos: ampliar os módulos characters/legendary com perfil físico, voz, psicologia, objetivos, agenda, conhecimento individual, relações, evolução e retorno de elenco. Descrição contextual e verificável; idade adulta, reciprocidade e agência preservadas.
+4. Narrativa: evoluir excellence/story/direction; plano e revisão por cena, preparação/ação/reação/recompensa, medir palavras e caracteres reais excluindo HUD/menu/recibo, densidade, repetição e avanço. Preservar referência aprovada de 5–6 mil palavras por dia completo, capítulos típicos de 1.800–3.000; extensões variáveis sem piso importado, quota, preenchimento ou ultrapassar decisão material. Segmentar se necessário sem truncar prosa nem inventar escolha.
+5. Design: renderizador próprio de Eidoryn, identidade editorial negro/dourado proposta, cabeçalhos, HUD compacto, hierarquia, quatro opções equivalentes e ação livre, recibo separado; testar consistência estrutural, contraste, dispositivos e apresentação real quando disponível. Preservar UI anterior e não alterar wiki sem autorização.
+6. Avaliação: casos sintéticos e históricos exclusivamente Eidoryn; inventário com fontes e linhagens, separar desenvolvimento/validação/reservado sem vazamento, avaliações pareadas cegas, revisão semântica e autoral; medir desempenho em cargas equivalentes. Nenhum teste sintético certifica literatura ou inferência real.
+7. Evolução contínua: recuperar/auditar/priorizar/preparar/executar/comparar/persistir/reler/transferir; feedback autoral literal, escopo, evidência, elogios, críticas, correções, recorrência, proposta e aprovação explícita antes de mudar política. Checkpoint, bloqueios e próxima ação em cada ciclo.
+8. Homologação: readback dos pins e registros imutáveis, regressões, avaliação independente e longitudinal, rollback por configuração sem retroceder história, autorização de release explícita. Gate incompleto = HOLD de homologação.
+
+## Critérios Classe 7 propostos
+Integridade crítica 100%; precisão fatos/identidade/tempo 99%; recuperação 95%; evidência 98%; concordância autoral 90%; preferência literária cega >=65%; redução de reincidência 80%; redução de latência equivalente 25%; zero regressões críticas e promoções não autorizadas. Metas, não medições. Definir denominadores, fontes, amostra e protocolo antes de medir; resultados ausentes permanecem inconclusivos. Separar validação estrutural, semântica e artística. Não atribuir Classe 7 antes de evidências e aceite.
+
+## Checkpoint de desenvolvimento
+Primeira ação: congelar baseline e executar auditoria de regressão em cópia isolada; recuperar logs do CI e confirmar estado de HEAD/RESUME/MOTOR. Depois priorizar memória e avaliação, aproveitando estruturas existentes. Este documento apenas registra direção e proposta; não altera motor, HEAD ou campanha. Referência metodológica externa ao projeto: WORLDROOT R36 Evolution 7 / protocolo OMEGA; nenhum dado canônico transferido.
