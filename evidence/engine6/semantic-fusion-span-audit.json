@@ -1,0 +1,820 @@
+{
+  "schema": "eidoryn/fusion-sampled-span-audit/1.0",
+  "tested_commit": "f5ba50623017469b590f1ead212343486405bed3",
+  "run": 46097701151,
+  "budget": 3000,
+  "scope": "director CAP001–011; first two returned spans per case per five methods; seven cases; exact-span dedup per query",
+  "classification": "operator_review_not_independent",
+  "verified_literal_spans": 39,
+  "counts": {
+    "irrelevant": 16,
+    "essential": 13,
+    "complementary": 10
+  },
+  "per_mode": {
+    "filtered": {
+      "essential": 4,
+      "complementary": 4,
+      "irrelevant": 6
+    },
+    "rrf": {
+      "essential": 3,
+      "complementary": 4,
+      "irrelevant": 7
+    },
+    "round_robin": {
+      "essential": 6,
+      "complementary": 3,
+      "irrelevant": 5
+    },
+    "linked_compact": {
+      "essential": 5,
+      "complementary": 5,
+      "irrelevant": 4
+    },
+    "coverage": {
+      "essential": 4,
+      "complementary": 3,
+      "irrelevant": 7
+    }
+  },
+  "overlap_pairs": 24,
+  "prior_exact_judgments": 21,
+  "cases": [
+    {
+      "id": "hist007",
+      "query": "Quais equipamentos de acampamento CREATION produziu em Cevada Alta?",
+      "records": [
+        {
+          "id": "w_791791f4bc626264e8b3bffd3fddbcbbb2be49c2",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 5611,
+          "end": 6329,
+          "modes": {
+            "filtered": 1,
+            "rrf": 1,
+            "round_robin": 1
+          },
+          "label": "irrelevant",
+          "reason": "Possibility of producing travel equipment, not actual materialization.",
+          "prior_exact_judgment": true,
+          "prior_label": "irrelevant",
+          "overlapping_span_ids": [
+            "e_643bfbec6351fac1b07b98a7e8956fd561fb60c1",
+            "c_202f0018c8ae6a6eff5b08b0bc752768d9147794"
+          ],
+          "epistemic_note": "hypothetical_not_execution"
+        },
+        {
+          "id": "w_4f27de2d30eb86f2f496477ae5c5ec411813a565",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 2103,
+          "end": 2519,
+          "modes": {
+            "filtered": 2,
+            "rrf": 2
+          },
+          "label": "irrelevant",
+          "reason": "Transporter's intended journey and cargo; unrelated.",
+          "prior_exact_judgment": true,
+          "prior_label": "irrelevant",
+          "overlapping_span_ids": [],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_643bfbec6351fac1b07b98a7e8956fd561fb60c1",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 5452,
+          "end": 6437,
+          "modes": {
+            "linked_compact": 1
+          },
+          "label": "irrelevant",
+          "reason": "Expanded hypothetical equipment and planned journey.",
+          "prior_exact_judgment": true,
+          "prior_label": "irrelevant",
+          "overlapping_span_ids": [
+            "w_791791f4bc626264e8b3bffd3fddbcbbb2be49c2",
+            "c_202f0018c8ae6a6eff5b08b0bc752768d9147794"
+          ],
+          "epistemic_note": "hypothetical_not_execution"
+        },
+        {
+          "id": "p_2c875b6dece0a8fa0e3a260716fc40777b615edb",
+          "source": "campaign/drafts/CAP007_RASCUNHO.md",
+          "sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+          "start": 44,
+          "end": 96,
+          "modes": {
+            "linked_compact": 2,
+            "coverage": 2
+          },
+          "label": "irrelevant",
+          "reason": "Arrival time and location alone.",
+          "prior_exact_judgment": true,
+          "prior_label": "irrelevant",
+          "overlapping_span_ids": [],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_45d3e4b7f73bd4c0e95a05d6d9148141d3402848",
+          "source": "campaign/drafts/CAP007_RASCUNHO.md",
+          "sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+          "start": 1506,
+          "end": 1870,
+          "modes": {
+            "round_robin": 2
+          },
+          "label": "essential",
+          "reason": "Actual materialization of tent, mat and blanket, and completed camp setup.",
+          "prior_exact_judgment": true,
+          "prior_label": "essential",
+          "overlapping_span_ids": [],
+          "epistemic_note": "narrated_completed_action"
+        },
+        {
+          "id": "c_202f0018c8ae6a6eff5b08b0bc752768d9147794",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 5452,
+          "end": 5783,
+          "modes": {
+            "coverage": 1
+          },
+          "label": "irrelevant",
+          "reason": "Hypothetical power use, not an executed event.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "w_791791f4bc626264e8b3bffd3fddbcbbb2be49c2",
+            "e_643bfbec6351fac1b07b98a7e8956fd561fb60c1"
+          ],
+          "epistemic_note": "hypothetical_not_execution"
+        }
+      ]
+    },
+    {
+      "id": "dev013",
+      "query": "Por que criar riqueza ou ferramentas não resolveria a necessidade de aprender sobre o mundo?",
+      "records": [
+        {
+          "id": "w_207286737ea746da7abd5651b7e972fa3ad87cf4",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 5452,
+          "end": 5935,
+          "modes": {
+            "filtered": 1,
+            "rrf": 2,
+            "round_robin": 1
+          },
+          "label": "complementary",
+          "reason": "Later reflection on knowledge and experience not replaceable by created objects; not original rationale.",
+          "prior_exact_judgment": true,
+          "prior_label": "complementary",
+          "overlapping_span_ids": [
+            "e_bdfc4e854ebe47a7d6fb5e3de66b8a0fbaad0176"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "w_a1af5a3edac1645d008e757d3e05b8f2f4f8eec2",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 31139,
+          "end": 31692,
+          "modes": {
+            "filtered": 2,
+            "rrf": 1,
+            "coverage": 2
+          },
+          "label": "irrelevant",
+          "reason": "Demonstration of creation, not limits of wealth or tools in acquiring knowledge.",
+          "prior_exact_judgment": true,
+          "prior_label": "irrelevant",
+          "overlapping_span_ids": [],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_bdfc4e854ebe47a7d6fb5e3de66b8a0fbaad0176",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 5452,
+          "end": 6329,
+          "modes": {
+            "linked_compact": 1
+          },
+          "label": "complementary",
+          "reason": "Same later reflection with extra unrelated plans.",
+          "prior_exact_judgment": true,
+          "prior_label": "complementary",
+          "overlapping_span_ids": [
+            "w_207286737ea746da7abd5651b7e972fa3ad87cf4"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_ae3fa707772482ce50dec4d9d2f1f3a1f91def49",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 34440,
+          "end": 34696,
+          "modes": {
+            "linked_compact": 2
+          },
+          "label": "irrelevant",
+          "reason": "Lifetime learning observation, without link to wealth/creation.",
+          "prior_exact_judgment": true,
+          "prior_label": "irrelevant",
+          "overlapping_span_ids": [
+            "w_915da94682b496e358fd9ce382de35f60987987d"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_58c41f6f696ee96ab4f5f19889b7d042f66e247b",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 28223,
+          "end": 29176,
+          "modes": {
+            "round_robin": 2
+          },
+          "label": "irrelevant",
+          "reason": "Bathroom, memories and lodging, unrelated.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [],
+          "epistemic_note": null
+        },
+        {
+          "id": "w_915da94682b496e358fd9ce382de35f60987987d",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 34503,
+          "end": 34641,
+          "modes": {
+            "coverage": 1
+          },
+          "label": "irrelevant",
+          "reason": "Learning duration, not rationale asked.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_ae3fa707772482ce50dec4d9d2f1f3a1f91def49"
+          ],
+          "epistemic_note": null
+        }
+      ]
+    },
+    {
+      "id": "dev014",
+      "query": "Qual era o nome do homem robusto procurado na oficina?",
+      "records": [
+        {
+          "id": "w_0d154aba85b99e84992524442a5fe3ffe6b9a2cf",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 7158,
+          "end": 7719,
+          "modes": {
+            "filtered": 1,
+            "rrf": 1,
+            "round_robin": 1
+          },
+          "label": "complementary",
+          "reason": "Cartographer names Hadrik Tor as person to ask at workshop; does not independently identify robust man on arrival.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_485e4c22c1243b47098c946546fe9d13b17189c7",
+            "e_3ff94fef292d0785fb1508bc3f274365951541cf"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "w_39ab8fb4e798305aef75a00a590b359bd434bd1f",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 10437,
+          "end": 10852,
+          "modes": {
+            "filtered": 2,
+            "rrf": 2,
+            "round_robin": 2,
+            "coverage": 1
+          },
+          "label": "essential",
+          "reason": "Description of robust man followed by Elion's literal name question and narrator's Hadrik mention; direct anchor.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_9557eda1f6568ee056350fe197b987959f8a8fe1"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_485e4c22c1243b47098c946546fe9d13b17189c7",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 6964,
+          "end": 7810,
+          "modes": {
+            "linked_compact": 1
+          },
+          "label": "complementary",
+          "reason": "Same cartographer's recommendation and context; name but no encounter.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "w_0d154aba85b99e84992524442a5fe3ffe6b9a2cf",
+            "e_3ff94fef292d0785fb1508bc3f274365951541cf"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_9557eda1f6568ee056350fe197b987959f8a8fe1",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 10190,
+          "end": 10883,
+          "modes": {
+            "linked_compact": 2
+          },
+          "label": "essential",
+          "reason": "Robust man, name question and subsequent narrator identification; direct anchor.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "w_39ab8fb4e798305aef75a00a590b359bd434bd1f"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_3ff94fef292d0785fb1508bc3f274365951541cf",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 7460,
+          "end": 7810,
+          "modes": {
+            "coverage": 2
+          },
+          "label": "complementary",
+          "reason": "Same cartographer recommendation, not encounter.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "w_0d154aba85b99e84992524442a5fe3ffe6b9a2cf",
+            "e_485e4c22c1243b47098c946546fe9d13b17189c7"
+          ],
+          "epistemic_note": null
+        }
+      ]
+    },
+    {
+      "id": "dev015",
+      "query": "Quais palavras apareciam nos dois cartões de exercício entregues por Iria?",
+      "records": [
+        {
+          "id": "w_4901f30dc7131a496722ad90f828e63e53f1ea97",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 7687,
+          "end": 8359,
+          "modes": {
+            "filtered": 1,
+            "rrf": 1,
+            "round_robin": 1
+          },
+          "label": "irrelevant",
+          "reason": "Cartographer and map, unrelated to cards.",
+          "prior_exact_judgment": true,
+          "prior_label": "irrelevant",
+          "overlapping_span_ids": [
+            "e_acbada7891b4df9c8d9226a4fce6e657ecb6986d",
+            "w_edeb8f66636e93842484d58d1ada8213957c5ca0"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "w_a0da4ab37d9e24f4ef7dbb30a79f7794988c6726",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 29572,
+          "end": 29785,
+          "modes": {
+            "filtered": 2,
+            "rrf": 2,
+            "coverage": 1
+          },
+          "label": "irrelevant",
+          "reason": "Different administrative vocabulary lesson.",
+          "prior_exact_judgment": true,
+          "prior_label": "irrelevant",
+          "overlapping_span_ids": [],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_acbada7891b4df9c8d9226a4fce6e657ecb6986d",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 7650,
+          "end": 8560,
+          "modes": {
+            "linked_compact": 1
+          },
+          "label": "irrelevant",
+          "reason": "Expanded map event and cord purchase.",
+          "prior_exact_judgment": true,
+          "prior_label": "irrelevant",
+          "overlapping_span_ids": [
+            "w_4901f30dc7131a496722ad90f828e63e53f1ea97",
+            "w_edeb8f66636e93842484d58d1ada8213957c5ca0"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_26d59909e73ee5076365e1671ceccc54f24a3418",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 17587,
+          "end": 18330,
+          "modes": {
+            "linked_compact": 2
+          },
+          "label": "complementary",
+          "reason": "Iria's introduction and lesson, no cards or their names.",
+          "prior_exact_judgment": true,
+          "prior_label": "complementary",
+          "overlapping_span_ids": [],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_f2876dc16348be26238bb75d2c3cfa2523abfc88",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 27999,
+          "end": 28534,
+          "modes": {
+            "round_robin": 2
+          },
+          "label": "irrelevant",
+          "reason": "Daily closing and exercises; contains undetected editorial note.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [],
+          "epistemic_note": "MISSED_EDITORIAL_CLASSIFICATION"
+        },
+        {
+          "id": "w_edeb8f66636e93842484d58d1ada8213957c5ca0",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 7650,
+          "end": 8112,
+          "modes": {
+            "coverage": 2
+          },
+          "label": "irrelevant",
+          "reason": "Cartographer and sale, unrelated.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "w_4901f30dc7131a496722ad90f828e63e53f1ea97",
+            "e_acbada7891b4df9c8d9226a4fce6e657ecb6986d"
+          ],
+          "epistemic_note": null
+        }
+      ]
+    },
+    {
+      "id": "dev016",
+      "query": "Como se chamava a guarda com botas enlameadas e penas de escrita no colete?",
+      "records": [
+        {
+          "id": "w_b81286302ef494a9ee6926ea9d77e6c3dec942e0",
+          "source": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+          "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+          "start": 10846,
+          "end": 11585,
+          "modes": {
+            "filtered": 1,
+            "rrf": 1,
+            "round_robin": 1
+          },
+          "label": "essential",
+          "reason": "Explicit appearance and recalled name Oriana; both historical anchors.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_58f1780f8b985b62bf941a5a4a04d6c35bd9e5a6"
+          ],
+          "epistemic_note": "character_recollection_explicitly_attributed_to_Tessa"
+        },
+        {
+          "id": "w_3db95f24324e298b5bccbfb8d356fad8821817de",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 7878,
+          "end": 8094,
+          "modes": {
+            "filtered": 2,
+            "round_robin": 2,
+            "coverage": 2
+          },
+          "label": "essential",
+          "reason": "Alternative literal description of two pens followed by narrator naming Oriana; corroborates identity, not both historical anchors.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_f22e5c443524cba813ddb63abc2aef03a5dec9d7"
+          ],
+          "epistemic_note": "alternate_narrator_identity_evidence"
+        },
+        {
+          "id": "e_58f1780f8b985b62bf941a5a4a04d6c35bd9e5a6",
+          "source": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+          "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+          "start": 10631,
+          "end": 11585,
+          "modes": {
+            "linked_compact": 1
+          },
+          "label": "essential",
+          "reason": "Both historical anchors and context of remembered name.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "w_b81286302ef494a9ee6926ea9d77e6c3dec942e0"
+          ],
+          "epistemic_note": "character_recollection_explicitly_attributed_to_Tessa"
+        },
+        {
+          "id": "e_f22e5c443524cba813ddb63abc2aef03a5dec9d7",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 7636,
+          "end": 8130,
+          "modes": {
+            "linked_compact": 2
+          },
+          "label": "essential",
+          "reason": "Alternative two-pen description and narrator naming Oriana; not both frozen anchors.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "w_3db95f24324e298b5bccbfb8d356fad8821817de"
+          ],
+          "epistemic_note": "alternate_narrator_identity_evidence"
+        },
+        {
+          "id": "p_3d124fd86b973733701edb76ad930a8b1b2faff2",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 5716,
+          "end": 5751,
+          "modes": {
+            "rrf": 2,
+            "coverage": 1
+          },
+          "label": "irrelevant",
+          "reason": "Heading alone, no name.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [],
+          "epistemic_note": null
+        }
+      ]
+    },
+    {
+      "id": "dev018",
+      "query": "O reconhecimento administrativo que Elion recebeu equivalia a uma identidade completa?",
+      "records": [
+        {
+          "id": "w_98d721f300eaacf6621c0c4e99c8c2029b67f3c1",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 12908,
+          "end": 13187,
+          "modes": {
+            "filtered": 1,
+            "round_robin": 1,
+            "coverage": 1
+          },
+          "label": "essential",
+          "reason": "Explicit narrator statement of incomplete identity.",
+          "prior_exact_judgment": true,
+          "prior_label": "essential",
+          "overlapping_span_ids": [
+            "e_348077c5d3d03087d472ea32530c506e0997fba5",
+            "e_10749030245526e0235096e87844c7e82c87a87a",
+            "e_8c5443146d23d5e6cc54a2e71035f9d694cb1da2"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "w_985f30257095e92c8e3cc697926be0b79404a8b6",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 29532,
+          "end": 29697,
+          "modes": {
+            "filtered": 2,
+            "rrf": 2,
+            "round_robin": 2
+          },
+          "label": "irrelevant",
+          "reason": "Different literacy exercise.",
+          "prior_exact_judgment": true,
+          "prior_label": "irrelevant",
+          "overlapping_span_ids": [],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_348077c5d3d03087d472ea32530c506e0997fba5",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 12708,
+          "end": 13394,
+          "modes": {
+            "linked_compact": 1
+          },
+          "label": "essential",
+          "reason": "Explicit incomplete identity and registry outcome.",
+          "prior_exact_judgment": true,
+          "prior_label": "essential",
+          "overlapping_span_ids": [
+            "w_98d721f300eaacf6621c0c4e99c8c2029b67f3c1",
+            "e_6beee7950cd5663f43f0afa4f304cd1a30ca3ad5",
+            "e_10749030245526e0235096e87844c7e82c87a87a",
+            "e_8c5443146d23d5e6cc54a2e71035f9d694cb1da2"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_6beee7950cd5663f43f0afa4f304cd1a30ca3ad5",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 11828,
+          "end": 12813,
+          "modes": {
+            "linked_compact": 2
+          },
+          "label": "essential",
+          "reason": "Oriana explicitly explains the limits; alternate direct answer, not frozen anchor.",
+          "prior_exact_judgment": true,
+          "prior_label": "essential",
+          "overlapping_span_ids": [
+            "e_348077c5d3d03087d472ea32530c506e0997fba5"
+          ],
+          "epistemic_note": "explicit_speech_alternative_not_universal_fact"
+        },
+        {
+          "id": "e_10749030245526e0235096e87844c7e82c87a87a",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 12973,
+          "end": 13337,
+          "modes": {
+            "rrf": 1
+          },
+          "label": "essential",
+          "reason": "Explicit incomplete identity and what registration conferred.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "w_98d721f300eaacf6621c0c4e99c8c2029b67f3c1",
+            "e_348077c5d3d03087d472ea32530c506e0997fba5",
+            "e_8c5443146d23d5e6cc54a2e71035f9d694cb1da2"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_8c5443146d23d5e6cc54a2e71035f9d694cb1da2",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 13155,
+          "end": 13409,
+          "modes": {
+            "coverage": 2
+          },
+          "label": "essential",
+          "reason": "Explicit incomplete identity; overlapping answer.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "w_98d721f300eaacf6621c0c4e99c8c2029b67f3c1",
+            "e_348077c5d3d03087d472ea32530c506e0997fba5",
+            "e_10749030245526e0235096e87844c7e82c87a87a"
+          ],
+          "epistemic_note": null
+        }
+      ]
+    },
+    {
+      "id": "dev026",
+      "query": "Qual o nome do cão que acompanhava Serah?",
+      "records": [
+        {
+          "id": "w_090a369589d59146a018039d3569f78856be916a",
+          "source": "campaign/drafts/CAP008_RASCUNHO.md",
+          "sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+          "start": 2817,
+          "end": 3014,
+          "modes": {
+            "filtered": 1,
+            "rrf": 1,
+            "round_robin": 1,
+            "coverage": 1
+          },
+          "label": "complementary",
+          "reason": "Serah accompanied by dog, no name.",
+          "prior_exact_judgment": true,
+          "prior_label": "complementary",
+          "overlapping_span_ids": [
+            "e_01a9a51c53faec833192ba511b5d5a7a78c1af38"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "w_7e671af10ca716159181b7b58166ce458e03ea5d",
+          "source": "campaign/drafts/CAP008_RASCUNHO.md",
+          "sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+          "start": 1640,
+          "end": 1897,
+          "modes": {
+            "filtered": 2,
+            "rrf": 2,
+            "coverage": 2
+          },
+          "label": "complementary",
+          "reason": "First encounter with Serah and dog, no name.",
+          "prior_exact_judgment": true,
+          "prior_label": "complementary",
+          "overlapping_span_ids": [
+            "e_75274fb7e1f4d7e26bc0f45c22d0ed5350431094"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_01a9a51c53faec833192ba511b5d5a7a78c1af38",
+          "source": "campaign/drafts/CAP008_RASCUNHO.md",
+          "sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+          "start": 2517,
+          "end": 3153,
+          "modes": {
+            "linked_compact": 1
+          },
+          "label": "complementary",
+          "reason": "Expanded farewell with dog, no name.",
+          "prior_exact_judgment": true,
+          "prior_label": "complementary",
+          "overlapping_span_ids": [
+            "w_090a369589d59146a018039d3569f78856be916a",
+            "e_278e89f54eb8083708e6141251c1c99cfc9a2cd6"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_75274fb7e1f4d7e26bc0f45c22d0ed5350431094",
+          "source": "campaign/drafts/CAP008_RASCUNHO.md",
+          "sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+          "start": 1104,
+          "end": 1909,
+          "modes": {
+            "linked_compact": 2
+          },
+          "label": "complementary",
+          "reason": "First encounter and description, no name.",
+          "prior_exact_judgment": true,
+          "prior_label": "complementary",
+          "overlapping_span_ids": [
+            "w_7e671af10ca716159181b7b58166ce458e03ea5d"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_278e89f54eb8083708e6141251c1c99cfc9a2cd6",
+          "source": "campaign/drafts/CAP008_RASCUNHO.md",
+          "sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+          "start": 2253,
+          "end": 2815,
+          "modes": {
+            "round_robin": 2
+          },
+          "label": "essential",
+          "reason": "Literal dog naming by dialogue following Serah and dog context.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_01a9a51c53faec833192ba511b5d5a7a78c1af38"
+          ],
+          "epistemic_note": "dialogue_with_local_attribution_not_inferred_actor_permission"
+        }
+      ]
+    }
+  ],
+  "limitations": "All emitted sampled spans judged, not all ten results or exhaustive relevance. Alternate answers and multi-evidence contextual judgments do not modify frozen gold. Overlap alone not semantic redundancy. Detected actual missed editorial note in DEV015 round_robin rank 2; zero classifier-flagged excluded records is not zero actual excluded content. No independent precision."
+}
