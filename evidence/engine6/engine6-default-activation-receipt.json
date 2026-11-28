@@ -1,0 +1,25 @@
+{
+  "schema": "eidoryn/engine6-default-activation-receipt/1.0",
+  "status": "ACTIVE_VERIFIED_MAIN",
+  "activated_commit": "a4ebb896a15385366c772201277655709048b7ea",
+  "prior_main": "a0b37324d44037c4901dc771ed381907f9ea35df",
+  "release_evidence": "evidence/engine6/engine6-active-release.json",
+  "main_autosave": {
+    "run": 46155454223,
+    "job": 141010988736,
+    "conclusion": "success",
+    "no_pending_chapter": true
+  },
+  "engine": "6.0.0+editorial.1.7.0",
+  "entrypoint": "eidoryn.engine6_runtime",
+  "head_sha256": "ddf7682e25b69ca823ad88cd949cccbaf1a5a903644b3d720b5dbcb1612f7462",
+  "canonical_revision": 1,
+  "last_confirmed": "cap001",
+  "last_narrated": "cap033",
+  "next": "cap034",
+  "choice_executed": false,
+  "canon_advanced": false,
+  "qualification": "HOLD",
+  "prompt": "docs/operations/PROMPT_RETOMADA_ENGINE_6.md",
+  "activation_method": "Non-forced fast-forward to validated release; no history rewrite."
+}
