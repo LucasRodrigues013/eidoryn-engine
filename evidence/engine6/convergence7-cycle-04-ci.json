@@ -1,0 +1,713 @@
+{
+  "schema": "eidoryn/convergence7-cycle/1.0",
+  "cycle": 4,
+  "engine_name": "EIDORYN Engine 6",
+  "status": "HISTORICAL_LOT_003_AND_PREFIX_REPLAY_PASS_SHADOW_ONLY",
+  "class7": "HOLD",
+  "source_checkpoint": "fb893474392d922c7653749b7b0e087d4c705d14",
+  "tested_commit": "b9b8c0a00f6e4fa1add98a563f06da5f532b5ccb",
+  "branch": "audit/engine6-convergence-7",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "lot": {
+    "id": "historical-lot-003",
+    "chapters": [
+      "cap006",
+      "cap007",
+      "cap008"
+    ],
+    "classification": "OPERATOR_REVIEW_NOT_INDEPENDENT",
+    "annotation_count": 31,
+    "held": 7,
+    "source_count": 3,
+    "subjects": [
+      "Elion",
+      "Maela",
+      "Serah"
+    ],
+    "artifacts": [
+      {
+        "path": "data/engine6/codex-literary-extraction.json",
+        "blob": "f335b7701f9c324d829bb2d41aff1f90e0a701ad"
+      },
+      {
+        "path": "evidence/engine6/convergence7-historical-lot-003.json",
+        "blob": "f860405be581a5a4d1e70f61767fd9713c4fc3cc"
+      },
+      {
+        "path": "scripts/engine6_convergence7_lot003.py",
+        "blob": "5d95a3ac4ac3f9295f4e749c4b5c8fe35633b40d"
+      },
+      {
+        "path": ".github/workflows/engine6-convergence7-lot003.yml",
+        "blob": "fc1ebe249f8a4913c744e26349f2c92bfbb54f83"
+      }
+    ]
+  },
+  "ci": {
+    "run": 46151903381,
+    "job": 141000148758,
+    "conclusion": "success",
+    "tests": [
+      32,
+      6
+    ],
+    "total": 38,
+    "steps": [
+      {
+        "name": "Set up job",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Protected diff",
+        "conclusion": "success"
+      },
+      {
+        "name": "Native Codex regressions",
+        "conclusion": "success"
+      },
+      {
+        "name": "Real source coverage, conflict and preservation comparison",
+        "conclusion": "success"
+      },
+      {
+        "name": "Consolidated historical prefix replay with expanded annotations",
+        "conclusion": "success"
+      },
+      {
+        "name": "Read-only verification",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "comparison": {
+    "after_annotations": 240,
+    "after_audit_ns": 1369735662,
+    "after_unknown": 918,
+    "before_annotations": 209,
+    "before_audit_ns": 1399032790,
+    "before_unknown": 929,
+    "canon_changed": false,
+    "certified": false,
+    "collection_gains": {
+      "environment": 3,
+      "events": 4,
+      "inventory": 2,
+      "knowledge": 5,
+      "points": 2,
+      "relationships": 3,
+      "routes": 1
+    },
+    "conflicts": [],
+    "enriched": [
+      {
+        "added_claims": 1,
+        "field": "history",
+        "person": "Elion"
+      },
+      {
+        "added_claims": 2,
+        "field": "competencies",
+        "person": "Elion"
+      },
+      {
+        "added_claims": 1,
+        "field": "inventory_resources",
+        "person": "Elion"
+      },
+      {
+        "added_claims": 2,
+        "field": "history",
+        "person": "Maela"
+      },
+      {
+        "added_claims": 1,
+        "field": "role",
+        "person": "Serah"
+      }
+    ],
+    "field_claim_labels": {
+      "COMPOSITE_HISTORICAL_DESCRIPTION_NOT_FIELD_VERIFIED": 4,
+      "DOSSIER_NOT_CURRENT_PRESENCE": 78,
+      "HISTORICAL_ROUTE_PENDING": 35,
+      "LITERAL_OPERATOR_INTERPRETATION": 180,
+      "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 2628
+    },
+    "gained": [
+      {
+        "added_claims": 1,
+        "field": "competencies",
+        "person": "Maela"
+      },
+      {
+        "added_claims": 1,
+        "field": "knowledge",
+        "person": "Maela"
+      },
+      {
+        "added_claims": 2,
+        "field": "relationships",
+        "person": "Maela"
+      },
+      {
+        "added_claims": 1,
+        "field": "inventory_resources",
+        "person": "Maela"
+      },
+      {
+        "added_claims": 1,
+        "field": "location_agenda",
+        "person": "Maela"
+      },
+      {
+        "added_claims": 1,
+        "field": "mannerisms",
+        "person": "Serah"
+      },
+      {
+        "added_claims": 1,
+        "field": "competencies",
+        "person": "Serah"
+      },
+      {
+        "added_claims": 1,
+        "field": "boundaries",
+        "person": "Serah"
+      },
+      {
+        "added_claims": 1,
+        "field": "knowledge",
+        "person": "Serah"
+      },
+      {
+        "added_claims": 1,
+        "field": "relationships",
+        "person": "Serah"
+      },
+      {
+        "added_claims": 1,
+        "field": "location_agenda",
+        "person": "Serah"
+      }
+    ],
+    "held": 7,
+    "history_preserved": true,
+    "identity_reconciliations": 3,
+    "slots": 1240,
+    "source_count": 69,
+    "status": "PASS"
+  },
+  "coverage": {
+    "before_known": 311,
+    "after_known": 322,
+    "before_percent": 25.08064516129032,
+    "after_percent": 25.967741935483872,
+    "gain_percentage_points": 0.8870967741935484,
+    "unknown_reduced": 11,
+    "by_person": {
+      "Maela": 5,
+      "Serah": 6
+    },
+    "field_claim_records_before": 2906,
+    "field_claim_records_after": 2925,
+    "collection_claim_records_before": 5397,
+    "collection_claim_records_after": 5417,
+    "remaining_unknown_status": "UNKNOWN_UNREVIEWED_OR_UNESTABLISHED; no global absence assertion",
+    "cumulative": {
+      "baseline_known": 252,
+      "known_added": 70,
+      "annotations_added": 106,
+      "collection_claims_added": 32,
+      "field_claims_added": 88
+    }
+  },
+  "prefix_replay": {
+    "baseline_reference": "evidence/engine6/codex-live-ci.json",
+    "baseline_final": {
+      "chapter": "cap033",
+      "claims": 2719,
+      "collections": 5272,
+      "groups": 28
+    },
+    "candidate": {
+      "campaign_changed": false,
+      "certified": false,
+      "chapters": 33,
+      "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+      "runtime_submission_replayed": false,
+      "stages": [
+        {
+          "chapter": "cap001",
+          "claims": 35,
+          "collections": 36,
+          "groups": 7
+        },
+        {
+          "chapter": "cap002",
+          "claims": 50,
+          "collections": 41,
+          "groups": 11
+        },
+        {
+          "chapter": "cap003",
+          "claims": 92,
+          "collections": 46,
+          "groups": 12
+        },
+        {
+          "chapter": "cap004",
+          "claims": 166,
+          "collections": 90,
+          "groups": 14
+        },
+        {
+          "chapter": "cap005",
+          "claims": 212,
+          "collections": 120,
+          "groups": 16
+        },
+        {
+          "chapter": "cap006",
+          "claims": 248,
+          "collections": 158,
+          "groups": 16
+        },
+        {
+          "chapter": "cap007",
+          "claims": 294,
+          "collections": 209,
+          "groups": 17
+        },
+        {
+          "chapter": "cap008",
+          "claims": 347,
+          "collections": 264,
+          "groups": 18
+        },
+        {
+          "chapter": "cap009",
+          "claims": 394,
+          "collections": 317,
+          "groups": 19
+        },
+        {
+          "chapter": "cap010",
+          "claims": 437,
+          "collections": 374,
+          "groups": 19
+        },
+        {
+          "chapter": "cap011",
+          "claims": 489,
+          "collections": 436,
+          "groups": 21
+        },
+        {
+          "chapter": "cap012",
+          "claims": 540,
+          "collections": 503,
+          "groups": 22
+        },
+        {
+          "chapter": "cap013",
+          "claims": 592,
+          "collections": 574,
+          "groups": 22
+        },
+        {
+          "chapter": "cap014",
+          "claims": 649,
+          "collections": 648,
+          "groups": 23
+        },
+        {
+          "chapter": "cap015",
+          "claims": 706,
+          "collections": 729,
+          "groups": 24
+        },
+        {
+          "chapter": "cap016",
+          "claims": 764,
+          "collections": 814,
+          "groups": 24
+        },
+        {
+          "chapter": "cap017",
+          "claims": 825,
+          "collections": 908,
+          "groups": 25
+        },
+        {
+          "chapter": "cap018",
+          "claims": 890,
+          "collections": 1020,
+          "groups": 25
+        },
+        {
+          "chapter": "cap019",
+          "claims": 956,
+          "collections": 1138,
+          "groups": 25
+        },
+        {
+          "chapter": "cap020",
+          "claims": 1022,
+          "collections": 1264,
+          "groups": 25
+        },
+        {
+          "chapter": "cap021",
+          "claims": 1087,
+          "collections": 1393,
+          "groups": 25
+        },
+        {
+          "chapter": "cap022",
+          "claims": 1152,
+          "collections": 1537,
+          "groups": 25
+        },
+        {
+          "chapter": "cap023",
+          "claims": 1219,
+          "collections": 1682,
+          "groups": 25
+        },
+        {
+          "chapter": "cap024",
+          "claims": 1284,
+          "collections": 1843,
+          "groups": 25
+        },
+        {
+          "chapter": "cap025",
+          "claims": 1384,
+          "collections": 2044,
+          "groups": 27
+        },
+        {
+          "chapter": "cap026",
+          "claims": 1492,
+          "collections": 2289,
+          "groups": 27
+        },
+        {
+          "chapter": "cap027",
+          "claims": 1632,
+          "collections": 2565,
+          "groups": 28
+        },
+        {
+          "chapter": "cap028",
+          "claims": 1781,
+          "collections": 2877,
+          "groups": 28
+        },
+        {
+          "chapter": "cap029",
+          "claims": 1942,
+          "collections": 3237,
+          "groups": 28
+        },
+        {
+          "chapter": "cap030",
+          "claims": 2126,
+          "collections": 3666,
+          "groups": 28
+        },
+        {
+          "chapter": "cap031",
+          "claims": 2329,
+          "collections": 4144,
+          "groups": 28
+        },
+        {
+          "chapter": "cap032",
+          "claims": 2559,
+          "collections": 4698,
+          "groups": 28
+        },
+        {
+          "chapter": "cap033",
+          "claims": 2807,
+          "collections": 5304,
+          "groups": 28
+        }
+      ],
+      "status": "HISTORICAL_PREFIX_REPLAY_PASS",
+      "transitions": 32,
+      "undated_sources_excluded": true
+    },
+    "stage_count_deltas": [
+      {
+        "chapter": "cap001",
+        "claims_added": 0,
+        "collections_added": 0,
+        "groups": 7
+      },
+      {
+        "chapter": "cap002",
+        "claims_added": 7,
+        "collections_added": 0,
+        "groups": 11
+      },
+      {
+        "chapter": "cap003",
+        "claims_added": 29,
+        "collections_added": 0,
+        "groups": 12
+      },
+      {
+        "chapter": "cap004",
+        "claims_added": 61,
+        "collections_added": 9,
+        "groups": 14
+      },
+      {
+        "chapter": "cap005",
+        "claims_added": 69,
+        "collections_added": 12,
+        "groups": 16
+      },
+      {
+        "chapter": "cap006",
+        "claims_added": 71,
+        "collections_added": 18,
+        "groups": 16
+      },
+      {
+        "chapter": "cap007",
+        "claims_added": 78,
+        "collections_added": 25,
+        "groups": 17
+      },
+      {
+        "chapter": "cap008",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 18
+      },
+      {
+        "chapter": "cap009",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 19
+      },
+      {
+        "chapter": "cap010",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 19
+      },
+      {
+        "chapter": "cap011",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 21
+      },
+      {
+        "chapter": "cap012",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 22
+      },
+      {
+        "chapter": "cap013",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 22
+      },
+      {
+        "chapter": "cap014",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 23
+      },
+      {
+        "chapter": "cap015",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 24
+      },
+      {
+        "chapter": "cap016",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 24
+      },
+      {
+        "chapter": "cap017",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 25
+      },
+      {
+        "chapter": "cap018",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 25
+      },
+      {
+        "chapter": "cap019",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 25
+      },
+      {
+        "chapter": "cap020",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 25
+      },
+      {
+        "chapter": "cap021",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 25
+      },
+      {
+        "chapter": "cap022",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 25
+      },
+      {
+        "chapter": "cap023",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 25
+      },
+      {
+        "chapter": "cap024",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 25
+      },
+      {
+        "chapter": "cap025",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 27
+      },
+      {
+        "chapter": "cap026",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 27
+      },
+      {
+        "chapter": "cap027",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 28
+      },
+      {
+        "chapter": "cap028",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 28
+      },
+      {
+        "chapter": "cap029",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 28
+      },
+      {
+        "chapter": "cap030",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 28
+      },
+      {
+        "chapter": "cap031",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 28
+      },
+      {
+        "chapter": "cap032",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 28
+      },
+      {
+        "chapter": "cap033",
+        "claims_added": 88,
+        "collections_added": 32,
+        "groups": 28
+      }
+    ],
+    "all_groups_equal": true,
+    "all_counts_nondecreasing_vs_historical_baseline": true,
+    "notes": "Native projection replay checks transitions and authority on disposable worktree, excludes undated sources. Count comparison is not literal set comparison with historical baseline; same-HEAD lot comparison verifies previous claims retained. Not runtime submission replay, no reserved labels or semantic scoring."
+  },
+  "performance": {
+    "single_comparison_before_ns": 1399032790,
+    "single_comparison_after_ns": 1369735662,
+    "relative_change": -0.0209409873802886,
+    "official_latency": false
+  },
+  "preserved": {
+    "distinct_tests": 490,
+    "new_test_methods": 0,
+    "reexecuted_existing_tests": 38,
+    "historical_prefix_transitions": 32,
+    "original_replays": 9,
+    "replayed_full_prefix_history_this_cycle": true,
+    "runtime_replays_reexecuted": false,
+    "author_approvals": 20,
+    "development_hits": "33/33",
+    "anchors": "36/36",
+    "frozen_exact_mix": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+    "authorized_shadow_checkpoint": "0609ae2b0bff52b971058d4c41e4308ae0d1922a",
+    "identity_alias_reconciliations": 3
+  },
+  "matrix": {
+    "historical_memory": {
+      "before": 6,
+      "after": 6,
+      "reason": "Increased source-bound coverage and verified 32 transitions of expanded projection; no exhaustive or independent semantic evaluation or operational integration."
+    },
+    "adaptation": {
+      "before": 6,
+      "after": 6,
+      "reason": "Prior provisional rating retained; no adaptive experiment this cycle."
+    },
+    "other_dimensions": "N/E",
+    "mean": null
+  },
+  "official_gates": {
+    "passed": 0,
+    "missing": 10,
+    "independent_review": false
+  },
+  "limitations": [
+    "Targeted review of CAP006–008, not exhaustive review of all 929 unknown fields; seven held passages demonstrate local limits only. Remaining 918 unknown fields are not all missing facts.",
+    "31 operator interpretations, no independent semantic judgment; draft records are historical/director-only, not current state or actor knowledge. Serah/Taro companion relationship is not ownership; anonymous witnesses not merged.",
+    "No newly flagged identity-value conflict in checked fields, not universal conflict assessment. Three existing reconciliations retained.",
+    "Replay uses all 33 existing authorized chapter source prefixes, including later chapters, in CI; no reserved questions or labels accessed. Native prefix replay is not historical submission processing nor proof of independent temporal accuracy.",
+    "Single sequential timing observation only; no new prose, literary scoring or operational deployment. No additional paid dependencies or local infrastructure, account quota/billing not verified."
+  ],
+  "effects": {
+    "canon_changed": false,
+    "main_changed": false,
+    "policy_changed": false,
+    "narrative_generated": false,
+    "production_activated": false,
+    "reserved_questions_accessed": false
+  },
+  "next": "Lot 004 CAP009–011, prioritize ecology, testimony, competence, causal rescue and consequences, existing character groups, avoid unsupported Taro ownership or anonymous merges. Preserve 240 annotations, 322 fields and 5417 collection records. No repeat consolidated prefix replay until further material expansion; consider bounded reusable validator only when beneficial. Keep HOLD and no reserved labels."
+}
