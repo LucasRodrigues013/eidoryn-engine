@@ -1,0 +1,115 @@
+{
+  "schema": "eidoryn/author-review-receipt/1.0",
+  "id": "author-review-02-receipt-01",
+  "status": "RECORDED_EXPLICIT_AUTHOR_JUDGMENTS",
+  "packet": {
+    "id": "author-review-02",
+    "path": "evidence/engine6/qualification-author-review-02.json",
+    "git_blob_sha": "15248814db94d65bb15201e756efcf35bae8b2fc",
+    "commit": "8371f9cb309e382bdfaf13467908fa53b3174bc6"
+  },
+  "prior_receipt": {
+    "path": "evidence/engine6/qualification-author-review-01-receipt-01.json",
+    "git_blob_sha": "833dd8ae7daa9a6f50de7685255164a1f58f9bc3"
+  },
+  "frozen_candidate_commit": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "authorization": {
+    "source": "explicit author message in project conversation",
+    "public_github_recording": true,
+    "scope": "codes and judgments only; no automatic canon or policy change"
+  },
+  "decisions": [
+    {
+      "id": "B01",
+      "submitted_title": "INFINITE TREASURY — Economia e relações",
+      "verdict": "approve"
+    },
+    {
+      "id": "B02",
+      "submitted_title": "DRAGON LORD — Comando e personalidade",
+      "verdict": "approve"
+    },
+    {
+      "id": "B03",
+      "submitted_title": "TIME STOP — Duração e testemunhas",
+      "verdict": "approve"
+    },
+    {
+      "id": "B04",
+      "submitted_title": "METEOR — Êxito e consequências",
+      "verdict": "approve"
+    },
+    {
+      "id": "B05",
+      "submitted_title": "CREATION — Ação e combate",
+      "verdict": "approve"
+    },
+    {
+      "id": "B06",
+      "submitted_title": "Identidade e burocracia",
+      "verdict": "approve"
+    },
+    {
+      "id": "B07",
+      "submitted_title": "Equilíbrio das escolhas",
+      "verdict": "approve"
+    },
+    {
+      "id": "B08",
+      "submitted_title": "Personalidade, humor e diálogo",
+      "verdict": "approve"
+    },
+    {
+      "id": "B09",
+      "submitted_title": "Conhecimento particular",
+      "verdict": "approve"
+    },
+    {
+      "id": "B10",
+      "submitted_title": "Cronologia e sequência causal",
+      "verdict": "approve"
+    },
+    {
+      "id": "B11",
+      "submitted_title": "Ritmo literário e exposição",
+      "verdict": "approve"
+    },
+    {
+      "id": "B12",
+      "submitted_title": "Continuidade e liberdade do jogador",
+      "verdict": "approve"
+    }
+  ],
+  "counts": {
+    "population": 12,
+    "approved": 12,
+    "rejected": 0,
+    "deferred": 0,
+    "pending": 0,
+    "resolved": 12
+  },
+  "sample_agreement": {
+    "numerator": 12,
+    "denominator": 12,
+    "value": 1,
+    "completion": 1,
+    "classification": "STRATIFIED_DEVELOPMENT_AUTHOR_SAMPLE_NOT_OFFICIAL_GATE"
+  },
+  "pending_items": [],
+  "official_author_agreement": "MISSING_REPRESENTATIVE_EVALUATION",
+  "independent_review": false,
+  "certified": false,
+  "qualification": "HOLD",
+  "effects": {
+    "policy_changed": false,
+    "canon_changed": false,
+    "choice_executed": false,
+    "production_activated": false
+  },
+  "limitations": [
+    "Explicit judgments on twelve presented items, including acceptance of the existing B11 exposition; no new TIME STOP mechanics authorized. B12 approval does not make the hypothetical simulation a real event. All five powers remain protected.",
+    "Titles are presentation aliases linked to the immutable packet by item IDs. No blanket approval of unseen narrative or release.",
+    "Purposefully selected stratified sample includes pre-candidate noncanonical prose. Not representative of all candidate output. No official metric populated."
+  ]
+}

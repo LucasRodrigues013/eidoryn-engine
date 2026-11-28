@@ -1,0 +1,70 @@
+{
+  "schema": "eidoryn/qualification-author-review-progress/1.0",
+  "source_checkpoint": "8371f9cb309e382bdfaf13467908fa53b3174bc6",
+  "frozen_candidate_commit": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "status": "HOLD",
+  "author_reviews": [
+    {
+      "sample": "author-review-01",
+      "receipt": "evidence/engine6/qualification-author-review-01-receipt-01.json",
+      "approved": 8,
+      "population": 8,
+      "pending": 0,
+      "value": 1,
+      "complete": true
+    },
+    {
+      "sample": "author-review-02",
+      "receipt": "evidence/engine6/qualification-author-review-02-receipt-01.json",
+      "approved": 12,
+      "population": 12,
+      "pending": 0,
+      "value": 1,
+      "complete": true
+    }
+  ],
+  "combined_descriptive": {
+    "approved": 20,
+    "rejected": 0,
+    "deferred": 0,
+    "pending": 0,
+    "population": 20,
+    "resolved": 20,
+    "value": 1,
+    "completion": 1,
+    "classification": "DESCRIPTIVE_COMBINED_AUTHOR_SAMPLES_NOT_OFFICIAL_GATE",
+    "all_five_powers_reviewed": true
+  },
+  "official_author_agreement": "MISSING_REPRESENTATIVE_EVALUATION",
+  "official_metrics_passed": 0,
+  "official_metrics_missing": 10,
+  "blocked": {
+    "independent_reviewer": "MISSING",
+    "private_case_channel": "MISSING",
+    "sealed_reserved_package": "MISSING",
+    "representative_author_agreement": "MISSING",
+    "blind_preference": "MISSING_NO_EQUIVALENT_PAIRS_CONFIRMED",
+    "recurrence": "MISSING_NO_MATCHED_COHORTS",
+    "operational_latency": "MISSING_NO_EQUIVALENT_PIPELINE_OR_AUTHORIZED_PREPARATION"
+  },
+  "next": "Conclude current author review round; no repeated questions or more handpicked approval rounds solely to reach 90%. Author designates a distinct reviewer and restricted channel; use docs/operations/ENGINE_6_EVALUATOR_DELIVERY.md. Independent reviewer defines and seals representative population, evaluates facts/identity/time/knowledge/critical integrity and obtains genuine author judgments on representative decisions. Identify equivalent narrative pairs and comparable operational baseline. Do not open reserved cases to developer, tune candidate, manufacture requests or activate.",
+  "preserved": {
+    "development_hits": "33/33",
+    "anchors": "36/36",
+    "original_tests": 369,
+    "replays": 9,
+    "semantic_tests": 82,
+    "instrument_tests": 13,
+    "tests_rerun": false,
+    "embedding": "MISSING_NOT_EXECUTED"
+  },
+  "no_narrative_generated": true,
+  "no_reserved_access": true,
+  "policy_changed": false,
+  "canon_changed": false,
+  "production_activated": false,
+  "limitations": [
+    "Both author samples complete; no official representative agreement yet. No new independent evaluator/channel, pair, cohort or equivalent pipeline authorized or verified. No new benchmark or test run."
+  ]
+}
