@@ -2,7 +2,7 @@ name: Engine 6 | semantic-only historical probe
 on:
   push:
     branches: ['audit/engine6-semantic-20261127']
-    paths: ['src/eidoryn/engine6_selection.py','scripts/test_engine6_selection.py','scripts/engine6_selection_probe.py','.github/workflows/engine6-semantic-probe.yml']
+    paths: ['src/eidoryn/engine6_review_view.py','scripts/test_engine6_review_view.py','scripts/engine6_final_development_probe.py','.github/workflows/engine6-semantic-probe.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,7 +22,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - name: Verify all previous files unchanged
-        run: git diff --exit-code 2c33f37d1c86b9b7ec86d8eda36c47020379d286 HEAD -- . ':!.github/workflows/engine6-semantic-probe.yml' ':!src/eidoryn/engine6_selection.py' ':!scripts/test_engine6_selection.py' ':!scripts/engine6_selection_probe.py'
+        run: git diff --exit-code 7811d14d30377a3bfcf7f2d58de08f642e932e8c HEAD -- . ':!.github/workflows/engine6-semantic-probe.yml' ':!src/eidoryn/engine6_review_view.py' ':!scripts/test_engine6_review_view.py' ':!scripts/engine6_final_development_probe.py' ':!docs/operations/ENGINE_6_QUALIFICATION_TRANSITION.md'
       - name: Isolated pinned experimental dependencies
         run: |
           python -m venv --system-site-packages /tmp/eidoryn-semantic-venv
@@ -39,7 +39,8 @@ jobs:
           /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_convergence.py -v
           /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_fusion.py -v
           /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_selection.py -v
-      - name: Development-only selection comparison
-        run: python scripts/engine6_selection_probe.py
+          /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_review_view.py -v
+      - name: Final bounded development comparison
+        run: python scripts/engine6_final_development_probe.py
       - name: Verify read-only
         run: git diff --exit-code
