@@ -1,0 +1,1400 @@
+{
+  "schema": "eidoryn/epistemic-unique-span-audit/1.0",
+  "tested_commit": "aa0288dd96f4f13af74f571ad369dd62707824f4",
+  "run": 46096956523,
+  "budget": 3000,
+  "scope": "director CAP001–011, four hard cases, five modes combined/filtered/linked/linked_compact/linked_lines",
+  "review": "operator; non-independent; retain prior 26 judgments, newly judge additional exact spans; exact span dedup by question/path/start/end; overlaps not automatically semantic redundancy",
+  "cases": [
+    {
+      "id": "hist001",
+      "records": [
+        {
+          "id": "w_885cc7d50c4f09a90f4ff4adbb5771c1c968227b",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 36972,
+          "end": 37151,
+          "modes": {
+            "combined": 1
+          },
+          "label": "irrelevant",
+          "reason": "Later decision about possible places, not secrecy.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 3,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_ea7e877443c96c73181013afc29a19625d39111b",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 9742,
+          "end": 10219,
+          "modes": {
+            "combined": 2,
+            "filtered": 1
+          },
+          "label": "complementary",
+          "reason": "Actual motive for hiding extraordinary power; stops immediately before decision.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 2,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_f34d5966a341d79ea89ef5af88c11b83055f9976",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 19587,
+          "end": 19936,
+          "modes": {
+            "combined": 3,
+            "filtered": 2
+          },
+          "label": "irrelevant",
+          "reason": "Guards and public order, unrelated decision.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_50fcb1c1fbc05d6e3fb1381665243eb45e26915a",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 9475,
+          "end": 9918,
+          "modes": {
+            "combined": 4,
+            "filtered": 4
+          },
+          "label": "complementary",
+          "reason": "Actual risk of discovery of creation ability; repeats two lines from record 2, does not name decision.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 2,
+          "previous_partial_redundancy": true
+        },
+        {
+          "id": "w_c655022f28361f074d704d203cf611af261dfe9a",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 27057,
+          "end": 27701,
+          "modes": {
+            "combined": 5,
+            "filtered": 5,
+            "linked": 4
+          },
+          "label": "irrelevant",
+          "reason": "Later reflection on ability, no decision to keep it secret at arrival.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_979db5185388b157a95028048a2545b294ec6842",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 14375,
+          "end": 14840,
+          "modes": {
+            "combined": 6,
+            "filtered": 6
+          },
+          "label": "irrelevant",
+          "reason": "Conversation about military background.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_9b7c863b713247c75c0244b54d4d65953d1dc7bb",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 23727,
+          "end": 24089,
+          "modes": {
+            "combined": 7,
+            "filtered": 7,
+            "linked": 5
+          },
+          "label": "irrelevant",
+          "reason": "Music as profession and independence from power; not the secrecy decision.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_6b7623b94448339063a965e98659da5f536e295f",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 36906,
+          "end": 37124,
+          "modes": {
+            "filtered": 3,
+            "linked_lines": 4
+          },
+          "label": "irrelevant",
+          "reason": "Later choices and other characters' routine.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 3,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_5f5656ed13b3cb5b9af1f2a5c61a7e7b257c41c4",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 9475,
+          "end": 10433,
+          "modes": {
+            "linked": 1,
+            "linked_compact": 1,
+            "linked_lines": 1
+          },
+          "label": "essential",
+          "reason": "Contains literal decision naming CREATION and motivation.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 2,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_4b5e7e3c0c7bb27c5bc932fc329ba10f4e2ecbfe",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 19494,
+          "end": 20105,
+          "modes": {
+            "linked": 2,
+            "linked_compact": 3,
+            "linked_lines": 2
+          },
+          "label": "irrelevant",
+          "reason": "Guard conversation and public order.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_5f14edb7af02065ee2b5f30886cadce1da453205",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 36741,
+          "end": 37124,
+          "modes": {
+            "linked": 3
+          },
+          "label": "irrelevant",
+          "reason": "Other characters and later possibility of travel.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 3,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_a00f664a77586f508dfe656bf2e1f73dc6a62598",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 36830,
+          "end": 37124,
+          "modes": {
+            "linked_compact": 2
+          },
+          "label": "irrelevant",
+          "reason": "Later choices and work routines.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 3,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_008be0db3763b674c5f82e41fcb6070d5123f528",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 29747,
+          "end": 30219,
+          "modes": {
+            "linked_compact": 4
+          },
+          "label": "complementary",
+          "reason": "Avoiding attention and privately experimenting with CREATION supplies earlier secrecy context, not explicit decision.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_90e2fa6cd9cbe639259c44a3b2cd6a3580e18c9c",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 15383,
+          "end": 15727,
+          "modes": {
+            "linked_compact": 5
+          },
+          "label": "irrelevant",
+          "reason": "Conversation about arrival and whether pursued; does not establish secrecy of power.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "c_f37e698bb0e7a1db33ce2c7df881656505076dd4",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 2148,
+          "end": 2420,
+          "modes": {
+            "linked_compact": 6
+          },
+          "label": "irrelevant",
+          "reason": "Arrival and ability described, no decision to hide.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_3e9a899c1893c11f8e0a7fe490e6747e07642eed",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 15475,
+          "end": 15727,
+          "modes": {
+            "linked_lines": 3
+          },
+          "label": "irrelevant",
+          "reason": "Conversation about being pursued.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_0a9b74edfd6a1a733a287c19ed0780525d059ff3",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 44874,
+          "end": 45714,
+          "modes": {
+            "linked_lines": 5
+          },
+          "label": "complementary",
+          "reason": "Later explicit continuation of keeping power secret, without naming the power in this span.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_837b3120f7aa65c93b8bfaf4ce343eb9a3e1d0c5",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 30185,
+          "end": 30219,
+          "modes": {
+            "linked_lines": 6
+          },
+          "label": "irrelevant",
+          "reason": "Decision to experiment, not to keep secret.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_5ec7904c1e3c7a26d40cdd6350d687c99ff7d2f1",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 12300,
+          "end": 12338,
+          "modes": {
+            "linked_lines": 7
+          },
+          "label": "irrelevant",
+          "reason": "Tessa's expression.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_8343d6bd91e690d90907641d4e52a1f58f0ea73a",
+          "source": "campaign/drafts/CAP006_RASCUNHO.md",
+          "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+          "start": 2797,
+          "end": 2823,
+          "modes": {
+            "linked_lines": 8
+          },
+          "label": "irrelevant",
+          "reason": "Arrival alone.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_432bc39031a0cbaaa3149bc2642d331316b981c5",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 8235,
+          "end": 8243,
+          "modes": {
+            "linked_lines": 9
+          },
+          "label": "irrelevant",
+          "reason": "Name only.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_b5497146deb1ddf76d2b426d60c407f2be3be527",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 24578,
+          "end": 24586,
+          "modes": {
+            "linked_lines": 10
+          },
+          "label": "irrelevant",
+          "reason": "Name only.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        }
+      ]
+    },
+    {
+      "id": "hist007",
+      "records": [
+        {
+          "id": "w_791791f4bc626264e8b3bffd3fddbcbbb2be49c2",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 5611,
+          "end": 6329,
+          "modes": {
+            "combined": 1,
+            "filtered": 1
+          },
+          "label": "irrelevant",
+          "reason": "Potential CREATION use, not completed equipment production; modal conditional distractor.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_a7e1fff86fd705829af1b2f59f06bc2f9dbe5dc9",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 6630,
+          "end": 7193,
+          "modes": {
+            "combined": 2
+          },
+          "label": "irrelevant",
+          "reason": "Unexecuted choice menu; cannot establish actual event.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_4f27de2d30eb86f2f496477ae5c5ec411813a565",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 2103,
+          "end": 2519,
+          "modes": {
+            "combined": 3,
+            "filtered": 2
+          },
+          "label": "irrelevant",
+          "reason": "Transporter's cargo and road conditions.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_90f4f7b01b35c9841c3222e8019245bc1e2661f1",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 21239,
+          "end": 21713,
+          "modes": {
+            "combined": 4,
+            "filtered": 3
+          },
+          "label": "irrelevant",
+          "reason": "Other character's knowledge of local villages.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_d5e27f8197bbf762ee574ed3921af5f813c161e7",
+          "source": "campaign/drafts/CAP007_RASCUNHO.md",
+          "sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+          "start": 2728,
+          "end": 3290,
+          "modes": {
+            "combined": 5,
+            "filtered": 4
+          },
+          "label": "complementary",
+          "reason": "Next morning camp dismantled; confirms camp existed, not equipment list.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_57de225496a6fde78a45bf28d740159b9d38d84c",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 19877,
+          "end": 20083,
+          "modes": {
+            "combined": 6
+          },
+          "label": "irrelevant",
+          "reason": "Hypothetical irrigation equipment, unrelated.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_27ac48915a2b17b40187f62a54bbe6c51320c4ee",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 14021,
+          "end": 14647,
+          "modes": {
+            "filtered": 5
+          },
+          "label": "irrelevant",
+          "reason": "Potential creation and workshop discussion, no camping equipment event.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_fc6ccc77174778c52bc93eb5313139726579443a",
+          "source": "campaign/drafts/CAP008_RASCUNHO.md",
+          "sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+          "start": 46,
+          "end": 229,
+          "modes": {
+            "filtered": 6
+          },
+          "label": "irrelevant",
+          "reason": "Next-day encounter, no equipment.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_643bfbec6351fac1b07b98a7e8956fd561fb60c1",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 5452,
+          "end": 6437,
+          "modes": {
+            "linked": 1,
+            "linked_compact": 1,
+            "linked_lines": 1
+          },
+          "label": "irrelevant",
+          "reason": "Hypothetical manufacture and proposed journey, not completed act.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_c841434b864e473423517994f4d2242e90315d88",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 2025,
+          "end": 2769,
+          "modes": {
+            "linked": 2,
+            "linked_compact": 4
+          },
+          "label": "irrelevant",
+          "reason": "Merek transport offer and cargo.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_c6c8e9f390cfb7f3db48fc23fee712fd4eda9e3e",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 21104,
+          "end": 21936,
+          "modes": {
+            "linked": 3,
+            "linked_compact": 6
+          },
+          "label": "irrelevant",
+          "reason": "Vesla road and irrigation advice.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_c122ad63eece9ac4016127c94089d4c0577f5f76",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 22363,
+          "end": 22663,
+          "modes": {
+            "linked": 4
+          },
+          "label": "irrelevant",
+          "reason": "Prior general camping skills, not materialization.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_2c875b6dece0a8fa0e3a260716fc40777b615edb",
+          "source": "campaign/drafts/CAP007_RASCUNHO.md",
+          "sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+          "start": 44,
+          "end": 96,
+          "modes": {
+            "linked_compact": 2,
+            "linked_lines": 5
+          },
+          "label": "irrelevant",
+          "reason": "Arrival timestamp/location alone.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_64ff0cd5daf1ae87bbb157f7b5539a248b818ef8",
+          "source": "campaign/drafts/CAP007_RASCUNHO.md",
+          "sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+          "start": 2728,
+          "end": 2779,
+          "modes": {
+            "linked_compact": 3
+          },
+          "label": "irrelevant",
+          "reason": "Next-day timestamp alone.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_9dc8ca1625243bc66494ad28c70d69a7a6b1de2f",
+          "source": "campaign/drafts/CAP008_RASCUNHO.md",
+          "sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+          "start": 46,
+          "end": 108,
+          "modes": {
+            "linked_compact": 5
+          },
+          "label": "irrelevant",
+          "reason": "Next-day timestamp at limits.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_c120a33333f49d8f47303034768eef2978c66e34",
+          "source": "campaign/drafts/CAP009_RASCUNHO.md",
+          "sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+          "start": 35,
+          "end": 111,
+          "modes": {
+            "linked_compact": 7
+          },
+          "label": "irrelevant",
+          "reason": "Nascente timestamp.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "c_daa9c3147706fb6a820c713b070439ea5342472a",
+          "source": "campaign/drafts/CAP006_RASCUNHO.md",
+          "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+          "start": 2737,
+          "end": 2823,
+          "modes": {
+            "linked_compact": 8
+          },
+          "label": "irrelevant",
+          "reason": "Arrival at village.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_9eaca93c4de17db8ce381acaf0f4c314e2d48dee",
+          "source": "campaign/drafts/CAP006_RASCUNHO.md",
+          "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+          "start": 46,
+          "end": 118,
+          "modes": {
+            "linked_compact": 9
+          },
+          "label": "irrelevant",
+          "reason": "Earlier rural road timestamp.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_2c92120238eebfa71d81e0365674dcdcc84a7315",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 19894,
+          "end": 20451,
+          "modes": {
+            "linked_lines": 2
+          },
+          "label": "irrelevant",
+          "reason": "Hypothetical irrigation production.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_9340c6d3988f11393b2c0e391648f70125709caa",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 4936,
+          "end": 5406,
+          "modes": {
+            "linked_lines": 3
+          },
+          "label": "irrelevant",
+          "reason": "River navigation and map.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_2133afebf647fd67355dac74f84c140c831a736e",
+          "source": "campaign/drafts/CAP007_RASCUNHO.md",
+          "sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+          "start": 1890,
+          "end": 2700,
+          "modes": {
+            "linked_lines": 4
+          },
+          "label": "complementary",
+          "reason": "Actual tent and camp later that night; no production or full equipment list.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_9248e678d73e83377280aa3e2443d6d89e51907b",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 1964,
+          "end": 2023,
+          "modes": {
+            "linked_lines": 6
+          },
+          "label": "irrelevant",
+          "reason": "Grain purchase question.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_98853e0e4dce4e9dac5ed2a344b711b53c97187d",
+          "source": "campaign/drafts/CAP006_RASCUNHO.md",
+          "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+          "start": 2737,
+          "end": 2795,
+          "modes": {
+            "linked_lines": 7
+          },
+          "label": "irrelevant",
+          "reason": "Arrival at village.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_9c93affdf4f705bbd8eaef849207170a2011c073",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 2614,
+          "end": 2623,
+          "modes": {
+            "linked_lines": 8
+          },
+          "label": "irrelevant",
+          "reason": "Power name without event or objects.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        }
+      ]
+    },
+    {
+      "id": "dev022",
+      "records": [
+        {
+          "id": "w_e6f9ed70341856687ee48d594e482d8151871f90",
+          "source": "campaign/drafts/CAP006_RASCUNHO.md",
+          "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+          "start": 898,
+          "end": 1311,
+          "modes": {
+            "combined": 1,
+            "filtered": 1
+          },
+          "label": "complementary",
+          "reason": "Actual animal description and encounter; not the woman's identification.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 3,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_1209680806df9c73c7ada338ab2303e65c11509a",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 13577,
+          "end": 13931,
+          "modes": {
+            "combined": 2,
+            "filtered": 2,
+            "linked": 2,
+            "linked_lines": 6
+          },
+          "label": "irrelevant",
+          "reason": "Caravan yard with other animals.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_d56bfec44fde62d96eda14cc357c887bfc8d291f",
+          "source": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+          "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+          "start": 22772,
+          "end": 23498,
+          "modes": {
+            "combined": 3,
+            "filtered": 3,
+            "linked": 3
+          },
+          "label": "irrelevant",
+          "reason": "Workshop and wagon mechanics.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_f748bb4336c0257ac9023130d5a74044c742217e",
+          "source": "campaign/drafts/CAP011_RASCUNHO.md",
+          "sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+          "start": 229,
+          "end": 875,
+          "modes": {
+            "combined": 4,
+            "filtered": 4
+          },
+          "label": "irrelevant",
+          "reason": "Other wagon incident and animals.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_0917871fd47d4ac77e182717e388e4021e5c9d4d",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 3220,
+          "end": 3677,
+          "modes": {
+            "combined": 5,
+            "filtered": 5
+          },
+          "label": "irrelevant",
+          "reason": "Inn supplier and wagon.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_53033e0028ce00ee562bf1257f2b5d6a8124adb2",
+          "source": "campaign/drafts/CAP011_RASCUNHO.md",
+          "sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+          "start": 4248,
+          "end": 4629,
+          "modes": {
+            "combined": 6,
+            "filtered": 6
+          },
+          "label": "irrelevant",
+          "reason": "Other passage and wagon accident.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_599b1eb07c32d310954572b3ca290c5cda2c7d9a",
+          "source": "campaign/drafts/CAP006_RASCUNHO.md",
+          "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+          "start": 361,
+          "end": 1686,
+          "modes": {
+            "linked": 1
+          },
+          "label": "complementary",
+          "reason": "Creature encounter and woman introducing response, but answer excluded.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 3,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_cf55ae8f3953081d9c3972da751b377fb9be3d47",
+          "source": "campaign/drafts/CAP011_RASCUNHO.md",
+          "sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+          "start": 41,
+          "end": 615,
+          "modes": {
+            "linked": 4
+          },
+          "label": "irrelevant",
+          "reason": "Other wagon and animal incident.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_c48170c40cde4c3eb3c5b352dc0851cee6775185",
+          "source": "campaign/drafts/CAP006_RASCUNHO.md",
+          "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+          "start": 361,
+          "end": 1344,
+          "modes": {
+            "linked_compact": 1,
+            "linked_lines": 1
+          },
+          "label": "complementary",
+          "reason": "Same creature description, no naming by woman.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 3,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_834d073e9009c5610cab85bc22ea22519d5aff8d",
+          "source": "campaign/drafts/CAP006_RASCUNHO.md",
+          "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+          "start": 898,
+          "end": 1792,
+          "modes": {
+            "linked_compact": 2,
+            "linked_lines": 3
+          },
+          "label": "essential",
+          "reason": "Contains actual woman's introduction and literal species identification.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 3,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_93872ca599bab0898a17ecf629700bed402529d8",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 13659,
+          "end": 14239,
+          "modes": {
+            "linked_compact": 3
+          },
+          "label": "irrelevant",
+          "reason": "Caravan yard.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "c_ed2f52eee68e5a5a5b72ce7a51233d89bebeed15",
+          "source": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+          "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+          "start": 22849,
+          "end": 23262,
+          "modes": {
+            "linked_compact": 4
+          },
+          "label": "irrelevant",
+          "reason": "Workshop mechanics.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "c_8b03bd91e68b084ea171d77a55c782d582392aa5",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 20794,
+          "end": 20902,
+          "modes": {
+            "linked_compact": 5
+          },
+          "label": "irrelevant",
+          "reason": "Different conversation.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_eef4b591b431dfd1ad8027e0736ea9444a45d6e7",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 12815,
+          "end": 13187,
+          "modes": {
+            "linked_lines": 2
+          },
+          "label": "irrelevant",
+          "reason": "Administrative recognition.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_578568a65281441e8637757f9c00a5b773f7c166",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 3220,
+          "end": 3258,
+          "modes": {
+            "linked_lines": 4
+          },
+          "label": "irrelevant",
+          "reason": "Unrelated dialogue.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_5b71f38039b68d019ac4ea5271bed7541f3b5604",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 20771,
+          "end": 21014,
+          "modes": {
+            "linked_lines": 5
+          },
+          "label": "irrelevant",
+          "reason": "Vesla and channel issue.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_9a6bcbb4de199eacfcab6770af6611ce5851b827",
+          "source": "campaign/drafts/CAP011_RASCUNHO.md",
+          "sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+          "start": 2624,
+          "end": 2725,
+          "modes": {
+            "linked_lines": 7
+          },
+          "label": "irrelevant",
+          "reason": "Other wagon accident.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        }
+      ]
+    },
+    {
+      "id": "dev023",
+      "records": [
+        {
+          "id": "w_0b5aabeb903d3529ee3c32ffe99d23f71ff430dc",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 58,
+          "end": 589,
+          "modes": {
+            "combined": 1
+          },
+          "label": "irrelevant",
+          "reason": "Editorial note and opening chronology, not road advice.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_bbcafa4f092602751d92ee2c046a6adb667352eb",
+          "source": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+          "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+          "start": 29287,
+          "end": 29866,
+          "modes": {
+            "combined": 2,
+            "filtered": 1
+          },
+          "label": "irrelevant",
+          "reason": "Musical company discussion.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_15ec948517a9e0ed4bcb0ae7bf2030a458bbdef5",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 1615,
+          "end": 1962,
+          "modes": {
+            "combined": 3,
+            "filtered": 2,
+            "linked": 2,
+            "linked_compact": 5
+          },
+          "label": "irrelevant",
+          "reason": "Merek transport introduction; not advice after helping driver.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_126af2bd28dc0c5b5bd45a0e2cc42bd2f7896240",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 44,
+          "end": 187,
+          "modes": {
+            "combined": 4
+          },
+          "label": "irrelevant",
+          "reason": "Editorial draft status.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_faac400100df7cf4d2f9fe036d0eef857b2ae5e7",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 7942,
+          "end": 8138,
+          "modes": {
+            "combined": 5,
+            "filtered": 3
+          },
+          "label": "irrelevant",
+          "reason": "Administrative identification advice.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 2,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_d6d0c4a08a38dd6aedced6b20f867cc9d1c2f6da",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 16860,
+          "end": 17358,
+          "modes": {
+            "combined": 6,
+            "filtered": 4
+          },
+          "label": "irrelevant",
+          "reason": "Literacy and camping reflection.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 2,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_14698245710daf48faf2ce1d7af57a588cb8100f",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 7309,
+          "end": 7922,
+          "modes": {
+            "combined": 7,
+            "filtered": 5
+          },
+          "label": "irrelevant",
+          "reason": "Dami's different road guidance; plausible distractor, not the requested event.",
+          "prior_judgment": true,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_5218415a859b6d357aef4b5876abd53bd1b6528e",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 31166,
+          "end": 31418,
+          "modes": {
+            "filtered": 6,
+            "linked": 5
+          },
+          "label": "irrelevant",
+          "reason": "Map reading dialogue, not requested advice.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_88d40466c0bdb243ad69e237730016d88cbf634e",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 14711,
+          "end": 15082,
+          "modes": {
+            "filtered": 7
+          },
+          "label": "irrelevant",
+          "reason": "Different road advice from handler, not after assisting driver.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "w_100ee9a5d42f8c15b9de06660daef436353e5acf",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 29491,
+          "end": 29625,
+          "modes": {
+            "filtered": 8,
+            "linked": 6
+          },
+          "label": "irrelevant",
+          "reason": "Administrative literacy.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 2,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_b090f1510c4f8b57d73811a3ab4714576136d638",
+          "source": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+          "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+          "start": 29141,
+          "end": 29866,
+          "modes": {
+            "linked": 1,
+            "linked_compact": 1,
+            "linked_lines": 1
+          },
+          "label": "irrelevant",
+          "reason": "Music company discussion.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_a5ae0c1f13368c7e9280edbcfb7434e02046e371",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 7783,
+          "end": 8224,
+          "modes": {
+            "linked": 3
+          },
+          "label": "irrelevant",
+          "reason": "Identification advice.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 2,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_86a2d37c2354a516d56abb4653006ff932b6661e",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 16569,
+          "end": 17568,
+          "modes": {
+            "linked": 4
+          },
+          "label": "irrelevant",
+          "reason": "Literacy and camping skills.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 2,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_99f0767db57d43f2791e1218f294e8a63f520dee",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 16569,
+          "end": 17425,
+          "modes": {
+            "linked_compact": 2,
+            "linked_lines": 3
+          },
+          "label": "irrelevant",
+          "reason": "Same literacy scene.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 2,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_e03e2e4eb2c70fddc775b7b96384769b9a548d83",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 7749,
+          "end": 8138,
+          "modes": {
+            "linked_compact": 3
+          },
+          "label": "irrelevant",
+          "reason": "Identification advice.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 2,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_a0e31aa0c1ffc26ed3ebd006f23d68255cf83ca0",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 14658,
+          "end": 15250,
+          "modes": {
+            "linked_compact": 4
+          },
+          "label": "irrelevant",
+          "reason": "Different road advice from handler.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 1,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "c_3e8f0bf94425cc466468997590dd58979f38e741",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 29532,
+          "end": 29599,
+          "modes": {
+            "linked_compact": 6
+          },
+          "label": "irrelevant",
+          "reason": "Administrative phrase.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 2,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_3b767b7a1e7c7b99f5dcdf0fb2eadc92e8202276",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 3264,
+          "end": 3288,
+          "modes": {
+            "linked_compact": 7
+          },
+          "label": "irrelevant",
+          "reason": "Heading alone.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_1637321ac21ca09a31a5ff3f3e72ab1a5add6377",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 11851,
+          "end": 12706,
+          "modes": {
+            "linked_lines": 2
+          },
+          "label": "irrelevant",
+          "reason": "Administrative guidance.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_e48e6e6b4fb6ba3042d4f490f49154f703d1c0a3",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 34330,
+          "end": 34652,
+          "modes": {
+            "linked_lines": 4
+          },
+          "label": "irrelevant",
+          "reason": "Music dialogue.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "e_3040eeff8b61d58829af36b10bf9709599414f29",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 29427,
+          "end": 29625,
+          "modes": {
+            "linked_lines": 5
+          },
+          "label": "irrelevant",
+          "reason": "Administrative literacy.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 2,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_bdb3e7c89590619503043f7bb8af40c99a5d1f45",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 26261,
+          "end": 26283,
+          "modes": {
+            "linked_lines": 6
+          },
+          "label": "irrelevant",
+          "reason": "Meal received.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        },
+        {
+          "id": "p_5f57f3df651e4586ce12073d8b9fd2544fdaef35",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 26393,
+          "end": 26414,
+          "modes": {
+            "linked_lines": 7
+          },
+          "label": "irrelevant",
+          "reason": "Road description alone.",
+          "prior_judgment": false,
+          "partial_overlap_with_other_spans": 0,
+          "previous_partial_redundancy": false
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "irrelevant": 75,
+    "complementary": 9,
+    "essential": 2
+  },
+  "retained_judgments": 26,
+  "new_judgments": 60,
+  "per_mode": {
+    "combined": {
+      "essential": 0,
+      "complementary": 4,
+      "irrelevant": 22
+    },
+    "filtered": {
+      "essential": 0,
+      "complementary": 4,
+      "irrelevant": 23
+    },
+    "linked": {
+      "essential": 1,
+      "complementary": 1,
+      "irrelevant": 17
+    },
+    "linked_lines": {
+      "essential": 2,
+      "complementary": 3,
+      "irrelevant": 27
+    },
+    "linked_compact": {
+      "essential": 2,
+      "complementary": 2,
+      "irrelevant": 23
+    }
+  },
+  "limits": "Judged all exact unique spans in five-mode pool of four development misses at 3k only. A relevant record may overlap another, so do not treat pooled counts as exhaustive relevance or independent precision. 12k rankings measured, but not manually adjudicated. Distinct records with partial overlap remain distinct exact spans; overlaps tracked separately."
+}
