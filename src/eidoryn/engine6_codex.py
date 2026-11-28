@@ -9,6 +9,7 @@ from .guardian import norm
 from . import github_store as g
 
 FIELDS=tuple(["name","aliases","identifiers","age_years","adult","species","origin","appearance","height","build","hair","eyes","skin","face","distinctive_marks","attire","bearing","role","personality","temperament","values","beliefs","goals","ambitions","fears","vulnerabilities","desires","contradictions","history","mannerisms","vocabulary","voice","competencies","abilities","boundaries","knowledge","relationships","inventory_resources","location_agenda","physical_emotional"])
+RECOVERY_FRAGMENTS={"Laira Senn":{"role":"cartógrafa","species":"elyriana","height":"alta","build":"esguia","hair":"cabelo claro em trança com couro verde","appearance":"orelhas alongadas","skin":"pele dourada","distinctive_marks":"cicatriz sobrancelha esquerda","eyes":"olhos verdes","attire":"botas com barro","voice":"voz clara","competencies":"trabalha com medições e fontes datadas","relationships":"conhece Dami"},"Selka Nár":{"role":"transportadora","species":"ferina","height":"alta","build":"forte","eyes":"olhos dourados","appearance":"orelhas felinas com tufos, pelagem escura junto rosto, cauda curta","attire":"colete de couro camisa verde","distinctive_marks":"cicatriz antebraço","voice":"voz grave","personality":"pragmática","relationships":"grata pelo resgate","knowledge":"não conhece origem CREATION"},"Barek Dol":{"species":"dhorin","height":"baixo","build":"largo","appearance":"barba castanho-avermelhada rente","distinctive_marks":"marca nariz","attire":"avental couro camisa azul","role":"responsável Terceiro Moinho","competencies":"explica condução, retorno, desgaste"},"Tarvek":{"species":"dhorin","location_agenda":"na biblioteca"}}
 CONFIG="config/ENGINE_6_CODEX.json"
 CATEGORIES=("characters","locations","objects","environment","points","relationships","knowledge",
             "events","inventory","routes","institutions","chronology","pending")
@@ -202,7 +203,14 @@ def from_campaign(root):
         c.record("relationships",social,["npcs",i,"relationship_to_elion"],cls)
     mem=load(h["sources"]["recovery_memory"])
     for name,row in c.sources[mem][1]["characters"].items():
-        c.person(name,mem,["characters",name],"HISTORICAL_ROUTE_PENDING")
+        p=c.person(name,mem,["characters",name],"HISTORICAL_ROUTE_PENDING")
+        # Exact substrings of the preserved recovery summary, not new active-route facts.
+        for field,quote in RECOVERY_FRAGMENTS.get(name,{}).items():
+            claim=c.claim(mem,["characters",name,"description"],"HISTORICAL_ROUTE_PENDING_FRAGMENT")
+            raw=claim["value"];start=raw.find(quote)
+            require(start>=0 and raw.count(quote)==1,"Ambiguous historical description fragment")
+            claim.update(value=quote,value_sha256=digest(quote),span_in_value=[start,start+len(quote)])
+            p["fields"][field].append(claim)
     c.records("knowledge",mem,["knowledge"],"HISTORICAL_ROUTE_PENDING")
     c.records("pending",mem,["route_conflicts"],"HISTORICAL_ROUTE_PENDING")
     atlas=load(h["sources"]["atlas"])

@@ -4,7 +4,7 @@ on:
     branches: ['development/engine-6-class-7']
   pull_request:
     branches: [main]
-    paths: ['src/eidoryn/engine6.py', 'tests_v5/test_engine6.py', 'src/eidoryn/engine6_context.py', 'tests_v5/test_engine6_context.py', 'src/eidoryn/engine6_people.py', 'tests_v5/test_engine6_people.py', 'src/eidoryn/engine6_world.py', 'tests_v5/test_engine6_world.py', 'src/eidoryn/engine6_narrative.py', 'tests_v5/test_engine6_narrative.py', 'src/eidoryn/engine6_design.py', 'tests_v5/test_engine6_design.py', 'src/eidoryn/engine6_ai.py', 'src/eidoryn/engine6_ai_benchmark.py', 'tests_v5/test_engine6_ai.py', 'src/eidoryn/engine6_adaptive.py', 'src/eidoryn/engine6_adaptive_benchmark.py', 'tests_v5/test_engine6_adaptive.py', 'src/eidoryn/engine6_operational.py', 'tests_v5/test_engine6_operational.py', 'src/eidoryn/engine6_episode_lab.py', 'tests_v5/test_engine6_episode_lab.py', 'experiments/engine6-episode-lab/**', 'src/eidoryn/engine6_codex.py', 'tests_v5/test_engine6_codex.py', 'src/eidoryn/engine6_codex_history.py', 'tests_v5/test_engine6_codex_history.py', 'data/engine6/codex-literary-extraction.json', 'data/engine6/codex-identity-reconciliation.json', 'src/eidoryn/engine6_codex_live.py', 'src/eidoryn/engine6_codex_submission_replay.py', 'tests_v5/test_engine6_codex_live.py', 'src/eidoryn/engine6_codex_replay.py', 'tests_v5/test_engine6_codex_replay.py', 'config/ENGINE_6_CODEX.json', 'config/ENGINE_6_CANDIDATE.json', 'config/PUBLICATION_POLICY.json', '.github/workflows/engine6-development.yml']
+    paths: ['src/eidoryn/engine6.py', 'tests_v5/test_engine6.py', 'src/eidoryn/engine6_context.py', 'tests_v5/test_engine6_context.py', 'src/eidoryn/engine6_people.py', 'tests_v5/test_engine6_people.py', 'src/eidoryn/engine6_world.py', 'tests_v5/test_engine6_world.py', 'src/eidoryn/engine6_narrative.py', 'tests_v5/test_engine6_narrative.py', 'src/eidoryn/engine6_design.py', 'tests_v5/test_engine6_design.py', 'src/eidoryn/engine6_ai.py', 'src/eidoryn/engine6_ai_benchmark.py', 'tests_v5/test_engine6_ai.py', 'src/eidoryn/engine6_adaptive.py', 'src/eidoryn/engine6_adaptive_benchmark.py', 'tests_v5/test_engine6_adaptive.py', 'src/eidoryn/engine6_operational.py', 'tests_v5/test_engine6_operational.py', 'src/eidoryn/engine6_episode_lab.py', 'tests_v5/test_engine6_episode_lab.py', 'experiments/engine6-episode-lab/**', 'src/eidoryn/engine6_codex.py', 'tests_v5/test_engine6_codex.py', 'src/eidoryn/engine6_codex_history.py', 'tests_v5/test_engine6_codex_history.py', 'data/engine6/codex-literary-extraction.json', 'data/engine6/codex-identity-reconciliation.json', 'src/eidoryn/engine6_codex_provenance.py', 'src/eidoryn/engine6_codex_batch_replay.py', 'tests_v5/test_engine6_codex_provenance.py', 'src/eidoryn/engine6_codex_live.py', 'src/eidoryn/engine6_codex_submission_replay.py', 'tests_v5/test_engine6_codex_live.py', 'src/eidoryn/engine6_codex_replay.py', 'tests_v5/test_engine6_codex_replay.py', 'config/ENGINE_6_CODEX.json', 'config/ENGINE_6_CANDIDATE.json', 'config/PUBLICATION_POLICY.json', '.github/workflows/engine6-development.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -74,6 +74,11 @@ jobs:
         run: |
           python -m eidoryn.engine6_codex_live
           python -m eidoryn.engine6_codex_submission_replay --target "$RUNNER_TEMP/eidoryn-codex-original"
+          git diff --exit-code
+      - name: Audit source provenance and replay all nine original submissions
+        run: |
+          python -m eidoryn.engine6_codex_provenance
+          python -m eidoryn.engine6_codex_batch_replay --target "$RUNNER_TEMP/eidoryn-codex-batch"
           git diff --exit-code
       - name: Candidate qualification remains HOLD until independent evidence
         run: |

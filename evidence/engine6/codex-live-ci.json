@@ -1,0 +1,437 @@
+{
+  "schema": "eidoryn/engineering-evidence/1.0",
+  "commit": "4d85ebf9ab78971aa18ea241db801abf3b3dcd58",
+  "run": 46091066980,
+  "job": 140811818838,
+  "conclusion": "success",
+  "baseline_tests": 221,
+  "candidate_tests": 365,
+  "live": {
+    "baseline_items": 58,
+    "campaign_changed": false,
+    "certified": false,
+    "chapter": "cap033",
+    "current_location_records": 45,
+    "current_pending_records": 9,
+    "field_status": {
+      "EVIDENCE_PRESENT_NOT_CURRENT_CERTAINTY": 226,
+      "UNKNOWN": 1014
+    },
+    "groups": 31,
+    "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+    "historical_collection_counts": {
+      "chronology": 1011,
+      "environment": 13,
+      "events": 733,
+      "institutions": 4,
+      "inventory": 523,
+      "knowledge": 1741,
+      "locations": 509,
+      "objects": 100,
+      "pending": 104,
+      "points": 612,
+      "relationships": 24,
+      "routes": 11
+    },
+    "independent_semantic_review": false,
+    "pending_baseline_items": 3,
+    "profiles": [
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Barek Dol",
+        "unknown_slots": 30
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Borun",
+        "unknown_slots": 34
+      },
+      {
+        "identity_status": "RECONCILED_CODEX_ALIAS_OPERATOR_REVIEW",
+        "name": "Brena Salo",
+        "unknown_slots": 30
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Cael",
+        "unknown_slots": 34
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Dami Suor",
+        "unknown_slots": 32
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Darel",
+        "unknown_slots": 36
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Elion",
+        "unknown_slots": 22
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Enni Del",
+        "unknown_slots": 30
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Hadrik Tor",
+        "unknown_slots": 31
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Iria Fen",
+        "unknown_slots": 29
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Isera",
+        "unknown_slots": 34
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Laira Senn",
+        "unknown_slots": 39
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Liora",
+        "unknown_slots": 35
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Maela",
+        "unknown_slots": 36
+      },
+      {
+        "identity_status": "RECONCILED_CODEX_ALIAS_OPERATOR_REVIEW",
+        "name": "Malvi Copa",
+        "unknown_slots": 33
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Mara",
+        "unknown_slots": 34
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Merek",
+        "unknown_slots": 38
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Navor",
+        "unknown_slots": 36
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Neli",
+        "unknown_slots": 29
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Neren",
+        "unknown_slots": 35
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Observador do Limiar",
+        "unknown_slots": 38
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Oren",
+        "unknown_slots": 31
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Oriana Vale",
+        "unknown_slots": 24
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Rovan Hel",
+        "unknown_slots": 32
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Selka Nár",
+        "unknown_slots": 39
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Serah",
+        "unknown_slots": 34
+      },
+      {
+        "identity_status": "RECONCILED_CODEX_ALIAS_OPERATOR_REVIEW",
+        "name": "Soren",
+        "unknown_slots": 30
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Talia Venn",
+        "unknown_slots": 26
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Tarvek",
+        "unknown_slots": 39
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Tessa Varn",
+        "unknown_slots": 33
+      },
+      {
+        "identity_status": "NAME_GROUP_NOT_IDENTITY_PROOF",
+        "name": "Vesla Rio",
+        "unknown_slots": 31
+      }
+    ],
+    "slots": 1240,
+    "status": "CODEX_LIVE_AUDIT_READY",
+    "typed_knowledge_actors": 1,
+    "typed_relations": 0
+  },
+  "submission": {
+    "byte_identical": true,
+    "campaign_changed": false,
+    "certified": false,
+    "chapter": "cap033",
+    "codex_gate_executed": true,
+    "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+    "idempotent": true,
+    "predecessor_commit": "41dcf28fdb6fe6668925293b03279b68522fd782",
+    "previous_head_sha256": "144dbc5cf034fa6f9dcb2c06d4c28a2c663b7e48c034ae23d7bc349730f8c8f6",
+    "status": "ORIGINAL_SUBMISSION_REPLAY_PASS",
+    "submission_sha256": "648aebd86b6e98f64e95fb850445a44146fab28d4d89fcf016c2bc1510f2c86a"
+  },
+  "prefix": {
+    "campaign_changed": false,
+    "certified": false,
+    "chapters": 33,
+    "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+    "runtime_submission_replayed": false,
+    "stages": [
+      {
+        "chapter": "cap001",
+        "claims": 35,
+        "collections": 36,
+        "groups": 7
+      },
+      {
+        "chapter": "cap002",
+        "claims": 43,
+        "collections": 41,
+        "groups": 11
+      },
+      {
+        "chapter": "cap003",
+        "claims": 63,
+        "collections": 46,
+        "groups": 12
+      },
+      {
+        "chapter": "cap004",
+        "claims": 105,
+        "collections": 81,
+        "groups": 14
+      },
+      {
+        "chapter": "cap005",
+        "claims": 143,
+        "collections": 108,
+        "groups": 16
+      },
+      {
+        "chapter": "cap006",
+        "claims": 177,
+        "collections": 140,
+        "groups": 16
+      },
+      {
+        "chapter": "cap007",
+        "claims": 216,
+        "collections": 184,
+        "groups": 17
+      },
+      {
+        "chapter": "cap008",
+        "claims": 259,
+        "collections": 232,
+        "groups": 18
+      },
+      {
+        "chapter": "cap009",
+        "claims": 306,
+        "collections": 285,
+        "groups": 19
+      },
+      {
+        "chapter": "cap010",
+        "claims": 349,
+        "collections": 342,
+        "groups": 19
+      },
+      {
+        "chapter": "cap011",
+        "claims": 401,
+        "collections": 404,
+        "groups": 21
+      },
+      {
+        "chapter": "cap012",
+        "claims": 452,
+        "collections": 471,
+        "groups": 22
+      },
+      {
+        "chapter": "cap013",
+        "claims": 504,
+        "collections": 542,
+        "groups": 22
+      },
+      {
+        "chapter": "cap014",
+        "claims": 561,
+        "collections": 616,
+        "groups": 23
+      },
+      {
+        "chapter": "cap015",
+        "claims": 618,
+        "collections": 697,
+        "groups": 24
+      },
+      {
+        "chapter": "cap016",
+        "claims": 676,
+        "collections": 782,
+        "groups": 24
+      },
+      {
+        "chapter": "cap017",
+        "claims": 737,
+        "collections": 876,
+        "groups": 25
+      },
+      {
+        "chapter": "cap018",
+        "claims": 802,
+        "collections": 988,
+        "groups": 25
+      },
+      {
+        "chapter": "cap019",
+        "claims": 868,
+        "collections": 1106,
+        "groups": 25
+      },
+      {
+        "chapter": "cap020",
+        "claims": 934,
+        "collections": 1232,
+        "groups": 25
+      },
+      {
+        "chapter": "cap021",
+        "claims": 999,
+        "collections": 1361,
+        "groups": 25
+      },
+      {
+        "chapter": "cap022",
+        "claims": 1064,
+        "collections": 1505,
+        "groups": 25
+      },
+      {
+        "chapter": "cap023",
+        "claims": 1131,
+        "collections": 1650,
+        "groups": 25
+      },
+      {
+        "chapter": "cap024",
+        "claims": 1196,
+        "collections": 1811,
+        "groups": 25
+      },
+      {
+        "chapter": "cap025",
+        "claims": 1296,
+        "collections": 2012,
+        "groups": 27
+      },
+      {
+        "chapter": "cap026",
+        "claims": 1404,
+        "collections": 2257,
+        "groups": 27
+      },
+      {
+        "chapter": "cap027",
+        "claims": 1544,
+        "collections": 2533,
+        "groups": 28
+      },
+      {
+        "chapter": "cap028",
+        "claims": 1693,
+        "collections": 2845,
+        "groups": 28
+      },
+      {
+        "chapter": "cap029",
+        "claims": 1854,
+        "collections": 3205,
+        "groups": 28
+      },
+      {
+        "chapter": "cap030",
+        "claims": 2038,
+        "collections": 3634,
+        "groups": 28
+      },
+      {
+        "chapter": "cap031",
+        "claims": 2241,
+        "collections": 4112,
+        "groups": 28
+      },
+      {
+        "chapter": "cap032",
+        "claims": 2471,
+        "collections": 4666,
+        "groups": 28
+      },
+      {
+        "chapter": "cap033",
+        "claims": 2719,
+        "collections": 5272,
+        "groups": 28
+      }
+    ],
+    "status": "HISTORICAL_PREFIX_REPLAY_PASS",
+    "transitions": 32,
+    "undated_sources_excluded": true
+  },
+  "rollback": {
+    "advisory_sha256": "318aabf6ec5380fe1cc5d7e994b260270ea6087a751c9d4e9669832294951148",
+    "campaign_changed": false,
+    "evidence_count": 46,
+    "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+    "narrative_submission_executed": false,
+    "preparation_idempotent": true,
+    "rollback_legacy": true,
+    "shadow_recovered": true,
+    "stale_request_rejected": true,
+    "status": "RECOVERY_DRILL_PASS",
+    "tampered_prose_rejected": true
+  },
+  "certified": false
+}
