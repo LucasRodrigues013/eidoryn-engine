@@ -1,9 +1,13 @@
 """Review-only aggregate export, no publication or independence certification."""
 import argparse,json
 from pathlib import Path
-from eidoryn.core import require
-from engine6_qualification_instruments import sha,check_hash,screen_aggregate
-from engine6_private_review_runner import assert_checkout,private_path,private_write
+try:
+    from eidoryn.core import require
+    from engine6_qualification_instruments import sha,check_hash,screen_aggregate
+    from engine6_private_review_runner import assert_checkout,private_path,private_write
+except Exception:
+    if __name__=="__main__":raise SystemExit("Private tool initialization refused. No publication.") from None
+    raise
 
 def export(raw,expected):
     check_hash(expected);require(sha(raw)==expected,"Aggregate seal mismatch")

@@ -5,10 +5,14 @@ import json,os,subprocess,argparse,stat,hashlib
 from pathlib import Path
 from collections import defaultdict
 from types import MappingProxyType
-from eidoryn.core import require
-from eidoryn.engine6 import Evidence,EvidenceIndex,text_hash
-from eidoryn.engine6_review_view import ReviewView
-from engine6_qualification_instruments import PIN,HEAD,POLICY,sha,check_hash,sealed_package,unique_by,span,retrieval_summary
+try:
+    from eidoryn.core import require
+    from eidoryn.engine6 import Evidence,EvidenceIndex,text_hash
+    from eidoryn.engine6_review_view import ReviewView
+    from engine6_qualification_instruments import PIN,HEAD,POLICY,sha,check_hash,sealed_package,unique_by,span,retrieval_summary
+except Exception:
+    if __name__=="__main__":raise SystemExit("Private tool initialization refused. No publication.") from None
+    raise
 
 def load_corpus(raw,expected):
     check_hash(expected);require(sha(raw)==expected,"Corpus seal mismatch")

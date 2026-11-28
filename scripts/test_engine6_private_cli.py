@@ -22,8 +22,8 @@ class CLITests(unittest.TestCase):
     def tearDown(self):self.tmp.cleanup()
     def write(self,path,raw):
         path.write_bytes(raw);path.chmod(0o600)
-    def call(self,script,args,root=None):
-        root=root or self.copy;env=dict(os.environ,PYTHONPATH=str(root/"src")+os.pathsep+str(ROOT/"scripts"),PYTHONDONTWRITEBYTECODE="1")
+    def call(self,script,args,root=None,import_root=None):
+        root=root or self.copy;env=dict(os.environ,PYTHONPATH=str((import_root or root)/"src")+os.pathsep+str(ROOT/"scripts"),PYTHONDONTWRITEBYTECODE="1")
         return subprocess.run([sys.executable,"-B",str(ROOT/"scripts"/script),"--root",str(root),*args],env=env,cwd=self.d,capture_output=True,text=True)
     def run_cli(self,extra=None,root=None):
         args=["--cases",str(self.cases),"--cases-sha",sha(self.cases.read_bytes()),"--corpus",str(self.corpus),"--output",str(self.out)]
@@ -46,7 +46,9 @@ class CLITests(unittest.TestCase):
     def test_wrong_package_hash(self):self.refuse(self.run_cli(["--cases-sha","0"*64]))
     def test_tampered_corpus(self):
         self.write(self.corpus,self.raw+b" ");self.refuse(self.run_cli())
-    def test_wrong_root(self):self.refuse(self.run_cli(root=self.d))
+    def test_missing_import(self):self.refuse(self.run_cli(root=self.d))
+    def test_wrong_root(self):
+        self.refuse(self.call("engine6_private_review_runner.py",["--cases",str(self.cases),"--cases-sha",sha(self.cases.read_bytes()),"--corpus",str(self.corpus),"--output",str(self.out)],root=self.d,import_root=self.copy))
     def test_private_path_inside_checkout(self):
         p=self.copy/"inside.json";self.write(p,self.cases.read_bytes())
         try:self.refuse(self.run_cli(["--cases",str(p)]))
