@@ -1,0 +1,72 @@
+{
+  "schema": "eidoryn/convergence7-journey/1.0",
+  "status": "PASS_READ_ONLY_HANDOFF_AWAITING_REAL_CHOICE",
+  "basis_checkpoint": "efa366b5d6308bbad7cc2805c73928e73faf9140",
+  "tested_commit": "1c68a922a0189e1fe0b26fe5c952b0f7551b4d51",
+  "author_direction": "Prioritize minimum practical narrative operation; continue engineering only for concrete narrative benefit. Continue was interpreted as approval of integration plan, not a route choice or production release.",
+  "ci": {
+    "run": 46154713593,
+    "job": 141008709978,
+    "conclusion": "success",
+    "protected_diff": true,
+    "missing_request_refused": true,
+    "authority_unchanged": true,
+    "clean_checkout": true,
+    "observed": {
+      "advisory": null,
+      "authority": {
+        "canon_advanced": false,
+        "chapter": "cap033",
+        "checkpoint_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+        "cursor_sha256": "09b419abeba01e9507690b85f837980d048bcd37169ed37da7e61c6f51621733",
+        "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+        "menu_sha256": "ae2987a3bdf531f7501164b86b405791c5d71216e4e8ed4c205d82fa99022970",
+        "motor_sha256": "6c9a7e0a87d7a12a427f074b6255d910653e949b4461a67225e18cff59105d13",
+        "prose_sha256": "54b258f3f33a0db9d27a942037614b3c1a14910ccf3a64bda504141640bcbb0f",
+        "resume_sha256": "ca30bd715fd1b03c5e63adf30f27102944f50b87d3cfdfe9a44906089077ee2e",
+        "revision": 1,
+        "source_manifest_sha256": "38086d124884732013990d452c0a8146a6d59ef8a61ba2300883d620449d32fa"
+      },
+      "campaign_changed": false,
+      "character_groups": 31,
+      "choice_executed": false,
+      "free_action": true,
+      "handoff_sha256": "d31ea79b3d2ce9ad54b43d57850768b39f3a823b6de191fd009b01fc79f4a27c",
+      "known_slots": 331,
+      "next_chapter": "cap034",
+      "option_count": 4,
+      "pending": 9,
+      "production_activated": false,
+      "protected_powers": 5,
+      "qualification": "HOLD",
+      "review_dimensions": 10,
+      "status": "AWAITING_REAL_CHOICE",
+      "typed_knowledge_actors": 1,
+      "world_fronts": 10
+    }
+  },
+  "preserved": {
+    "main": "a0b37324d44037c4901dc771ed381907f9ea35df",
+    "annotations": 286,
+    "attribute_records": 2961,
+    "collection_records": 5451,
+    "known_slots": 331,
+    "prior_distinct_tests": 490,
+    "prior_original_replays": 9,
+    "prior_consolidated_transitions": 32,
+    "author_approvals": 20,
+    "protected_powers": 5
+  },
+  "official_gates": {
+    "passed": 0,
+    "missing": 10,
+    "qualification": "HOLD"
+  },
+  "limitations": [
+    "Read-only cursor execution; actual Concept/Exact Mix comparison and narrative evaluation await genuine CAP034 request/preparation.",
+    "No production activation, no canonical promotion, no new narrative; no full regression suite rerun or inflation of prior test count.",
+    "No paid dependencies; actual quota/cost not verified.",
+    "Existing pinned checkout action emits Node.js deprecation warning; successful run, no dependency changes in this scope."
+  ],
+  "next": "Present saved CAP033 menu; after player's real choice, persist request and preparation using current runtime; execute controlled handoff and semantic review; generate only authorized CAP034, audit and persist via original runtime."
+}
