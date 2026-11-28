@@ -1,0 +1,11 @@
+# Engine 6 — integração operacional e retorno à jornada
+Base: efa366b5d6308bbad7cc2805c73928e73faf9140. Direção autoral: priorizar o mínimo operacional para jogar, evitando ciclos repetitivos de extração e testes sem benefício narrativo. "Continuar" refere-se ao plano de integração apresentado; não é seleção de uma rota do CAP033 nem autorização de promoção ou ativação de produção.
+Reutilizar a autorização existente em evidence/engine6/qualification-controlled-shadow-authorization.json. Classe 7 HOLD formal; engine vigente e autoridade de validação/persistência continuam intactos.
+## Procedimento
+1. Conferir HEAD, MOTOR e fontes oficiais da main; reconciliar qualquer diferença antes de usar o checkout candidato.
+2. Em checkout candidato verificado, executar `PYTHONPATH=src:scripts python -B scripts/engine6_journey.py` para verificar a retomada read-only. Apresentar apenas o cursor e menu autorizados, sem escolher.
+3. Após escolha literal real, usar o runtime vigente para registrar request e obter preparação persistida. Somente em checkout com os mesmos pins, invocar `handoff(root, chapter)` de engine6_journey: compara Concept e Exact Mix, preserva recibos e reúne Códex Vivo, personagens, mundo, inventário, pendências, políticas e revisão narrativa. Não copiar evidência diretor-only para prosa sem verificar conhecimento e contexto. O CLI com --chapter emite apenas resumo seguro; o pacote completo é interno ao operador em ambiente autorizado.
+4. Gerar capítulo apenas depois da preparação real e revisão semântica, com runtime vigente, prosa literal e snapshot; validar/persistir pela autoridade original, reler recibo. Se o complemento falhar, interromper e usar runtime original; não reverter HEAD da história.
+5. Priorizar feedback real e correções incidentais; não preencher lacunas por volume nem repetir suite completa a cada rodada. Não declarar Classe 7 homologada por smoke test.
+## Aceite desta entrega
+Um smoke no cursor real e recusa de CAP034 sem request/preparação. Comparar arquivos protegidos com a base. Nenhum replay extra, nenhum dado reservado, nenhuma geração fictícia, main ou cânone alterado. Operação efetiva com escolha real ainda pendente. Free-only sem dependências novas; cotas reais não medidas.
