@@ -1,0 +1,44 @@
+{
+  "schema": "eidoryn/qualification-author-review-progress/1.0",
+  "source_checkpoint": "2dd105376a23de1dff44ff695294711561fce6d7",
+  "receipt_path": "evidence/engine6/qualification-author-review-01-receipt-01.json",
+  "frozen_candidate_commit": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "status": "HOLD",
+  "author_review": {
+    "sample": "author-review-01",
+    "approved": 8,
+    "population": 8,
+    "pending": 0,
+    "value": 1,
+    "complete": true,
+    "official_gate": "MISSING"
+  },
+  "official_metrics_passed": 0,
+  "official_metrics_missing": 10,
+  "blocked": {
+    "independent_reviewer": "MISSING",
+    "private_case_channel": "MISSING",
+    "sealed_reserved_package": "MISSING",
+    "representative_author_agreement": "MISSING",
+    "blind_preference": "MISSING_NO_EQUIVALENT_PAIRS_CONFIRMED",
+    "recurrence": "MISSING_NO_MATCHED_COHORTS",
+    "operational_latency": "MISSING_NO_EQUIVALENT_PIPELINE_OR_AUTHORIZED_PREPARATION"
+  },
+  "next": "Author designates a distinct evaluator and restricted private channel; handoff docs/operations/ENGINE_6_EVALUATOR_DELIVERY.md. Do not expose reserved questions to developer. Obtain representative author review population, comparable paired materials and operational evidence. No algorithm tuning or activation.",
+  "preserved": {
+    "development_hits": "33/33",
+    "anchors": "36/36",
+    "original_tests": 369,
+    "replays": 9,
+    "semantic_tests": 82,
+    "instrument_tests": 13,
+    "tests_rerun": false,
+    "embedding": "MISSING_NOT_EXECUTED"
+  },
+  "no_narrative_generated": true,
+  "no_reserved_access": true,
+  "policy_changed": false,
+  "canon_changed": false,
+  "production_activated": false
+}

@@ -1,0 +1,90 @@
+{
+  "schema": "eidoryn/author-review-receipt/1.0",
+  "id": "author-review-01-receipt-01",
+  "status": "RECORDED_EXPLICIT_AUTHOR_JUDGMENTS",
+  "packet": {
+    "id": "author-review-01",
+    "path": "evidence/engine6/qualification-author-review-01.json",
+    "git_blob_sha": "e45f2ed7abf3cee5817ed4a6be0b61191db46c76",
+    "commit": "2dd105376a23de1dff44ff695294711561fce6d7"
+  },
+  "frozen_candidate_commit": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "authorization": {
+    "source": "explicit author message in project conversation",
+    "public_github_recording": true,
+    "scope": "codes and judgments only; no automatic canon or policy change"
+  },
+  "decisions": [
+    {
+      "id": "A01",
+      "submitted_title": "Perspectiva e incerteza",
+      "verdict": "approve"
+    },
+    {
+      "id": "A02",
+      "submitted_title": "Liberdade sobre os poderes",
+      "verdict": "approve"
+    },
+    {
+      "id": "A03",
+      "submitted_title": "Autonomia dos personagens",
+      "verdict": "approve"
+    },
+    {
+      "id": "A04",
+      "submitted_title": "Aprendizado orgânico",
+      "verdict": "approve"
+    },
+    {
+      "id": "A05",
+      "submitted_title": "Conhecimento e descoberta",
+      "verdict": "approve"
+    },
+    {
+      "id": "A06",
+      "submitted_title": "Consequências naturais",
+      "verdict": "approve"
+    },
+    {
+      "id": "A07",
+      "submitted_title": "Utilização plena de CREATION",
+      "verdict": "approve"
+    },
+    {
+      "id": "A08",
+      "submitted_title": "Imersão e memória da exploração",
+      "verdict": "approve"
+    }
+  ],
+  "counts": {
+    "population": 8,
+    "approved": 8,
+    "rejected": 0,
+    "deferred": 0,
+    "pending": 0,
+    "resolved": 8
+  },
+  "sample_agreement": {
+    "numerator": 8,
+    "denominator": 8,
+    "value": 1,
+    "completion": 1,
+    "classification": "TARGETED_DEVELOPMENT_AUTHOR_SAMPLE_NOT_OFFICIAL_GATE"
+  },
+  "pending_items": [],
+  "official_author_agreement": "MISSING_REPRESENTATIVE_EVALUATION",
+  "independent_review": false,
+  "certified": false,
+  "qualification": "HOLD",
+  "effects": {
+    "policy_changed": false,
+    "canon_changed": false,
+    "choice_executed": false,
+    "production_activated": false
+  },
+  "limitations": [
+    "Explicit user approvals of the eight presented principles, not blanket approval of unseen narrative or candidate release. Titles in submission are presentation aliases; item IDs bind original packet.",
+    "Illustrative selected development sample; not a representative population or independent assessment. No official metric populated."
+  ]
+}
