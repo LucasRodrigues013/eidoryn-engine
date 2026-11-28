@@ -1,0 +1,147 @@
+{
+  "schema": "eidoryn/qualification-instruments-ci/1.0",
+  "tested_commit": "2eade476d7023794d0a63b844ec768fc969ef36b",
+  "frozen_candidate_commit": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "run": {
+    "id": 46101134454,
+    "job": 140843596827,
+    "conclusion": "success",
+    "synthetic_tests_passed": 13,
+    "tests": [
+      "test_blind_tie",
+      "test_budget_and_conflict",
+      "test_judgments_missing_unresolved",
+      "test_latency",
+      "test_missing_duplicate_scope",
+      "test_missing_hold",
+      "test_no_development_promotion",
+      "test_no_raw_private_data",
+      "test_partition_pin",
+      "test_recall_precision_negative",
+      "test_recurrence",
+      "test_screen_not_certification",
+      "test_seal"
+    ],
+    "protected_diff_passed": true,
+    "readonly_passed": true
+  },
+  "artifacts": [
+    {
+      "path": "scripts/engine6_qualification_instruments.py",
+      "blob_sha": "881339c97b196851ae85e2417fd3c42d029d4623"
+    },
+    {
+      "path": "scripts/test_engine6_qualification_instruments.py",
+      "blob_sha": "c956d513ee5f8b11588e16a1071271ba27015eb2"
+    },
+    {
+      "path": "docs/operations/ENGINE_6_QUALIFICATION_INSTRUMENTS.md",
+      "blob_sha": "31d7ebbff83c0971289a8a520f00d55e12a37af5"
+    },
+    {
+      "path": "evidence/engine6/qualification-aggregate-empty.json",
+      "blob_sha": "c853067ed5b727c8e2b63d69def3ecb5d2141689"
+    },
+    {
+      "path": ".github/workflows/engine6-qualification-instruments.yml",
+      "blob_sha": "60238134621f0083d7f8ba98ab18d72f3f21b741"
+    }
+  ],
+  "gate": {
+    "human_release_review_required": true,
+    "independence_verified_by_tool": false,
+    "production_activated": false,
+    "screening": {
+      "certified": false,
+      "critical_regressions": null,
+      "independent_review": false,
+      "metrics": {
+        "author_agreement": {
+          "status": "MISSING",
+          "target": 0.9
+        },
+        "blind_preference": {
+          "status": "MISSING",
+          "target": 0.65
+        },
+        "critical_integrity": {
+          "status": "MISSING",
+          "target": 1
+        },
+        "evidence_accuracy": {
+          "status": "MISSING",
+          "target": 0.98
+        },
+        "fact_accuracy": {
+          "status": "MISSING",
+          "target": 0.99
+        },
+        "identity_accuracy": {
+          "status": "MISSING",
+          "target": 0.99
+        },
+        "latency_reduction": {
+          "status": "MISSING",
+          "target": 0.25
+        },
+        "recurrence_reduction": {
+          "status": "MISSING",
+          "target": 0.8
+        },
+        "retrieval_recall": {
+          "status": "MISSING",
+          "target": 0.95
+        },
+        "time_accuracy": {
+          "status": "MISSING",
+          "target": 0.99
+        }
+      },
+      "status": "HOLD",
+      "unauthorized_promotions": null
+    }
+  },
+  "prior": {
+    "original_tests": 369,
+    "replays": 9,
+    "semantic_tests": 82,
+    "reexecuted": false,
+    "development_queries": 33,
+    "development_hits": 33,
+    "development_anchors": 36,
+    "development_covered": 36
+  },
+  "decision": {
+    "qualification": "HOLD",
+    "implementation_unchanged": true,
+    "official_metrics_passed": 0,
+    "official_metrics_missing": 10,
+    "independent_review": false,
+    "author_agreement": "MISSING",
+    "blind_preference": "MISSING",
+    "recurrence": "MISSING",
+    "operational_latency": "MISSING",
+    "private_case_package": "MISSING",
+    "private_case_channel": "MISSING",
+    "independent_reviewer": "MISSING",
+    "reserved_accessed": false,
+    "benchmark_repeated": false,
+    "narrative_generated": false,
+    "canon_promoted": false,
+    "production_activated": false,
+    "embedding": "MISSING_NOT_EXECUTED"
+  },
+  "method_decisions": [
+    "Proposed blind denominator includes ties as non-candidate preference; reviewer must preregister before viewing pairs, no votes collected.",
+    "Equal-exposure recurrence comparison; undefined zero baseline remains MISSING. Cold latency uses paired odd >=5 observations including load/build/prepare; no timing observations collected this cycle.",
+    "Gold containment recall and record-level precision separate; negative/ambiguous cases adjudicated separately. Evidence claim accuracy distinct from record precision."
+  ],
+  "limitations": [
+    "Tests use synthetic inputs only, no reserved source reads or substantive qualification. Test for REVIEW_READY uses fictional values in unit fixture and is not a real result.",
+    "Scoring validates digest syntax, byte seal and report format, not actual source bytes, correctness of adjudications, completeness of gold, genuine identity/independence, evidence custody, or paired experiment conditions. Reviewer must verify these externally.",
+    "Instrument is not an automated independent case runner, narrative scorer or timing collector. No author approval or independent reviewer appointment inferred. No official performance improvement claimed.",
+    "New instruments and docs only; previously approved 369+9+82 not rerun. No changes to pinned retrieval, campaign, config or runtime."
+  ],
+  "next": "Obtain an independent reviewer and authorized private channel, deliver frozen commit and instructions, preregister case population/criteria/hash privately, run exact_mix with verified scope and record judgments; export aggregate only. Separately collect explicit author judgments and comparable blind pairs, recurrence and operational timing. Use screen_aggregate after human verification; do not activate."
+}
