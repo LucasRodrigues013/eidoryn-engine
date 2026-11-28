@@ -1,0 +1,52 @@
+name: Engine 6 | consolidated internal release review
+on:
+  push:
+    branches: ['audit/engine6-semantic-20261127']
+    paths: ['.github/workflows/engine6-internal-release.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      PYTHONPATH: src:scripts
+      PYTHONDONTWRITEBYTECODE: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      PYTHONHASHSEED: "0"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Protected files and frozen candidate
+        run: |
+          git diff --exit-code fe13e96ce32840af4d8b947fb033e9e9cd96dbfc HEAD -- . ':!.github/workflows/engine6-internal-release.yml' ':!evidence/engine6/qualification-internal-release-decision.json'
+          git diff --exit-code 4fe04eb69d0c84bf0d8016f94589374c753e0ee9 HEAD -- src config campaign tests_v5
+          git diff --exit-code a0b37324d44037c4901dc771ed381907f9ea35df HEAD -- campaign checkpoints snapshots
+      - name: Existing original regression suite
+        run: |
+          python -B -m eidoryn.runtime verify
+          python -B -m unittest discover -s tests_v5 -v
+      - name: Pinned dependencies for existing semantic suite
+        run: |
+          python -m venv --system-site-packages "$RUNNER_TEMP/eidoryn-review-venv"
+          "$RUNNER_TEMP/eidoryn-review-venv/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: -r scripts/engine6_semantic_requirements.txt
+      - name: Existing semantic regressions (no benchmark)
+        run: |
+          for test in semantic_guard passages indexed advanced structural compact epistemic convergence fusion selection review_view; do
+            "$RUNNER_TEMP/eidoryn-review-venv/bin/python" -B "scripts/test_engine6_${test}.py" -v
+          done
+      - name: Existing qualification and private CLI regressions
+        run: |
+          python -B scripts/test_engine6_qualification_instruments.py -v
+          python -B scripts/test_engine6_private_review_runner.py -v
+          python -B scripts/test_engine6_private_cli.py -v
+      - name: Read-only official gate and authority
+        run: |
+          python -B -m eidoryn.engine6_operational authority
+          python -B -c 'import json; from eidoryn.engine6 import qualification; x=qualification({},None,None,False); assert x["status"]=="HOLD" and not x["certified"]; print("OFFICIAL_GATE "+json.dumps(x,sort_keys=True))'
+          git diff --exit-code
+          test -z "$(git status --porcelain)"

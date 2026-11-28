@@ -1,0 +1,46 @@
+{
+  "schema": "eidoryn/internal-release-decision/1.0",
+  "source_checkpoint": "fe13e96ce32840af4d8b947fb033e9e9cd96dbfc",
+  "author_decision": {
+    "literal": "Ignorar avaliador off-line, pular esta etapa e ir pra parte de homologar motor 7",
+    "scope": "Dispense offline reviewer step and proceed with internal technical release review. Not an independent attestation, alteration of official criteria, or explicit authorization to activate production.",
+    "offline_reviewer": "WAIVED_BY_AUTHOR_FOR_INTERNAL_REVIEW",
+    "independent_review": false
+  },
+  "status": "INTERNAL_TECHNICAL_REVIEW_STARTED",
+  "official_qualification": "HOLD",
+  "frozen_candidate": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "active_engine": "5.0.0rc3+recovery-v1+github-store.4+editorial.1.7.0",
+  "preserved": {
+    "author_approvals": 20,
+    "development_queries": "33/33",
+    "anchors": "36/36",
+    "original_tests": 369,
+    "semantic_tests": 82,
+    "instrument_tests": 13,
+    "runner_tests": 8,
+    "cli_tests": 12,
+    "total_distinct_tests": 484,
+    "replays": 9
+  },
+  "internal_release_check": {
+    "status": "REQUESTED_NOT_YET_EXECUTED",
+    "scope": "Existing 484 tests as one consolidated regression, verified active authority, protected diff and read-only check; no benchmark tuning, no new synthetic cases, no historical replay rerun, no reserved question evaluation."
+  },
+  "official_metrics": "All ten remain MISSING; no change to gate or qualification policy. Internal release review is a separate designation.",
+  "known_limits": [
+    "Exact Mix is not integrated into operational prepared_context; current candidate config uses Concept.",
+    "No real authorized request/preparation CAP034 confirmed. No fictitious player action.",
+    "Pilot: 19.90% warm reduction, 273.91% cold increase; not operational qualification.",
+    "Preference, recurrence and factual independent evidence not measured."
+  ],
+  "effects": {
+    "production_activated": false,
+    "canon_changed": false,
+    "policy_changed": false,
+    "narrative_generated": false,
+    "reserved_labels_accessed": false,
+    "embedding": "MISSING_NOT_EXECUTED"
+  }
+}
