@@ -1,0 +1,421 @@
+{
+  "schema": "eidoryn/convergence7-cycle/1.0",
+  "cycle": 3,
+  "engine_name": "EIDORYN Engine 6",
+  "status": "HISTORICAL_LOT_002_PASS_SHADOW_ONLY",
+  "class7": "HOLD",
+  "source_checkpoint": "5667c5ebca7e18553c32d736a5c7e88a203a5b62",
+  "tested_commit": "3db1345ff5c6c07c081b802fa580b797aff4881e",
+  "branch": "audit/engine6-convergence-7",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "lot": {
+    "id": "historical-lot-002",
+    "chapters": [
+      "cap004",
+      "cap005"
+    ],
+    "classification": "OPERATOR_REVIEW_NOT_INDEPENDENT",
+    "annotation_count": 46,
+    "held": 6,
+    "source_count": 2,
+    "subjects": 9,
+    "source_projection": "Native Codex annotations; evidence only, no duplicate ledger.",
+    "artifacts": [
+      {
+        "path": "data/engine6/codex-literary-extraction.json",
+        "blob": "0ded784746423d055001ae0b2f73d51712b19a4a"
+      },
+      {
+        "path": "evidence/engine6/convergence7-historical-lot-002.json",
+        "blob": "93fd89b67c1fb3562f6a6aad92863332bc3e2618"
+      },
+      {
+        "path": "scripts/engine6_convergence7_lot002.py",
+        "blob": "1824617687ae393fcbe3eb78e0309800192bfe55"
+      },
+      {
+        "path": ".github/workflows/engine6-convergence7-lot002.yml",
+        "blob": "220f37bff1d57d9e71d35590a766570c960437ad"
+      }
+    ]
+  },
+  "ci": {
+    "run": 46151450625,
+    "job": 140998773616,
+    "conclusion": "success",
+    "tests": [
+      32,
+      6
+    ],
+    "total": 38,
+    "steps": [
+      {
+        "name": "Set up job",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Protected diff",
+        "conclusion": "success"
+      },
+      {
+        "name": "Native Codex regressions",
+        "conclusion": "success"
+      },
+      {
+        "name": "Real source coverage, conflict and preservation comparison",
+        "conclusion": "success"
+      },
+      {
+        "name": "Read-only verification",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "conclusion": "success"
+      }
+    ],
+    "unexpected_old_workflow": {
+      "run": 46151450658,
+      "job": 140998773568,
+      "conclusion": "failure",
+      "existing_tests_passed": 38,
+      "reason": "Old lot001 workflow was triggered by data/workflow change; its historical fixed baseline rejects later lot as Lot coverage mismatch. This is a stale audit invocation, not failure of lot002 or evidence loss. Both workflows now restrict future triggers to their own script/workflow; report-only trigger edit uses skip ci; no new runtime changes."
+    }
+  },
+  "comparison": {
+    "after_annotations": 209,
+    "after_audit_ns": 1752441233,
+    "after_unknown": 929,
+    "before_annotations": 163,
+    "before_audit_ns": 1781319674,
+    "before_unknown": 962,
+    "canon_changed": false,
+    "certified": false,
+    "collection_gains": {
+      "events": 2,
+      "inventory": 1,
+      "knowledge": 3,
+      "pending": 1,
+      "points": 1,
+      "relationships": 3,
+      "routes": 1
+    },
+    "conflicts": [],
+    "enriched": [
+      {
+        "added_claims": 1,
+        "field": "boundaries",
+        "person": "Brena Salo"
+      },
+      {
+        "added_claims": 1,
+        "field": "relationships",
+        "person": "Oriana Vale"
+      },
+      {
+        "added_claims": 1,
+        "field": "location_agenda",
+        "person": "Oriana Vale"
+      },
+      {
+        "added_claims": 1,
+        "field": "history",
+        "person": "Vesla Rio"
+      },
+      {
+        "added_claims": 1,
+        "field": "relationships",
+        "person": "Vesla Rio"
+      },
+      {
+        "added_claims": 1,
+        "field": "relationships",
+        "person": "Dami Suor"
+      },
+      {
+        "added_claims": 1,
+        "field": "location_agenda",
+        "person": "Dami Suor"
+      }
+    ],
+    "field_claim_labels": {
+      "COMPOSITE_HISTORICAL_DESCRIPTION_NOT_FIELD_VERIFIED": 4,
+      "DOSSIER_NOT_CURRENT_PRESENCE": 78,
+      "HISTORICAL_ROUTE_PENDING": 35,
+      "LITERAL_OPERATOR_INTERPRETATION": 161,
+      "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 2628
+    },
+    "gained": [
+      {
+        "added_claims": 1,
+        "field": "attire",
+        "person": "Oriana Vale"
+      },
+      {
+        "added_claims": 1,
+        "field": "competencies",
+        "person": "Oriana Vale"
+      },
+      {
+        "added_claims": 1,
+        "field": "boundaries",
+        "person": "Oriana Vale"
+      },
+      {
+        "added_claims": 1,
+        "field": "competencies",
+        "person": "Oren"
+      },
+      {
+        "added_claims": 1,
+        "field": "build",
+        "person": "Vesla Rio"
+      },
+      {
+        "added_claims": 1,
+        "field": "hair",
+        "person": "Vesla Rio"
+      },
+      {
+        "added_claims": 1,
+        "field": "eyes",
+        "person": "Vesla Rio"
+      },
+      {
+        "added_claims": 1,
+        "field": "skin",
+        "person": "Vesla Rio"
+      },
+      {
+        "added_claims": 1,
+        "field": "face",
+        "person": "Vesla Rio"
+      },
+      {
+        "added_claims": 1,
+        "field": "distinctive_marks",
+        "person": "Vesla Rio"
+      },
+      {
+        "added_claims": 1,
+        "field": "attire",
+        "person": "Vesla Rio"
+      },
+      {
+        "added_claims": 1,
+        "field": "bearing",
+        "person": "Vesla Rio"
+      },
+      {
+        "added_claims": 1,
+        "field": "boundaries",
+        "person": "Vesla Rio"
+      },
+      {
+        "added_claims": 1,
+        "field": "knowledge",
+        "person": "Vesla Rio"
+      },
+      {
+        "added_claims": 1,
+        "field": "build",
+        "person": "Dami Suor"
+      },
+      {
+        "added_claims": 1,
+        "field": "hair",
+        "person": "Dami Suor"
+      },
+      {
+        "added_claims": 1,
+        "field": "eyes",
+        "person": "Dami Suor"
+      },
+      {
+        "added_claims": 1,
+        "field": "skin",
+        "person": "Dami Suor"
+      },
+      {
+        "added_claims": 1,
+        "field": "face",
+        "person": "Dami Suor"
+      },
+      {
+        "added_claims": 1,
+        "field": "distinctive_marks",
+        "person": "Dami Suor"
+      },
+      {
+        "added_claims": 1,
+        "field": "attire",
+        "person": "Dami Suor"
+      },
+      {
+        "added_claims": 1,
+        "field": "competencies",
+        "person": "Dami Suor"
+      },
+      {
+        "added_claims": 1,
+        "field": "boundaries",
+        "person": "Dami Suor"
+      },
+      {
+        "added_claims": 1,
+        "field": "knowledge",
+        "person": "Dami Suor"
+      },
+      {
+        "added_claims": 1,
+        "field": "inventory_resources",
+        "person": "Dami Suor"
+      },
+      {
+        "added_claims": 1,
+        "field": "competencies",
+        "person": "Iria Fen"
+      },
+      {
+        "added_claims": 1,
+        "field": "mannerisms",
+        "person": "Enni Del"
+      },
+      {
+        "added_claims": 1,
+        "field": "competencies",
+        "person": "Enni Del"
+      },
+      {
+        "added_claims": 1,
+        "field": "voice",
+        "person": "Merek"
+      },
+      {
+        "added_claims": 1,
+        "field": "competencies",
+        "person": "Merek"
+      },
+      {
+        "added_claims": 1,
+        "field": "boundaries",
+        "person": "Merek"
+      },
+      {
+        "added_claims": 1,
+        "field": "location_agenda",
+        "person": "Merek"
+      },
+      {
+        "added_claims": 1,
+        "field": "boundaries",
+        "person": "Navor"
+      }
+    ],
+    "held": 6,
+    "history_preserved": true,
+    "identity_reconciliations": 3,
+    "slots": 1240,
+    "source_count": 69,
+    "status": "PASS"
+  },
+  "coverage": {
+    "before_known": 278,
+    "after_known": 311,
+    "before_percent": 22.419354838709676,
+    "after_percent": 25.08064516129032,
+    "gain_percentage_points": 2.661290322580645,
+    "unknown_reduced": 33,
+    "by_person": {
+      "Oriana Vale": 3,
+      "Oren": 1,
+      "Vesla Rio": 10,
+      "Dami Suor": 11,
+      "Iria Fen": 1,
+      "Enni Del": 2,
+      "Merek": 4,
+      "Navor": 1
+    },
+    "subjects": [
+      "Oriana Vale",
+      "Oren",
+      "Vesla Rio",
+      "Dami Suor",
+      "Iria Fen",
+      "Enni Del",
+      "Merek",
+      "Navor",
+      "Brena Salo"
+    ],
+    "field_claim_records_before": 2866,
+    "field_claim_records_after": 2906,
+    "collection_claim_records_before": 5385,
+    "collection_claim_records_after": 5397,
+    "remaining_unknown_status": "UNKNOWN_UNREVIEWED_OR_UNESTABLISHED; held spans establish only local limits; no claim of global absence"
+  },
+  "performance": {
+    "single_comparison_before_ns": 1781319674,
+    "single_comparison_after_ns": 1752441233,
+    "relative_change": -0.016211823976070905,
+    "official_latency": false
+  },
+  "preserved": {
+    "distinct_tests": 490,
+    "new_test_methods": 0,
+    "reexecuted_existing_tests_targeted": 38,
+    "additional_duplicate_tests_old_workflow": 38,
+    "historical_prefix_transitions": 32,
+    "original_replays": 9,
+    "replayed_full_history_this_cycle": false,
+    "author_approvals": 20,
+    "development_hits": "33/33",
+    "anchors": "36/36",
+    "frozen_exact_mix": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+    "authorized_shadow_checkpoint": "0609ae2b0bff52b971058d4c41e4308ae0d1922a",
+    "identity_alias_reconciliations": 3
+  },
+  "matrix": {
+    "historical_memory": {
+      "before": 6,
+      "after": 6,
+      "reason": "Measured expansion by 33 fields and 12 collection claims, still targeted not representative independent review; same band."
+    },
+    "adaptation": {
+      "before": 6,
+      "after": 6,
+      "reason": "Prior provisional score retained; no new adaptive experiment."
+    },
+    "other_dimensions": "N/E this cycle",
+    "mean": null
+  },
+  "official_gates": {
+    "passed": 0,
+    "missing": 10,
+    "independent_review": false
+  },
+  "limitations": [
+    "Targeted CAP004–005 passages, not exhaustive analysis of all 962 unknown fields. Six held passages are local ambiguities or absence of establishment in the passage, not proof of global absence. Remaining 929 unknowns are not all missing facts.",
+    "46 operator interpretations with exact source pins and literal spans; no independent semantic assessment. Draft data are historical/director-only and not current actor knowledge. Some identity attribution relies on surrounding scene.",
+    "No new identity merge; Rovan identification in CAP004 held as character inference, no proof of Navor vessel ownership; three reconciliations preserved. No newly flagged identity-value conflict in the checked fields, not universal conflict audit.",
+    "Collection records about past offers, intentions, and mystery are historical; do not re-open resolved offers or infer current obligations. No new narrative.",
+    "Single timing observation, not statistically qualified. Full historical replays not repeated. Old stale workflow unexpectedly ran 38 duplicate tests, then refused mismatch; trigger corrected for future lots, not a successful rerun of old lot.",
+    "No paid dependency or local infrastructure; GitHub account billing and quota not verified. New Codex annotations not deployed."
+  ],
+  "effects": {
+    "canon_changed": false,
+    "main_changed": false,
+    "policy_changed": false,
+    "narrative_generated": false,
+    "production_activated": false,
+    "reserved_questions_accessed": false
+  },
+  "next": "CAP006–008 bounded lot 003, use existing Codex and consolidate lot validator parameterization only if justified. Prioritize character voice, agency, knowledge, relationships, inventory/custody and actual consequences. Preserve 209 annotations, 311 fields and 5397 collection records; compare before/after and batch prefix replay after substantial curation. Avoid duplicate workflows."
+}
