@@ -1,0 +1,143 @@
+{
+  "schema": "eidoryn/qualification-private-cli-ci/1.0",
+  "tested_commit": "b92da3192f42ac7754f4f56447008b1570024b81",
+  "prior_checkpoint": "c62baa8937633dcd7abf63f6c401e161626d5e69",
+  "frozen_candidate_commit": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "first_run": {
+    "id": 46146336533,
+    "job": 140983111887,
+    "commit": "b15c14fe59d9c53fd4f3acf998ce2fe0c1d2b3e0",
+    "conclusion": "failure",
+    "prior_tests": 21,
+    "cli_passed": 10,
+    "cli_failed": 1,
+    "reason": "Wrong root removed package from PYTHONPATH; import exception before guarded main emitted traceback. Corrected initialization error handling and split tests for missing package versus wrong checkout with valid import."
+  },
+  "successful_run": {
+    "id": 46146386325,
+    "job": 140983261634,
+    "conclusion": "success",
+    "tests": [
+      13,
+      8,
+      12
+    ],
+    "passed": 33,
+    "test_names": [
+      "test_blind_tie",
+      "test_budget_and_conflict",
+      "test_judgments_missing_unresolved",
+      "test_latency",
+      "test_missing_duplicate_scope",
+      "test_missing_hold",
+      "test_no_development_promotion",
+      "test_no_raw_private_data",
+      "test_partition_pin",
+      "test_recall_precision_negative",
+      "test_recurrence",
+      "test_screen_not_certification",
+      "test_seal",
+      "test_binding",
+      "test_future_and_overlap_input",
+      "test_gold_hidden",
+      "test_labels_not_ranked",
+      "test_private_no_overwrite",
+      "test_scope_and_literal",
+      "test_scope_receipt",
+      "test_seals",
+      "test_actual_cli_and_binding",
+      "test_aggregate_export",
+      "test_aggregate_refusals",
+      "test_checkout_byte_tamper",
+      "test_extra_source",
+      "test_missing_import",
+      "test_open_permissions",
+      "test_private_path_inside_checkout",
+      "test_symlink_input_and_output",
+      "test_tampered_corpus",
+      "test_wrong_package_hash",
+      "test_wrong_root"
+    ],
+    "steps": [
+      {
+        "name": "Set up job",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Protected diff",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prior instrument and runner tests",
+        "conclusion": "success"
+      },
+      {
+        "name": "End-to-end synthetic CLI",
+        "conclusion": "success"
+      },
+      {
+        "name": "Read-only verification",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "preserved": {
+    "original_tests": 369,
+    "semantic_tests": 82,
+    "instrument_tests": 13,
+    "runner_tests": 8,
+    "new_cli_tests": 12,
+    "total_distinct_tests": 484,
+    "replays": 9,
+    "author_approvals": 20,
+    "author_sample_population": 20,
+    "development_hits": "33/33",
+    "anchors": "36/36",
+    "original_semantic_replays_rerun": false
+  },
+  "performance": {
+    "historical_pilot": "evidence/engine6/qualification-private-runner-pilot-ci.json",
+    "warm_reduction": 0.19896005435225594,
+    "cold_increase": 2.7391137154007144,
+    "new_measurements": false,
+    "proposal": "Reuse already scoped ReviewView within execution; immutable source, scope key, no cross-package or actor caching; evaluate construction/first query/warm separately, bound resident views after parity. Official performance requires genuine equivalent preparation and output contract."
+  },
+  "decision": {
+    "qualification": "HOLD",
+    "official_metrics_missing": 10,
+    "official_metrics_passed": 0,
+    "independent_reviewer": "MISSING",
+    "private_channel": "MISSING",
+    "private_package": "MISSING",
+    "independent_review_executed": false,
+    "blind_preference": "MISSING",
+    "recurrence": "MISSING",
+    "official_latency": "MISSING",
+    "representative_author_agreement": "MISSING",
+    "reserved_accessed": false,
+    "production_activated": false,
+    "canon_promoted": false,
+    "narrative_generated": false,
+    "embedding": "MISSING_NOT_EXECUTED"
+  },
+  "limitations": [
+    "CLI tests use synthetic fixture, sparse local disposable checkout and subprocess; no actual private evaluator appointed or network sandbox provisioned.",
+    "Byte validation happens after imports, assumes trusted environment. POSIX file checks assume trusted directory and ancestors, no hostile concurrent process; no claim of full sandbox, encryption or network isolation.",
+    "Export validates closed schema and numerical/hash format; not actual independence, truth, evidence custody or hidden information encoded in digests. No automatic publication. Human must approve aggregate before sharing.",
+    "Prior 369 original and 82 semantic tests plus 9 replays not rerun; 13+8 prior tests rerun and 12 new CLI tests passed. No new benchmark or candidate modification."
+  ],
+  "next": "Author designates distinct evaluator and authorized private channel. Provide pinned checkout and runner documentation; reviewer privately seals and executes representative package. Preserve HOLD until all gates; no more synthetic rounds solely to increase counts."
+}
