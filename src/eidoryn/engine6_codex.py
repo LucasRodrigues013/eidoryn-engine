@@ -111,7 +111,10 @@ def validate_transition(old,new):
     require(set(old)<=set(new),"Historical character disappeared")
     for key,p in new.items():
         validate_profile(p)
-        if key in old:require(claim_keys(old[key])<=claim_keys(p),"Historical claim removed or rewritten")
+        if key in old:
+            require({digest(c) for c in old[key]["records"]}<={digest(c) for c in p["records"]},"Historical source record removed")
+            for field in FIELDS:
+                require({digest(c) for c in old[key]["fields"][field]}<={digest(c) for c in p["fields"][field]},"Historical field claim removed or moved")
     return True
 
 def from_campaign(root):
@@ -144,28 +147,37 @@ def from_campaign(root):
                           ("pending","pending"),("open_threads","points"),("scene_sequence","chronology")):
             if field in s:c.records(cat,path,[field],cls)
         if "last_scene" in s:c.record("chronology",path,["last_scene"],cls)
+        # Preserve every earlier structured source, including facts that are no longer current.
+        # Do not label an old current snapshot as a new fact on the next chapter.
+        hero_group=c.people[norm(hero["name"])]
+        if "inventory_and_economy" in s:
+            c.add_field(hero_group,"inventory_resources",path,["inventory_and_economy"],cls)
+            c.records("inventory",path,["inventory_and_economy"],cls)
+            delta=s["inventory_and_economy"].get("current_delta",{})
+            if "new_owned_items" in delta:
+                c.records("objects",path,["inventory_and_economy","current_delta","new_owned_items"],cls)
+        if isinstance(s.get("last_scene"),dict):
+            for k,f in (("location","location_agenda"),("protagonist_state","physical_emotional")):
+                if k in s["last_scene"]:c.add_field(hero_group,f,path,["last_scene",k],cls)
+        rt=s.get("runtime_state",{});leg=rt.get("legendary",{})
+        for key,profile in sorted(leg.get("profiles",{}).items()):
+            p=c.person(profile["name"],path,["runtime_state","legendary","profiles",key],cls,False)
+            c.add_field(p,"name",path,["runtime_state","legendary","profiles",key,"name"],cls)
+            for field in profile["fields"]:
+                if field in DIRECT:c.add_field(p,DIRECT[field],path,["runtime_state","legendary","profiles",key,"fields",field],cls)
+        for key,cat in (("relations","relationships"),("facts","knowledge"),("knowledge","knowledge"),("agenda","points"),
+                        ("world_history","events"),("routes","routes"),("known_item_deltas","inventory"),("expeditions","points")):
+            if key in rt:c.records(cat,path,["runtime_state",key],cls)
+        for key in ("company","romance","reputation"):
+            if key in leg:c.records("relationships",path,["runtime_state","legendary",key],cls)
+        for key in ("inventions","setups","expeditions"):
+            if key in leg:c.records("objects" if key=="inventions" else "points",path,["runtime_state","legendary",key],cls)
+        if "guardian_state" in s:
+            for key,cat in (("fronts","points"),("world_events","events"),("economy_ledger","inventory"),("big_events","events")):
+                if key in s["guardian_state"]:c.records(cat,path,["guardian_state",key],cls)
     cur=h["resume_cursor"]["continuity"]["path"]
     require(cur in c.sources,"Current continuity absent")
-    rt=snap["runtime_state"];leg=rt["legendary"]
-    for key,profile in sorted(leg["profiles"].items()):
-        p=c.person(profile["name"],cur,["runtime_state","legendary","profiles",key],"DRAFT_NON_CANON",False)
-        c.add_field(p,"name",cur,["runtime_state","legendary","profiles",key,"name"],"DRAFT_NON_CANON")
-        for field in profile["fields"]:
-            if field in DIRECT:c.add_field(p,DIRECT[field],cur,["runtime_state","legendary","profiles",key,"fields",field],"DRAFT_NON_CANON")
-    # Preserve typed relationship and knowledge records without recasting social summaries as typed relations.
-    for key,cat in (("relations","relationships"),("facts","knowledge"),("knowledge","knowledge"),("agenda","points"),
-                    ("world_history","events"),("routes","routes"),("known_item_deltas","inventory"),("expeditions","points")):
-        c.records(cat,cur,["runtime_state",key],"DRAFT_NON_CANON")
-    for key in ("company","romance","reputation"):
-        c.records("relationships",cur,["runtime_state","legendary",key],"DRAFT_NON_CANON")
-    for key in ("inventions","setups","expeditions"):
-        c.records("objects" if key=="inventions" else "points",cur,["runtime_state","legendary",key],"DRAFT_NON_CANON")
     p=c.people[norm(hero["name"])]
-    c.add_field(p,"inventory_resources",cur,["inventory_and_economy"],"DRAFT_NON_CANON")
-    c.add_field(p,"location_agenda",cur,["last_scene","location"],"DRAFT_NON_CANON")
-    c.add_field(p,"physical_emotional",cur,["last_scene","protagonist_state"],"DRAFT_NON_CANON")
-    c.records("inventory",cur,["inventory_and_economy"],"DRAFT_NON_CANON")
-    c.records("environment",cur,["last_scene"],"DRAFT_NON_CANON_CONTEXT")
     inv=load(h["sources"]["inventory_baseline"])
     c.records("objects",inv,["items"],"HISTORICAL_INVENTORY_BASELINE")
     c.add_field(p,"inventory_resources",inv,["items"],"HISTORICAL_INVENTORY_BASELINE")

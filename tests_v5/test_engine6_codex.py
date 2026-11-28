@@ -41,3 +41,9 @@ class CodexTests(unittest.TestCase):
         self.assertTrue(c["collections"]["objects"]);self.assertTrue(c["collections"]["relationships"])
         self.assertTrue(c["collections"]["locations"]);self.assertFalse(c["campaign_changed"])
         self.assertTrue(all(len(x["fields"])==40 for x in c["characters"].values()))
+
+    def test_claim_cannot_move_to_another_field(self):
+        c=self.fixture();old=deepcopy(c.people);p=c.people["nora"]
+        p["fields"]["hair"]=p["fields"]["eyes"];p["fields"]["eyes"]=[]
+        c.finish()
+        with self.assertRaises(RuleError):validate_transition(old,c.people)
