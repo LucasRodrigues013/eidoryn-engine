@@ -59,3 +59,7 @@ class AITests(unittest.TestCase):
         self.assertEqual(len(r["records"]),1);self.assertLessEqual(r["used_characters"],6);self.assertFalse(r["truncated_evidence"])
     def test_empty_query_rejected(self):
         with self.assertRaises(RuleError):rank(cases()[0]["index"],"!!!","player",0)
+
+    def test_positive_id_positions_balanced(self):
+        val=[c for c in cases() if c["partition"]=="validation"]
+        self.assertEqual(sorted(c["relevant"][0].split("_")[-1] for c in val),["0","0","1","1","2","2"])
