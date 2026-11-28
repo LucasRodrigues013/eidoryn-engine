@@ -1,0 +1,233 @@
+{
+  "schema": "eidoryn/semantic-development-expansion/1.0",
+  "base": "e117bd4f61f5525727ae7fff8617e74f31ee1561",
+  "partition": "development_only_CAP001_011",
+  "classification": "operator_authored_not_independent",
+  "cases": [
+    {
+      "id": "dev012",
+      "chapter": "cap001",
+      "category": "tempo",
+      "query": "Em que data e horário começa a jornada na ponte?",
+      "answer": "17 de Brotar de 843, 07:20",
+      "anchors": [
+        "Ano 843 da Concordância · 17 de Brotar · 07:20 · Primavera"
+      ]
+    },
+    {
+      "id": "dev013",
+      "chapter": "cap001",
+      "category": "contexto",
+      "query": "Por que criar riqueza ou ferramentas não resolveria a necessidade de aprender sobre o mundo?",
+      "answer": "Não daria conhecimento, leis, costumes ou confiança.",
+      "anchors": [
+        "Mas nenhuma dessas coisas lhe daria imediatamente o conhecimento daquele mundo.",
+        "Nenhuma lhe explicaria as leis, os costumes ou as relações entre as pessoas."
+      ]
+    },
+    {
+      "id": "dev014",
+      "chapter": "cap002",
+      "category": "identidade",
+      "query": "Qual era o nome do homem robusto procurado na oficina?",
+      "answer": "Hadrik Tor",
+      "anchors": [
+        "— Hadrik Tor? — perguntou Elion."
+      ]
+    },
+    {
+      "id": "dev015",
+      "chapter": "cap002",
+      "category": "inventario",
+      "query": "Quais palavras apareciam nos dois cartões de exercício entregues por Iria?",
+      "answer": "Orvald e Casa das Letras",
+      "anchors": [
+        "Para exercitar, entregou-lhe um pequeno cartão com o nome **Orvald** e outro com a indicação **Casa das Letras**."
+      ]
+    },
+    {
+      "id": "dev016",
+      "chapter": "cap003",
+      "category": "identidade",
+      "query": "Como se chamava a guarda com botas enlameadas e penas de escrita no colete?",
+      "answer": "Oriana",
+      "anchors": [
+        "*Oriana*, lembrou-se do nome dito por Tessa.",
+        "No caminho, passou diante do Posto da Guarda das Pontes."
+      ]
+    },
+    {
+      "id": "dev017",
+      "chapter": "cap003",
+      "category": "contexto",
+      "query": "Quais condições Hadrik citou sobre transporte de carga pelo Veyra?",
+      "answer": "Piloto, espaço no cais e condições de água.",
+      "anchors": [
+        "O Veyra era alternativa para certos carregamentos, mas barco precisava de piloto, espaço no cais e condições de água."
+      ]
+    },
+    {
+      "id": "dev018",
+      "chapter": "cap004",
+      "category": "fatos",
+      "query": "O reconhecimento administrativo que Elion recebeu equivalia a uma identidade completa?",
+      "answer": "Não",
+      "anchors": [
+        "Não era uma identidade completa."
+      ]
+    },
+    {
+      "id": "dev019",
+      "chapter": "cap004",
+      "category": "tempo",
+      "query": "Quando e onde Elion acordou na quarta manhã?",
+      "answer": "20 de Brotar de 843, 07:12, quarto superior da Hospedaria dos Dois Sinos",
+      "anchors": [
+        "20 de Brotar, 843 · 07:12 · Hospedaria dos Dois Sinos, quarto superior"
+      ]
+    },
+    {
+      "id": "dev020",
+      "chapter": "cap005",
+      "category": "relacoes",
+      "query": "Que condição o transportador ofereceu para baratear a ida?",
+      "answer": "Ajudar nas descargas",
+      "anchors": [
+        "Se quiser ajudar nas descargas, podemos acertar um valor menor."
+      ]
+    },
+    {
+      "id": "dev021",
+      "chapter": "cap005",
+      "category": "fatos",
+      "query": "Merek garantiu que o protocolo seria aceito em qualquer posto?",
+      "answer": "Não",
+      "anchors": [
+        "Não prometo que sirva em qualquer posto."
+      ]
+    },
+    {
+      "id": "dev022",
+      "chapter": "cap006",
+      "category": "identidade",
+      "query": "Como a mulher da carroça chamou o animal envolto em névoa?",
+      "answer": "Cervo de bruma",
+      "anchors": [
+        "— Cervo de bruma. Às vezes vêm dos baixios nesta estação."
+      ]
+    },
+    {
+      "id": "dev023",
+      "chapter": "cap006",
+      "category": "contexto",
+      "query": "Que orientação de estrada recebeu Elion após auxiliar o carroceiro?",
+      "answer": "Evitar desvio esquerdo de propriedade; seguir pela estrada mais larga.",
+      "anchors": [
+        "Então não siga pelo próximo desvio à esquerda. É acesso de propriedade. Cevada Alta fica depois da subida, pela estrada mais larga."
+      ]
+    },
+    {
+      "id": "dev024",
+      "chapter": "cap007",
+      "category": "relacoes",
+      "query": "De quem Maela aprendeu a canção usada para acompanhar o trabalho?",
+      "answer": "A avó",
+      "anchors": [
+        "— Minha avó cantava assim"
+      ]
+    },
+    {
+      "id": "dev025",
+      "chapter": "cap007",
+      "category": "inventario",
+      "query": "Que referências foram anotadas no primeiro mapa pessoal de Elion?",
+      "answer": "Bifurcação, valeta, bosque e indicação do carroceiro",
+      "anchors": [
+        "Registrou a bifurcação, a valeta, o bosque e a indicação do carroceiro."
+      ]
+    },
+    {
+      "id": "dev026",
+      "chapter": "cap008",
+      "category": "identidade",
+      "query": "Qual o nome do cão que acompanhava Serah?",
+      "answer": "Taro",
+      "anchors": [
+        "— Chama-se Taro"
+      ]
+    },
+    {
+      "id": "dev027",
+      "chapter": "cap008",
+      "category": "contexto",
+      "query": "Aonde levava a trilha estreita à esquerda indicada por Serah?",
+      "answer": "Terras de coleta reservada",
+      "anchors": [
+        "a trilha mais estreita, à esquerda, conduzia a terras de coleta reservada."
+      ]
+    },
+    {
+      "id": "dev028",
+      "chapter": "cap009",
+      "category": "relacoes",
+      "query": "Com quem Borun aprendeu a fabricar cestos e qual o trabalho da filha?",
+      "answer": "Pai; plantas e águas",
+      "anchors": [
+        "Borun contou que aprendera a fabricar cestos com o pai, que sua filha trabalhava com plantas e águas"
+      ]
+    },
+    {
+      "id": "dev029",
+      "chapter": "cap009",
+      "category": "fatos",
+      "query": "Borun aconselhou beber a água só por parecer limpa?",
+      "answer": "Não",
+      "anchors": [
+        "Mas não beba só porque a água parece limpa."
+      ]
+    },
+    {
+      "id": "dev030",
+      "chapter": "cap010",
+      "category": "contexto",
+      "query": "Por que Serah desaconselhou descer pelas encostas de terra solta?",
+      "answer": "Chuvas deixaram o terreno instável.",
+      "anchors": [
+        "Não desça pelas encostas de terra solta. As chuvas deixaram o terreno instável."
+      ]
+    },
+    {
+      "id": "dev031",
+      "chapter": "cap010",
+      "category": "tempo",
+      "query": "Qual data e hora marca a saída pela trilha das colinas?",
+      "answer": "22 de Brotar de 843, 13h26",
+      "anchors": [
+        "22 de Brotar de 843 · 13h26 · Trilha das colinas"
+      ]
+    },
+    {
+      "id": "dev032",
+      "chapter": "cap011",
+      "category": "inventario",
+      "query": "Que objetos Elion usou para estabilizar e erguer a carroça?",
+      "answer": "Corda que possuía e pequena alavanca metálica criada",
+      "anchors": [
+        "Elion recuperou da mochila a corda que já possuía.",
+        "criou uma pequena alavanca metálica adequada ao peso que precisava deslocar."
+      ]
+    },
+    {
+      "id": "dev033",
+      "chapter": "cap011",
+      "category": "relacoes",
+      "query": "Quem puxou Liora para fora quando Elion ergueu a madeira?",
+      "answer": "Cael, o jovem",
+      "anchors": [
+        "— Agora, Cael!",
+        "O jovem puxou Liora cuidadosamente para fora."
+      ]
+    }
+  ],
+  "limits": "Known positive anchors, not exhaustive relevance labels. Some anchors share a line or prior event; count distinct literal line spans. No reserved source or label used; no new events."
+}
