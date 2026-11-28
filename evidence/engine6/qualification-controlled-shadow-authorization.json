@@ -1,0 +1,98 @@
+{
+  "schema": "eidoryn/controlled-shadow-authorization/1.0",
+  "status": "AUTHORIZED_SHADOW_AWAITING_REAL_REQUEST_AND_PREPARATION",
+  "source_checkpoint": "f0c64d6918fc14ba4c88730f021d44eb60595778",
+  "authorization": {
+    "source": "explicit author message in project conversation",
+    "scope": "Controlled use of the internally homologated Exact Mix bridge in shadow mode only, with real request and authorized persisted preparation. Runtime remains validation and persistence authority. Verify authority before and after; fallback to original runtime on regression.",
+    "authorized": true,
+    "production_activation_authorized": false,
+    "canon_promotion_authorized": false,
+    "choice_authorized": false
+  },
+  "homologation": {
+    "path": "evidence/engine6/qualification-internal-shadow-homologation.json",
+    "git_blob_sha": "498ef61b0462b5cc44a4fc308d0dafb69a5c94a8",
+    "regression_run": 46149221577,
+    "regression_tests_passed": 484,
+    "bridge_trial_run": 46149422960,
+    "rollback_verified": true
+  },
+  "bridge": {
+    "path": "scripts/engine7_shadow_bridge.py",
+    "git_blob_sha": "563032144b4be77f2a78cc9efef2764fd008a7a0",
+    "implementation_commit": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+    "mode": "exact_mix",
+    "character_budget": 12000,
+    "record_limit": 10,
+    "cache_capacity": 512,
+    "default_path": "concept",
+    "director_only": true
+  },
+  "authority_before": {
+    "main_commit": "a0b37324d44037c4901dc771ed381907f9ea35df",
+    "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+    "canonical_revision": 1,
+    "latest_draft": "cap033",
+    "active_engine": "5.0.0rc3+recovery-v1+github-store.4+editorial.1.7.0",
+    "protected_blobs": [
+      {
+        "path": "campaign/current/HEAD.json",
+        "git_blob_sha": "5afe5cbfdd4f40d8cb7514dcf6a6173c5f1cb0c8"
+      },
+      {
+        "path": "campaign/current/RESUME.json",
+        "git_blob_sha": "1ebd33f6786d9ae82d79bb2604ce92bae3f669b4"
+      },
+      {
+        "path": "campaign/current/MOTOR_ATIVO.json",
+        "git_blob_sha": "ee897d204aa65bdbaca1981babcb9a2f139d6665"
+      }
+    ],
+    "audit_matches_main": true
+  },
+  "execution": {
+    "status": "NOT_EXECUTED_MISSING_INPUTS",
+    "next_chapter": "cap034",
+    "request_present": false,
+    "preparation_present": false,
+    "checked_branches": [
+      "main",
+      "audit/engine6-semantic-20261127"
+    ],
+    "no_request_created": true,
+    "no_choice_executed": true,
+    "no_story_generated": true,
+    "no_runtime_invocation": true
+  },
+  "operating_procedure": [
+    "Verify current main HEAD/MOTOR/RESUME and protected runtime pins; if main has advanced, stop and reconcile before using old authorization with stale sources.",
+    "Use only a genuine player request and persisted preparation that match current HEAD, literal choice and recomputed runtime preparation. Do not fabricate missing inputs.",
+    "In a verified read-only checkout, compare existing Concept path and explicit Exact Mix mode; verify common authority, preparation, request and Codex/review contract; assess semantic relevance and limitations. Do not assume retrieval parity.",
+    "Verify authority and files after operation; record real receipt, evidence and costs without publishing director-only prose. On regression or failure stop using bridge and revert to existing runtime, never revert narrative HEAD.",
+    "Runtime retains sole validation and persistence authority. No automatic generation, promotion, activation, merge or chat hook."
+  ],
+  "preserved": {
+    "author_approvals": 20,
+    "protected_powers": 5,
+    "development_queries": "33/33",
+    "anchors": "36/36",
+    "tests": 484,
+    "replays": 9,
+    "tests_rerun": false
+  },
+  "qualification": {
+    "internal": "PASS_SHADOW_ONLY",
+    "official": "HOLD",
+    "independent_review": false,
+    "certified": false,
+    "production_activated": false,
+    "embedding": "MISSING_NOT_EXECUTED"
+  },
+  "limitations": [
+    "Authorization is recorded, not a runtime configuration change or automatic hook. No actual forward use can be measured until real request and preparation exist.",
+    "Authority is verified here by GitHub exact blob equality before and after evidence-only commit; the runtime authority function was not executed in this cycle.",
+    "No new tests or measurements; the earlier historical bridge trial and rollback remain prior evidence."
+  ],
+  "next": "Resume the current journey from the authoritative CAP033 cursor, present existing available choices without selecting; after the player's real choice, persist authorized request and preparation via existing runtime, then run shadow comparison and record actual results."
+}
