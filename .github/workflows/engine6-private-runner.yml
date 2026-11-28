@@ -1,0 +1,29 @@
+name: Engine 6 | private runner and public lab pilot
+on:
+  push:
+    branches: ['audit/engine6-semantic-20261127']
+    paths: ['scripts/engine6_private_review_runner.py','scripts/test_engine6_private_review_runner.py','scripts/engine6_public_lab_paired_pilot.py','.github/workflows/engine6-private-runner.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONPATH: src:scripts
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify frozen code and protected files
+        run: |
+          git diff --exit-code e6a32557706d32ba944ca73ecc41745990a4fa76 HEAD -- . ':!scripts/engine6_private_review_runner.py' ':!scripts/test_engine6_private_review_runner.py' ':!scripts/engine6_public_lab_paired_pilot.py' ':!docs/operations/ENGINE_6_PRIVATE_RUNNER.md' ':!.github/workflows/engine6-private-runner.yml'
+          git diff --exit-code 4fe04eb69d0c84bf0d8016f94589374c753e0ee9 HEAD -- src config campaign tests_v5
+      - name: Private runner synthetic tests only
+        run: python scripts/test_engine6_private_review_runner.py -v
+      - name: Public noncanonical paired timing
+        run: python scripts/engine6_public_lab_paired_pilot.py
+      - name: Read-only verification
+        run: git diff --exit-code
