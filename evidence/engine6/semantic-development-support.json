@@ -1,0 +1,59 @@
+{
+  "schema": "eidoryn/development-support-annotations/1.0",
+  "classification": "operator_authored_partial_not_independent",
+  "cases": [
+    {
+      "id": "hist001",
+      "support": [
+        "O poder era seu. O momento de revelá-lo também seria."
+      ]
+    },
+    {
+      "id": "hist007",
+      "support": [
+        "Maela riu e voltou a guardar os instrumentos. Indicou-lhe uma área de pouso comum para viajantes, onde era permitido montar abrigo sem ocupar terras cultivadas."
+      ]
+    },
+    {
+      "id": "dev012",
+      "support": [
+        "Ponte de Orvald, Valemir",
+        "A primeira coisa que Elion sentiu foi o frio."
+      ]
+    },
+    {
+      "id": "dev015",
+      "support": [
+        "Iria explicou a lógica de certos grupos de sinais, a direção da escrita"
+      ]
+    },
+    {
+      "id": "dev022",
+      "support": [
+        "Uma velha conduzia uma pequena carroça de mão mais adiante. Quando Elion lhe descreveu o encontro, ela respondeu sem espanto:"
+      ]
+    },
+    {
+      "id": "dev023",
+      "support": [
+        "Um carroceiro tentava soltar uma roda presa numa valeta. Elion se ofereceu para ajudar"
+      ]
+    },
+    {
+      "id": "dev013",
+      "support": [
+        "E nenhuma substituiria a confiança que começava a nascer de uma simples conversa."
+      ]
+    }
+  ],
+  "redundancy": [
+    {
+      "ids": [
+        "hist010",
+        "dev031"
+      ],
+      "reason": "Same timestamp and literal anchor; preserve historical denominator, also report deduplicated metric dropping dev031."
+    }
+  ],
+  "limits": "Support lines are context judgments, not substitutes for required answer anchors. No exhaustive relevance judgments; all development only."
+}

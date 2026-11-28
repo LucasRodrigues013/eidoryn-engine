@@ -2,7 +2,7 @@ name: Engine 6 | semantic-only historical probe
 on:
   push:
     branches: ['audit/engine6-semantic-20261127']
-    paths: ['src/eidoryn/engine6_advanced.py','scripts/test_engine6_advanced.py','scripts/engine6_advanced_probe.py','evidence/engine6/semantic-development-expanded.json','scripts/engine6_semantic_requirements.txt','.github/workflows/engine6-semantic-probe.yml']
+    paths: ['src/eidoryn/engine6_structural.py','scripts/test_engine6_structural.py','scripts/engine6_structural_probe.py','evidence/engine6/semantic-development-support.json','.github/workflows/engine6-semantic-probe.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,20 +22,19 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - name: Verify all previous files unchanged
-        run: git diff --exit-code e117bd4f61f5525727ae7fff8617e74f31ee1561 HEAD -- . ':!.github/workflows/engine6-semantic-probe.yml' ':!src/eidoryn/engine6_advanced.py' ':!scripts/test_engine6_advanced.py' ':!scripts/engine6_advanced_probe.py' ':!scripts/engine6_semantic_requirements.txt' ':!evidence/engine6/semantic-development-expanded.json'
+        run: git diff --exit-code 712a3a6df0bb68f647fdbeacb324eebc71e2f702 HEAD -- . ':!.github/workflows/engine6-semantic-probe.yml' ':!src/eidoryn/engine6_structural.py' ':!scripts/test_engine6_structural.py' ':!scripts/engine6_structural_probe.py' ':!evidence/engine6/semantic-development-support.json' ':!docs/operations/ENGINE_6_EMBEDDING_FEASIBILITY.md'
       - name: Isolated pinned experimental dependencies
         run: |
-          python --version
           python -m venv --system-site-packages /tmp/eidoryn-semantic-venv
           /tmp/eidoryn-semantic-venv/bin/python -m pip install --disable-pip-version-check --only-binary=:all: -r scripts/engine6_semantic_requirements.txt
-          /tmp/eidoryn-semantic-venv/bin/python -c 'import numpy, scipy, sklearn, nltk; print(numpy.__version__,scipy.__version__,sklearn.__version__,nltk.__version__)'
       - name: Targeted regression tests
         run: |
           /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_semantic_guard.py -v
           /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_passages.py -v
           /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_indexed.py -v
           /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_advanced.py -v
-      - name: Development-only advanced comparison
-        run: /tmp/eidoryn-semantic-venv/bin/python scripts/engine6_advanced_probe.py
+          /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_structural.py -v
+      - name: Development-only structural comparison
+        run: python scripts/engine6_structural_probe.py
       - name: Verify read-only
         run: git diff --exit-code
