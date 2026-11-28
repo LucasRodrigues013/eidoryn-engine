@@ -1,0 +1,689 @@
+{
+  "schema": "eidoryn/convergence7-curation-batch/1.0",
+  "id": "historical-lot-003",
+  "basis_checkpoint": "fb893474392d922c7653749b7b0e087d4c705d14",
+  "basis_head": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "classification": "OPERATOR_REVIEW_NOT_INDEPENDENT",
+  "sources": [
+    {
+      "chapter": "cap006",
+      "path": "campaign/drafts/CAP006_RASCUNHO.md",
+      "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "git_blob_sha": "6a5b9b7e1746ac379bf67fdc5e15f98cc102d07b"
+    },
+    {
+      "chapter": "cap007",
+      "path": "campaign/drafts/CAP007_RASCUNHO.md",
+      "sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "git_blob_sha": "e8a4370f196bb32046de70cf3cd571ed81814ff2"
+    },
+    {
+      "chapter": "cap008",
+      "path": "campaign/drafts/CAP008_RASCUNHO.md",
+      "sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "git_blob_sha": "cf262f0377fcfac0a9039ad6c564c8b72605ee9e"
+    }
+  ],
+  "old_annotations": 209,
+  "added": 31,
+  "held": [
+    {
+      "chapter": "cap006",
+      "person": null,
+      "field": null,
+      "quote": "Uma velha conduzia uma pequena carroça de mão mais adiante.",
+      "status": "AMBIGUOUS",
+      "reason": "não identifica a moradora como Maela ou outra personagem nomeada",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "span": [
+        1561,
+        1620
+      ]
+    },
+    {
+      "chapter": "cap006",
+      "person": null,
+      "field": null,
+      "quote": "— Cervo de bruma. Às vezes vêm dos baixios nesta estação. Deixe-os em paz e eles costumam fazer o mesmo.",
+      "status": "UNESTABLISHED_IN_SPAN",
+      "reason": "não comprova taxonomia completa, magia ou segurança universal",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "span": [
+        1688,
+        1792
+      ]
+    },
+    {
+      "chapter": "cap007",
+      "person": "Maela",
+      "field": "relationships",
+      "quote": "— Minha avó cantava assim — explicou uma mulher de cabelos grisalhos, chamada Maela.",
+      "status": "UNESTABLISHED_IN_SPAN",
+      "reason": "nome e situação atual da avó não estabelecidos",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "span": [
+        738,
+        822
+      ]
+    },
+    {
+      "chapter": "cap007",
+      "person": null,
+      "field": null,
+      "quote": "Um deles mencionou Três Moinhos e o caminho que acompanhava parte dos canais.",
+      "status": "UNESTABLISHED_IN_SPAN",
+      "reason": "rota apenas relatada, não prova travessia nem condição atual",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "span": [
+        2976,
+        3053
+      ]
+    },
+    {
+      "chapter": "cap008",
+      "person": "Maela",
+      "field": "beliefs",
+      "quote": "Quando eu era pequena, acreditava que eles fabricavam as nuvens.",
+      "status": "UNESTABLISHED_IN_SPAN",
+      "reason": "não sustenta crença atual",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "span": [
+        421,
+        485
+      ]
+    },
+    {
+      "chapter": "cap008",
+      "person": "Serah",
+      "field": "inventory_resources",
+      "quote": "Um cão de orelhas compridas dormia ao seu lado.",
+      "status": "AMBIGUOUS",
+      "reason": "companhia observada não prova propriedade, raça ou vínculo legal",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "span": [
+        1591,
+        1638
+      ]
+    },
+    {
+      "chapter": "cap008",
+      "person": "Serah",
+      "field": "knowledge",
+      "quote": "— Você vai entender.",
+      "status": "UNESTABLISHED_IN_SPAN",
+      "reason": "não revela causa do borbulhamento nem comprova conhecimento de Elion",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "span": [
+        2941,
+        2961
+      ]
+    }
+  ],
+  "scope": "Targeted CAP006–008 draft prose. Historical director-only claims, attributed speech and observation, no new identities, actor knowledge inferred or canon promoted. Collection entries not current state. No reserved labels.",
+  "review": [
+    {
+      "chapter": "cap006",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "category": "characters",
+      "person": "Elion",
+      "field": "competencies",
+      "quote": "O treinamento de campo voltava naturalmente: observar o terreno, reconhecer referências e conferir a direção sem depender de uma única indicação.",
+      "value": "aplicou treinamento de campo à orientação por múltiplas referências",
+      "span": [
+        581,
+        726
+      ],
+      "scene": [
+        "## Capítulo 6 — O caminho dos sinos distantes",
+        "*21 de Brotar de 843 · 13h18 · Estrada rural entre Orvald e Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap006",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "category": "events",
+      "person": "Elion",
+      "field": "history",
+      "quote": "Elion se ofereceu para ajudar; com o homem indicando onde empurrar, ambos conseguiram devolver a carroça ao terreno firme.",
+      "value": "ajudou carroceiro anônimo seguindo a orientação dele; roda liberada",
+      "span": [
+        2045,
+        2167
+      ],
+      "scene": [
+        "## Capítulo 6 — O caminho dos sinos distantes",
+        "*21 de Brotar de 843 · 13h18 · Estrada rural entre Orvald e Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap006",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "category": "events",
+      "person": null,
+      "field": null,
+      "quote": "A ajuda não rendeu moedas nem promessas. Rendeu uma informação útil e um agradecimento sincero.",
+      "value": "ajuda ao carroceiro não gerou pagamento ou promessa; recebeu informação e agradecimento",
+      "span": [
+        2413,
+        2508
+      ],
+      "scene": [
+        "## Capítulo 6 — O caminho dos sinos distantes",
+        "*21 de Brotar de 843 · 13h18 · Estrada rural entre Orvald e Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap006",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "category": "routes",
+      "person": null,
+      "field": null,
+      "quote": "— Então não siga pelo próximo desvio à esquerda. É acesso de propriedade. Cevada Alta fica depois da subida, pela estrada mais larga.",
+      "value": "indicação do carroceiro naquele percurso: desvio à esquerda de propriedade; Cevada Alta após subida pela estrada larga",
+      "span": [
+        2278,
+        2411
+      ],
+      "scene": [
+        "## Capítulo 6 — O caminho dos sinos distantes",
+        "*21 de Brotar de 843 · 13h18 · Estrada rural entre Orvald e Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap006",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "category": "knowledge",
+      "person": null,
+      "field": null,
+      "quote": "— Cervo de bruma. Às vezes vêm dos baixios nesta estação. Deixe-os em paz e eles costumam fazer o mesmo.",
+      "value": "moradora anônima denominou criatura cervo de bruma e relatou hábito sazonal e comportamento; relato, não regra universal",
+      "span": [
+        1688,
+        1792
+      ],
+      "scene": [
+        "## Capítulo 6 — O caminho dos sinos distantes",
+        "*21 de Brotar de 843 · 13h18 · Estrada rural entre Orvald e Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap006",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "category": "environment",
+      "person": null,
+      "field": null,
+      "quote": "O animal ergueu a cabeça, observou-o e conduziu os filhotes para dentro do bosque. A bruma demorou alguns instantes a se desfazer.",
+      "value": "comportamento observado no encontro: cervo conduziu filhotes ao bosque; bruma dissipou-se depois",
+      "span": [
+        1181,
+        1311
+      ],
+      "scene": [
+        "## Capítulo 6 — O caminho dos sinos distantes",
+        "*21 de Brotar de 843 · 13h18 · Estrada rural entre Orvald e Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap006",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "category": "events",
+      "person": null,
+      "field": null,
+      "quote": "Diante dele surgiram os primeiros celeiros de Cevada Alta.\n\nEle havia chegado sozinho.",
+      "value": "chegada histórica a Cevada Alta a pé e sozinho",
+      "span": [
+        2737,
+        2823
+      ],
+      "scene": [
+        "## Capítulo 6 — O caminho dos sinos distantes",
+        "*21 de Brotar de 843 · 13h18 · Estrada rural entre Orvald e Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "characters",
+      "person": "Maela",
+      "field": "history",
+      "quote": "— Minha avó cantava assim — explicou uma mulher de cabelos grisalhos, chamada Maela.",
+      "value": "relatou tradição de canto da avó, sem nome estabelecido",
+      "span": [
+        738,
+        822
+      ],
+      "scene": [
+        "## Capítulo 7 — Onde a terra guarda canções",
+        "*21 de Brotar de 843 · 17h46 · Cevada Alta, Valemir*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "knowledge",
+      "person": "Maela",
+      "field": "knowledge",
+      "quote": "— Minha avó cantava assim — explicou uma mulher de cabelos grisalhos, chamada Maela. — Não é música de salão. É para o trabalho não perder o passo.",
+      "value": "explicou função do canto de trabalho na manutenção do ritmo coletivo",
+      "span": [
+        738,
+        885
+      ],
+      "scene": [
+        "## Capítulo 7 — Onde a terra guarda canções",
+        "*21 de Brotar de 843 · 17h46 · Cevada Alta, Valemir*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "characters",
+      "person": "Maela",
+      "field": "competencies",
+      "quote": "Na terceira, Maela corrigiu a pronúncia de uma palavra que ele havia encaixado mal.",
+      "value": "corrigiu pronúncia durante improvisação musical",
+      "span": [
+        1095,
+        1178
+      ],
+      "scene": [
+        "## Capítulo 7 — Onde a terra guarda canções",
+        "*21 de Brotar de 843 · 17h46 · Cevada Alta, Valemir*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "characters",
+      "person": "Maela",
+      "field": "location_agenda",
+      "quote": "Maela riu e voltou a guardar os instrumentos.",
+      "value": "retomou o trabalho de guardar instrumentos no Dia 5",
+      "span": [
+        1311,
+        1356
+      ],
+      "scene": [
+        "## Capítulo 7 — Onde a terra guarda canções",
+        "*21 de Brotar de 843 · 17h46 · Cevada Alta, Valemir*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "relationships",
+      "person": "Maela",
+      "field": "relationships",
+      "quote": "Ela pediu que cantasse uma. Elion improvisou uma melodia curta, adaptando a resposta ao ritmo deles.",
+      "value": "pediu que Elion compartilhasse uma canção; ele improvisou para o grupo",
+      "span": [
+        936,
+        1036
+      ],
+      "scene": [
+        "## Capítulo 7 — Onde a terra guarda canções",
+        "*21 de Brotar de 843 · 17h46 · Cevada Alta, Valemir*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "points",
+      "person": null,
+      "field": null,
+      "quote": "Indicou-lhe uma área de pouso comum para viajantes, onde era permitido montar abrigo sem ocupar terras cultivadas.",
+      "value": "Maela indicou área de pouso comum sem ocupação de terras cultivadas",
+      "span": [
+        1357,
+        1471
+      ],
+      "scene": [
+        "## Capítulo 7 — Onde a terra guarda canções",
+        "*21 de Brotar de 843 · 17h46 · Cevada Alta, Valemir*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "inventory",
+      "person": "Elion",
+      "field": "inventory_resources",
+      "quote": "Na manhã seguinte, desmontou o acampamento e guardou tudo discretamente.",
+      "value": "no Dia 6 desmontou e guardou abrigo e equipamento de acampamento",
+      "span": [
+        2781,
+        2853
+      ],
+      "scene": [
+        "*21 de Brotar · Noite · Área de pouso de Cevada Alta*",
+        "*22 de Brotar de 843 · 07h35 · Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "characters",
+      "person": "Elion",
+      "field": "competencies",
+      "quote": "Pela primeira vez, traçou uma rota entre dois lugares que conhecia por experiência própria. Registrou a bifurcação, a valeta, o bosque e a indicação do carroceiro.",
+      "value": "produziu mapa pessoal com referências do percurso e indicação atribuída ao carroceiro",
+      "span": [
+        2188,
+        2351
+      ],
+      "scene": [
+        "### Sob duas luas",
+        "*21 de Brotar · Noite · Área de pouso de Cevada Alta*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "knowledge",
+      "person": null,
+      "field": null,
+      "quote": "Elion pediu que lhe mostrassem as direções. Eram relatos, não rotas que já tivesse percorrido. Marcou-os separadamente no papel.",
+      "value": "separou direções relatadas das rotas percorridas no mapa pessoal",
+      "span": [
+        3292,
+        3420
+      ],
+      "scene": [
+        "*21 de Brotar · Noite · Área de pouso de Cevada Alta*",
+        "*22 de Brotar de 843 · 07h35 · Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "points",
+      "person": null,
+      "field": null,
+      "quote": "Maela, que passava com uma cesta, acrescentou que havia um antigo marco de pedra numa colina próxima, conhecido pelos moradores, embora ela não soubesse explicar suas inscrições.",
+      "value": "marco de pedra próximo a Cevada Alta segundo Maela; significado das inscrições desconhecido para ela",
+      "span": [
+        3112,
+        3290
+      ],
+      "scene": [
+        "*21 de Brotar · Noite · Área de pouso de Cevada Alta*",
+        "*22 de Brotar de 843 · 07h35 · Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "knowledge",
+      "person": null,
+      "field": null,
+      "quote": "Uma jovem mercadora falava de uma feira em Poço da Gansa.",
+      "value": "relato de mercadora anônima sobre feira em Poço da Gansa; data e realização não verificadas",
+      "span": [
+        3054,
+        3111
+      ],
+      "scene": [
+        "*21 de Brotar · Noite · Área de pouso de Cevada Alta*",
+        "*22 de Brotar de 843 · 07h35 · Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "characters",
+      "person": "Maela",
+      "field": "history",
+      "quote": "— Ah, os cervos de bruma! Quando eu era pequena, acreditava que eles fabricavam as nuvens.",
+      "value": "recordou crença infantil sobre cervos de bruma; não crença atual nem fato natural",
+      "span": [
+        395,
+        485
+      ],
+      "scene": [
+        "## Capítulo 8 — Aquilo que a floresta ensina",
+        "*22 de Brotar de 843 · 08h12 · Limites de Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "relationships",
+      "person": "Maela",
+      "field": "relationships",
+      "quote": "— Tome. E procure a mulher que cuida das trilhas junto à nascente. Chama-se Serah. Ela conhece aquele bosque melhor do que eu conheço minha cozinha.",
+      "value": "indicou Serah a Elion por conhecimento das trilhas; vínculo preciso entre ambas não estabelecido",
+      "span": [
+        662,
+        810
+      ],
+      "scene": [
+        "## Capítulo 8 — Aquilo que a floresta ensina",
+        "*22 de Brotar de 843 · 08h12 · Limites de Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "inventory",
+      "person": "Maela",
+      "field": "inventory_resources",
+      "quote": "Maela soltou uma gargalhada. Retirou da cesta uma pequena fruta amarelada e entregou-a ao viajante.",
+      "value": "cesta e fruta sob custódia naquele encontro; fruta entregue a Elion, propriedade da cesta não explicitada",
+      "span": [
+        561,
+        660
+      ],
+      "scene": [
+        "## Capítulo 8 — Aquilo que a floresta ensina",
+        "*22 de Brotar de 843 · 08h12 · Limites de Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "environment",
+      "person": null,
+      "field": null,
+      "quote": "— Melva.",
+      "value": "nome da fruta amarelada informado por Maela; não identifica espécie botânica completa",
+      "span": [
+        950,
+        958
+      ],
+      "scene": [
+        "## Capítulo 8 — Aquilo que a floresta ensina",
+        "*22 de Brotar de 843 · 08h12 · Limites de Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "characters",
+      "person": "Serah",
+      "field": "role",
+      "quote": "— Chama-se Taro — disse ela. — Estou verificando as trilhas depois das chuvas. Se pretende caminhar, posso mostrar onde começa o percurso comum.",
+      "value": "verificava trilhas após as chuvas e ofereceu orientação de passagem comum; cargo formal não estabelecido",
+      "span": [
+        2371,
+        2515
+      ],
+      "scene": [
+        "## Capítulo 8 — Aquilo que a floresta ensina",
+        "*22 de Brotar de 843 · 08h12 · Limites de Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "characters",
+      "person": "Serah",
+      "field": "competencies",
+      "quote": "Serah mostrou-lhe uma marca de passagem pública entalhada num poste e explicou que a trilha mais estreita, à esquerda, conduzia a terras de coleta reservada.",
+      "value": "distinguia sinalização de passagem pública e acesso a terras de coleta reservada",
+      "span": [
+        2572,
+        2729
+      ],
+      "scene": [
+        "## Capítulo 8 — Aquilo que a floresta ensina",
+        "*22 de Brotar de 843 · 08h12 · Limites de Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "characters",
+      "person": "Serah",
+      "field": "boundaries",
+      "quote": "Serah mostrou-lhe uma marca de passagem pública entalhada num poste e explicou que a trilha mais estreita, à esquerda, conduzia a terras de coleta reservada.",
+      "value": "orientou a distinguir passagem comum de acesso reservado, sem conceder permissão",
+      "span": [
+        2572,
+        2729
+      ],
+      "scene": [
+        "## Capítulo 8 — Aquilo que a floresta ensina",
+        "*22 de Brotar de 843 · 08h12 · Limites de Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "knowledge",
+      "person": "Serah",
+      "field": "knowledge",
+      "quote": "— Se ouvir o chão borbulhar perto da água, não enfie a mão em nada — acrescentou Serah.",
+      "value": "advertiu sobre chão borbulhante junto à água; causa não explicada no encontro",
+      "span": [
+        2817,
+        2904
+      ],
+      "scene": [
+        "## Capítulo 8 — Aquilo que a floresta ensina",
+        "*22 de Brotar de 843 · 08h12 · Limites de Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "characters",
+      "person": "Serah",
+      "field": "mannerisms",
+      "quote": "Serah conteve um sorriso.",
+      "value": "conteve um sorriso em resposta ao humor de Elion",
+      "span": [
+        2253,
+        2278
+      ],
+      "scene": [
+        "## Capítulo 8 — Aquilo que a floresta ensina",
+        "*22 de Brotar de 843 · 08h12 · Limites de Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "relationships",
+      "person": "Serah",
+      "field": "relationships",
+      "quote": "— Chama-se Taro — disse ela.",
+      "value": "apresentou o cão Taro por nome; propriedade não estabelecida",
+      "span": [
+        2371,
+        2399
+      ],
+      "scene": [
+        "## Capítulo 8 — Aquilo que a floresta ensina",
+        "*22 de Brotar de 843 · 08h12 · Limites de Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "characters",
+      "person": "Serah",
+      "field": "location_agenda",
+      "quote": "E ela continuou seu trabalho, acompanhada pelo cão.",
+      "value": "retomou trabalho acompanhada pelo cão após a despedida",
+      "span": [
+        2963,
+        3014
+      ],
+      "scene": [
+        "## Capítulo 8 — Aquilo que a floresta ensina",
+        "*22 de Brotar de 843 · 08h12 · Limites de Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "events",
+      "person": null,
+      "field": null,
+      "quote": "O cão aproximou-se, cheirou as botas de Elion e permitiu que ele lhe acariciasse a cabeça.",
+      "value": "Taro aproximou-se, cheirou botas e aceitou carinho naquela cena; não prova temperamento permanente",
+      "span": [
+        2279,
+        2369
+      ],
+      "scene": [
+        "## Capítulo 8 — Aquilo que a floresta ensina",
+        "*22 de Brotar de 843 · 08h12 · Limites de Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "environment",
+      "person": null,
+      "field": null,
+      "quote": "Elion mordeu a fruta. Era doce, ligeiramente ácida e possuía uma consistência que lembrava uma pera.",
+      "value": "características sensoriais percebidas de melva naquela ocasião",
+      "span": [
+        812,
+        912
+      ],
+      "scene": [
+        "## Capítulo 8 — Aquilo que a floresta ensina",
+        "*22 de Brotar de 843 · 08h12 · Limites de Cevada Alta · Dia 6*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    }
+  ],
+  "unknown_policy": {
+    "recoverable": "measured gains and enrichments",
+    "ambiguous": "held attribution or interpretation risks",
+    "unestablished_in_span": "local limit only",
+    "unreviewed": "remaining empty fields, no global absence assertion"
+  }
+}

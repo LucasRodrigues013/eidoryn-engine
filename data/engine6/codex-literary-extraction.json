@@ -1883,6 +1883,285 @@
       "field": null,
       "quote": "Pouco antes de deixar a cidade, confirmou no posto de saída rural que poderia seguir pela via comum de Cevada Alta como viajante a pé, sem contratar transporte ou declarar carga comercial.",
       "value": "confirmação local para via comum a pé; sem autorização universal"
+    },
+    {
+      "chapter": "cap006",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "category": "characters",
+      "person": "Elion",
+      "field": "competencies",
+      "quote": "O treinamento de campo voltava naturalmente: observar o terreno, reconhecer referências e conferir a direção sem depender de uma única indicação.",
+      "value": "aplicou treinamento de campo à orientação por múltiplas referências"
+    },
+    {
+      "chapter": "cap006",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "category": "events",
+      "person": "Elion",
+      "field": "history",
+      "quote": "Elion se ofereceu para ajudar; com o homem indicando onde empurrar, ambos conseguiram devolver a carroça ao terreno firme.",
+      "value": "ajudou carroceiro anônimo seguindo a orientação dele; roda liberada"
+    },
+    {
+      "chapter": "cap006",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "category": "events",
+      "person": null,
+      "field": null,
+      "quote": "A ajuda não rendeu moedas nem promessas. Rendeu uma informação útil e um agradecimento sincero.",
+      "value": "ajuda ao carroceiro não gerou pagamento ou promessa; recebeu informação e agradecimento"
+    },
+    {
+      "chapter": "cap006",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "category": "routes",
+      "person": null,
+      "field": null,
+      "quote": "— Então não siga pelo próximo desvio à esquerda. É acesso de propriedade. Cevada Alta fica depois da subida, pela estrada mais larga.",
+      "value": "indicação do carroceiro naquele percurso: desvio à esquerda de propriedade; Cevada Alta após subida pela estrada larga"
+    },
+    {
+      "chapter": "cap006",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "category": "knowledge",
+      "person": null,
+      "field": null,
+      "quote": "— Cervo de bruma. Às vezes vêm dos baixios nesta estação. Deixe-os em paz e eles costumam fazer o mesmo.",
+      "value": "moradora anônima denominou criatura cervo de bruma e relatou hábito sazonal e comportamento; relato, não regra universal"
+    },
+    {
+      "chapter": "cap006",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "category": "environment",
+      "person": null,
+      "field": null,
+      "quote": "O animal ergueu a cabeça, observou-o e conduziu os filhotes para dentro do bosque. A bruma demorou alguns instantes a se desfazer.",
+      "value": "comportamento observado no encontro: cervo conduziu filhotes ao bosque; bruma dissipou-se depois"
+    },
+    {
+      "chapter": "cap006",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "category": "events",
+      "person": null,
+      "field": null,
+      "quote": "Diante dele surgiram os primeiros celeiros de Cevada Alta.\n\nEle havia chegado sozinho.",
+      "value": "chegada histórica a Cevada Alta a pé e sozinho"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "characters",
+      "person": "Maela",
+      "field": "history",
+      "quote": "— Minha avó cantava assim — explicou uma mulher de cabelos grisalhos, chamada Maela.",
+      "value": "relatou tradição de canto da avó, sem nome estabelecido"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "knowledge",
+      "person": "Maela",
+      "field": "knowledge",
+      "quote": "— Minha avó cantava assim — explicou uma mulher de cabelos grisalhos, chamada Maela. — Não é música de salão. É para o trabalho não perder o passo.",
+      "value": "explicou função do canto de trabalho na manutenção do ritmo coletivo"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "characters",
+      "person": "Maela",
+      "field": "competencies",
+      "quote": "Na terceira, Maela corrigiu a pronúncia de uma palavra que ele havia encaixado mal.",
+      "value": "corrigiu pronúncia durante improvisação musical"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "characters",
+      "person": "Maela",
+      "field": "location_agenda",
+      "quote": "Maela riu e voltou a guardar os instrumentos.",
+      "value": "retomou o trabalho de guardar instrumentos no Dia 5"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "relationships",
+      "person": "Maela",
+      "field": "relationships",
+      "quote": "Ela pediu que cantasse uma. Elion improvisou uma melodia curta, adaptando a resposta ao ritmo deles.",
+      "value": "pediu que Elion compartilhasse uma canção; ele improvisou para o grupo"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "points",
+      "person": null,
+      "field": null,
+      "quote": "Indicou-lhe uma área de pouso comum para viajantes, onde era permitido montar abrigo sem ocupar terras cultivadas.",
+      "value": "Maela indicou área de pouso comum sem ocupação de terras cultivadas"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "inventory",
+      "person": "Elion",
+      "field": "inventory_resources",
+      "quote": "Na manhã seguinte, desmontou o acampamento e guardou tudo discretamente.",
+      "value": "no Dia 6 desmontou e guardou abrigo e equipamento de acampamento"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "characters",
+      "person": "Elion",
+      "field": "competencies",
+      "quote": "Pela primeira vez, traçou uma rota entre dois lugares que conhecia por experiência própria. Registrou a bifurcação, a valeta, o bosque e a indicação do carroceiro.",
+      "value": "produziu mapa pessoal com referências do percurso e indicação atribuída ao carroceiro"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "knowledge",
+      "person": null,
+      "field": null,
+      "quote": "Elion pediu que lhe mostrassem as direções. Eram relatos, não rotas que já tivesse percorrido. Marcou-os separadamente no papel.",
+      "value": "separou direções relatadas das rotas percorridas no mapa pessoal"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "points",
+      "person": null,
+      "field": null,
+      "quote": "Maela, que passava com uma cesta, acrescentou que havia um antigo marco de pedra numa colina próxima, conhecido pelos moradores, embora ela não soubesse explicar suas inscrições.",
+      "value": "marco de pedra próximo a Cevada Alta segundo Maela; significado das inscrições desconhecido para ela"
+    },
+    {
+      "chapter": "cap007",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "category": "knowledge",
+      "person": null,
+      "field": null,
+      "quote": "Uma jovem mercadora falava de uma feira em Poço da Gansa.",
+      "value": "relato de mercadora anônima sobre feira em Poço da Gansa; data e realização não verificadas"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "characters",
+      "person": "Maela",
+      "field": "history",
+      "quote": "— Ah, os cervos de bruma! Quando eu era pequena, acreditava que eles fabricavam as nuvens.",
+      "value": "recordou crença infantil sobre cervos de bruma; não crença atual nem fato natural"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "relationships",
+      "person": "Maela",
+      "field": "relationships",
+      "quote": "— Tome. E procure a mulher que cuida das trilhas junto à nascente. Chama-se Serah. Ela conhece aquele bosque melhor do que eu conheço minha cozinha.",
+      "value": "indicou Serah a Elion por conhecimento das trilhas; vínculo preciso entre ambas não estabelecido"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "inventory",
+      "person": "Maela",
+      "field": "inventory_resources",
+      "quote": "Maela soltou uma gargalhada. Retirou da cesta uma pequena fruta amarelada e entregou-a ao viajante.",
+      "value": "cesta e fruta sob custódia naquele encontro; fruta entregue a Elion, propriedade da cesta não explicitada"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "environment",
+      "person": null,
+      "field": null,
+      "quote": "— Melva.",
+      "value": "nome da fruta amarelada informado por Maela; não identifica espécie botânica completa"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "characters",
+      "person": "Serah",
+      "field": "role",
+      "quote": "— Chama-se Taro — disse ela. — Estou verificando as trilhas depois das chuvas. Se pretende caminhar, posso mostrar onde começa o percurso comum.",
+      "value": "verificava trilhas após as chuvas e ofereceu orientação de passagem comum; cargo formal não estabelecido"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "characters",
+      "person": "Serah",
+      "field": "competencies",
+      "quote": "Serah mostrou-lhe uma marca de passagem pública entalhada num poste e explicou que a trilha mais estreita, à esquerda, conduzia a terras de coleta reservada.",
+      "value": "distinguia sinalização de passagem pública e acesso a terras de coleta reservada"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "characters",
+      "person": "Serah",
+      "field": "boundaries",
+      "quote": "Serah mostrou-lhe uma marca de passagem pública entalhada num poste e explicou que a trilha mais estreita, à esquerda, conduzia a terras de coleta reservada.",
+      "value": "orientou a distinguir passagem comum de acesso reservado, sem conceder permissão"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "knowledge",
+      "person": "Serah",
+      "field": "knowledge",
+      "quote": "— Se ouvir o chão borbulhar perto da água, não enfie a mão em nada — acrescentou Serah.",
+      "value": "advertiu sobre chão borbulhante junto à água; causa não explicada no encontro"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "characters",
+      "person": "Serah",
+      "field": "mannerisms",
+      "quote": "Serah conteve um sorriso.",
+      "value": "conteve um sorriso em resposta ao humor de Elion"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "relationships",
+      "person": "Serah",
+      "field": "relationships",
+      "quote": "— Chama-se Taro — disse ela.",
+      "value": "apresentou o cão Taro por nome; propriedade não estabelecida"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "characters",
+      "person": "Serah",
+      "field": "location_agenda",
+      "quote": "E ela continuou seu trabalho, acompanhada pelo cão.",
+      "value": "retomou trabalho acompanhada pelo cão após a despedida"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "events",
+      "person": null,
+      "field": null,
+      "quote": "O cão aproximou-se, cheirou as botas de Elion e permitiu que ele lhe acariciasse a cabeça.",
+      "value": "Taro aproximou-se, cheirou botas e aceitou carinho naquela cena; não prova temperamento permanente"
+    },
+    {
+      "chapter": "cap008",
+      "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+      "category": "environment",
+      "person": null,
+      "field": null,
+      "quote": "Elion mordeu a fruta. Era doce, ligeiramente ácida e possuía uma consistência que lembrava uma pera.",
+      "value": "características sensoriais percebidas de melva naquela ocasião"
     }
   ],
   "held": []
