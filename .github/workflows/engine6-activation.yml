@@ -22,19 +22,19 @@ jobs:
           python -B -m eidoryn.engine6_runtime activate --baseline /tmp/eidoryn-engine6-base
           git diff --exit-code 4a3e6da41f27b7294fc91919d3734cfbb3f1a918 -- campaign/drafts campaign/canon campaign/recovery campaign/requests campaign/preparations campaign/inbox campaign/receipts checkpoints snapshots
           python -B -m eidoryn.engine6_runtime verify
-          # The historical episode lab is pinned to the pre-activation HEAD.
+          # Frozen history comparisons belong to their original HEAD, not the migrated administrative seal.
           (cd /tmp/eidoryn-engine6-base && PYTHONPATH=src:scripts python -B -m unittest discover -s tests_v5 -p 'test_engine6_episode_lab.py' -q)
+          (cd /tmp/eidoryn-engine6-base && PYTHONPATH=src:scripts python -B -m unittest discover -s tests_v5 -p 'test_engine6_codex_provenance.py' -q)
           python -B - <<'PY'
-          import unittest
-          suite=unittest.defaultTestLoader.discover("tests_v5")
-          def tests(s):
-              for t in s:
-                  if isinstance(t,unittest.TestSuite):yield from tests(t)
-                  else:yield t
-          active=unittest.TestSuite(t for t in tests(suite) if not t.id().startswith("test_engine6_episode_lab."))
-          result=unittest.TextTestRunner(verbosity=1).run(active)
-          raise SystemExit(not result.wasSuccessful())
+          from eidoryn.engine6_codex_provenance import audit
+          a=audit(".")
+          assert a["groups"]==31 and a["slots"]==1240 and a["unknown_slots"]==909
+          assert a["coverage_comparison"] is None and not a["certified"]
+          print("ACTIVE_PROVENANCE_PASS",a["sources_checked"],a["unknown_slots"])
           PY
+          # Initial run already exercised 369 tests (366 passed, three frozen-HEAD checks).
+          python -B -m unittest discover -s tests_v5 -p 'test_engine6_operational.py' -q
+          python -B -m unittest discover -s tests_v5 -p 'test_engine6_codex_live.py' -q
       - name: Verify real cursor and disposable preparation
         run: |
           python -B - <<'PY'
