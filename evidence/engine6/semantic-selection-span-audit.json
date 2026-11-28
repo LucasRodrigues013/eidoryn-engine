@@ -1,0 +1,826 @@
+{
+  "schema": "eidoryn/selection-sampled-span-audit/1.0",
+  "tested_commit": "0d1f19994aa4ab63ea791b60a27fdc62cc1a974d",
+  "run": 46098759305,
+  "budget": 3000,
+  "scope": "director CAP001–011; first two returned records per query per three selection methods; five cases; exact-span dedup per query",
+  "classification": "operator_review_not_independent",
+  "verified_literal_spans": 25,
+  "counts": {
+    "complementary": 9,
+    "irrelevant": 14,
+    "essential": 2
+  },
+  "per_mode": {
+    "union_rrf": {
+      "essential": 0,
+      "complementary": 4,
+      "irrelevant": 6
+    },
+    "union_relation": {
+      "essential": 0,
+      "complementary": 5,
+      "irrelevant": 5
+    },
+    "union_balanced": {
+      "essential": 2,
+      "complementary": 1,
+      "irrelevant": 7
+    }
+  },
+  "overlap_pairs": 16,
+  "prior_exact_judgments": 7,
+  "cases": [
+    {
+      "id": "hist001",
+      "query": "Qual poder Elion decidiu manter oculto ao chegar?",
+      "records": [
+        {
+          "id": "e_ea7e877443c96c73181013afc29a19625d39111b",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 9742,
+          "end": 10219,
+          "modes": {
+            "union_rrf": 1,
+            "union_relation": 1
+          },
+          "label": "complementary",
+          "reason": "Private reasoning about possible threats, not the literal decision; conditional threats not actual occurrences.",
+          "prior_exact_judgment": true,
+          "prior_label": "complementary",
+          "overlapping_span_ids": [
+            "e_7a7e6c18a25c574a6e89a1f54d1c18c4adb06896"
+          ],
+          "epistemic_note": "private_reasoning_and_hypothetical_threats"
+        },
+        {
+          "id": "e_030bf329d02cd64952d54b58602ddf87e8db507f",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 19560,
+          "end": 20105,
+          "modes": {
+            "union_rrf": 2
+          },
+          "label": "irrelevant",
+          "reason": "Guards and Tessa's account; not decision about hidden power.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_ad88e79c27c467faf331d5684cad0dcd2cf5044a"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_c6d4f9c62de4056b5fea0a0bc63a1aceab057ca7",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 9475,
+          "end": 9740,
+          "modes": {
+            "union_relation": 2
+          },
+          "label": "complementary",
+          "reason": "Contemplation of the danger of disclosure, not identification of the chosen secret.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [],
+          "epistemic_note": "private_reasoning_and_hypothetical_threats"
+        },
+        {
+          "id": "e_7a7e6c18a25c574a6e89a1f54d1c18c4adb06896",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 9742,
+          "end": 10563,
+          "modes": {
+            "union_balanced": 1
+          },
+          "label": "essential",
+          "reason": "Explicit decision that CREATION remains secret, plus literal motivation and subsequent action.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_ea7e877443c96c73181013afc29a19625d39111b"
+          ],
+          "epistemic_note": "explicit_decision_not_external_threat_confirmation"
+        },
+        {
+          "id": "e_ad88e79c27c467faf331d5684cad0dcd2cf5044a",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 19587,
+          "end": 20178,
+          "modes": {
+            "union_balanced": 2
+          },
+          "label": "irrelevant",
+          "reason": "Other conversation about guards and social conduct.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_030bf329d02cd64952d54b58602ddf87e8db507f"
+          ],
+          "epistemic_note": null
+        }
+      ]
+    },
+    {
+      "id": "dev013",
+      "query": "Por que criar riqueza ou ferramentas não resolveria a necessidade de aprender sobre o mundo?",
+      "records": [
+        {
+          "id": "e_a1af5a3edac1645d008e757d3e05b8f2f4f8eec2",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 31139,
+          "end": 31692,
+          "modes": {
+            "union_rrf": 1,
+            "union_relation": 2
+          },
+          "label": "irrelevant",
+          "reason": "Creation demonstration, not explanation of why creation cannot replace learning.",
+          "prior_exact_judgment": true,
+          "prior_label": "irrelevant",
+          "overlapping_span_ids": [],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_194506b5e6da88ee0def093a96ebe62bfc6deba8",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 5452,
+          "end": 6005,
+          "modes": {
+            "union_rrf": 2
+          },
+          "label": "complementary",
+          "reason": "Later reflection about experiences and knowledge not replaceable by created objects; not original two anchors.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_207286737ea746da7abd5651b7e972fa3ad87cf4",
+            "e_643bfbec6351fac1b07b98a7e8956fd561fb60c1"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_207286737ea746da7abd5651b7e972fa3ad87cf4",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 5452,
+          "end": 5935,
+          "modes": {
+            "union_relation": 1
+          },
+          "label": "complementary",
+          "reason": "Same later reflection, overlapping record 2.",
+          "prior_exact_judgment": true,
+          "prior_label": "complementary",
+          "overlapping_span_ids": [
+            "e_194506b5e6da88ee0def093a96ebe62bfc6deba8",
+            "e_643bfbec6351fac1b07b98a7e8956fd561fb60c1"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_643bfbec6351fac1b07b98a7e8956fd561fb60c1",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 5452,
+          "end": 6437,
+          "modes": {
+            "union_balanced": 1
+          },
+          "label": "complementary",
+          "reason": "Same reflection and unrelated travel plans.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_194506b5e6da88ee0def093a96ebe62bfc6deba8",
+            "e_207286737ea746da7abd5651b7e972fa3ad87cf4"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_58c41f6f696ee96ab4f5f19889b7d042f66e247b",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 28223,
+          "end": 29176,
+          "modes": {
+            "union_balanced": 2
+          },
+          "label": "irrelevant",
+          "reason": "Bathroom and lodging memories; unrelated rationale.",
+          "prior_exact_judgment": true,
+          "prior_label": "irrelevant",
+          "overlapping_span_ids": [],
+          "epistemic_note": null
+        }
+      ]
+    },
+    {
+      "id": "dev015",
+      "query": "Quais palavras apareciam nos dois cartões de exercício entregues por Iria?",
+      "records": [
+        {
+          "id": "e_4901f30dc7131a496722ad90f828e63e53f1ea97",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 7687,
+          "end": 8359,
+          "modes": {
+            "union_rrf": 1,
+            "union_relation": 1
+          },
+          "label": "irrelevant",
+          "reason": "Cartographer and map sale; not exercise cards.",
+          "prior_exact_judgment": true,
+          "prior_label": "irrelevant",
+          "overlapping_span_ids": [
+            "e_07e350c770e63db1e354baad8fe7d7787a5416b0"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "p_e03ef1ae6207e001b41f49fe7ba018406abba1af",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 7650,
+          "end": 7685,
+          "modes": {
+            "union_rrf": 2,
+            "union_relation": 2
+          },
+          "label": "irrelevant",
+          "reason": "Isolated dialogue from unrelated scene.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_07e350c770e63db1e354baad8fe7d7787a5416b0",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 7687,
+          "end": 8560,
+          "modes": {
+            "union_balanced": 1
+          },
+          "label": "irrelevant",
+          "reason": "Expanded map and cord purchase scene.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_4901f30dc7131a496722ad90f828e63e53f1ea97"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_51987fdf6ff1e0c177a21a3f49b8e0aac4064931",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 27999,
+          "end": 28394,
+          "modes": {
+            "union_balanced": 2
+          },
+          "label": "irrelevant",
+          "reason": "Daily closure mentions Iria's exercises but not the two cards. Previously missed editorial line is absent.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [],
+          "epistemic_note": null
+        }
+      ]
+    },
+    {
+      "id": "dev022",
+      "query": "Como a mulher da carroça chamou o animal envolto em névoa?",
+      "records": [
+        {
+          "id": "e_e975d830bcc5278ee032cd0a180318587f15cf91",
+          "source": "campaign/drafts/CAP006_RASCUNHO.md",
+          "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+          "start": 728,
+          "end": 1311,
+          "modes": {
+            "union_rrf": 1
+          },
+          "label": "complementary",
+          "reason": "Actual animal description and mist, but not the woman's naming.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_a6da3aa67d9204f22dd384288913e2f666fb02c1",
+            "e_834d073e9009c5610cab85bc22ea22519d5aff8d"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_aae831b1b49b2fae267a8af9250934fbd3e96c5a",
+          "source": "campaign/drafts/CAP006_RASCUNHO.md",
+          "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+          "start": 1313,
+          "end": 1559,
+          "modes": {
+            "union_rrf": 2
+          },
+          "label": "complementary",
+          "reason": "Elion's reaction to the same creature, not name.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_a6da3aa67d9204f22dd384288913e2f666fb02c1",
+            "p_d67f4ea2ec551c02ffedfe0602b7f08b11901b8b",
+            "e_834d073e9009c5610cab85bc22ea22519d5aff8d"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_a6da3aa67d9204f22dd384288913e2f666fb02c1",
+          "source": "campaign/drafts/CAP006_RASCUNHO.md",
+          "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+          "start": 898,
+          "end": 1344,
+          "modes": {
+            "union_relation": 1
+          },
+          "label": "complementary",
+          "reason": "Same animal description plus Elion's spoken reaction; no naming by woman.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_e975d830bcc5278ee032cd0a180318587f15cf91",
+            "e_aae831b1b49b2fae267a8af9250934fbd3e96c5a",
+            "e_834d073e9009c5610cab85bc22ea22519d5aff8d"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "p_d67f4ea2ec551c02ffedfe0602b7f08b11901b8b",
+          "source": "campaign/drafts/CAP006_RASCUNHO.md",
+          "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+          "start": 1346,
+          "end": 1559,
+          "modes": {
+            "union_relation": 2
+          },
+          "label": "complementary",
+          "reason": "Same creature reflection, no name.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_aae831b1b49b2fae267a8af9250934fbd3e96c5a",
+            "e_834d073e9009c5610cab85bc22ea22519d5aff8d"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_834d073e9009c5610cab85bc22ea22519d5aff8d",
+          "source": "campaign/drafts/CAP006_RASCUNHO.md",
+          "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+          "start": 898,
+          "end": 1792,
+          "modes": {
+            "union_balanced": 1
+          },
+          "label": "essential",
+          "reason": "Description, local reporting context and explicit naming of cervo de bruma; seasonal statement remains a character's report.",
+          "prior_exact_judgment": true,
+          "prior_label": "essential",
+          "overlapping_span_ids": [
+            "e_e975d830bcc5278ee032cd0a180318587f15cf91",
+            "e_aae831b1b49b2fae267a8af9250934fbd3e96c5a",
+            "e_a6da3aa67d9204f22dd384288913e2f666fb02c1",
+            "p_d67f4ea2ec551c02ffedfe0602b7f08b11901b8b"
+          ],
+          "epistemic_note": "literal_reporting_context_and_character_statement"
+        },
+        {
+          "id": "e_28ebfeb4773f63b32d620e08d26e288793b3de38",
+          "source": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+          "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+          "start": 22921,
+          "end": 23741,
+          "modes": {
+            "union_balanced": 2
+          },
+          "label": "irrelevant",
+          "reason": "Hadrik workshop and wheel, unrelated animal encounter.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [],
+          "epistemic_note": null
+        }
+      ]
+    },
+    {
+      "id": "dev023",
+      "query": "Que orientação de estrada recebeu Elion após auxiliar o carroceiro?",
+      "records": [
+        {
+          "id": "e_d8d1aa83bab5a8698a98c7508aa06c3eda57fa50",
+          "source": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+          "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+          "start": 29269,
+          "end": 29866,
+          "modes": {
+            "union_rrf": 1,
+            "union_balanced": 1
+          },
+          "label": "irrelevant",
+          "reason": "Music company discussion, not road directions.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_bbcafa4f092602751d92ee2c046a6adb667352eb",
+            "e_a1c5275bd1a971c03ef717135834834955efb0b4"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "p_52569e99b4c214e148ac581353b1c3f85e608199",
+          "source": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+          "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+          "start": 29228,
+          "end": 29267,
+          "modes": {
+            "union_rrf": 2
+          },
+          "label": "irrelevant",
+          "reason": "Isolated musician dialogue, unrelated.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_a1c5275bd1a971c03ef717135834834955efb0b4"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_bbcafa4f092602751d92ee2c046a6adb667352eb",
+          "source": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+          "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+          "start": 29287,
+          "end": 29866,
+          "modes": {
+            "union_relation": 1
+          },
+          "label": "irrelevant",
+          "reason": "Music discussion, same unrelated span.",
+          "prior_exact_judgment": true,
+          "prior_label": "irrelevant",
+          "overlapping_span_ids": [
+            "e_d8d1aa83bab5a8698a98c7508aa06c3eda57fa50"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_a1c5275bd1a971c03ef717135834834955efb0b4",
+          "source": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+          "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+          "start": 29141,
+          "end": 29285,
+          "modes": {
+            "union_relation": 2
+          },
+          "label": "irrelevant",
+          "reason": "Lodging and music conversation, unrelated.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [
+            "e_d8d1aa83bab5a8698a98c7508aa06c3eda57fa50",
+            "p_52569e99b4c214e148ac581353b1c3f85e608199"
+          ],
+          "epistemic_note": null
+        },
+        {
+          "id": "e_56fea51376a49cb261c330359cf57df940b7f01d",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 7617,
+          "end": 8325,
+          "modes": {
+            "union_balanced": 2
+          },
+          "label": "irrelevant",
+          "reason": "Different directions from Dami before departure, not the driver helped on the road.",
+          "prior_exact_judgment": false,
+          "prior_label": null,
+          "overlapping_span_ids": [],
+          "epistemic_note": null
+        }
+      ]
+    }
+  ],
+  "editorial_scan": {
+    "verified": 27,
+    "editorial": 6,
+    "newly_detected": 1,
+    "records": [
+      {
+        "id": "p_1dbd583e6ba7f43e0b529414b4b9923b948f11df",
+        "source": "campaign/confirmed/capitulo_cap001.md",
+        "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+        "start": 163,
+        "end": 589,
+        "new": false,
+        "label": "editorial",
+        "reason": "Explicit document management marker",
+        "verified_literal": true
+      },
+      {
+        "id": "p_126af2bd28dc0c5b5bd45a0e2cc42bd2f7896240",
+        "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+        "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+        "start": 44,
+        "end": 187,
+        "new": false,
+        "label": "editorial",
+        "reason": "Explicit document management marker",
+        "verified_literal": true
+      },
+      {
+        "id": "p_76ede21737fc8ed08bf5517596a399be97857f90",
+        "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+        "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+        "start": 28396,
+        "end": 28534,
+        "new": true,
+        "label": "editorial",
+        "reason": "Explicit document management marker",
+        "verified_literal": true
+      },
+      {
+        "id": "p_334e4be73355a37afbe740c892a12020efdf47db",
+        "source": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+        "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+        "start": 68,
+        "end": 180,
+        "new": false,
+        "label": "editorial",
+        "reason": "Explicit document management marker",
+        "verified_literal": true
+      },
+      {
+        "id": "p_47021b76158acd4c8b4e4cca5d2e88cea745491c",
+        "source": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+        "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+        "start": 32097,
+        "end": 32167,
+        "new": false,
+        "label": "editorial",
+        "reason": "Explicit document management marker",
+        "verified_literal": true
+      },
+      {
+        "id": "p_307ab0b523e8bedb28577a6cbabd4867d8b67a5e",
+        "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+        "start": 37126,
+        "end": 37151,
+        "new": false,
+        "label": "editorial",
+        "reason": "Explicit document management marker",
+        "verified_literal": true
+      },
+      {
+        "id": "p_3f6f03b6fe9c09b82e5f2bdce558a04db30e21b0",
+        "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+        "start": 37158,
+        "end": 37186,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_77461556405f0ae1f640917b27a31dbf8defb190",
+        "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+        "start": 37188,
+        "end": 37255,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_7429c18d12d07562122db04bb77401e548d3bf25",
+        "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+        "start": 37257,
+        "end": 37368,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_261c703cd49b6353469a10725fbb881bd2e5930c",
+        "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+        "start": 37370,
+        "end": 37404,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_3e528a918155a24552d730d23177f3838597b2ec",
+        "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+        "start": 37405,
+        "end": 37530,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_160105bc89676cca6756fb72b7e7cb296a6e566d",
+        "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+        "start": 37531,
+        "end": 37677,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_5632bc9fe7a2f2bde1cae55b2378581ebe4026d3",
+        "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+        "start": 37678,
+        "end": 37709,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_3d1b2825ef50d12acbfcb4f390b90488c4b44353",
+        "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+        "start": 37710,
+        "end": 37849,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_0a2caeb52becd38715dbb33447514cfee5c4e2d5",
+        "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+        "start": 37850,
+        "end": 37961,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_381f0b954dbf71162b9133cfb2a9c7a6dba412cf",
+        "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+        "start": 37962,
+        "end": 37999,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_f36d320da7d4d0a56f460152afa900812beecaa9",
+        "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+        "start": 38000,
+        "end": 38138,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_ad3a11c6527632fa77fe6d1ba9c3fa3c901307b2",
+        "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+        "start": 38139,
+        "end": 38285,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_4ddaffbffaef45dda0e426b277a413b02f095233",
+        "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+        "start": 38286,
+        "end": 38393,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_fda929003d3f92af39911a41a3257f7d89da422b",
+        "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+        "start": 38395,
+        "end": 38511,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_e14d6495244bba037742da2b0f0c9ff9bf1034da",
+        "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+        "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+        "start": 6439,
+        "end": 6459,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_1d809d3875043a007c134e5c48a13e80c861bc8a",
+        "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+        "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+        "start": 6461,
+        "end": 6629,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_bc297f02bb509a1ebdaee4e54bd2fb2d10f9545e",
+        "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+        "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+        "start": 6630,
+        "end": 6801,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_a741621d886255e165efd0757eba61633e4ba521",
+        "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+        "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+        "start": 6802,
+        "end": 6973,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_f72f643b7d03dd843c40adef6572b953341a579c",
+        "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+        "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+        "start": 6974,
+        "end": 7137,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      },
+      {
+        "id": "p_f370ae63e81937cdaaa0131147708f8291eea477",
+        "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+        "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+        "start": 7139,
+        "end": 7193,
+        "new": false,
+        "label": "structural_separator_in_menu",
+        "reason": "Separator within previously blocked choice context",
+        "verified_literal": true
+      },
+      {
+        "id": "p_d74c7ea41ec47a2559a6e4e26fdc354fd7fe3fb3",
+        "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+        "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+        "start": 7196,
+        "end": 7199,
+        "new": false,
+        "label": "unexecuted_option_or_menu_context",
+        "reason": "Historical choice menu; not executed event",
+        "verified_literal": true
+      }
+    ],
+    "limits": "Pattern scan and manual review of all emitted blocked records; not exhaustive annotation of every narrative line. One separator counted separately; 20 other menu-context lines. No source changed."
+  },
+  "limitations": "All emitted sampled spans reviewed; not all ten results, not 12k manual audit, no independent precision. Relevance can overlap. Gold unchanged."
+}
