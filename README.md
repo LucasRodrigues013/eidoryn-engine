@@ -1,5 +1,5 @@
 # EIDORYN — GitHub único (operação vigente)
-**Autoridade única: `main` neste repositório privado.** O motor RC3 + Recovery V1 e a diretriz 1.5 permanecem ativos; `campaign/current/HEAD.json` é o único HEAD operacional. `checkpoints/HEAD.json` é congelado pelo manifesto v4.6 e NÃO é cursor de retomada.
+**Autoridade única: `main` neste repositório público.** A política pública aprovada está em [PUBLICATION_POLICY.json](config/PUBLICATION_POLICY.json). O motor RC3 + Recovery V1, editorial 1.7.0, permanece ativo enquanto a Engine 6 está em desenvolvimento; `campaign/current/HEAD.json` é o único HEAD operacional. `checkpoints/HEAD.json` é congelado pelo manifesto v4.6 e NÃO é cursor de retomada.
 
 - [Motor ativo](campaign/current/MOTOR_ATIVO.json) · [HEAD](campaign/current/HEAD.json) · [Retomada consolidada](campaign/current/RESUME.json)
 - [Operação e autosave](docs/operations/GITHUB_ONLY.md) · [Contrato de submissão](schemas/chapter-submission.example.json)
@@ -36,7 +36,7 @@ No PowerShell, use `$env:PYTHONPATH="src"`. Escolha caminhos novos para evitar s
 - [Inventário](docs/audits/SOURCES.md), [WORLDROOT](docs/audits/WORLDROOT_TRANSFER.md), [relatório](docs/audits/HOMOLOGACAO_RC1.md)
 - [Evidências](evidence/) e [políticas](config/author_policies.json)
 
-**Atenção:** arquivo narrativo privado. Não publicar o repositório. O runtime novo aceita somente modo `synthetic`. `recover-legacy` é leitura, não migração canônica. Não há integração automática entre conversas do ChatGPT e este processo Python; não alegue persistência em nuvem sem readback. Sem merge definitivo da candidata.
+**Nota histórica:** a restrição anterior de publicação foi substituída pela política pública aprovada. O acesso público não modifica o conhecimento ficcional, nem autoriza publicar credenciais ou dados pessoais sensíveis. O runtime novo aceita somente modo `synthetic`. `recover-legacy` é leitura, não migração canônica. Não há integração automática entre conversas do ChatGPT e este processo Python; não alegue persistência em nuvem sem readback. Sem merge definitivo da candidata.
 
 ## RC3
 Quatro escolhas substantivas e ação livre. `python -m eidoryn resume-drive PASTA --literal` confere fontes do Drive recuperadas pelo operador. [Ativação e limites](docs/operations/ATIVACAO_RC3.md).
