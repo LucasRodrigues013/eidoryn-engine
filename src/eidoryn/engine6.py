@@ -60,28 +60,33 @@ class EvidenceIndex:
     def __init__(self, records, sources):
         self._records = tuple(records)
         ids = set()
+        hashes = {}
         for r in self._records:
             require(isinstance(r, Evidence) and r.id not in ids, "Duplicate or invalid evidence")
             ids.add(r.id)
             require(r.source in sources and isinstance(sources[r.source], str), "Missing source")
             raw = sources[r.source]
-            require(text_hash(raw) == r.source_sha256 and raw[r.start:r.end] == r.text, "Evidence mismatch")
+            if r.source not in hashes:
+                hashes[r.source] = text_hash(raw)
+            require(hashes[r.source] == r.source_sha256 and raw[r.start:r.end] == r.text, "Evidence mismatch")
 
-    def search(self, query, audience, at, limit=10, kinds=None, entities=()):
+    def visible(self, audience, at, kinds=None, entities=()):
         ident(audience)
-        require(type(at) is int and at >= 0 and type(limit) is int and 1 <= limit <= 100, "Invalid retrieval bounds")
-        q = set(tokens(nonempty(query)))
-        require(bool(q), "Empty query tokens")
+        require(type(at) is int and at >= 0, "Invalid retrieval time")
         allowed = KINDS if kinds is None else frozenset(kinds)
         require(allowed <= KINDS, "Invalid classification filter")
         require(isinstance(entities, (tuple, list)), "Invalid entity filter")
         requested = set(entities)
         for e in requested:
             ident(e)
+        return tuple(r for r in self._records if audience in r.audiences and r.minute <= at and r.kind in allowed and requested <= set(r.entities))
+
+    def search(self, query, audience, at, limit=10, kinds=None, entities=()):
+        require(type(limit) is int and 1 <= limit <= 100, "Invalid retrieval bounds")
+        q = set(tokens(nonempty(query)))
+        require(bool(q), "Empty query tokens")
         ranked = []
-        # Filter BEFORE computing any statistics: hidden evidence cannot affect rankings.
-        visible = [r for r in self._records if audience in r.audiences and r.minute <= at and r.kind in allowed and requested <= set(r.entities)]
-        for r in visible:
+        for r in self.visible(audience, at, kinds, entities):
             terms = set(tokens(r.text))
             overlap = len(q & terms)
             if overlap:
