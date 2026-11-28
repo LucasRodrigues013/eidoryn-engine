@@ -63,9 +63,13 @@ def build_shadow(documents, state, snapshot_ref, at, head_sha256):
             require(k["classification"] in ("observation","rumor","suspicion","belief","lie","outdated","incorrect"), "Unknown knowledge classification")
             if k["channel"] == "witness":
                 require(actor in f["audience"], "Unwitnessed knowledge")
+                require(k["classification"] != "observation" or f["classification"] in ("truth","observation"), "Claim is not an observation")
             else:
                 require(k["channel"] == "report" and k.get("from_actor") != actor and
-                        k.get("from_actor") in state["knowledge"], "Invalid report channel")
+                        k.get("from_actor") in state["knowledge"] and k["classification"] != "observation", "Invalid report channel")
+                sender = state["knowledge"][k["from_actor"]].get(fid)
+                require(isinstance(sender,dict) and sender["text"] == f["text"], "Reporter lacks the fact")
+                # Current knowledge may have been superseded; do not reconstruct transmission time from a later record.
             text = nonempty(k["text"])
             source = "derived/knowledge/" + actor + "/" + fid
             require(source not in sources, "Duplicate derived source")

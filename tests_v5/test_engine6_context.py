@@ -48,3 +48,12 @@ class ShadowTests(unittest.TestCase):
     def test_unknown_actor_not_witness(self):
         docs,state=self.fixture(); state["knowledge"]["npc"]=state["knowledge"].pop("player")
         with self.assertRaises(RuleError): self.make(docs,state)
+
+    def test_reporter_without_fact_rejected(self):
+        docs,state=self.fixture()
+        state["knowledge"]["npc"]={}
+        state["knowledge"]["player"]["f"].update(channel="report",classification="rumor",from_actor="npc")
+        with self.assertRaises(RuleError): self.make(docs,state)
+    def test_claim_cannot_be_observation(self):
+        docs,state=self.fixture();state["facts"]["f"]["classification"]="rumor"
+        with self.assertRaises(RuleError): self.make(docs,state)
