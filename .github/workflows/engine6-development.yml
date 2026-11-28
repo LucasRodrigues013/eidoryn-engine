@@ -4,7 +4,7 @@ on:
     branches: ['development/engine-6-class-7']
   pull_request:
     branches: [main]
-    paths: ['src/eidoryn/engine6.py', 'tests_v5/test_engine6.py', 'src/eidoryn/engine6_context.py', 'tests_v5/test_engine6_context.py', 'src/eidoryn/engine6_people.py', 'tests_v5/test_engine6_people.py', 'src/eidoryn/engine6_world.py', 'tests_v5/test_engine6_world.py', 'src/eidoryn/engine6_narrative.py', 'tests_v5/test_engine6_narrative.py', 'src/eidoryn/engine6_design.py', 'tests_v5/test_engine6_design.py', 'src/eidoryn/engine6_ai.py', 'src/eidoryn/engine6_ai_benchmark.py', 'tests_v5/test_engine6_ai.py', 'src/eidoryn/engine6_adaptive.py', 'src/eidoryn/engine6_adaptive_benchmark.py', 'tests_v5/test_engine6_adaptive.py', 'config/PUBLICATION_POLICY.json', '.github/workflows/engine6-development.yml']
+    paths: ['src/eidoryn/engine6.py', 'tests_v5/test_engine6.py', 'src/eidoryn/engine6_context.py', 'tests_v5/test_engine6_context.py', 'src/eidoryn/engine6_people.py', 'tests_v5/test_engine6_people.py', 'src/eidoryn/engine6_world.py', 'tests_v5/test_engine6_world.py', 'src/eidoryn/engine6_narrative.py', 'tests_v5/test_engine6_narrative.py', 'src/eidoryn/engine6_design.py', 'tests_v5/test_engine6_design.py', 'src/eidoryn/engine6_ai.py', 'src/eidoryn/engine6_ai_benchmark.py', 'tests_v5/test_engine6_ai.py', 'src/eidoryn/engine6_adaptive.py', 'src/eidoryn/engine6_adaptive_benchmark.py', 'tests_v5/test_engine6_adaptive.py', 'src/eidoryn/engine6_operational.py', 'tests_v5/test_engine6_operational.py', 'config/ENGINE_6_CANDIDATE.json', 'config/PUBLICATION_POLICY.json', '.github/workflows/engine6-development.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -46,6 +46,14 @@ jobs:
         run: python -m eidoryn.engine6_ai_benchmark --root .
       - name: Run adaptive feedback and repeated benchmark
         run: python -m eidoryn.engine6_adaptive_benchmark --root .
+      - name: Integrated advisory recovery and baseline authority comparison
+        run: |
+          PYTHONPATH=src python -m eidoryn.engine6_operational authority --root "$RUNNER_TEMP/eidoryn-baseline" > "$RUNNER_TEMP/engine6-baseline.json"
+          PYTHONPATH=src python -m eidoryn.engine6_operational authority > "$RUNNER_TEMP/engine6-candidate.json"
+          cmp "$RUNNER_TEMP/engine6-baseline.json" "$RUNNER_TEMP/engine6-candidate.json"
+          python -m eidoryn.engine6_operational resume
+          python -m eidoryn.engine6_operational assessment
+          git diff --exit-code
       - name: Candidate qualification remains HOLD until independent evidence
         run: |
           python -c "import json; from eidoryn.engine6 import qualification; print(json.dumps(qualification({},None,None,False)))"

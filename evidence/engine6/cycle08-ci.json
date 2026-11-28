@@ -1,0 +1,252 @@
+{
+  "schema": "eidoryn/engineering-evidence/1.0",
+  "commit": "0d2849a7ad9e8d7ece66908ab6bc560dc16fec32",
+  "run": 46087717319,
+  "job": 140801122105,
+  "conclusion": "success",
+  "baseline_tests": 221,
+  "candidate_tests": 325,
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "benchmark": {
+    "campaign_smoke": {
+      "campaign_changed": false,
+      "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+      "packed": 5,
+      "quality_measured": false,
+      "retrieved": 5,
+      "used_characters": 198
+    },
+    "certified": false,
+    "classification": "PUBLIC_SYNTHETIC_DEVELOPMENT_EVIDENCE",
+    "independent_blind": false,
+    "k": 1,
+    "model_activated": false,
+    "partition_counts": {
+      "development": 6,
+      "reserved": 0,
+      "validation": 6
+    },
+    "results": {
+      "bm25": {
+        "elapsed_seconds": 0.000187,
+        "mrr_at_k": 0,
+        "query_count": 6,
+        "recall_at_k": 0
+      },
+      "concept": {
+        "elapsed_seconds": 0.000168,
+        "mrr_at_k": 0,
+        "query_count": 6,
+        "recall_at_k": 0
+      },
+      "learned": {
+        "elapsed_seconds": 0.000166,
+        "mrr_at_k": 0.6666666666666666,
+        "query_count": 6,
+        "recall_at_k": 0.6666666666666666
+      },
+      "lexical": {
+        "elapsed_seconds": 0.000119,
+        "mrr_at_k": 0,
+        "query_count": 6,
+        "recall_at_k": 0
+      }
+    },
+    "training_cases": 6,
+    "training_pairs": 12,
+    "training_sha256": "7e63cc3f651b108f1553ca341a799c6e8837cf337d64a22f76b67d483bf647c7",
+    "validation_cases": 6,
+    "weights": {
+      "bm25": 0,
+      "concept_overlap": 2.3764713601827787,
+      "entity_overlap": 0.18142080203643327,
+      "overlap": 0
+    }
+  },
+  "repeated": {
+    "activated": false,
+    "cases": 6,
+    "certified": false,
+    "classification": "PUBLIC_SYNTHETIC_NOT_BLIND",
+    "repeats": 9,
+    "results": {
+      "bm25": {
+        "correct": 0,
+        "median_seconds": 0.00015355099998259902,
+        "recall_at_1": 0,
+        "samples_seconds": [
+          0.0001996409999946991,
+          0.0001577580000002854,
+          0.00015731700000287674,
+          0.00015274000000431442,
+          0.00016080200001056255,
+          0.00015355099998259902,
+          0.0001520289999916713,
+          0.00015122799999289782,
+          0.0001504770000053668
+        ]
+      },
+      "concept": {
+        "correct": 0,
+        "median_seconds": 0.00015511399999468267,
+        "recall_at_1": 0,
+        "samples_seconds": [
+          0.00016826399999558816,
+          0.00015511399999468267,
+          0.00015816800001289266,
+          0.00015200899997580564,
+          0.0001506170000027396,
+          0.00015253000000825523,
+          0.00016062200000988014,
+          0.00015781799999103896,
+          0.00015321100002552157
+        ]
+      },
+      "learned": {
+        "correct": 4,
+        "median_seconds": 0.00015539500000727458,
+        "recall_at_1": 0.6666666666666666,
+        "samples_seconds": [
+          0.0001785390000179632,
+          0.0001562459999888688,
+          0.00016846299999428993,
+          0.00015539500000727458,
+          0.00015573499999277374,
+          0.00015467299999727402,
+          0.0001522089999923537,
+          0.0001515680000068187,
+          0.00015486300000588926
+        ]
+      },
+      "lexical": {
+        "correct": 0,
+        "median_seconds": 0.00009135799999171468,
+        "recall_at_1": 0,
+        "samples_seconds": [
+          0.00012351600000215512,
+          0.0001013520000014978,
+          0.00009228899997992812,
+          0.00009135799999171468,
+          0.00009075699998106757,
+          0.00009309000000712331,
+          0.00008959499999150466,
+          0.00008913400000665206,
+          0.00008877300001586264
+        ]
+      }
+    },
+    "training_sha256": "7e63cc3f651b108f1553ca341a799c6e8837cf337d64a22f76b67d483bf647c7"
+  },
+  "literary": {
+    "status": "NARRATIVE_SHADOW_READY",
+    "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+    "chapters": [
+      {
+        "chapter": "cap025",
+        "sha256": "3a2006adcb626b3bb77cf82926248117883d54ff8ce0d7f303e94d29383ddcf6",
+        "words": 2380,
+        "characters": 15020,
+        "dialogue_line_words": 518
+      },
+      {
+        "chapter": "cap026",
+        "sha256": "cde0b09e80c2d34e097f680e3b4c6e74a679d987f2e949eef2de989302ef0f6c",
+        "words": 2177,
+        "characters": 13525,
+        "dialogue_line_words": 431
+      },
+      {
+        "chapter": "cap027",
+        "sha256": "2b74118c1e80f3cd8d17200e278a511fd8565c30803177e8d64fac525c575b8a",
+        "words": 1932,
+        "characters": 12195,
+        "dialogue_line_words": 606
+      },
+      {
+        "chapter": "cap028",
+        "sha256": "445c790a9a7d6030d986a1515be1f3779f69185c648f64dad0eff3e7b5057ec5",
+        "words": 1782,
+        "characters": 11194,
+        "dialogue_line_words": 540
+      },
+      {
+        "chapter": "cap029",
+        "sha256": "923de773856ba95a053f7b873ffa0669dd70f1cfa806c9ee4e4353fa665db913",
+        "words": 2519,
+        "characters": 16167,
+        "dialogue_line_words": 116
+      },
+      {
+        "chapter": "cap030",
+        "sha256": "475ab469293f635172759c7235dcd28a1edef1f98c9946b62ad1a31619a313f2",
+        "words": 2853,
+        "characters": 17864,
+        "dialogue_line_words": 116
+      },
+      {
+        "chapter": "cap031",
+        "sha256": "ed1b8740fa112bca5d1e2a63c2b8380b66b3b20456a64a2a91b44c4615f8a66c",
+        "words": 2801,
+        "characters": 17504,
+        "dialogue_line_words": 67
+      },
+      {
+        "chapter": "cap032",
+        "sha256": "34b8a778ebf866bab395b94bfe6dde5b2ace286bb16da00c80eeb21097d229ca",
+        "words": 3317,
+        "characters": 21213,
+        "dialogue_line_words": 139
+      },
+      {
+        "chapter": "cap033",
+        "sha256": "54b258f3f33a0db9d27a942037614b3c1a14910ccf3a64bda504141640bcbb0f",
+        "words": 2360,
+        "characters": 15122,
+        "dialogue_line_words": 212
+      }
+    ],
+    "last_complete_days": [
+      {
+        "day": 9,
+        "words": 5909,
+        "characters": 37448
+      },
+      {
+        "day": 10,
+        "words": 7327,
+        "characters": 46114
+      },
+      {
+        "day": 11,
+        "words": 3360,
+        "characters": 21473
+      }
+    ],
+    "rolling_mean_words": 5532,
+    "quality_improvement_measured": false,
+    "literary_score": null,
+    "campaign_changed": false
+  },
+  "design": {
+    "status": "DESIGN_SHADOW_READY",
+    "chapter": "cap033",
+    "source_sha256": "54b258f3f33a0db9d27a942037614b3c1a14910ccf3a64bda504141640bcbb0f",
+    "html_sha256": "1865b5a2858a28f8f1f986adde6aa872823612b38bc49422983852a9ec5f83dd",
+    "contrast": {
+      "ink_background": 14.574,
+      "ink_surface": 13.255,
+      "gold_background": 7.336,
+      "gold_surface": 6.672,
+      "muted_background": 9.928,
+      "muted_surface": 9.029,
+      "focus_background": 11.273,
+      "focus_surface": 10.253
+    },
+    "choices": 4,
+    "campaign_changed": false,
+    "browser_review_required": true,
+    "accessibility_certified": false
+  },
+  "classification": "STRUCTURAL_AND_PUBLIC_SYNTHETIC_ONLY",
+  "certified": false
+}
