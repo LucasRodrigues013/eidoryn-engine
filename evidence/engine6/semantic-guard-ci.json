@@ -1,0 +1,98 @@
+{
+  "schema": "eidoryn/semantic-guard-evidence/1.0",
+  "commit": "a8f3939eb9db63f493ca2dc11bab72210ed1b711",
+  "ci_run": 46093584846,
+  "ci_job": 140819813254,
+  "targeted_tests": 4,
+  "targeted_tests_ok": true,
+  "workflow_status": "completed",
+  "workflow_conclusion": "success",
+  "result": {
+    "status": "DEVELOPMENT_ONLY_GUARD_PROBE",
+    "summary": {
+      "old_rank": {
+        "hit1": 0,
+        "hit5": 0,
+        "hit10": 0
+      },
+      "new_rank": {
+        "hit1": 6,
+        "hit5": 7,
+        "hit10": 7
+      }
+    },
+    "cases": [
+      {
+        "id": "hist001",
+        "old_rank": null,
+        "new_rank": null,
+        "effective_mode": "bm25"
+      },
+      {
+        "id": "hist002",
+        "old_rank": null,
+        "new_rank": 1,
+        "effective_mode": "bm25"
+      },
+      {
+        "id": "hist003",
+        "old_rank": null,
+        "new_rank": 1,
+        "effective_mode": "bm25"
+      },
+      {
+        "id": "hist004",
+        "old_rank": null,
+        "new_rank": null,
+        "effective_mode": "bm25"
+      },
+      {
+        "id": "hist005",
+        "old_rank": null,
+        "new_rank": 1,
+        "effective_mode": "bm25"
+      },
+      {
+        "id": "hist006",
+        "old_rank": null,
+        "new_rank": null,
+        "effective_mode": "bm25"
+      },
+      {
+        "id": "hist007",
+        "old_rank": null,
+        "new_rank": null,
+        "effective_mode": "bm25"
+      },
+      {
+        "id": "hist008",
+        "old_rank": null,
+        "new_rank": 1,
+        "effective_mode": "bm25"
+      },
+      {
+        "id": "hist009",
+        "old_rank": null,
+        "new_rank": 1,
+        "effective_mode": "bm25"
+      },
+      {
+        "id": "hist010",
+        "old_rank": null,
+        "new_rank": 1,
+        "effective_mode": "bm25"
+      },
+      {
+        "id": "hist011",
+        "old_rank": null,
+        "new_rank": 2,
+        "effective_mode": "bm25"
+      }
+    ],
+    "validation_used": false,
+    "reserved_used": false,
+    "integrated": false,
+    "activated": false
+  },
+  "decision": "HOLD; no integration, no activation; independently label reserved source partition before qualification. Existing motor and 369 tests untouched; original nine replays unchanged and not repeated. Guard remedies ranking degeneracy by declaring fallback, not semantic intelligence; 4 development anchors still missed."
+}
