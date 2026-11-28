@@ -2,7 +2,7 @@ name: Engine 6 | semantic-only historical probe
 on:
   push:
     branches: ['audit/engine6-semantic-20261127']
-    paths: ['src/eidoryn/engine6_convergence.py','scripts/test_engine6_convergence.py','scripts/engine6_convergence_probe.py','.github/workflows/engine6-semantic-probe.yml']
+    paths: ['src/eidoryn/engine6_fusion.py','scripts/test_engine6_fusion.py','scripts/engine6_fusion_probe.py','.github/workflows/engine6-semantic-probe.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,7 +22,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - name: Verify all previous files unchanged
-        run: git diff --exit-code 5a47bc86766a26f33b0df8b2a9bd15e68cff2bf0 HEAD -- . ':!.github/workflows/engine6-semantic-probe.yml' ':!src/eidoryn/engine6_convergence.py' ':!scripts/test_engine6_convergence.py' ':!scripts/engine6_convergence_probe.py'
+        run: git diff --exit-code e1cc117cd629c97d27bf40d8451fc82e2ea605c6 HEAD -- . ':!.github/workflows/engine6-semantic-probe.yml' ':!src/eidoryn/engine6_fusion.py' ':!scripts/test_engine6_fusion.py' ':!scripts/engine6_fusion_probe.py'
       - name: Isolated pinned experimental dependencies
         run: |
           python -m venv --system-site-packages /tmp/eidoryn-semantic-venv
@@ -37,7 +37,8 @@ jobs:
           /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_compact.py -v
           /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_epistemic.py -v
           /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_convergence.py -v
-      - name: Development-only convergence comparison
-        run: python scripts/engine6_convergence_probe.py
+          /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_fusion.py -v
+      - name: Development-only fusion comparison
+        run: python scripts/engine6_fusion_probe.py
       - name: Verify read-only
         run: git diff --exit-code
