@@ -1,0 +1,517 @@
+{
+  "schema": "eidoryn/convergence7-curation-batch/1.0",
+  "id": "historical-lot-001",
+  "basis_checkpoint": "f5da2edf68b0266984cddf4c7eadfd22835c2bf3",
+  "basis_head": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "classification": "OPERATOR_REVIEW_NOT_INDEPENDENT",
+  "sources": [
+    {
+      "chapter": "cap002",
+      "path": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+      "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "git_blob_sha": "9aab399d50e61c2e19978c8877276af4ea60f877"
+    },
+    {
+      "chapter": "cap003",
+      "path": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+      "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "git_blob_sha": "12eb7af21de3c8fc18196a1038f9a638b03d6156"
+    }
+  ],
+  "old_annotations": 134,
+  "added": 29,
+  "held": [
+    {
+      "chapter": "cap003",
+      "quote": "Uma jovem elyriana consultava outra mesa.",
+      "reason": "Identidade não estabelecida; sem vincular a Laira Senn.",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7"
+    },
+    {
+      "chapter": "cap003",
+      "quote": "A escrivã era uma mulher de sessenta e tantos anos",
+      "reason": "Idade aproximada, não autoriza idade exata em age_years.",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7"
+    },
+    {
+      "chapter": "cap003",
+      "quote": "Elion suspeitou que o homem pensasse em música mesmo enquanto outras pessoas falavam de preço de legumes.",
+      "reason": "Hipótese de Elion, não conhecimento de pensamento privado de Soren.",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7"
+    },
+    {
+      "chapter": "cap002",
+      "quote": "Ele já me expulsou duas vezes.",
+      "reason": "Relato de terceiro, não verificação de evento ou traço de Hadrik.",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c"
+    }
+  ],
+  "scope": "Targeted CAP002–003 existing draft prose. No reserved questions or labels. Exact quote plus bounded paraphrase; no current-state promotion, no actor knowledge inference. Some rows enrich already recorded fields; only measured empty-to-nonempty transitions count as coverage.",
+  "review": [
+    {
+      "chapter": "cap002",
+      "person": "Hadrik Tor",
+      "field": "voice",
+      "span": [
+        10286,
+        10342
+      ],
+      "scene": [
+        "### Ferro, pedra e paciência",
+        "*18 de Brotar, ano 843 · 11:18 · Oficina das Roldanas, distrito dos artesãos · Dia 2*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "Uma voz rouca respondeu atrás de uma estrutura de ferro:",
+      "value": "voz rouca"
+    },
+    {
+      "chapter": "cap002",
+      "person": "Hadrik Tor",
+      "field": "boundaries",
+      "span": [
+        11012,
+        11045
+      ],
+      "scene": [
+        "### Ferro, pedra e paciência",
+        "*18 de Brotar, ano 843 · 11:18 · Oficina das Roldanas, distrito dos artesãos · Dia 2*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "— Não toque na bancada sem pedir.",
+      "value": "não tocar na bancada sem pedir"
+    },
+    {
+      "chapter": "cap002",
+      "person": "Hadrik Tor",
+      "field": "competencies",
+      "span": [
+        13656,
+        13849
+      ],
+      "scene": [
+        "### Ferro, pedra e paciência",
+        "*18 de Brotar, ano 843 · 11:18 · Oficina das Roldanas, distrito dos artesãos · Dia 2*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "— É uma pedra de calor com encaixe de condução. Compra-se a pedra de quem sabe trabalhar com arcana. Eu faço a estrutura para ela não cozinhar a bancada. Se o selo falha, chamo um especialista.",
+      "value": "faz estrutura de condução de calor; recorre a especialista se o selo falha (declaração do próprio Hadrik)"
+    },
+    {
+      "chapter": "cap002",
+      "person": "Neli",
+      "field": "attire",
+      "span": [
+        11424,
+        11504
+      ],
+      "scene": [
+        "### Ferro, pedra e paciência",
+        "*18 de Brotar, ano 843 · 11:18 · Oficina das Roldanas, distrito dos artesãos · Dia 2*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "Uma jovem de avental grosso girava lentamente a manivela de um pequeno mecanismo",
+      "value": "avental grosso"
+    },
+    {
+      "chapter": "cap002",
+      "person": "Brena Salo",
+      "field": "competencies",
+      "span": [
+        4879,
+        4987
+      ],
+      "scene": [
+        "### Uma bebida e uma pergunta importante",
+        "*18 de Brotar, ano 843 · 08:10 · Hospedaria dos Dois Sinos, salão principal · Dia 2*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "— O que entra, o que sai e o que devo cobrar. Se eu confiar só na memória, meu irmão fica rico em desculpas.",
+      "value": "registra entradas, saídas e cobranças, segundo sua própria explicação"
+    },
+    {
+      "chapter": "cap002",
+      "person": "Brena Salo",
+      "field": "boundaries",
+      "span": [
+        2729,
+        2764
+      ],
+      "scene": [
+        "### Uma bebida e uma pergunta importante",
+        "*18 de Brotar, ano 843 · 08:10 · Hospedaria dos Dois Sinos, salão principal · Dia 2*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "Não guardo cama para promessa vaga.",
+      "value": "não reserva cama por promessa vaga"
+    },
+    {
+      "chapter": "cap002",
+      "person": "Oren",
+      "field": "role",
+      "span": [
+        3260,
+        3403
+      ],
+      "scene": [
+        "### Uma bebida e uma pergunta importante",
+        "*18 de Brotar, ano 843 · 08:10 · Hospedaria dos Dois Sinos, salão principal · Dia 2*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "Um homem surgiu da cozinha carregando uma caixa de copos. Tinha a mesma firmeza de expressão de Brena, embora menos disposição para escondê-la.",
+      "value": "auxílio observado no serviço da hospedaria; função formal não especificada"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Brena Salo",
+      "field": "attire",
+      "span": [
+        3616,
+        3665
+      ],
+      "scene": [
+        "### Um contrato escrito entre pão e merva",
+        "*19 de Brotar de 843 · 07:48 · Hospedaria dos Dois Sinos, salão principal · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "cintura marcada pelo avental amarrado com firmeza",
+      "value": "avental amarrado com firmeza"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Brena Salo",
+      "field": "face",
+      "span": [
+        3819,
+        3909
+      ],
+      "scene": [
+        "### Um contrato escrito entre pão e merva",
+        "*19 de Brotar de 843 · 07:48 · Hospedaria dos Dois Sinos, salão principal · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "havia uma linha de expressão entre as sobrancelhas, pequenas marcas de sol junto aos olhos",
+      "value": "linha de expressão entre as sobrancelhas e marcas de sol junto aos olhos"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Brena Salo",
+      "field": "voice",
+      "span": [
+        3952,
+        4063
+      ],
+      "scene": [
+        "### Um contrato escrito entre pão e merva",
+        "*19 de Brotar de 843 · 07:48 · Hospedaria dos Dois Sinos, salão principal · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "Sua voz alcançava a cozinha sem esforço; quando sorria de verdade, uma covinha inesperada surgia numa bochecha.",
+      "value": "voz que alcança a cozinha sem esforço"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Oren",
+      "field": "bearing",
+      "span": [
+        4455,
+        4566
+      ],
+      "scene": [
+        "### Um contrato escrito entre pão e merva",
+        "*19 de Brotar de 843 · 07:48 · Hospedaria dos Dois Sinos, salão principal · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "um jeito ligeiramente curvado de andar, como se estivesse sempre escapando por baixo de alguma encomenda pesada",
+      "value": "jeito ligeiramente curvado de andar"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Iria Fen",
+      "field": "attire",
+      "span": [
+        12410,
+        12479
+      ],
+      "scene": [
+        "### Os mapas que não cabiam num livro",
+        "*19 de Brotar de 843 · 09:41 · Casa das Letras, sala de leitura e escrivania · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "Vestia mangas ajustadas e trazia a ponta do polegar marcada de tinta.",
+      "value": "mangas ajustadas"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Iria Fen",
+      "field": "mannerisms",
+      "span": [
+        12518,
+        12595
+      ],
+      "scene": [
+        "### Os mapas que não cabiam num livro",
+        "*19 de Brotar de 843 · 09:41 · Casa das Letras, sala de leitura e escrivania · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "agora observou que ela verificava cada página duas vezes antes de devolvê-la.",
+      "value": "verificava cada página duas vezes antes de devolvê-la, na cena"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Iria Fen",
+      "field": "personality",
+      "span": [
+        12480,
+        12516
+      ],
+      "scene": [
+        "### Os mapas que não cabiam num livro",
+        "*19 de Brotar de 843 · 09:41 · Casa das Letras, sala de leitura e escrivania · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "Elion percebera antes seu humor seco",
+      "value": "humor seco, percepção de Elion"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Enni Del",
+      "field": "bearing",
+      "span": [
+        13851,
+        13968
+      ],
+      "scene": [
+        "### Os mapas que não cabiam num livro",
+        "*19 de Brotar de 843 · 09:41 · Casa das Letras, sala de leitura e escrivania · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "A escrivã era uma mulher de sessenta e tantos anos, pequena e ereta, com óculos de aro de cobre presos por um cordão.",
+      "value": "postura ereta"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Enni Del",
+      "field": "attire",
+      "span": [
+        13924,
+        13967
+      ],
+      "scene": [
+        "### Os mapas que não cabiam num livro",
+        "*19 de Brotar de 843 · 09:41 · Casa das Letras, sala de leitura e escrivania · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "óculos de aro de cobre presos por um cordão",
+      "value": "óculos de aro de cobre presos por cordão"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Enni Del",
+      "field": "face",
+      "span": [
+        13969,
+        14110
+      ],
+      "scene": [
+        "### Os mapas que não cabiam num livro",
+        "*19 de Brotar de 843 · 09:41 · Casa das Letras, sala de leitura e escrivania · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "Tinha pele fina, vincos ao redor da boca e dos olhos, cabelos brancos presos de maneira severa e dedos manchados de tinta até quase as unhas.",
+      "value": "vincos ao redor da boca e dos olhos"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Enni Del",
+      "field": "boundaries",
+      "span": [
+        20295,
+        20427
+      ],
+      "scene": [
+        "### Os mapas que não cabiam num livro",
+        "*19 de Brotar de 843 · 09:41 · Casa das Letras, sala de leitura e escrivania · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "— Posso atestar que você estudou aqui hoje — afirmou Enni. — Não posso atestar onde nasceu. Minha tinta é boa, mas não faz milagres.",
+      "value": "atesta estudo observado, não lugar de nascimento desconhecido"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Hadrik Tor",
+      "field": "species",
+      "span": [
+        21331,
+        21382
+      ],
+      "scene": [
+        "### O homem que enxergava peso nas coisas",
+        "*19 de Brotar de 843 · 14:03 · Oficina das Roldanas, distrito dos artesãos · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "À luz direta, Elion viu melhor sua presença dhorin.",
+      "value": "dhorin, descrição narrativa"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Hadrik Tor",
+      "field": "height",
+      "span": [
+        21383,
+        21508
+      ],
+      "scene": [
+        "### O homem que enxergava peso nas coisas",
+        "*19 de Brotar de 843 · 14:03 · Oficina das Roldanas, distrito dos artesãos · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "O artesão era mais baixo que ele, mas de estrutura densa, com ombros largos, pescoço robusto e braços marcados pelo trabalho.",
+      "value": "mais baixo que Elion, sem altura exata"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Hadrik Tor",
+      "field": "physical_emotional",
+      "span": [
+        21623,
+        21744
+      ],
+      "scene": [
+        "### O homem que enxergava peso nas coisas",
+        "*19 de Brotar de 843 · 14:03 · Oficina das Roldanas, distrito dos artesãos · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "A mão esquerda estava enfaixada — não inutilizada, mas protegida —, e uma velha marca de queimadura subia pelo antebraço.",
+      "value": "mão esquerda enfaixada, não inutilizada, naquele encontro"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Neli",
+      "field": "eyes",
+      "span": [
+        22412,
+        22486
+      ],
+      "scene": [
+        "### O homem que enxergava peso nas coisas",
+        "*19 de Brotar de 843 · 14:03 · Oficina das Roldanas, distrito dos artesãos · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "Tinha olhos claros e expressivos, rosto de traços firmes e uma beleza viva",
+      "value": "olhos claros e expressivos"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Neli",
+      "field": "face",
+      "span": [
+        22412,
+        22486
+      ],
+      "scene": [
+        "### O homem que enxergava peso nas coisas",
+        "*19 de Brotar de 843 · 14:03 · Oficina das Roldanas, distrito dos artesãos · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "Tinha olhos claros e expressivos, rosto de traços firmes e uma beleza viva",
+      "value": "rosto de traços firmes"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Malvi Copa",
+      "field": "bearing",
+      "span": [
+        26254,
+        26365
+      ],
+      "scene": [
+        "### A praça e as pessoas por trás da música",
+        "*19 de Brotar de 843 · 17:22 · Praça das Copas, coreto · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "Ela tinha postura ereta, silhueta esguia e braços firmes de quem carregava instrumentos e bagagem pela estrada.",
+      "value": "postura ereta"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Malvi Copa",
+      "field": "build",
+      "span": [
+        26254,
+        26365
+      ],
+      "scene": [
+        "### A praça e as pessoas por trás da música",
+        "*19 de Brotar de 843 · 17:22 · Praça das Copas, coreto · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "Ela tinha postura ereta, silhueta esguia e braços firmes de quem carregava instrumentos e bagagem pela estrada.",
+      "value": "silhueta esguia e braços firmes"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Malvi Copa",
+      "field": "hair",
+      "span": [
+        26540,
+        26591
+      ],
+      "scene": [
+        "### A praça e as pessoas por trás da música",
+        "*19 de Brotar de 843 · 17:22 · Praça das Copas, coreto · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "Uma mecha de cabelo escuro escapava junto à orelha.",
+      "value": "cabelo escuro"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Soren",
+      "field": "mannerisms",
+      "span": [
+        26807,
+        26907
+      ],
+      "scene": [
+        "### A praça e as pessoas por trás da música",
+        "*19 de Brotar de 843 · 17:22 · Praça das Copas, coreto · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "Tinha um jeito calmo de segurar a flauta, mas os dedos se moviam inquietos quando discutia arranjos.",
+      "value": "dedos moviam-se inquietos ao discutir arranjos"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Soren",
+      "field": "competencies",
+      "span": [
+        28815,
+        28912
+      ],
+      "scene": [
+        "### A praça e as pessoas por trás da música",
+        "*19 de Brotar de 843 · 17:22 · Praça das Copas, coreto · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "Soren encontrou uma segunda voz para a flauta; Malvi acrescentou pequenos comentários harmônicos.",
+      "value": "encontrou segunda voz para a flauta na apresentação"
+    },
+    {
+      "chapter": "cap003",
+      "person": "Malvi Copa",
+      "field": "competencies",
+      "span": [
+        28815,
+        28912
+      ],
+      "scene": [
+        "### A praça e as pessoas por trás da música",
+        "*19 de Brotar de 843 · 17:22 · Praça das Copas, coreto · Dia 3*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT",
+      "quote": "Soren encontrou uma segunda voz para a flauta; Malvi acrescentou pequenos comentários harmônicos.",
+      "value": "acrescentou comentários harmônicos na apresentação"
+    }
+  ],
+  "next": "CAP004–005 after review; no assertion that remaining unknowns never existed."
+}

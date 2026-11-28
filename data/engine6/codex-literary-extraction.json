@@ -1208,6 +1208,267 @@
       "field": null,
       "quote": "Um transportador que conferia as cordas de seu carro acrescentou que havia gente procurando suprimentos de água naquela direção. Não soube dizer se o problema vinha de uma obra ou de uma estação ruim.",
       "value": "rumor sobre Pedra Salgada, causa desconhecida"
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "characters",
+      "person": "Hadrik Tor",
+      "field": "voice",
+      "quote": "Uma voz rouca respondeu atrás de uma estrutura de ferro:",
+      "value": "voz rouca"
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "characters",
+      "person": "Hadrik Tor",
+      "field": "boundaries",
+      "quote": "— Não toque na bancada sem pedir.",
+      "value": "não tocar na bancada sem pedir"
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "characters",
+      "person": "Hadrik Tor",
+      "field": "competencies",
+      "quote": "— É uma pedra de calor com encaixe de condução. Compra-se a pedra de quem sabe trabalhar com arcana. Eu faço a estrutura para ela não cozinhar a bancada. Se o selo falha, chamo um especialista.",
+      "value": "faz estrutura de condução de calor; recorre a especialista se o selo falha (declaração do próprio Hadrik)"
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "characters",
+      "person": "Neli",
+      "field": "attire",
+      "quote": "Uma jovem de avental grosso girava lentamente a manivela de um pequeno mecanismo",
+      "value": "avental grosso"
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "characters",
+      "person": "Brena Salo",
+      "field": "competencies",
+      "quote": "— O que entra, o que sai e o que devo cobrar. Se eu confiar só na memória, meu irmão fica rico em desculpas.",
+      "value": "registra entradas, saídas e cobranças, segundo sua própria explicação"
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "characters",
+      "person": "Brena Salo",
+      "field": "boundaries",
+      "quote": "Não guardo cama para promessa vaga.",
+      "value": "não reserva cama por promessa vaga"
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "characters",
+      "person": "Oren",
+      "field": "role",
+      "quote": "Um homem surgiu da cozinha carregando uma caixa de copos. Tinha a mesma firmeza de expressão de Brena, embora menos disposição para escondê-la.",
+      "value": "auxílio observado no serviço da hospedaria; função formal não especificada"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Brena Salo",
+      "field": "attire",
+      "quote": "cintura marcada pelo avental amarrado com firmeza",
+      "value": "avental amarrado com firmeza"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Brena Salo",
+      "field": "face",
+      "quote": "havia uma linha de expressão entre as sobrancelhas, pequenas marcas de sol junto aos olhos",
+      "value": "linha de expressão entre as sobrancelhas e marcas de sol junto aos olhos"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Brena Salo",
+      "field": "voice",
+      "quote": "Sua voz alcançava a cozinha sem esforço; quando sorria de verdade, uma covinha inesperada surgia numa bochecha.",
+      "value": "voz que alcança a cozinha sem esforço"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Oren",
+      "field": "bearing",
+      "quote": "um jeito ligeiramente curvado de andar, como se estivesse sempre escapando por baixo de alguma encomenda pesada",
+      "value": "jeito ligeiramente curvado de andar"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Iria Fen",
+      "field": "attire",
+      "quote": "Vestia mangas ajustadas e trazia a ponta do polegar marcada de tinta.",
+      "value": "mangas ajustadas"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Iria Fen",
+      "field": "mannerisms",
+      "quote": "agora observou que ela verificava cada página duas vezes antes de devolvê-la.",
+      "value": "verificava cada página duas vezes antes de devolvê-la, na cena"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Iria Fen",
+      "field": "personality",
+      "quote": "Elion percebera antes seu humor seco",
+      "value": "humor seco, percepção de Elion"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Enni Del",
+      "field": "bearing",
+      "quote": "A escrivã era uma mulher de sessenta e tantos anos, pequena e ereta, com óculos de aro de cobre presos por um cordão.",
+      "value": "postura ereta"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Enni Del",
+      "field": "attire",
+      "quote": "óculos de aro de cobre presos por um cordão",
+      "value": "óculos de aro de cobre presos por cordão"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Enni Del",
+      "field": "face",
+      "quote": "Tinha pele fina, vincos ao redor da boca e dos olhos, cabelos brancos presos de maneira severa e dedos manchados de tinta até quase as unhas.",
+      "value": "vincos ao redor da boca e dos olhos"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Enni Del",
+      "field": "boundaries",
+      "quote": "— Posso atestar que você estudou aqui hoje — afirmou Enni. — Não posso atestar onde nasceu. Minha tinta é boa, mas não faz milagres.",
+      "value": "atesta estudo observado, não lugar de nascimento desconhecido"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Hadrik Tor",
+      "field": "species",
+      "quote": "À luz direta, Elion viu melhor sua presença dhorin.",
+      "value": "dhorin, descrição narrativa"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Hadrik Tor",
+      "field": "height",
+      "quote": "O artesão era mais baixo que ele, mas de estrutura densa, com ombros largos, pescoço robusto e braços marcados pelo trabalho.",
+      "value": "mais baixo que Elion, sem altura exata"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Hadrik Tor",
+      "field": "physical_emotional",
+      "quote": "A mão esquerda estava enfaixada — não inutilizada, mas protegida —, e uma velha marca de queimadura subia pelo antebraço.",
+      "value": "mão esquerda enfaixada, não inutilizada, naquele encontro"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Neli",
+      "field": "eyes",
+      "quote": "Tinha olhos claros e expressivos, rosto de traços firmes e uma beleza viva",
+      "value": "olhos claros e expressivos"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Neli",
+      "field": "face",
+      "quote": "Tinha olhos claros e expressivos, rosto de traços firmes e uma beleza viva",
+      "value": "rosto de traços firmes"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Malvi Copa",
+      "field": "bearing",
+      "quote": "Ela tinha postura ereta, silhueta esguia e braços firmes de quem carregava instrumentos e bagagem pela estrada.",
+      "value": "postura ereta"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Malvi Copa",
+      "field": "build",
+      "quote": "Ela tinha postura ereta, silhueta esguia e braços firmes de quem carregava instrumentos e bagagem pela estrada.",
+      "value": "silhueta esguia e braços firmes"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Malvi Copa",
+      "field": "hair",
+      "quote": "Uma mecha de cabelo escuro escapava junto à orelha.",
+      "value": "cabelo escuro"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Soren",
+      "field": "mannerisms",
+      "quote": "Tinha um jeito calmo de segurar a flauta, mas os dedos se moviam inquietos quando discutia arranjos.",
+      "value": "dedos moviam-se inquietos ao discutir arranjos"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Soren",
+      "field": "competencies",
+      "quote": "Soren encontrou uma segunda voz para a flauta; Malvi acrescentou pequenos comentários harmônicos.",
+      "value": "encontrou segunda voz para a flauta na apresentação"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Malvi Copa",
+      "field": "competencies",
+      "quote": "Soren encontrou uma segunda voz para a flauta; Malvi acrescentou pequenos comentários harmônicos.",
+      "value": "acrescentou comentários harmônicos na apresentação"
     }
   ],
   "held": []
