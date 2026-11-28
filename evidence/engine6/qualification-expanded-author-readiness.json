@@ -1,0 +1,51 @@
+{
+  "schema": "eidoryn/qualification-expanded-author-readiness/1.0",
+  "source_checkpoint": "949e40ae9a4ef3cefa76d8cb21f2b43ab26b79f8",
+  "qualification": "HOLD",
+  "prior_author": {
+    "approved": 8,
+    "population": 8,
+    "pending": 0,
+    "receipt": "evidence/engine6/qualification-author-review-01-receipt-01.json"
+  },
+  "current_author": {
+    "packet": "evidence/engine6/qualification-author-review-02.json",
+    "population": 12,
+    "approved": 0,
+    "pending": 12,
+    "verified_literal_spans": 26,
+    "source_count": 11,
+    "representative_of_named_strata": true,
+    "representative_of_full_campaign_or_candidate_output": false,
+    "official_agreement": "MISSING"
+  },
+  "independent_review": {
+    "reviewer": "MISSING",
+    "private_channel": "MISSING",
+    "sealed_package": "MISSING",
+    "handoff": "docs/operations/ENGINE_6_EVALUATOR_DELIVERY.md",
+    "action": "Author appoints distinct evaluator and private channel. Reviewer must verify scope and facts/identity/time/knowledge, including negative and multi-evidence cases, all literal gold, critical invariants; publish only aggregate, no case labels to developer."
+  },
+  "operational": {
+    "latency": "MISSING_NO_EQUIVALENT_PIPELINE_OR_AUTHORIZED_PREPARATION",
+    "recurrence": "MISSING_NO_MATCHED_COHORTS",
+    "blind_preference": "MISSING_NO_EQUIVALENT_PAIRS_CONFIRMED",
+    "evidence_basis": "qualification-author-operational-readiness.json: no new comparable inputs or operational authorization supplied; existing lab CI 5 episodes self-reviewed, distinct tasks; same constraints remain. No new timing or recurrence benchmark run."
+  },
+  "preserved": {
+    "frozen_candidate": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+    "development_hits": "33/33",
+    "anchors": "36/36",
+    "original_tests": 369,
+    "replays": 9,
+    "semantic_tests": 82,
+    "instrument_tests": 13,
+    "previously_approved_not_rerun": true
+  },
+  "limitations": [
+    "Literal spans verified against exact GitHub source text; sha256 fields from previously verified evidence, git blob IDs from current readback. No fresh SHA256 of all source bytes computed in this cycle.",
+    "Author judgments not yet received. No independent evaluator or channel appointment, no official metric populated, no new tests, no benchmark repeated. No reserved question accessed.",
+    "Public lab02 is explicitly hypothetical and not a real continuation. No story generated, policy changed, canon promoted, activation or E5 execution."
+  ],
+  "next": "Collect 12 explicit votes or partial responses and append receipt; never overwrite initial approvals. Independent reviewer and private channel needed; use existing handoff and instruments; if no equivalent operational evidence retain MISSING."
+}

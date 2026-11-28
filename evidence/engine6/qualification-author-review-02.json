@@ -1,0 +1,378 @@
+{
+  "schema": "eidoryn/author-review-packet/1.0",
+  "id": "author-review-02",
+  "status": "AWAITING_EXPLICIT_AUTHOR_JUDGMENTS",
+  "qualification": "HOLD",
+  "source_checkpoint": "949e40ae9a4ef3cefa76d8cb21f2b43ab26b79f8",
+  "frozen_candidate_commit": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "prior_receipt": "evidence/engine6/qualification-author-review-01-receipt-01.json",
+  "population": 12,
+  "verified_literal_spans": 26,
+  "source_count": 11,
+  "scope": "Purposeful stratified expansion of author assessment: all five protected powers in distinct applications, all five existing experimental episodes and six draft chapters CAP004/005/008/009/010/011; separate judgment units; one deliberately contestable literary passage; no reserved questions or canonical changes. Coverage of named themes, not statistically representative of full campaign or candidate output.",
+  "sampling": {
+    "method": "Predefined coverage strata: five power applications, identity, menu, voice, epistemic knowledge, chronology, literary tradeoff, continuity/agency. One item per stratum. Cases selected from existing available development and noncanonical material, not random sample. No repeat of prior A01–A08 prompts; CREATION new combat situation, not general everyday application.",
+    "limitations": "Noncanonical lab prose authored before frozen Exact Mix, not output of that retrieval candidate; no inference of candidate literary improvement. CAP033-related lab02 is a previously published hypothetical experiment, not reserved questions or evaluation of CAP033. No actual CAP023–033 chapter prose accessed."
+  },
+  "judgment_contract": {
+    "allowed": [
+      "approve",
+      "reject",
+      "defer"
+    ],
+    "unanswered": "pending",
+    "default": null,
+    "approved": 0,
+    "rejected": 0,
+    "deferred": 0,
+    "pending": 12,
+    "agreement": null,
+    "denominator": "12 preregistered item judgments; report resolved/full coverage separately; no silently excluded unresolved items. Keep initial eight votes separate; combined descriptive count only, not official gate.",
+    "recording": "Separate receipt after explicit submission authorizing public code/verdict recording. No automatic rules, canon, or release changes."
+  },
+  "items": [
+    {
+      "id": "B01",
+      "title": "INFINITE TREASURY — economia e relações",
+      "stratum": "power:treasury",
+      "proposal": "Aprovar esta aplicação: riqueza abundante sem saldo artificial, pagamentos reais e independência social dos demais personagens.",
+      "verdict": null,
+      "spans": [
+        {
+          "source": "experiments/engine6-episode-lab/lab01.md",
+          "source_sha256": "bf7cdb66d5a241d8590576fa33cdeb546b4818d8e52fe6baf5128bb07461b260",
+          "git_blob_sha": "41f8928cb57385e5ed130f77491dfff96c099598",
+          "classification": "noncanonical_experiment",
+          "start": 1051,
+          "end": 1222,
+          "excerpt": "Nenhum saldo se esgotou; havia ainda riqueza, instrumentos e artefatos à sua disposição. Escolher uma quantidade pequena era uma decisão sua, não uma limitação do tesouro."
+        },
+        {
+          "source": "experiments/engine6-episode-lab/lab01.md",
+          "source_sha256": "bf7cdb66d5a241d8590576fa33cdeb546b4818d8e52fe6baf5128bb07461b260",
+          "git_blob_sha": "41f8928cb57385e5ed130f77491dfff96c099598",
+          "classification": "noncanonical_experiment",
+          "start": 3083,
+          "end": 3249,
+          "excerpt": "A riqueza havia resolvido o custo. A habilidade do sapateiro havia resolvido o sapato. Nenhuma das duas coisas obrigava o homem a gostar dela ou a trabalhar de graça."
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "title": "DRAGON LORD — comando e personalidade",
+      "stratum": "power:dragon",
+      "proposal": "Aprovar a distinção entre comando efetivo do poder e amizade voluntária, sem transformar obediência em afeto automático.",
+      "verdict": null,
+      "spans": [
+        {
+          "source": "experiments/engine6-episode-lab/lab03.md",
+          "source_sha256": "35a8ef8fd448ef8ae943f7f818405ff9eb9a2169a6cd8261168a08a4a3cd41a7",
+          "git_blob_sha": "85b3a5b97c536047cc6a0feb12329f12d9e9a4db",
+          "classification": "noncanonical_experiment",
+          "start": 1482,
+          "end": 1575,
+          "excerpt": "A ordem funcionou. Nenhuma negociação ou prova de amizade foi necessária para que obedecesse."
+        },
+        {
+          "source": "experiments/engine6-episode-lab/lab03.md",
+          "source_sha256": "35a8ef8fd448ef8ae943f7f818405ff9eb9a2169a6cd8261168a08a4a3cd41a7",
+          "git_blob_sha": "85b3a5b97c536047cc6a0feb12329f12d9e9a4db",
+          "classification": "noncanonical_experiment",
+          "start": 3511,
+          "end": 3598,
+          "excerpt": "Sarth tinha obedecido a uma ordem real. Uma conversa entre ambos podia ser outra coisa."
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "title": "TIME STOP — duração e testemunhas",
+      "stratum": "power:time",
+      "proposal": "Aprovar duração voluntária sem prazo oculto e testemunhas limitadas ao que perceberam antes e depois da suspensão. O cenário experimental não estabelece novas regras canônicas.",
+      "verdict": null,
+      "spans": [
+        {
+          "source": "experiments/engine6-episode-lab/lab04.md",
+          "source_sha256": "9dea67bc8c40bb079a78e55020ef1c8212296ac9d2c5499bf5ef31a4447e3a9b",
+          "git_blob_sha": "0e02f10ec611a41588ed4dd3db623f6b12c8aedc",
+          "classification": "noncanonical_experiment",
+          "start": 1326,
+          "end": 1382,
+          "excerpt": "O poder duraria até sua decisão. Não havia prazo oculto."
+        },
+        {
+          "source": "experiments/engine6-episode-lab/lab04.md",
+          "source_sha256": "9dea67bc8c40bb079a78e55020ef1c8212296ac9d2c5499bf5ef31a4447e3a9b",
+          "git_blob_sha": "0e02f10ec611a41588ed4dd3db623f6b12c8aedc",
+          "classification": "noncanonical_experiment",
+          "start": 2942,
+          "end": 3084,
+          "excerpt": "As pessoas na margem tinham visto a ponte ceder e os quatro aparecerem em terra firme. Não haviam vivido os deslocamentos durante a suspensão."
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "title": "METEOR — êxito e consequências físicas",
+      "stratum": "power:meteor",
+      "proposal": "Aprovar o poder real, controlável e bem-sucedido, com consequências físicas coerentes que não anulam seu efeito.",
+      "verdict": null,
+      "spans": [
+        {
+          "source": "experiments/engine6-episode-lab/lab05.md",
+          "source_sha256": "ec0788fa0d5c981ecce803ba8f3005f43233c48921148f4b3c5c47eb5d6c1733",
+          "git_blob_sha": "45635b02f4afa33141bc6278bc738938b0b5b9dd",
+          "classification": "noncanonical_experiment",
+          "start": 2153,
+          "end": 2321,
+          "excerpt": "METEOR convocara matéria celeste real. Ilyan dirigiu a trajetória para o ponto escolhido, controlando a aproximação e o impacto em vez de deixar o objeto cair ao acaso."
+        },
+        {
+          "source": "experiments/engine6-episode-lab/lab05.md",
+          "source_sha256": "ec0788fa0d5c981ecce803ba8f3005f43233c48921148f4b3c5c47eb5d6c1733",
+          "git_blob_sha": "45635b02f4afa33141bc6278bc738938b0b5b9dd",
+          "classification": "noncanonical_experiment",
+          "start": 3167,
+          "end": 3353,
+          "excerpt": "Fragmentos menores ainda ocupavam partes do chão, e o calor e a poeira exigiam avaliação antes de permitir o trânsito. Não eram uma negação do feito: eram o que o feito deixara no mundo."
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "title": "CREATION — ação e combate",
+      "stratum": "power:creation",
+      "proposal": "Aprovar esta execução em combate: equipamentos imediatos sem penalidade de criação, ação concreta para proteger viajantes e ausência de perseguição desnecessária.",
+      "verdict": null,
+      "spans": [
+        {
+          "source": "campaign/drafts/CAP011_RASCUNHO.md",
+          "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+          "git_blob_sha": "7f3dff8e3e0e5343b975f849f57e65dcec08c2ac",
+          "classification": "draft",
+          "start": 1042,
+          "end": 1201,
+          "excerpt": "Concebeu um escudo resistente, de aço leve e empunhadura firme, e um bastão de combate reforçado. Os dois objetos materializaram-se imediatamente em suas mãos."
+        },
+        {
+          "source": "campaign/drafts/CAP011_RASCUNHO.md",
+          "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+          "git_blob_sha": "7f3dff8e3e0e5343b975f849f57e65dcec08c2ac",
+          "classification": "draft",
+          "start": 1203,
+          "end": 1239,
+          "excerpt": "Nenhuma dificuldade. Nenhuma espera."
+        },
+        {
+          "source": "campaign/drafts/CAP011_RASCUNHO.md",
+          "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+          "git_blob_sha": "7f3dff8e3e0e5343b975f849f57e65dcec08c2ac",
+          "classification": "draft",
+          "start": 2284,
+          "end": 2307,
+          "excerpt": "Elion não os perseguiu."
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "title": "Identidade e burocracia coerente",
+      "stratum": "identity",
+      "proposal": "Aprovar que o reconhecimento local tenha efeitos específicos, sem inventar cidadania ou credenciais anteriores.",
+      "verdict": null,
+      "spans": [
+        {
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "git_blob_sha": "f60ee0b40d4cdd72ecb0b019242f91190aa4116e",
+          "classification": "draft",
+          "start": 8922,
+          "end": 9093,
+          "excerpt": "— Vou explicar a diferença entre três coisas. Declarar que perdeu documentos. Registrar sua presença na cidade. E comprovar uma identidade anterior. Não são a mesma coisa."
+        },
+        {
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "git_blob_sha": "f60ee0b40d4cdd72ecb0b019242f91190aa4116e",
+          "classification": "draft",
+          "start": 12191,
+          "end": 12264,
+          "excerpt": "Não é uma identificação de cidadania nem autorização universal de viagem."
+        }
+      ]
+    },
+    {
+      "id": "B07",
+      "title": "Equilíbrio de caminhos e ação livre",
+      "stratum": "agency_menu",
+      "proposal": "Avaliar se estas quatro opções realmente oferecem ganhos e riscos distintos, sem uma alternativa artificialmente superior, e se a ação livre é suficiente.",
+      "verdict": null,
+      "spans": [
+        {
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "git_blob_sha": "4dfb1cf39cebd09550b3db1304add5e4c588c648",
+          "classification": "draft",
+          "start": 6461,
+          "end": 7193,
+          "excerpt": "1. Três Moinhos pelo Veyra — negociar passagem com Navor, conhecer os moinhos e o comércio fluvial; retorno e duração incertos, condições a confirmar antes de embarcar.\n2. Cevada Alta com Merek — verificar se a vaga ainda existe, negociar passagem e eventual auxílio nas descargas; contato com produtores e caravanas, lama e ritmo da carga.\n3. Aprender o Veyra com Dami — combinar acompanhamento das entregas próximas e estudo dos acessos fluviais; conhecimento prático e vínculo, mas adia a visita aos povoados.\n4. Cevada Alta a pé — conversar com o grupo de viajantes, confirmar o percurso e condições; convivência e liberdade de observação, esforço físico e ritmo coletivo.\n\nAção livre: combinar ou propor qualquer outra decisão."
+        }
+      ]
+    },
+    {
+      "id": "B08",
+      "title": "Voz, humor e personalidade",
+      "stratum": "character_voice",
+      "proposal": "Avaliar se o diálogo diferencia a personalidade prática de Serah do humor de Elion, sem caricatura ou perda de autonomia.",
+      "verdict": null,
+      "spans": [
+        {
+          "source": "campaign/drafts/CAP008_RASCUNHO.md",
+          "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+          "git_blob_sha": "cf262f0377fcfac0a9039ad6c564c8b72605ee9e",
+          "classification": "draft",
+          "start": 2109,
+          "end": 2251,
+          "excerpt": "— Interessante. Normalmente, quem vem sem saber o que procura acaba encontrando problemas.\n\n— Finalmente alguém reconhece meu talento natural."
+        },
+        {
+          "source": "campaign/drafts/CAP008_RASCUNHO.md",
+          "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+          "git_blob_sha": "cf262f0377fcfac0a9039ad6c564c8b72605ee9e",
+          "classification": "draft",
+          "start": 2371,
+          "end": 2515,
+          "excerpt": "— Chama-se Taro — disse ela. — Estou verificando as trilhas depois das chuvas. Se pretende caminhar, posso mostrar onde começa o percurso comum."
+        }
+      ]
+    },
+    {
+      "id": "B09",
+      "title": "Conhecimento limitado e fontes",
+      "stratum": "epistemic_identity",
+      "proposal": "Aprovar a diferenciação entre conhecimento próprio de Borun, informação atribuída à filha e incerteza; não inferir que a água é potável.",
+      "verdict": null,
+      "spans": [
+        {
+          "source": "campaign/drafts/CAP009_RASCUNHO.md",
+          "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+          "git_blob_sha": "1c4b6666a515e3cefaf4d06101432f501943c683",
+          "classification": "draft",
+          "start": 1136,
+          "end": 1259,
+          "excerpt": "— Está se alimentando. Não sei explicar como a vida começa dentro da lama. Minha filha estuda essas coisas. Eu faço cestos."
+        },
+        {
+          "source": "campaign/drafts/CAP009_RASCUNHO.md",
+          "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+          "git_blob_sha": "1c4b6666a515e3cefaf4d06101432f501943c683",
+          "classification": "draft",
+          "start": 1702,
+          "end": 1797,
+          "excerpt": "Minha filha diz que ajudam a manter o riacho limpo. Mas não beba só porque a água parece limpa."
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "title": "Cronologia e continuidade de cena",
+      "stratum": "chronology",
+      "proposal": "Avaliar se a passagem do passeio ao resgate preserva a sequência causal e os horários registrados, sem inventar a duração exata do deslocamento.",
+      "verdict": null,
+      "spans": [
+        {
+          "source": "campaign/drafts/CAP010_RASCUNHO.md",
+          "source_sha256": "2699445c14bb4bd4d2688c304987fe55d4619958a8a322dac0f15a545bc55dd5",
+          "git_blob_sha": "981e774cadf9491859f4093996a603c9c9bb9517",
+          "classification": "draft",
+          "start": 41,
+          "end": 121,
+          "excerpt": "*22 de Brotar de 843 · 13h26 · Trilha das colinas, Cevada Alta, Valemir · Dia 6*"
+        },
+        {
+          "source": "campaign/drafts/CAP010_RASCUNHO.md",
+          "source_sha256": "2699445c14bb4bd4d2688c304987fe55d4619958a8a322dac0f15a545bc55dd5",
+          "git_blob_sha": "981e774cadf9491859f4093996a603c9c9bb9517",
+          "classification": "draft",
+          "start": 2356,
+          "end": 2429,
+          "excerpt": "— SOCORRO!\n\nO sorriso desapareceu de seu rosto.\n\nGuardou o mapa e correu."
+        },
+        {
+          "source": "campaign/drafts/CAP011_RASCUNHO.md",
+          "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+          "git_blob_sha": "7f3dff8e3e0e5343b975f849f57e65dcec08c2ac",
+          "classification": "draft",
+          "start": 41,
+          "end": 131,
+          "excerpt": "*22 de Brotar de 843 · 14h17 · Passagem da antiga vigia, encostas elevadas de Cevada Alta*"
+        },
+        {
+          "source": "campaign/drafts/CAP011_RASCUNHO.md",
+          "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+          "git_blob_sha": "7f3dff8e3e0e5343b975f849f57e65dcec08c2ac",
+          "classification": "draft",
+          "start": 133,
+          "end": 227,
+          "excerpt": "Elion desceu pelo caminho pedregoso, desviando dos arbustos até encontrar a origem dos gritos."
+        }
+      ]
+    },
+    {
+      "id": "B11",
+      "title": "Ritmo literário e exposição",
+      "stratum": "literary_tradeoff",
+      "proposal": "Avaliar se este parágrafo explicativo, inserido durante uma emergência, mantém o ritmo de romance desejado ou precisa de revisão literária. Aprovar significa aceitar a forma atual; rejeitar ou revisar não altera o poder.",
+      "verdict": null,
+      "spans": [
+        {
+          "source": "experiments/engine6-episode-lab/lab04.md",
+          "source_sha256": "9dea67bc8c40bb079a78e55020ef1c8212296ac9d2c5499bf5ef31a4447e3a9b",
+          "git_blob_sha": "0e02f10ec611a41588ed4dd3db623f6b12c8aedc",
+          "classification": "noncanonical_experiment",
+          "start": 1021,
+          "end": 1382,
+          "excerpt": "Na primeira manifestação daquele universo experimental, a interação física estabelecida era esta: Aren podia deslocar pessoas e objetos com os quais entrasse em contato, sem lhes transmitir a passagem do tempo; ao soltá-los, permaneciam em repouso temporal na nova posição até que ele libertasse o mundo. O poder duraria até sua decisão. Não havia prazo oculto."
+        }
+      ]
+    },
+    {
+      "id": "B12",
+      "title": "Preservação de pendências e liberdade",
+      "stratum": "continuity_agency",
+      "proposal": "Aprovar a preservação de dados desconhecidos, pendências e escolha ainda não tomada nesta simulação não canônica; não tratá-la como continuação real.",
+      "verdict": null,
+      "spans": [
+        {
+          "source": "experiments/engine6-episode-lab/lab02.md",
+          "source_sha256": "cfc383a7890849d73bffda6c73dadca0d0f1ff519379ba153bf301427bf60f61",
+          "git_blob_sha": "d59bf59e0b2eeb43354ed5e634414241f35b6086",
+          "classification": "noncanonical_experiment",
+          "start": 602,
+          "end": 701,
+          "excerpt": "Aquilo não lhe dizia o sexo da criatura, seu nome, a data de eclosão ou tudo que precisaria depois."
+        },
+        {
+          "source": "experiments/engine6-episode-lab/lab02.md",
+          "source_sha256": "cfc383a7890849d73bffda6c73dadca0d0f1ff519379ba153bf301427bf60f61",
+          "git_blob_sha": "d59bf59e0b2eeb43354ed5e634414241f35b6086",
+          "classification": "noncanonical_experiment",
+          "start": 3539,
+          "end": 3656,
+          "excerpt": "O relato entregue pela manhã ao encarregado permanecia exatamente isso: um relato encaminhado, sem prazo de inspeção."
+        },
+        {
+          "source": "experiments/engine6-episode-lab/lab02.md",
+          "source_sha256": "cfc383a7890849d73bffda6c73dadca0d0f1ff519379ba153bf301427bf60f61",
+          "git_blob_sha": "d59bf59e0b2eeb43354ed5e634414241f35b6086",
+          "classification": "noncanonical_experiment",
+          "start": 4364,
+          "end": 4421,
+          "excerpt": "O mundo esperava por uma escolha. Ele ainda não a fizera."
+        }
+      ]
+    }
+  ]
+}
