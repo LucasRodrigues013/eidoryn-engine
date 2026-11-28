@@ -1,0 +1,63 @@
+name: Engine 6 | Default activation
+on:
+  push:
+    branches: ['release/engine6-default']
+    paths: ['.github/workflows/engine6-activation.yml','src/eidoryn/engine6_runtime.py']
+permissions:
+  contents: write
+jobs:
+  activate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      PYTHONPATH: src:scripts
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Verify baseline and migrate in release checkout
+        run: |
+          git worktree add --detach /tmp/eidoryn-engine6-base 4a3e6da41f27b7294fc91919d3734cfbb3f1a918
+          python -B -m eidoryn.engine6_runtime activate --baseline /tmp/eidoryn-engine6-base
+          git diff --exit-code 4a3e6da41f27b7294fc91919d3734cfbb3f1a918 -- campaign/drafts campaign/canon campaign/recovery campaign/requests campaign/preparations campaign/inbox campaign/receipts checkpoints snapshots
+          python -B -m eidoryn.engine6_runtime verify
+          python -B -m unittest discover -s tests_v5 -q
+      - name: Verify real cursor and disposable preparation
+        run: |
+          python -B - <<'PY'
+          import tempfile,shutil
+          from pathlib import Path
+          from eidoryn import engine6_runtime as e,github_store as g,runtime
+          from engine6_journey import handoff,safe_summary
+          root=Path(".");v=e.verify(root);x=safe_summary(handoff(root))
+          assert x["production_activated"] is True and x["next_chapter"]=="cap034" and x["known_slots"]==331 and x["option_count"]==4
+          assert e.process(root)==[] and e.verify(root)==v
+          # Test fixture only. Never publish this request or any narrative.
+          with tempfile.TemporaryDirectory() as d:
+              temp=Path(d)/"fixture"
+              shutil.copytree(root,temp,ignore=shutil.ignore_patterns(".git","__pycache__"))
+              h,_,_,_,menu,_=g.load_head(temp);o=menu["options"][0]
+              req={"schema":"eidoryn/round-request/1.0","chapter":"cap034","expected_head_sha256":h["head_sha256"],"choice":{"literal":"1","source":"ISOLATED_TEST_FIXTURE_NOT_PLAYER_AUTHORIZATION","receipt_type":"OPERATOR_CAPTURE_ONLY","menu_sha256":h["resume_cursor"]["menu"]["sha256"],"option":o["id"],"intent":o["intent"]}}
+              g.put(temp,runtime.REQUEST+"cap034.json",g.encode(req))
+              assert len(e.prepare(temp))==1
+              r=g.obj(temp,e.SUPPLEMENT+"cap034.json")
+              assert r["head_sha256"]==h["head_sha256"] and r["exact_mix"]["evidence"] and r["concept"]["evidence"] and e.prepare(temp)==[]
+              assert e.verify(temp)==v
+              assert e.process(temp)==[]
+              print("DISPOSABLE_PREPARATION_PASS",len(r["concept"]["evidence"]),len(r["exact_mix"]["evidence"]))
+          assert not (root/runtime.REQUEST/"cap034.json").exists()
+          assert not (root/e.SUPPLEMENT/"cap034.json").exists()
+          print("ACTIVE_CURSOR_PASS",x["known_slots"],x["character_groups"],x["world_fronts"],x["protected_powers"])
+          PY
+      - name: Publish sealed release branch only
+        run: |
+          git add -- campaign/current/HEAD.json campaign/current/MOTOR_ATIVO.json campaign/current/RESUME.json
+          git diff --cached --stat
+          git config user.name 'eidoryn-release[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Activate Engine 6 default with preserved campaign [skip ci]'
+          git push origin HEAD:refs/heads/release/engine6-default
+          git fetch origin release/engine6-default
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/release/engine6-default)"
+          python -B -m eidoryn.engine6_runtime verify

@@ -27,7 +27,7 @@
   "fictional_epistemology_unchanged": true,
   "canon_promotion": false,
   "chat_hook": false,
-  "release_status": "ENGINE_6_DEVELOPMENT",
+  "release_status": "ENGINE_6_ACTIVE_CLASS_7_HOLD",
   "supersedes": "Only previous repository privacy/publication clauses; historical files and pinned sources remain byte-identical until qualified migration.",
   "evaluation": "Public cases count as development or disclosed validation, never genuinely blind reserved cases. Independent unseen evaluation requires a separately controlled protocol; if unavailable, HOLD.",
   "license": "No license grant inferred from public visibility."

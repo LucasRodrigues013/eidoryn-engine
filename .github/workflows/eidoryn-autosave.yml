@@ -6,6 +6,11 @@ on:
       - 'campaign/inbox/**'
       - 'campaign/requests/**'
       - 'campaign/preparations/**'
+      - 'campaign/engine6_preparations/**'
+      - 'config/ENGINE_6*.json'
+      - 'data/engine6/**'
+      - 'scripts/engine6_journey.py'
+      - 'scripts/engine7_shadow_bridge.py'
       - 'campaign/editorial/**'
       - 'campaign/canon/**'
       - 'campaign/recovery/**'
@@ -33,24 +38,22 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      PYTHONPATH: src
+      PYTHONPATH: src:scripts
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: main
           fetch-depth: 0
-      - name: Validar fontes e regressões
-        run: |
-          python -m eidoryn.github_store verify
-          python -m unittest discover -s tests_v5 -q
+      - name: Verificar motor padrão e fontes seladas
+        run: python -m eidoryn.engine6_runtime verify
       - name: Aplicar entradas pendentes e validar
         run: |
-          python -m eidoryn.runtime process
-          python -m eidoryn.github_store verify
+          python -m eidoryn.engine6_runtime process
+          python -m eidoryn.engine6_runtime verify
       - name: Publicar transação Git (sem force push)
         run: |
           git add -- campaign/current/HEAD.json campaign/current/RESUME.json campaign/drafts
-          for dir in campaign/receipts campaign/preparations; do
+          for dir in campaign/receipts campaign/preparations campaign/engine6_preparations; do
             if [ -d "$dir" ] || [ -n "$(git ls-files -- "$dir")" ]; then git add -A -- "$dir"; fi
           done
           if git diff --cached --quiet; then echo 'Nenhuma entrada pendente'; exit 0; fi
@@ -60,4 +63,4 @@ jobs:
           git push origin HEAD:refs/heads/main
           git fetch origin main
           test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
-          python -m eidoryn.github_store verify
+          python -m eidoryn.engine6_runtime verify

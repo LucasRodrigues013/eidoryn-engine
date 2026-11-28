@@ -46,7 +46,7 @@ def handoff(root, chapter=None):
                   "Autonomous proposals are not events; respect existing runtime and actual authorization.",
                   "Unknown is not absent; preserve all five powers and player agency.",
                   "No forced combat, romance, travel or assumed decision."],
-         "choice_executed":False,"campaign_changed":False,"production_activated":False,
+         "choice_executed":False,"campaign_changed":False,"production_activated":op.g.obj(root,op.g.MOTOR).get("engine6_active") is True,
          "qualification":"HOLD"}
     op._same_head(root,before)
     return {**out,"handoff_sha256":digest(out)}
