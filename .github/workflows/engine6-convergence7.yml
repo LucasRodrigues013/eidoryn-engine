@@ -1,0 +1,34 @@
+name: Engine 6 | Convergence 7 targeted review
+on:
+  push:
+    branches: ['audit/engine6-convergence-7']
+    paths: ['scripts/test_engine6_convergence7.py','src/eidoryn/engine6_adaptive.py','src/eidoryn/engine6_codex_provenance.py','scripts/engine6_convergence7_audit.py','.github/workflows/engine6-convergence7.yml']
+permissions:
+  contents: read
+jobs:
+  targeted:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      PYTHONPATH: src:scripts
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Protected diff
+        run: |
+          git diff --exit-code 0609ae2b0bff52b971058d4c41e4308ae0d1922a HEAD -- campaign checkpoints snapshots config data scripts/engine7_shadow_bridge.py
+          git diff --exit-code 4fe04eb69d0c84bf0d8016f94589374c753e0ee9 HEAD -- src ':!src/eidoryn/engine6_adaptive.py' ':!src/eidoryn/engine6_codex_provenance.py'
+      - name: Targeted regression cases
+        run: python -B scripts/test_engine6_convergence7.py -v
+      - name: Existing adaptive and Codex tests
+        run: |
+          python -B -m unittest discover -s tests_v5 -p 'test_engine6_adaptive.py' -v
+          python -B -m unittest discover -s tests_v5 -p 'test_engine6_codex_provenance.py' -v
+      - name: Actual source and receipt audit
+        run: |
+          if test -f scripts/engine6_convergence7_audit.py; then python -B scripts/engine6_convergence7_audit.py; fi
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
