@@ -1,0 +1,940 @@
+{
+  "schema": "eidoryn/convergence7-curation-batch/1.0",
+  "id": "historical-lot-002",
+  "basis_checkpoint": "5667c5ebca7e18553c32d736a5c7e88a203a5b62",
+  "basis_head": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "classification": "OPERATOR_REVIEW_NOT_INDEPENDENT",
+  "sources": [
+    {
+      "chapter": "cap004",
+      "path": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+      "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "git_blob_sha": "f60ee0b40d4cdd72ecb0b019242f91190aa4116e"
+    },
+    {
+      "chapter": "cap005",
+      "path": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+      "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "git_blob_sha": "4dfb1cf39cebd09550b3db1304add5e4c588c648"
+    }
+  ],
+  "old_annotations": 163,
+  "added": 46,
+  "held": [
+    {
+      "chapter": "cap004",
+      "person": "Rovan Hel",
+      "field": "identity",
+      "quote": "*Rovan Hel*, concluiu, lembrando-se do nome mencionado por Tessa.",
+      "status": "AMBIGUOUS",
+      "reason": "dedução de Elion sem apresentação formal; não atribuir aparência do capitão a Rovan como identidade verificada",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "span": [
+        10728,
+        10793
+      ]
+    },
+    {
+      "chapter": "cap004",
+      "person": "Vesla Rio",
+      "field": "relationships",
+      "quote": "Quando meu filho quiser aprender, talvez faça também.",
+      "status": "UNESTABLISHED_IN_SPAN",
+      "reason": "não estabelece nome do filho nem decisão de aprender",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "span": [
+        20564,
+        20617
+      ]
+    },
+    {
+      "chapter": "cap004",
+      "person": null,
+      "field": null,
+      "quote": "Já teve gente dizendo que eram inscrições de magia.",
+      "status": "AMBIGUOUS",
+      "reason": "relato indireto, não prova natureza mágica das inscrições",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "span": [
+        27939,
+        27990
+      ]
+    },
+    {
+      "chapter": "cap005",
+      "person": "Navor",
+      "field": "inventory_resources",
+      "quote": "cujo proprietário examinava a madeira junto ao leme.",
+      "status": "AMBIGUOUS",
+      "reason": "proximidade narrativa não comprova propriedade de embarcação por Navor",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "span": [
+        4150,
+        4202
+      ]
+    },
+    {
+      "chapter": "cap005",
+      "person": "Merek",
+      "field": "location_agenda",
+      "quote": "Depois disso, não atraso mercadoria por passageiro indeciso.",
+      "status": "UNESTABLISHED_IN_SPAN",
+      "reason": "não prova partida nem chegada após recusa",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "span": [
+        3150,
+        3210
+      ]
+    },
+    {
+      "chapter": "cap004",
+      "person": null,
+      "field": null,
+      "quote": "Nenhuma foi escolhida e nenhuma consequência futura foi narrada.",
+      "status": "UNEXECUTED_OPTION",
+      "reason": "menu não constitui ação; CAP005 subsequente possui própria decisão literal",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "span": [
+        38446,
+        38510
+      ]
+    }
+  ],
+  "scope": "Targeted CAP004–005 draft prose, bounded historical extraction; menu excluded. No reserved labels. Claims about speech and intentions explicitly attributed; no current state or character knowledge promotion. Collection entries are historical, not live tasks.",
+  "review": [
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Oriana Vale",
+      "field": "attire",
+      "quote": "Duas penas estavam presas ao colete.",
+      "value": "colete com duas penas",
+      "span": [
+        7878,
+        7914
+      ],
+      "scene": [
+        "### Duas penas e um posto de guarda",
+        "*20 de Brotar, 843 · 09:07 · Posto da Guarda das Pontes, Ponte de Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Oriana Vale",
+      "field": "competencies",
+      "quote": "— Posso receber sua declaração de extravio e registrar os dados que você informa. Isso não confirma automaticamente sua procedência. Para alguns serviços, um registro local basta. Para outros, não.",
+      "value": "explica e recebe declarações de extravio e registros locais; distingue procedência declarada de comprovada",
+      "span": [
+        9105,
+        9302
+      ],
+      "scene": [
+        "### Duas penas e um posto de guarda",
+        "*20 de Brotar, 843 · 09:07 · Posto da Guarda das Pontes, Ponte de Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Oriana Vale",
+      "field": "boundaries",
+      "quote": "— Isto confirma que sua declaração foi recebida e que existe um registro local com esses dados. Pode apresentá-lo quando perguntarem por que não possui os documentos anteriores. Não é uma identificação de cidadania nem autorização universal de viagem.",
+      "value": "limites expressos do protocolo: não comprova cidadania nem autoriza universalmente viagens",
+      "span": [
+        12013,
+        12264
+      ],
+      "scene": [
+        "### Duas penas e um posto de guarda",
+        "*20 de Brotar, 843 · 09:07 · Posto da Guarda das Pontes, Ponte de Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "relationships",
+      "person": "Oriana Vale",
+      "field": "relationships",
+      "quote": "Oriana examinou a marca, conferiu as datas e reconheceu a assinatura.\n\n— Brena Salo.",
+      "value": "reconheceu a assinatura de Brena no comprovante",
+      "span": [
+        9455,
+        9539
+      ],
+      "scene": [
+        "### Duas penas e um posto de guarda",
+        "*20 de Brotar, 843 · 09:07 · Posto da Guarda das Pontes, Ponte de Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Oriana Vale",
+      "field": "location_agenda",
+      "quote": "Oriana encerrava registros que precisariam ser conferidos no dia seguinte.",
+      "value": "encerrava registros ao fim do Dia 4; conferência prevista para o dia seguinte",
+      "span": [
+        36830,
+        36904
+      ],
+      "scene": [
+        "### O quarto dia termina",
+        "*20 de Brotar, 843 · 20:47 · Hospedaria dos Dois Sinos, quarto superior · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Brena Salo",
+      "field": "boundaries",
+      "quote": "— Não é prova de nascimento, nem de onde veio.",
+      "value": "restringiu o testemunho à hospedagem; não atestou nascimento ou procedência",
+      "span": [
+        4514,
+        4560
+      ],
+      "scene": [
+        "### Uma assinatura vale o que realmente conhece",
+        "*20 de Brotar, 843 · 07:46 · Hospedaria dos Dois Sinos, salão principal · Orvald*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Oren",
+      "field": "competencies",
+      "quote": "— Oren está consertando uma prateleira.",
+      "value": "consertava prateleira, segundo Brena",
+      "span": [
+        3661,
+        3700
+      ],
+      "scene": [
+        "### Uma assinatura vale o que realmente conhece",
+        "*20 de Brotar, 843 · 07:46 · Hospedaria dos Dois Sinos, salão principal · Orvald*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "hair",
+      "quote": "Seus cabelos castanhos, entremeados de fios grisalhos, estavam presos sob um lenço verde.",
+      "value": "cabelos castanhos entremeados de grisalhos",
+      "span": [
+        17643,
+        17732
+      ],
+      "scene": [
+        "### A mulher que conhecia o rio pelo cheiro",
+        "*20 de Brotar, 843 · 11:52 · Horta da Várzea, zona rural de Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "attire",
+      "quote": "Seus cabelos castanhos, entremeados de fios grisalhos, estavam presos sob um lenço verde.",
+      "value": "lenço verde",
+      "span": [
+        17643,
+        17732
+      ],
+      "scene": [
+        "### A mulher que conhecia o rio pelo cheiro",
+        "*20 de Brotar, 843 · 11:52 · Horta da Várzea, zona rural de Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "skin",
+      "quote": "Tinha pele bronzeada, braços fortes e mãos marcadas por calos e pequenos cortes antigos.",
+      "value": "pele bronzeada",
+      "span": [
+        17733,
+        17821
+      ],
+      "scene": [
+        "### A mulher que conhecia o rio pelo cheiro",
+        "*20 de Brotar, 843 · 11:52 · Horta da Várzea, zona rural de Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "build",
+      "quote": "Tinha pele bronzeada, braços fortes e mãos marcadas por calos e pequenos cortes antigos.",
+      "value": "braços fortes",
+      "span": [
+        17733,
+        17821
+      ],
+      "scene": [
+        "### A mulher que conhecia o rio pelo cheiro",
+        "*20 de Brotar, 843 · 11:52 · Horta da Várzea, zona rural de Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "distinctive_marks",
+      "quote": "Tinha pele bronzeada, braços fortes e mãos marcadas por calos e pequenos cortes antigos.",
+      "value": "calos e pequenos cortes antigos nas mãos",
+      "span": [
+        17733,
+        17821
+      ],
+      "scene": [
+        "### A mulher que conhecia o rio pelo cheiro",
+        "*20 de Brotar, 843 · 11:52 · Horta da Várzea, zona rural de Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "face",
+      "quote": "Seu rosto apresentava rugas profundas junto aos olhos, daquelas que o sol e uma vida de expressões intensas costumam desenhar.",
+      "value": "rugas profundas junto aos olhos",
+      "span": [
+        17823,
+        17949
+      ],
+      "scene": [
+        "### A mulher que conhecia o rio pelo cheiro",
+        "*20 de Brotar, 843 · 11:52 · Horta da Várzea, zona rural de Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "eyes",
+      "quote": "pelo olhar verde-acinzentado que parecia avaliar cada detalhe do terreno.",
+      "value": "verde-acinzentados",
+      "span": [
+        18099,
+        18172
+      ],
+      "scene": [
+        "### A mulher que conhecia o rio pelo cheiro",
+        "*20 de Brotar, 843 · 11:52 · Horta da Várzea, zona rural de Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "bearing",
+      "quote": "pela maneira como se movia com segurança e pelo olhar verde-acinzentado",
+      "value": "movia-se com segurança na horta",
+      "span": [
+        18056,
+        18127
+      ],
+      "scene": [
+        "### A mulher que conhecia o rio pelo cheiro",
+        "*20 de Brotar, 843 · 11:52 · Horta da Várzea, zona rural de Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "knowledge",
+      "person": "Vesla Rio",
+      "field": "knowledge",
+      "quote": "— A água vem por um trecho comum. Cada horta tem seus períodos de uso e obrigações de manutenção. Se alguém deixa o canal encher de sedimento, os outros também sofrem.",
+      "value": "explicou o uso compartilhado da água, períodos de uso e manutenção coletiva",
+      "span": [
+        19537,
+        19704
+      ],
+      "scene": [
+        "### A mulher que conhecia o rio pelo cheiro",
+        "*20 de Brotar, 843 · 11:52 · Horta da Várzea, zona rural de Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "history",
+      "quote": "— Meu pai fazia estas marcas. Agora sou eu que faço. Quando meu filho quiser aprender, talvez faça também.",
+      "value": "relatou que sucedeu o pai nas marcações do rio; aprendizado do filho apenas possível",
+      "span": [
+        20511,
+        20617
+      ],
+      "scene": [
+        "### A mulher que conhecia o rio pelo cheiro",
+        "*20 de Brotar, 843 · 11:52 · Horta da Várzea, zona rural de Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "relationships",
+      "person": "Vesla Rio",
+      "field": "relationships",
+      "quote": "— Meu pai fazia estas marcas. Agora sou eu que faço. Quando meu filho quiser aprender, talvez faça também.",
+      "value": "mencionou pai e filho, sem nomes estabelecidos",
+      "span": [
+        20511,
+        20617
+      ],
+      "scene": [
+        "### A mulher que conhecia o rio pelo cheiro",
+        "*20 de Brotar, 843 · 11:52 · Horta da Várzea, zona rural de Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "boundaries",
+      "quote": "— Pode. Mas venha de botas que possam sujar de verdade. E não espere que eu pare de trabalhar só porque gosta de fazer perguntas.",
+      "value": "permite retorno para aprender irrigação sem interromper seu trabalho",
+      "span": [
+        21938,
+        22067
+      ],
+      "scene": [
+        "### A mulher que conhecia o rio pelo cheiro",
+        "*20 de Brotar, 843 · 11:52 · Horta da Várzea, zona rural de Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "hair",
+      "quote": "Tinha cabelos castanho-avermelhados cortados na altura dos ombros, pele morena de sol e braços musculosos, com pequenas marcas de corda nos dedos.",
+      "value": "castanho-avermelhados, na altura dos ombros",
+      "span": [
+        23635,
+        23781
+      ],
+      "scene": [
+        "### O Veyra não era uma estrada imóvel",
+        "*20 de Brotar, 843 · 13:36 · Caminho ribeirinho, proximidades da Ribeira dos Ninhos · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "skin",
+      "quote": "Tinha cabelos castanho-avermelhados cortados na altura dos ombros, pele morena de sol e braços musculosos, com pequenas marcas de corda nos dedos.",
+      "value": "morena de sol",
+      "span": [
+        23635,
+        23781
+      ],
+      "scene": [
+        "### O Veyra não era uma estrada imóvel",
+        "*20 de Brotar, 843 · 13:36 · Caminho ribeirinho, proximidades da Ribeira dos Ninhos · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "build",
+      "quote": "Tinha cabelos castanho-avermelhados cortados na altura dos ombros, pele morena de sol e braços musculosos, com pequenas marcas de corda nos dedos.",
+      "value": "braços musculosos",
+      "span": [
+        23635,
+        23781
+      ],
+      "scene": [
+        "### O Veyra não era uma estrada imóvel",
+        "*20 de Brotar, 843 · 13:36 · Caminho ribeirinho, proximidades da Ribeira dos Ninhos · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "distinctive_marks",
+      "quote": "Tinha cabelos castanho-avermelhados cortados na altura dos ombros, pele morena de sol e braços musculosos, com pequenas marcas de corda nos dedos.",
+      "value": "pequenas marcas de corda nos dedos",
+      "span": [
+        23635,
+        23781
+      ],
+      "scene": [
+        "### O Veyra não era uma estrada imóvel",
+        "*20 de Brotar, 843 · 13:36 · Caminho ribeirinho, proximidades da Ribeira dos Ninhos · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "face",
+      "quote": "O rosto era expressivo, bonito, de nariz forte e olhos escuros que se moviam continuamente entre a água e as pessoas ao redor.",
+      "value": "rosto expressivo, nariz forte",
+      "span": [
+        23783,
+        23909
+      ],
+      "scene": [
+        "### O Veyra não era uma estrada imóvel",
+        "*20 de Brotar, 843 · 13:36 · Caminho ribeirinho, proximidades da Ribeira dos Ninhos · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "eyes",
+      "quote": "O rosto era expressivo, bonito, de nariz forte e olhos escuros que se moviam continuamente entre a água e as pessoas ao redor.",
+      "value": "olhos escuros",
+      "span": [
+        23783,
+        23909
+      ],
+      "scene": [
+        "### O Veyra não era uma estrada imóvel",
+        "*20 de Brotar, 843 · 13:36 · Caminho ribeirinho, proximidades da Ribeira dos Ninhos · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "attire",
+      "quote": "Vestia uma camisa de linho com mangas enroladas, calças resistentes e botas curtas manchadas de lama.",
+      "value": "camisa de linho, calças resistentes e botas curtas manchadas de lama",
+      "span": [
+        23911,
+        24012
+      ],
+      "scene": [
+        "### O Veyra não era uma estrada imóvel",
+        "*20 de Brotar, 843 · 13:36 · Caminho ribeirinho, proximidades da Ribeira dos Ninhos · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "inventory",
+      "person": "Dami Suor",
+      "field": "inventory_resources",
+      "quote": "Uma pequena bolsa de mapas pendia de seu cinto.",
+      "value": "bolsa de mapas ao cinto observada; propriedade não explicitada",
+      "span": [
+        24014,
+        24061
+      ],
+      "scene": [
+        "### O Veyra não era uma estrada imóvel",
+        "*20 de Brotar, 843 · 13:36 · Caminho ribeirinho, proximidades da Ribeira dos Ninhos · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "relationships",
+      "person": "Dami Suor",
+      "field": "relationships",
+      "quote": "— Enni ainda briga com quem dobra mapas?",
+      "value": "perguntou por Enni e seu hábito relativo a mapas; familiaridade, não intimidade comprovada",
+      "span": [
+        25465,
+        25505
+      ],
+      "scene": [
+        "### O Veyra não era uma estrada imóvel",
+        "*20 de Brotar, 843 · 13:36 · Caminho ribeirinho, proximidades da Ribeira dos Ninhos · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "knowledge",
+      "person": "Dami Suor",
+      "field": "knowledge",
+      "quote": "— Está vendo aquela faixa mais escura? Parece profunda e calma. Mas a corrente muda quando o nível sobe. Quem não conhece tenta cortar caminho por ali.",
+      "value": "explicou a mudança de corrente com a elevação do nível do rio",
+      "span": [
+        24710,
+        24861
+      ],
+      "scene": [
+        "### O Veyra não era uma estrada imóvel",
+        "*20 de Brotar, 843 · 13:36 · Caminho ribeirinho, proximidades da Ribeira dos Ninhos · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Enni Del",
+      "field": "mannerisms",
+      "quote": "Ela colocava cada volume no lugar com uma precisão quase ritual.",
+      "value": "organizava volumes com precisão na cena",
+      "span": [
+        31079,
+        31143
+      ],
+      "scene": [
+        "### O peso de uma biblioteca",
+        "*20 de Brotar, 843 · 16:26 · Casa das Letras, sala de consulta · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Enni Del",
+      "field": "competencies",
+      "quote": "Enni apresentou-lhe diferenças entre mapas administrativos e mapas de viajantes. Explicou por que algumas regiões eram representadas com precisão e outras permaneciam incompletas.",
+      "value": "explicou diferenças entre mapas e limites de precisão cartográfica",
+      "span": [
+        33335,
+        33514
+      ],
+      "scene": [
+        "### O peso de uma biblioteca",
+        "*20 de Brotar, 843 · 16:26 · Casa das Letras, sala de consulta · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Iria Fen",
+      "field": "competencies",
+      "quote": "Ela não o tratou como criança, apesar das dificuldades iniciais. Reconheceu que Elion dominava conceitos complexos e precisava aprender os sinais usados para representá-los naquele idioma.",
+      "value": "adaptou o ensino à experiência conceitual de Elion",
+      "span": [
+        30003,
+        30191
+      ],
+      "scene": [
+        "### Os livros começam a abrir suas portas",
+        "*20 de Brotar, 843 · 15:18 · Casa das Letras, sala de estudos · Orvald · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "characters",
+      "person": "Merek",
+      "field": "voice",
+      "quote": "O transportador soltou uma risada rouca.",
+      "value": "risada rouca observada, sem inferir tom habitual da fala",
+      "span": [
+        2207,
+        2247
+      ],
+      "scene": [
+        "*Hospedaria dos Dois Sinos, Orvald — 07h08.*",
+        "### As estradas dos homens"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "characters",
+      "person": "Merek",
+      "field": "boundaries",
+      "quote": "— Até o próximo sino, talvez — respondeu Merek. — Depois disso, não atraso mercadoria por passageiro indeciso.",
+      "value": "proposta temporária; não atrasaria mercadoria por passageiro indeciso",
+      "span": [
+        3100,
+        3210
+      ],
+      "scene": [
+        "*Hospedaria dos Dois Sinos, Orvald — 07h08.*",
+        "### As estradas dos homens"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "characters",
+      "person": "Merek",
+      "field": "location_agenda",
+      "quote": "Explicou que pretendia seguir para Cevada Alta naquela manhã, levando ferramentas e outros produtos encomendados por moradores.",
+      "value": "declarou intenção de seguir a Cevada Alta naquela manhã com encomendas; partida não comprovada",
+      "span": [
+        2249,
+        2376
+      ],
+      "scene": [
+        "*Hospedaria dos Dois Sinos, Orvald — 07h08.*",
+        "### As estradas dos homens"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "characters",
+      "person": "Merek",
+      "field": "competencies",
+      "quote": "Elion encontrou um transportador chamado Merek, que conferia a amarração de alguns sacos.",
+      "value": "conferia amarração de carga",
+      "span": [
+        1873,
+        1962
+      ],
+      "scene": [
+        "*Hospedaria dos Dois Sinos, Orvald — 07h08.*",
+        "### As estradas dos homens"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "characters",
+      "person": "Navor",
+      "field": "boundaries",
+      "quote": "Não exigiu que Elion contratasse a volta antecipadamente.\n\nTambém não prometeu que a viagem terminaria antes do anoitecer.",
+      "value": "não exigiu volta antecipada nem prometeu chegada antes do anoitecer",
+      "span": [
+        4812,
+        4934
+      ],
+      "scene": [
+        "### As estradas dos homens",
+        "### A estrada que corria"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "boundaries",
+      "quote": "— Tenho entregas próximas hoje. Depois quero conferir umas anotações sobre os acessos fluviais. Se estiver interessado em aprender a interpretar o rio, podemos conversar. Mas não vou abandonar meu trabalho para fazer turismo.",
+      "value": "disponível para conversar sobre o rio sem abandonar entregas",
+      "span": [
+        4234,
+        4459
+      ],
+      "scene": [
+        "### As estradas dos homens",
+        "### A estrada que corria"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "location_agenda",
+      "quote": "— Tenho entregas próximas hoje. Depois quero conferir umas anotações sobre os acessos fluviais.",
+      "value": "entregas próximas e intenção de conferir anotações no Dia 5",
+      "span": [
+        4234,
+        4329
+      ],
+      "scene": [
+        "### As estradas dos homens",
+        "### A estrada que corria"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "competencies",
+      "quote": "Explicou como distinguir os marcos das rotas comerciais das marcas de propriedade rural e advertiu que as trilhas junto ao rio podiam terminar em terrenos inundados.",
+      "value": "orientou distinção entre marcos de rota e propriedade rural e risco de inundação",
+      "span": [
+        7693,
+        7858
+      ],
+      "scene": [
+        "## Capítulo 5 — Além do horizonte",
+        "*Continuação · 21 de Brotar de 843 · 09h45 · Ribeira dos Ninhos, Orvald*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "pending",
+      "person": null,
+      "field": null,
+      "quote": "Não sabia o que aquelas marcas significavam.",
+      "value": "significado das marcas da Ponte Antiga desconhecido para Elion no Dia 4",
+      "span": [
+        28232,
+        28276
+      ],
+      "scene": [
+        "### As pedras que ninguém sabia explicar",
+        "*20 de Brotar, 843 · 14:21 · Arco da Ponte Antiga, margem do Veyra · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "knowledge",
+      "person": null,
+      "field": null,
+      "quote": "Meu avô dizia que eram marcas de construtores. Um professor jurou que eram orações. Já teve gente dizendo que eram inscrições de magia.",
+      "value": "relatos divergentes de pescador sobre as marcas; nenhuma interpretação comprovada",
+      "span": [
+        27855,
+        27990
+      ],
+      "scene": [
+        "### As pedras que ninguém sabia explicar",
+        "*20 de Brotar, 843 · 14:21 · Arco da Ponte Antiga, margem do Veyra · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "points",
+      "person": null,
+      "field": null,
+      "quote": "*Um dia volto aqui sabendo ler mais do que três palavras.*",
+      "value": "intenção de Elion de revisitar o arco, sem data ou compromisso executado",
+      "span": [
+        28421,
+        28479
+      ],
+      "scene": [
+        "### As pedras que ninguém sabia explicar",
+        "*20 de Brotar, 843 · 14:21 · Arco da Ponte Antiga, margem do Veyra · Dia 4*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "events",
+      "person": null,
+      "field": null,
+      "quote": "Agradeceu a Navor, dispensou a proposta da caravana antes que Merek precisasse esperá-lo e passou pela hospedaria.",
+      "value": "agradeceu a Navor e dispensou a proposta de Merek; não contratou a caravana",
+      "span": [
+        7924,
+        8038
+      ],
+      "scene": [
+        "## Capítulo 5 — Além do horizonte",
+        "*Continuação · 21 de Brotar de 843 · 09h45 · Ribeira dos Ninhos, Orvald*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "events",
+      "person": null,
+      "field": null,
+      "quote": "Brena soube que ele talvez não voltasse naquela noite. A reserva permaneceria como estava.",
+      "value": "Brena informada de possível ausência; reserva mantida naquele momento",
+      "span": [
+        8039,
+        8129
+      ],
+      "scene": [
+        "## Capítulo 5 — Além do horizonte",
+        "*Continuação · 21 de Brotar de 843 · 09h45 · Ribeira dos Ninhos, Orvald*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "routes",
+      "person": null,
+      "field": null,
+      "quote": "Pouco antes de deixar a cidade, confirmou no posto de saída rural que poderia seguir pela via comum de Cevada Alta como viajante a pé, sem contratar transporte ou declarar carga comercial.",
+      "value": "confirmação local para via comum a pé; sem autorização universal",
+      "span": [
+        8327,
+        8515
+      ],
+      "scene": [
+        "## Capítulo 5 — Além do horizonte",
+        "*Continuação · 21 de Brotar de 843 · 09h45 · Ribeira dos Ninhos, Orvald*"
+      ],
+      "review": "DIRECTOR_ONLY_HISTORICAL_DRAFT"
+    }
+  ],
+  "unknown_policy": {
+    "recoverable": "admitted claims plus measured empty-to-nonempty fields",
+    "ambiguous": "held cases with attribution or inference risks",
+    "unestablished_in_span": "only missing from cited passage; not global absence",
+    "unreviewed": "remaining slots outside targeted review; no global absence assertion"
+  }
+}

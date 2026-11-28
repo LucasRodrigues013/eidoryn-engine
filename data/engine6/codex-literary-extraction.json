@@ -1469,6 +1469,420 @@
       "field": "competencies",
       "quote": "Soren encontrou uma segunda voz para a flauta; Malvi acrescentou pequenos comentários harmônicos.",
       "value": "acrescentou comentários harmônicos na apresentação"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Oriana Vale",
+      "field": "attire",
+      "quote": "Duas penas estavam presas ao colete.",
+      "value": "colete com duas penas"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Oriana Vale",
+      "field": "competencies",
+      "quote": "— Posso receber sua declaração de extravio e registrar os dados que você informa. Isso não confirma automaticamente sua procedência. Para alguns serviços, um registro local basta. Para outros, não.",
+      "value": "explica e recebe declarações de extravio e registros locais; distingue procedência declarada de comprovada"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Oriana Vale",
+      "field": "boundaries",
+      "quote": "— Isto confirma que sua declaração foi recebida e que existe um registro local com esses dados. Pode apresentá-lo quando perguntarem por que não possui os documentos anteriores. Não é uma identificação de cidadania nem autorização universal de viagem.",
+      "value": "limites expressos do protocolo: não comprova cidadania nem autoriza universalmente viagens"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "relationships",
+      "person": "Oriana Vale",
+      "field": "relationships",
+      "quote": "Oriana examinou a marca, conferiu as datas e reconheceu a assinatura.\n\n— Brena Salo.",
+      "value": "reconheceu a assinatura de Brena no comprovante"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Oriana Vale",
+      "field": "location_agenda",
+      "quote": "Oriana encerrava registros que precisariam ser conferidos no dia seguinte.",
+      "value": "encerrava registros ao fim do Dia 4; conferência prevista para o dia seguinte"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Brena Salo",
+      "field": "boundaries",
+      "quote": "— Não é prova de nascimento, nem de onde veio.",
+      "value": "restringiu o testemunho à hospedagem; não atestou nascimento ou procedência"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Oren",
+      "field": "competencies",
+      "quote": "— Oren está consertando uma prateleira.",
+      "value": "consertava prateleira, segundo Brena"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "hair",
+      "quote": "Seus cabelos castanhos, entremeados de fios grisalhos, estavam presos sob um lenço verde.",
+      "value": "cabelos castanhos entremeados de grisalhos"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "attire",
+      "quote": "Seus cabelos castanhos, entremeados de fios grisalhos, estavam presos sob um lenço verde.",
+      "value": "lenço verde"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "skin",
+      "quote": "Tinha pele bronzeada, braços fortes e mãos marcadas por calos e pequenos cortes antigos.",
+      "value": "pele bronzeada"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "build",
+      "quote": "Tinha pele bronzeada, braços fortes e mãos marcadas por calos e pequenos cortes antigos.",
+      "value": "braços fortes"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "distinctive_marks",
+      "quote": "Tinha pele bronzeada, braços fortes e mãos marcadas por calos e pequenos cortes antigos.",
+      "value": "calos e pequenos cortes antigos nas mãos"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "face",
+      "quote": "Seu rosto apresentava rugas profundas junto aos olhos, daquelas que o sol e uma vida de expressões intensas costumam desenhar.",
+      "value": "rugas profundas junto aos olhos"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "eyes",
+      "quote": "pelo olhar verde-acinzentado que parecia avaliar cada detalhe do terreno.",
+      "value": "verde-acinzentados"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "bearing",
+      "quote": "pela maneira como se movia com segurança e pelo olhar verde-acinzentado",
+      "value": "movia-se com segurança na horta"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "knowledge",
+      "person": "Vesla Rio",
+      "field": "knowledge",
+      "quote": "— A água vem por um trecho comum. Cada horta tem seus períodos de uso e obrigações de manutenção. Se alguém deixa o canal encher de sedimento, os outros também sofrem.",
+      "value": "explicou o uso compartilhado da água, períodos de uso e manutenção coletiva"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "history",
+      "quote": "— Meu pai fazia estas marcas. Agora sou eu que faço. Quando meu filho quiser aprender, talvez faça também.",
+      "value": "relatou que sucedeu o pai nas marcações do rio; aprendizado do filho apenas possível"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "relationships",
+      "person": "Vesla Rio",
+      "field": "relationships",
+      "quote": "— Meu pai fazia estas marcas. Agora sou eu que faço. Quando meu filho quiser aprender, talvez faça também.",
+      "value": "mencionou pai e filho, sem nomes estabelecidos"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Vesla Rio",
+      "field": "boundaries",
+      "quote": "— Pode. Mas venha de botas que possam sujar de verdade. E não espere que eu pare de trabalhar só porque gosta de fazer perguntas.",
+      "value": "permite retorno para aprender irrigação sem interromper seu trabalho"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "hair",
+      "quote": "Tinha cabelos castanho-avermelhados cortados na altura dos ombros, pele morena de sol e braços musculosos, com pequenas marcas de corda nos dedos.",
+      "value": "castanho-avermelhados, na altura dos ombros"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "skin",
+      "quote": "Tinha cabelos castanho-avermelhados cortados na altura dos ombros, pele morena de sol e braços musculosos, com pequenas marcas de corda nos dedos.",
+      "value": "morena de sol"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "build",
+      "quote": "Tinha cabelos castanho-avermelhados cortados na altura dos ombros, pele morena de sol e braços musculosos, com pequenas marcas de corda nos dedos.",
+      "value": "braços musculosos"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "distinctive_marks",
+      "quote": "Tinha cabelos castanho-avermelhados cortados na altura dos ombros, pele morena de sol e braços musculosos, com pequenas marcas de corda nos dedos.",
+      "value": "pequenas marcas de corda nos dedos"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "face",
+      "quote": "O rosto era expressivo, bonito, de nariz forte e olhos escuros que se moviam continuamente entre a água e as pessoas ao redor.",
+      "value": "rosto expressivo, nariz forte"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "eyes",
+      "quote": "O rosto era expressivo, bonito, de nariz forte e olhos escuros que se moviam continuamente entre a água e as pessoas ao redor.",
+      "value": "olhos escuros"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "attire",
+      "quote": "Vestia uma camisa de linho com mangas enroladas, calças resistentes e botas curtas manchadas de lama.",
+      "value": "camisa de linho, calças resistentes e botas curtas manchadas de lama"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "inventory",
+      "person": "Dami Suor",
+      "field": "inventory_resources",
+      "quote": "Uma pequena bolsa de mapas pendia de seu cinto.",
+      "value": "bolsa de mapas ao cinto observada; propriedade não explicitada"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "relationships",
+      "person": "Dami Suor",
+      "field": "relationships",
+      "quote": "— Enni ainda briga com quem dobra mapas?",
+      "value": "perguntou por Enni e seu hábito relativo a mapas; familiaridade, não intimidade comprovada"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "knowledge",
+      "person": "Dami Suor",
+      "field": "knowledge",
+      "quote": "— Está vendo aquela faixa mais escura? Parece profunda e calma. Mas a corrente muda quando o nível sobe. Quem não conhece tenta cortar caminho por ali.",
+      "value": "explicou a mudança de corrente com a elevação do nível do rio"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Enni Del",
+      "field": "mannerisms",
+      "quote": "Ela colocava cada volume no lugar com uma precisão quase ritual.",
+      "value": "organizava volumes com precisão na cena"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Enni Del",
+      "field": "competencies",
+      "quote": "Enni apresentou-lhe diferenças entre mapas administrativos e mapas de viajantes. Explicou por que algumas regiões eram representadas com precisão e outras permaneciam incompletas.",
+      "value": "explicou diferenças entre mapas e limites de precisão cartográfica"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "characters",
+      "person": "Iria Fen",
+      "field": "competencies",
+      "quote": "Ela não o tratou como criança, apesar das dificuldades iniciais. Reconheceu que Elion dominava conceitos complexos e precisava aprender os sinais usados para representá-los naquele idioma.",
+      "value": "adaptou o ensino à experiência conceitual de Elion"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "characters",
+      "person": "Merek",
+      "field": "voice",
+      "quote": "O transportador soltou uma risada rouca.",
+      "value": "risada rouca observada, sem inferir tom habitual da fala"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "characters",
+      "person": "Merek",
+      "field": "boundaries",
+      "quote": "— Até o próximo sino, talvez — respondeu Merek. — Depois disso, não atraso mercadoria por passageiro indeciso.",
+      "value": "proposta temporária; não atrasaria mercadoria por passageiro indeciso"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "characters",
+      "person": "Merek",
+      "field": "location_agenda",
+      "quote": "Explicou que pretendia seguir para Cevada Alta naquela manhã, levando ferramentas e outros produtos encomendados por moradores.",
+      "value": "declarou intenção de seguir a Cevada Alta naquela manhã com encomendas; partida não comprovada"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "characters",
+      "person": "Merek",
+      "field": "competencies",
+      "quote": "Elion encontrou um transportador chamado Merek, que conferia a amarração de alguns sacos.",
+      "value": "conferia amarração de carga"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "characters",
+      "person": "Navor",
+      "field": "boundaries",
+      "quote": "Não exigiu que Elion contratasse a volta antecipadamente.\n\nTambém não prometeu que a viagem terminaria antes do anoitecer.",
+      "value": "não exigiu volta antecipada nem prometeu chegada antes do anoitecer"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "boundaries",
+      "quote": "— Tenho entregas próximas hoje. Depois quero conferir umas anotações sobre os acessos fluviais. Se estiver interessado em aprender a interpretar o rio, podemos conversar. Mas não vou abandonar meu trabalho para fazer turismo.",
+      "value": "disponível para conversar sobre o rio sem abandonar entregas"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "location_agenda",
+      "quote": "— Tenho entregas próximas hoje. Depois quero conferir umas anotações sobre os acessos fluviais.",
+      "value": "entregas próximas e intenção de conferir anotações no Dia 5"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "characters",
+      "person": "Dami Suor",
+      "field": "competencies",
+      "quote": "Explicou como distinguir os marcos das rotas comerciais das marcas de propriedade rural e advertiu que as trilhas junto ao rio podiam terminar em terrenos inundados.",
+      "value": "orientou distinção entre marcos de rota e propriedade rural e risco de inundação"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "pending",
+      "person": null,
+      "field": null,
+      "quote": "Não sabia o que aquelas marcas significavam.",
+      "value": "significado das marcas da Ponte Antiga desconhecido para Elion no Dia 4"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "knowledge",
+      "person": null,
+      "field": null,
+      "quote": "Meu avô dizia que eram marcas de construtores. Um professor jurou que eram orações. Já teve gente dizendo que eram inscrições de magia.",
+      "value": "relatos divergentes de pescador sobre as marcas; nenhuma interpretação comprovada"
+    },
+    {
+      "chapter": "cap004",
+      "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+      "category": "points",
+      "person": null,
+      "field": null,
+      "quote": "*Um dia volto aqui sabendo ler mais do que três palavras.*",
+      "value": "intenção de Elion de revisitar o arco, sem data ou compromisso executado"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "events",
+      "person": null,
+      "field": null,
+      "quote": "Agradeceu a Navor, dispensou a proposta da caravana antes que Merek precisasse esperá-lo e passou pela hospedaria.",
+      "value": "agradeceu a Navor e dispensou a proposta de Merek; não contratou a caravana"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "events",
+      "person": null,
+      "field": null,
+      "quote": "Brena soube que ele talvez não voltasse naquela noite. A reserva permaneceria como estava.",
+      "value": "Brena informada de possível ausência; reserva mantida naquele momento"
+    },
+    {
+      "chapter": "cap005",
+      "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+      "category": "routes",
+      "person": null,
+      "field": null,
+      "quote": "Pouco antes de deixar a cidade, confirmou no posto de saída rural que poderia seguir pela via comum de Cevada Alta como viajante a pé, sem contratar transporte ou declarar carga comercial.",
+      "value": "confirmação local para via comum a pé; sem autorização universal"
     }
   ],
   "held": []
