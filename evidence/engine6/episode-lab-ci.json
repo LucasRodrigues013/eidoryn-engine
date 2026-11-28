@@ -1,0 +1,129 @@
+{
+  "schema": "eidoryn/engineering-evidence/1.0",
+  "commit": "22b7d4fc59f098140b1a7b313db3f7cd1da4d0f9",
+  "run": 46088374415,
+  "job": 140803219810,
+  "conclusion": "success",
+  "baseline_tests": 221,
+  "candidate_tests": 337,
+  "episode_lab": {
+    "campaign_changed": false,
+    "episodes": [
+      {
+        "canonical": false,
+        "characters": 3875,
+        "html_sha256": "913a05e632ad4985502cd64af336af2e1fecb2deb5af43ebfaf5b542df0354e8",
+        "id": "lab01",
+        "power_rejections": 5,
+        "retrieval_exact": {
+          "bm25": true,
+          "concept": true,
+          "lexical": true
+        },
+        "review_sha256": "d20f791149d9b7afb0495a69fb0635135e3f66243861e9b7a5e354ff3c4cd825",
+        "review_type": "SELF_REVIEW_ONLY",
+        "scenes": 2,
+        "sha256": "bf7cdb66d5a241d8590576fa33cdeb546b4818d8e52fe6baf5128bb07461b260",
+        "skill": "INFINITE TREASURY",
+        "type": "transicao",
+        "words": 660
+      },
+      {
+        "canonical": false,
+        "characters": 4395,
+        "html_sha256": "cc19f3c678c55b120a3931921d86894e51b597702f408117155298b5530cc687",
+        "id": "lab02",
+        "power_rejections": 5,
+        "retrieval_exact": {
+          "bm25": true,
+          "concept": true,
+          "lexical": true
+        },
+        "review_sha256": "42af1d05cd5439b4cb8f80535ab2199d6f7a3f08f9b090f1decb5687f8142c5f",
+        "review_type": "SELF_REVIEW_ONLY",
+        "scenes": 3,
+        "sha256": "cfc383a7890849d73bffda6c73dadca0d0f1ff519379ba153bf301427bf60f61",
+        "skill": "CREATION",
+        "type": "regular",
+        "words": 716
+      },
+      {
+        "canonical": false,
+        "characters": 4637,
+        "html_sha256": "fcee6aee60d2d5ae814640d37adf530656e88a176343f639f017669957c7f804",
+        "id": "lab03",
+        "power_rejections": 5,
+        "retrieval_exact": {
+          "bm25": true,
+          "concept": true,
+          "lexical": true
+        },
+        "review_sha256": "5d748af571d8ec5ea000715a514293c33c03cf57a5f506dc09440fbf36b71c23",
+        "review_type": "SELF_REVIEW_ONLY",
+        "scenes": 3,
+        "sha256": "35a8ef8fd448ef8ae943f7f818405ff9eb9a2169a6cd8261168a08a4a3cd41a7",
+        "skill": "DRAGON LORD",
+        "type": "imersivo",
+        "words": 790
+      },
+      {
+        "canonical": false,
+        "characters": 4533,
+        "html_sha256": "c6d0ea8544fd80555dcbdeb150e8c1b67d97986d460c5d2e8771a642eb1b0a10",
+        "id": "lab04",
+        "power_rejections": 5,
+        "retrieval_exact": {
+          "bm25": true,
+          "concept": true,
+          "lexical": true
+        },
+        "review_sha256": "50a868834f2faee7e0ebcb1c9e1131a0b1b99be2a602909321ec789ddda73e62",
+        "review_type": "SELF_REVIEW_ONLY",
+        "scenes": 3,
+        "sha256": "9dea67bc8c40bb079a78e55020ef1c8212296ac9d2c5499bf5ef31a4447e3a9b",
+        "skill": "TIME STOP",
+        "type": "epico",
+        "words": 775
+      },
+      {
+        "canonical": false,
+        "characters": 5506,
+        "html_sha256": "486887d038440d3193a3336b885b789f5b045c16da2b3dcc92671ef584e0a520",
+        "id": "lab05",
+        "power_rejections": 5,
+        "retrieval_exact": {
+          "bm25": true,
+          "concept": true,
+          "lexical": true
+        },
+        "review_sha256": "5bb57999db0372528dc3145d3ad31ecc67cd246512a2c89ce4197ca5395b256b",
+        "review_type": "SELF_REVIEW_ONLY",
+        "scenes": 3,
+        "sha256": "ec0788fa0d5c981ecce803ba8f3005f43233c48921148f4b3c5c47eb5d6c1733",
+        "skill": "METEOR",
+        "type": "especial",
+        "words": 917
+      }
+    ],
+    "full_length_certified": false,
+    "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+    "independent_review": false,
+    "production_activated": false,
+    "qualification": "HOLD",
+    "status": "LAB_STRUCTURAL_PASS"
+  },
+  "recovery": {
+    "advisory_sha256": "74060079c364452db2548256d2bf4be9903b0cd1fcd3a0fb72939c21898d3667",
+    "campaign_changed": false,
+    "evidence_count": 46,
+    "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+    "narrative_submission_executed": false,
+    "preparation_idempotent": true,
+    "rollback_legacy": true,
+    "shadow_recovered": true,
+    "stale_request_rejected": true,
+    "status": "RECOVERY_DRILL_PASS",
+    "tampered_prose_rejected": true
+  },
+  "certified": false
+}

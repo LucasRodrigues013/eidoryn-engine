@@ -9,7 +9,7 @@ from .engine6_ai import rank, context_pack
 from . import github_store as g, runtime, engine6_context as memory
 from . import engine6_people as people, engine6_world as world
 from . import engine6_narrative as narrative, engine6_design as design
-from . import engine6_adaptive as adaptive
+from . import engine6_adaptive as adaptive, engine6_codex as codex
 
 CONFIG="config/ENGINE_6_CANDIDATE.json"
 BASE="48cd6ccefa86c38d4f74c11c2a30f1e8e9c8ddbf"
@@ -58,7 +58,8 @@ def resume(root):
         out["narrative"]=narrative.from_campaign(root)
         out["design"]=design.summary(root)
         out["adaptation"]=adaptive.readiness()
-        for key in ("memory","people","world","narrative"):
+        out["codex"]=codex.summary(root)
+        for key in ("memory","people","world","narrative","codex"):
             require(out[key]["head_sha256"]==before["head_sha256"],"Mixed HEAD")
     _same_head(root,before)
     return out
