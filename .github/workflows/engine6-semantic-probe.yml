@@ -2,7 +2,7 @@ name: Engine 6 | semantic-only historical probe
 on:
   push:
     branches: ['audit/engine6-semantic-20261127']
-    paths: ['src/eidoryn/engine6_passages.py','scripts/test_engine6_passages.py','scripts/engine6_passage_probe.py','.github/workflows/engine6-semantic-probe.yml']
+    paths: ['src/eidoryn/engine6_indexed.py','scripts/test_engine6_indexed.py','scripts/engine6_indexed_probe.py','.github/workflows/engine6-semantic-probe.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,15 +17,14 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - name: Verify sealed files and existing tests
-        run: |
-          git diff --exit-code 8bf4350323ff5e95718a2253451834368b9ac729 HEAD -- campaign checkpoints snapshots eidoryn-engine AGENTS.md config tests_v5 src ':!src/eidoryn/engine6_semantic_guard.py' ':!src/eidoryn/engine6_passages.py'
-          git diff --exit-code 231474d1f0e6bcf8e68407c9bf02f8f777c71d34 HEAD -- src/eidoryn/engine6_semantic_guard.py scripts/test_engine6_semantic_guard.py evidence/engine6
+      - name: Verify all previous files unchanged
+        run: git diff --exit-code 758d81bd8203a4f151d2b7c71257414bed965ad6 HEAD -- . ':!.github/workflows/engine6-semantic-probe.yml' ':!src/eidoryn/engine6_indexed.py' ':!scripts/test_engine6_indexed.py' ':!scripts/engine6_indexed_probe.py'
       - name: Targeted regression tests
         run: |
           python scripts/test_engine6_semantic_guard.py -v
           python scripts/test_engine6_passages.py -v
-      - name: Development-only paired passage probe
-        run: python scripts/engine6_passage_probe.py
+          python scripts/test_engine6_indexed.py -v
+      - name: Paired indexed and linguistic development probe
+        run: python scripts/engine6_indexed_probe.py
       - name: Verify read-only
         run: git diff --exit-code
