@@ -42,12 +42,15 @@ def _verified(record):
     require(isinstance(record,dict) and "sha256" in record,"Invalid feedback record")
     body={k:v for k,v in record.items() if k!="sha256"}
     require(record["sha256"]==digest(body) and body["schema"]==SCHEMA,"Feedback integrity mismatch")
-    require(body["feedback"]["policy_changed"] is False,"Policy mutation forbidden")
+    f=body["feedback"]
+    require(isinstance(f,dict) and "record_sha256" in f and f["record_sha256"]==digest({k:v for k,v in f.items() if k!="record_sha256"}),"Nested feedback digest mismatch")
+    require(f["policy_changed"] is False and f["status"]=="PROPOSAL_ONLY","Policy mutation forbidden")
+    require(f["kind"] in ("praise","criticism","correction","suggestion") and (f["kind"]=="praise")==(body["severity"]=="positive"),"Invalid feedback classification")
     return body
 
 def learning_summary(records):
     """Deduplicate by literal origin, then count DISTINCT cases per issue, not repetitions."""
-    origins={};incidents={};praise=[]
+    origins={};incidents={};praise=[];suggestions=[]
     for r in records:
         b=_verified(r);f=b["feedback"]
         key=(b["source"]["path"],b["source"]["sha256"],tuple(b["span"]))
@@ -56,13 +59,14 @@ def learning_summary(records):
             continue
         origins[key]=r["sha256"]
         if f["kind"]=="praise":praise.append(r["sha256"]);continue
+        if f["kind"]=="suggestion":suggestions.append(r["sha256"]);continue
         i=(f["scope"],b["category"],b["issue"]);entry=incidents.setdefault(i,{"cases":set(),"records":[],"severity":set()})
         entry["cases"].add(b["case_id"]);entry["records"].append(r["sha256"]);entry["severity"].add(b["severity"])
     rows=[{"scope":k[0],"category":k[1],"issue":k[2],"distinct_cases":len(v["cases"]),
            "recurring":len(v["cases"])>=2,"records":sorted(v["records"]),"severity":sorted(v["severity"])}
           for k,v in incidents.items()]
     rows.sort(key=lambda x:("critical" not in x["severity"],-x["distinct_cases"],x["scope"],x["issue"]))
-    return {"unique_feedback":len(origins),"duplicates":len(records)-len(origins),"praise":sorted(praise),
+    return {"unique_feedback":len(origins),"duplicates":len(records)-len(origins),"praise":sorted(praise),"suggestions":sorted(suggestions),
             "issues":rows,"policy_changed":False,"canon_changed":False}
 
 def experiment_plan(id,baseline_sha256,candidate_sha256,workload_sha256,feedback_refs,hypothesis,metric,min_gain):

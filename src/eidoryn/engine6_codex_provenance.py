@@ -1,16 +1,23 @@
 """Audit every projected claim against pinned source bytes; semantic labels are advisory."""
-import json
+import json,re
 from collections import Counter
 from .core import require,digest
 from .engine6_codex import from_campaign,FIELDS
 from . import github_store as g
 
 def pointer_value(doc,pointer):
+    require(isinstance(pointer,str),"Invalid JSON pointer")
     if pointer=="":return doc
     require(pointer.startswith("/"),"Invalid JSON pointer")
     for part in pointer[1:].split("/"):
+        require(re.search(r"~(?![01])",part) is None,"Invalid JSON pointer escape")
         key=part.replace("~1","/").replace("~0","~")
-        doc=doc[int(key)] if isinstance(doc,list) else doc[key]
+        if isinstance(doc,list):
+            require(re.fullmatch(r"0|[1-9][0-9]*",key) is not None and len(key)<=len(str(len(doc))),"Invalid array index")
+            i=int(key);require(i<len(doc),"Array index out of range");doc=doc[i]
+        else:
+            require(isinstance(doc,dict) and key in doc,"Missing JSON pointer member")
+            doc=doc[key]
     return doc
 
 def verify_claim(root,c,cache):
@@ -21,13 +28,13 @@ def verify_claim(root,c,cache):
     raw,doc=cache[key]
     require(digest(c["value"])==c["value_sha256"],"Claim value digest mismatch")
     if "span" in c:
-        a,b=c["span"];require(0<=a<b<=len(raw) and raw[a:b]==c["quote"] and c["pointer"]==f"/literal/{a}:{b}","Literary span mismatch")
+        a,b=c["span"];require(type(a) is int and type(b) is int and 0<=a<b<=len(raw) and raw[a:b]==c["quote"] and c["pointer"]==f"/literal/{a}:{b}","Literary span mismatch")
         return "LITERAL_OPERATOR_INTERPRETATION"
     value=pointer_value(doc,c["pointer"])
     if "span_in_value" in c:
-        a,b=c["span_in_value"];require(isinstance(value,str) and 0<=a<b<=len(value) and value[a:b]==c["value"],"Historical fragment mismatch")
+        a,b=c["span_in_value"];require(type(a) is int and type(b) is int and isinstance(value,str) and 0<=a<b<=len(value) and value[a:b]==c["value"],"Historical fragment mismatch")
         return "HISTORICAL_ROUTE_PENDING"
-    require(value==c["value"],"Structured claim mismatch")
+    require(digest(value)==c["value_sha256"],"Structured claim mismatch")
     if c["pointer"].endswith("/private_motives"):return "DIRECTOR_MOTIVE_NOT_KNOWER_FACT" if value else "EMPTY_PRIVATE_MOTIVES_SOURCE_NOT_ABSENCE"
     if c["pointer"].endswith("/secrets"):return "DIRECTOR_SECRET_NOT_KNOWER_FACT"
     if c["classification"]=="HISTORICAL_ROUTE_PENDING" and c["pointer"].endswith("/description"):return "COMPOSITE_HISTORICAL_DESCRIPTION_NOT_FIELD_VERIFIED"
