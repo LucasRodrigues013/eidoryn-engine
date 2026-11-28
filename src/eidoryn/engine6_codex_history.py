@@ -22,6 +22,7 @@ def enrich(root,h,idx,c):
     seen=set()
     for row in data["annotations"]:
         exact_keys(row,("chapter","source_sha256","category","person","field","quote","value"))
+        if g.chapter_num(row["chapter"])>g.chapter_num(h["resume_cursor"]["chapter"]):continue
         ref,raw=docs[row["chapter"]];q=row["quote"];start=raw.find(q)
         require(row["source_sha256"]==ref["sha256"] and start>=0 and raw.count(q)==1,"Unverified or ambiguous literary quote")
         key=digest(row);require(key not in seen,"Duplicate extraction");seen.add(key)
