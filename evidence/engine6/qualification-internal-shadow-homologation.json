@@ -1,0 +1,238 @@
+{
+  "schema": "eidoryn/internal-shadow-homologation/1.0",
+  "status": "INTERNAL_TECHNICAL_HOMOLOGATION_PASS_SHADOW_ONLY",
+  "official_class7_qualification": "HOLD",
+  "certified": false,
+  "source_decision": "evidence/engine6/qualification-internal-release-decision.json",
+  "author_waived_offline_reviewer": true,
+  "independent_review": false,
+  "regression": {
+    "tested_commit": "ec8fd8176d2dba653f548a40268725b66b2bd8c3",
+    "run": 46149221577,
+    "job": 140991879278,
+    "conclusion": "success",
+    "counts": [
+      369,
+      4,
+      7,
+      13,
+      8,
+      7,
+      7,
+      9,
+      7,
+      7,
+      7,
+      6,
+      13,
+      8,
+      12
+    ],
+    "total": 484,
+    "steps": [
+      {
+        "name": "Set up job",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Protected files and frozen candidate",
+        "conclusion": "success"
+      },
+      {
+        "name": "Existing original regression suite",
+        "conclusion": "success"
+      },
+      {
+        "name": "Pinned dependencies for existing semantic suite",
+        "conclusion": "success"
+      },
+      {
+        "name": "Existing semantic regressions (no benchmark)",
+        "conclusion": "success"
+      },
+      {
+        "name": "Existing qualification and private CLI regressions",
+        "conclusion": "success"
+      },
+      {
+        "name": "Read-only official gate and authority",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "conclusion": "success"
+      }
+    ],
+    "authority": {
+      "canon_advanced": false,
+      "chapter": "cap033",
+      "checkpoint_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
+      "cursor_sha256": "09b419abeba01e9507690b85f837980d048bcd37169ed37da7e61c6f51621733",
+      "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+      "menu_sha256": "ae2987a3bdf531f7501164b86b405791c5d71216e4e8ed4c205d82fa99022970",
+      "motor_sha256": "6c9a7e0a87d7a12a427f074b6255d910653e949b4461a67225e18cff59105d13",
+      "prose_sha256": "54b258f3f33a0db9d27a942037614b3c1a14910ccf3a64bda504141640bcbb0f",
+      "resume_sha256": "ca30bd715fd1b03c5e63adf30f27102944f50b87d3cfdfe9a44906089077ee2e",
+      "revision": 1,
+      "source_manifest_sha256": "38086d124884732013990d452c0a8146a6d59ef8a61ba2300883d620449d32fa"
+    },
+    "official_gate": {
+      "certified": false,
+      "critical_regressions": null,
+      "independent_review": false,
+      "metrics": {
+        "author_agreement": {
+          "status": "MISSING",
+          "target": 0.9
+        },
+        "blind_preference": {
+          "status": "MISSING",
+          "target": 0.65
+        },
+        "critical_integrity": {
+          "status": "MISSING",
+          "target": 1
+        },
+        "evidence_accuracy": {
+          "status": "MISSING",
+          "target": 0.98
+        },
+        "fact_accuracy": {
+          "status": "MISSING",
+          "target": 0.99
+        },
+        "identity_accuracy": {
+          "status": "MISSING",
+          "target": 0.99
+        },
+        "latency_reduction": {
+          "status": "MISSING",
+          "target": 0.25
+        },
+        "recurrence_reduction": {
+          "status": "MISSING",
+          "target": 0.8
+        },
+        "retrieval_recall": {
+          "status": "MISSING",
+          "target": 0.95
+        },
+        "time_accuracy": {
+          "status": "MISSING",
+          "target": 0.99
+        }
+      },
+      "status": "HOLD",
+      "unauthorized_promotions": null
+    }
+  },
+  "integration": {
+    "tested_commit": "97482e09d4a2cf98d15782e74fcc72f8b64eee11",
+    "run": 46149422960,
+    "job": 140992581823,
+    "conclusion": "success",
+    "steps": [
+      {
+        "name": "Set up job",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Protected diff",
+        "conclusion": "success"
+      },
+      {
+        "name": "Historical authorized preparation shadow and rollback",
+        "conclusion": "success"
+      },
+      {
+        "name": "Primary read-only verification",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "conclusion": "success"
+      }
+    ],
+    "result": {
+      "baseline": {
+        "characters": 11916,
+        "records": 31,
+        "single_ns": 1338921128
+      },
+      "certified": false,
+      "chapter": "cap033",
+      "choice_executed": false,
+      "common_contract_equal": true,
+      "deterministic": true,
+      "disposable_files_unchanged": true,
+      "exact_mix": {
+        "characters": 10187,
+        "records": 10,
+        "single_ns": 2428895553
+      },
+      "historical_head": "144dbc5cf034fa6f9dcb2c06d4c28a2c663b7e48c034ae23d7bc349730f8c8f6",
+      "historical_request_used": true,
+      "latency_gate": false,
+      "original_commit": "48cd6ccefa86c38d4f74c11c2a30f1e8e9c8ddbf",
+      "payload_keys_equal": true,
+      "predecessor_commit": "41dcf28fdb6fe6668925293b03279b68522fd782",
+      "preparation_sha256": "14ee77b6dbf6510881f2422ebb61c0e7573011a395853644ccf99580d31e5c0c",
+      "production_activated": false,
+      "request_sha256": "1d7d31560da90605229a758e0b2afdb1df729651538bda442b836f50b23a98f2",
+      "reserved_labels_accessed": false,
+      "rollback_exact_baseline": true,
+      "status": "INTERNAL_SHADOW_BRIDGE_PASS"
+    },
+    "comparison": {
+      "context_character_reduction": 0.1450990265189661,
+      "single_duration_increase": 0.8140691801825088,
+      "official_latency_measured": false
+    }
+  },
+  "preserved": {
+    "frozen_candidate": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+    "author_approvals": 20,
+    "development_queries": "33/33",
+    "anchors": "36/36",
+    "historical_replays": 9,
+    "historical_replays_rerun": false,
+    "protected_powers": 5,
+    "canon_changed": false,
+    "policy_changed": false,
+    "narrative_generated": false,
+    "production_activated": false,
+    "embedding": "MISSING_NOT_EXECUTED"
+  },
+  "decision": {
+    "internal_homologation": "Approved for readiness of explicit read-only shadow bridge, not productive runtime replacement; authorization for actual future use still pending.",
+    "activation": "AWAITING_EXPLICIT_AUTHOR_AUTHORIZATION_FOR_SHADOW_TRIAL",
+    "actual_active_engine": "5.0.0rc3+recovery-v1+github-store.4+editorial.1.7.0",
+    "official_gate_unchanged": true,
+    "offline_review_not_required_for_internal_trial": true,
+    "scope": "No new story, no choice executed, no canon promotion, no change active motor, no modification frozen retrieval."
+  },
+  "limitations": [
+    "One original CAP033 preparation in disposable predecessor, not replay of submission, not prospective CAP034. No reserved evaluation questions or labels accessed; historical prose used only by read-only operational pipeline.",
+    "Same payload keys and common authority/preparation/Codex/review fields, different retrieved contents and limits (31 versus 10 records), omitted list not exhaustive in Exact Mix. Not semantic parity or claim accuracy certification.",
+    "Single durations include complete advisory calls in sequence; no repeated paired measurement, no official performance gain. Exact Mix slower in this observation.",
+    "Rollback is selection of previous Concept advisory path, verified exact payload parity; not productive deployment or restoration of a modified narrative ledger.",
+    "Actual future authorized request and persisted preparation needed to use bridge in next turn. No official metrics fabricated; ten gates remain missing, independent review waived for internal path only."
+  ],
+  "next": "Author expressly approves shadow trial on next real request/preparation, retaining current runtime. Run both modes read-only, verify HEAD/authority, no automatic choice or activation. If regression, use original runtime. Production promotion requires separate explicit scope and migration proposal; do not call shadow trial certified Classe 7."
+}
