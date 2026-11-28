@@ -2,7 +2,7 @@
   "schema": "eidoryn/github-head/1.0",
   "authority": "github:LucasRodrigues013/eidoryn-engine@main",
   "world_version": "4.2.0-preproduction",
-  "engine_version": "5.0.0rc3+recovery-v1+github-store.4+editorial.1.7.0",
+  "engine_version": "6.0.0+editorial.1.7.0",
   "editorial_version": "1.7.0",
   "revision": 1,
   "checkpoint_sha256": "c9b79dedd2bacfd35a50da4e686f275e0f1c19782a368b1f5a5fada2311d8947",
@@ -246,11 +246,11 @@
     },
     "runtime_workflow": {
       "path": ".github/workflows/eidoryn-autosave.yml",
-      "sha256": "f19b6119963abde4b5afbdd493c95901c26baffc8ebc4712f64fff3a5e808f47"
+      "sha256": "67e23dfa5c3a6c56d8a9a9d96a865405fe725dd7d56bf43daf714521e0d7c7ba"
     },
     "runtime_instructions": {
       "path": "AGENTS.md",
-      "sha256": "dfbd12eb4d1ba374553b0d55bf19ee6238c83a978792342f67568d9f5d6cc3a6"
+      "sha256": "e23cc5fbf63640ff7a469d29ab033a56e6c7433a9a8425ac57d8e34e48389e9f"
     },
     "runtime_schema": {
       "path": "schemas/runtime-round.example.json",
@@ -275,6 +275,170 @@
     "legendary_schema": {
       "path": "schemas/legendary-round.example.json",
       "sha256": "f427778af72c12236b9e9196bec08e28a793e27177de1c9ca87d0b38a2524a1e"
+    },
+    "engine6:config/ENGINE_6_CANDIDATE.json": {
+      "path": "config/ENGINE_6_CANDIDATE.json",
+      "sha256": "bdcc78d3312dd0f69969c3ce461d59a1052533c733b43d31d1073a2fbf41df29"
+    },
+    "engine6:config/ENGINE_6_CODEX.json": {
+      "path": "config/ENGINE_6_CODEX.json",
+      "sha256": "9f3063ab85e98ceebf8c52a3aecf076517996e7ed9060fc3c6899bac4d00a551"
+    },
+    "engine6:config/PUBLICATION_POLICY.json": {
+      "path": "config/PUBLICATION_POLICY.json",
+      "sha256": "012f6b136156733e49726d35ee225c97ad979a70e8bf85f291b150b84f313f8c"
+    },
+    "engine6:config/author_policies.json": {
+      "path": "config/author_policies.json",
+      "sha256": "a474c689bb8b41ecfdf8f2b10ee28e9a70733d3cde2fef995684386ce2fbc360"
+    },
+    "engine6:data/engine6/codex-identity-reconciliation.json": {
+      "path": "data/engine6/codex-identity-reconciliation.json",
+      "sha256": "f881ea7d56cd74870158badbc466d366d1cae307ba462915177ee018b2377b55"
+    },
+    "engine6:data/engine6/codex-literary-extraction.json": {
+      "path": "data/engine6/codex-literary-extraction.json",
+      "sha256": "a93c5c041fdbce0697cfc2fadd401511ac8f9bf9b63f53a1c5389bd7f2b38656"
+    },
+    "engine6:docs/operations/ENGINE_6_ACTIVE.md": {
+      "path": "docs/operations/ENGINE_6_ACTIVE.md",
+      "sha256": "d26a589d258a1d200abfaad9f78f1840df4016f291c8b962eea9dfb0caaba231"
+    },
+    "engine6:docs/operations/PROMPT_RETOMADA_ENGINE_6.md": {
+      "path": "docs/operations/PROMPT_RETOMADA_ENGINE_6.md",
+      "sha256": "e55a253ce4b85f9f7ccc07712bb9226e8285dbe97b8010a242b0ae280781f4b3"
+    },
+    "engine6:scripts/engine6_journey.py": {
+      "path": "scripts/engine6_journey.py",
+      "sha256": "743dbd04cd9826feb9840658a6dc43d1b9966e7909f530069f169c3e79592e94"
+    },
+    "engine6:scripts/engine7_shadow_bridge.py": {
+      "path": "scripts/engine7_shadow_bridge.py",
+      "sha256": "101ab5de68f76305d52dfdf1bd0ac075bfdc17b3c44f50ea5860f1a2ba8b4e78"
+    },
+    "engine6:src/eidoryn/engine6.py": {
+      "path": "src/eidoryn/engine6.py",
+      "sha256": "2a5a93dc698185f434e07495279e88c421ffd06c339d983447db8b777e988c39"
+    },
+    "engine6:src/eidoryn/engine6_adaptive.py": {
+      "path": "src/eidoryn/engine6_adaptive.py",
+      "sha256": "4f7b3427371a588fd3bb8be8492b51f6b58449bf7e8485a295a32b91cdf5b6cc"
+    },
+    "engine6:src/eidoryn/engine6_adaptive_benchmark.py": {
+      "path": "src/eidoryn/engine6_adaptive_benchmark.py",
+      "sha256": "f98acd5bdf59cb6dc0d67502ae2d03c27a0df1c0db5fb0b988fffd91c67b1f2e"
+    },
+    "engine6:src/eidoryn/engine6_advanced.py": {
+      "path": "src/eidoryn/engine6_advanced.py",
+      "sha256": "9c8b865f91dc6a641fcefda1f68607edad32dfd65ada86f33414391627679597"
+    },
+    "engine6:src/eidoryn/engine6_ai.py": {
+      "path": "src/eidoryn/engine6_ai.py",
+      "sha256": "9f7785c287a90bff8de915274f7842e4cb0a0f4c969d0a1f6d0902e26c3a6ca3"
+    },
+    "engine6:src/eidoryn/engine6_ai_benchmark.py": {
+      "path": "src/eidoryn/engine6_ai_benchmark.py",
+      "sha256": "bc6a007b323c5b1405543008f0847e8b3b1f7dac96c3649f33a07ea503fcdd24"
+    },
+    "engine6:src/eidoryn/engine6_codex.py": {
+      "path": "src/eidoryn/engine6_codex.py",
+      "sha256": "e2d04d8b2ae6f1de3f20c49ee92155efcbdef8dfdd910dac88dc7a502bd15408"
+    },
+    "engine6:src/eidoryn/engine6_codex_batch_replay.py": {
+      "path": "src/eidoryn/engine6_codex_batch_replay.py",
+      "sha256": "0486d6e7e34e8300adc09ad6fb3f9b23b6e423d587fbdedfe0683c633306aedf"
+    },
+    "engine6:src/eidoryn/engine6_codex_history.py": {
+      "path": "src/eidoryn/engine6_codex_history.py",
+      "sha256": "bef6185c0809a0759d97ed9bc639d2e15c14a27710cf50171eca495704f7ce82"
+    },
+    "engine6:src/eidoryn/engine6_codex_live.py": {
+      "path": "src/eidoryn/engine6_codex_live.py",
+      "sha256": "59c87c8c4e68a872257e2838d3d76943cb942f21e50af4b4e6daa3d3f13d1b55"
+    },
+    "engine6:src/eidoryn/engine6_codex_provenance.py": {
+      "path": "src/eidoryn/engine6_codex_provenance.py",
+      "sha256": "780815a89c6128aa72cc3347501b70da846603aed7b164b8f1a126499fe48332"
+    },
+    "engine6:src/eidoryn/engine6_codex_replay.py": {
+      "path": "src/eidoryn/engine6_codex_replay.py",
+      "sha256": "bba87d0b22c1a5f23a83a83554238a5b415379d1310c5e53db760e047f492953"
+    },
+    "engine6:src/eidoryn/engine6_codex_submission_replay.py": {
+      "path": "src/eidoryn/engine6_codex_submission_replay.py",
+      "sha256": "605b502753eff0e6a21ae80eb2a31fc1632ca4b0049e2e92ab417ba27d0e3872"
+    },
+    "engine6:src/eidoryn/engine6_compact.py": {
+      "path": "src/eidoryn/engine6_compact.py",
+      "sha256": "4f3445a3446ececad8e06f6ca6040dfe91f8b67d4cb4c1c46e51b8739d92d1b4"
+    },
+    "engine6:src/eidoryn/engine6_context.py": {
+      "path": "src/eidoryn/engine6_context.py",
+      "sha256": "87d86be266be8073dd4fc6879653c280396a0ac92a3045e0d68c76a5e4fa935c"
+    },
+    "engine6:src/eidoryn/engine6_convergence.py": {
+      "path": "src/eidoryn/engine6_convergence.py",
+      "sha256": "95fd691dfe796dbcbfed5ac6bf96cc899f93d29f4268162fdf9a05d6edd32920"
+    },
+    "engine6:src/eidoryn/engine6_design.py": {
+      "path": "src/eidoryn/engine6_design.py",
+      "sha256": "4beab34f0a80afb03aee849ecccf4fdfbba66234caa09d2a3dcccb51b2497697"
+    },
+    "engine6:src/eidoryn/engine6_episode_lab.py": {
+      "path": "src/eidoryn/engine6_episode_lab.py",
+      "sha256": "ad0a572b9ab38b12323cc3b4386a2a558affda2769885678b5a0b5376b1a745a"
+    },
+    "engine6:src/eidoryn/engine6_epistemic.py": {
+      "path": "src/eidoryn/engine6_epistemic.py",
+      "sha256": "30f76c54b84e9339fda92a1f65e671e215b7836a30f0e00ecb2cfc0a5dd9fd37"
+    },
+    "engine6:src/eidoryn/engine6_fusion.py": {
+      "path": "src/eidoryn/engine6_fusion.py",
+      "sha256": "144ade8f94b36d086d4a7952e3d39017cf972a162245289484b5b78ba294cc80"
+    },
+    "engine6:src/eidoryn/engine6_indexed.py": {
+      "path": "src/eidoryn/engine6_indexed.py",
+      "sha256": "5968f689cf53e7411e48f4477fd0066cd98a67fe8ce6fea6a8608052f6a6b49c"
+    },
+    "engine6:src/eidoryn/engine6_narrative.py": {
+      "path": "src/eidoryn/engine6_narrative.py",
+      "sha256": "9d24f74ea5b2491ac4dc9dcec475f3b18c6c4457f5fb588bb547680a158e6fd7"
+    },
+    "engine6:src/eidoryn/engine6_operational.py": {
+      "path": "src/eidoryn/engine6_operational.py",
+      "sha256": "74915474677a7d3e5b62b210ba5fc0503856fe336be112e58cd3b0f9eed5fe1a"
+    },
+    "engine6:src/eidoryn/engine6_passages.py": {
+      "path": "src/eidoryn/engine6_passages.py",
+      "sha256": "0a6d66372caf7eb8ab8b9d3d1bc3a7d55b34cf5fc81e1b6a1a6d1a7b1dc7e187"
+    },
+    "engine6:src/eidoryn/engine6_people.py": {
+      "path": "src/eidoryn/engine6_people.py",
+      "sha256": "ca7fa16b66c3f0b42680310cd0c05f64c4a7d36b7a6cc63dad185e1e075970ad"
+    },
+    "engine6:src/eidoryn/engine6_review_view.py": {
+      "path": "src/eidoryn/engine6_review_view.py",
+      "sha256": "15a58b955bdd0555df618373aa69879f6d65ecf926b9bf589bb3714962fc2115"
+    },
+    "engine6:src/eidoryn/engine6_runtime.py": {
+      "path": "src/eidoryn/engine6_runtime.py",
+      "sha256": "c4616837a7998432c217daf55710883d619646ff625b739c5ed4ac623a4ee7ef"
+    },
+    "engine6:src/eidoryn/engine6_selection.py": {
+      "path": "src/eidoryn/engine6_selection.py",
+      "sha256": "67569efadd9436b9c29ff23fc18e5f0a15701c1650ecebc457dcf64e33e20b81"
+    },
+    "engine6:src/eidoryn/engine6_semantic_guard.py": {
+      "path": "src/eidoryn/engine6_semantic_guard.py",
+      "sha256": "f9640eb89fa8f6331cd3089ccb495bf0b1f787934f87ba1f3318e147135399a6"
+    },
+    "engine6:src/eidoryn/engine6_structural.py": {
+      "path": "src/eidoryn/engine6_structural.py",
+      "sha256": "a5af52ce21a99454014ae7e267b0e9e54312a99b5b87db9661816cc9d1d8f782"
+    },
+    "engine6:src/eidoryn/engine6_world.py": {
+      "path": "src/eidoryn/engine6_world.py",
+      "sha256": "216398be2ac4b96cf06108aaeefa529a312a1827214c3881be33f9e6ea8e85b1"
     }
   },
   "resume_cursor": {
@@ -316,7 +480,7 @@
   },
   "wiki_policy": "frozen unless explicit request",
   "autosave": "submission-triggered; no spontaneous chat access",
-  "previous_head_sha256": "144dbc5cf034fa6f9dcb2c06d4c28a2c663b7e48c034ae23d7bc349730f8c8f6",
+  "previous_head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
   "editorial_activation": {
     "chapter_after": "cap024",
     "first_complete_day": 9,
@@ -348,5 +512,11 @@
     "previous_head_sha256": "084d6f7876efc896042476e0014bc05cba2086d4037c51d2468986b7b622892c",
     "canon_advanced": false
   },
-  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053"
+  "engine6_activation": {
+    "entrypoint": "eidoryn.engine6_runtime",
+    "chapter_after": "cap033",
+    "canon_advanced": false,
+    "class7_qualification": "HOLD"
+  },
+  "head_sha256": "ddf7682e25b69ca823ad88cd949cccbaf1a5a903644b3d720b5dbcb1612f7462"
 }
