@@ -1,0 +1,353 @@
+{
+  "schema": "eidoryn/compact-hard-case-audit/1.0",
+  "tested_commit": "722164ba87edad159e5618c97cb58b41819b738e",
+  "run": 46096401306,
+  "classification": "operator_review_not_independent",
+  "mode": "combined",
+  "budget": 3000,
+  "scope": "director CAP001–011",
+  "criteria": "essential answers question; complementary supports same event without required answer; irrelevant not useful to the specific question, including modal, menu and other-event distractors; redundancy separately recorded when literal overlapping content repeats. No judgment of unseen results.",
+  "cases": [
+    {
+      "id": "hist001",
+      "query": "Qual poder Elion decidiu manter oculto ao chegar?",
+      "records": [
+        {
+          "id": "w_885cc7d50c4f09a90f4ff4adbb5771c1c968227b",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 36972,
+          "end": 37151,
+          "rank": 1,
+          "label": "irrelevant",
+          "reason": "Later decision about possible places, not secrecy.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_ea7e877443c96c73181013afc29a19625d39111b",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 9742,
+          "end": 10219,
+          "rank": 2,
+          "label": "complementary",
+          "reason": "Actual motive for hiding extraordinary power; stops immediately before decision.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_f34d5966a341d79ea89ef5af88c11b83055f9976",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 19587,
+          "end": 19936,
+          "rank": 3,
+          "label": "irrelevant",
+          "reason": "Guards and public order, unrelated decision.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_50fcb1c1fbc05d6e3fb1381665243eb45e26915a",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 9475,
+          "end": 9918,
+          "rank": 4,
+          "label": "complementary",
+          "reason": "Actual risk of discovery of creation ability; repeats two lines from record 2, does not name decision.",
+          "partial_redundancy": true,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_c655022f28361f074d704d203cf611af261dfe9a",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 27057,
+          "end": 27701,
+          "rank": 5,
+          "label": "irrelevant",
+          "reason": "Later reflection on ability, no decision to keep it secret at arrival.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_979db5185388b157a95028048a2545b294ec6842",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 14375,
+          "end": 14840,
+          "rank": 6,
+          "label": "irrelevant",
+          "reason": "Conversation about military background.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_9b7c863b713247c75c0244b54d4d65953d1dc7bb",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 23727,
+          "end": 24089,
+          "rank": 7,
+          "label": "irrelevant",
+          "reason": "Music as profession and independence from power; not the secrecy decision.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        }
+      ]
+    },
+    {
+      "id": "hist007",
+      "query": "Quais equipamentos de acampamento CREATION produziu em Cevada Alta?",
+      "records": [
+        {
+          "id": "w_791791f4bc626264e8b3bffd3fddbcbbb2be49c2",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 5611,
+          "end": 6329,
+          "rank": 1,
+          "label": "irrelevant",
+          "reason": "Potential CREATION use, not completed equipment production; modal conditional distractor.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_a7e1fff86fd705829af1b2f59f06bc2f9dbe5dc9",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 6630,
+          "end": 7193,
+          "rank": 2,
+          "label": "irrelevant",
+          "reason": "Unexecuted choice menu; cannot establish actual event.",
+          "partial_redundancy": false,
+          "content_class_issue": "unexecuted_menu"
+        },
+        {
+          "id": "w_4f27de2d30eb86f2f496477ae5c5ec411813a565",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 2103,
+          "end": 2519,
+          "rank": 3,
+          "label": "irrelevant",
+          "reason": "Transporter's cargo and road conditions.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_90f4f7b01b35c9841c3222e8019245bc1e2661f1",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 21239,
+          "end": 21713,
+          "rank": 4,
+          "label": "irrelevant",
+          "reason": "Other character's knowledge of local villages.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_d5e27f8197bbf762ee574ed3921af5f813c161e7",
+          "source": "campaign/drafts/CAP007_RASCUNHO.md",
+          "sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+          "start": 2728,
+          "end": 3290,
+          "rank": 5,
+          "label": "complementary",
+          "reason": "Next morning camp dismantled; confirms camp existed, not equipment list.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_57de225496a6fde78a45bf28d740159b9d38d84c",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 19877,
+          "end": 20083,
+          "rank": 6,
+          "label": "irrelevant",
+          "reason": "Hypothetical irrigation equipment, unrelated.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        }
+      ]
+    },
+    {
+      "id": "dev022",
+      "query": "Como a mulher da carroça chamou o animal envolto em névoa?",
+      "records": [
+        {
+          "id": "w_e6f9ed70341856687ee48d594e482d8151871f90",
+          "source": "campaign/drafts/CAP006_RASCUNHO.md",
+          "sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+          "start": 898,
+          "end": 1311,
+          "rank": 1,
+          "label": "complementary",
+          "reason": "Actual animal description and encounter; not the woman's identification.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_1209680806df9c73c7ada338ab2303e65c11509a",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 13577,
+          "end": 13931,
+          "rank": 2,
+          "label": "irrelevant",
+          "reason": "Caravan yard with other animals.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_d56bfec44fde62d96eda14cc357c887bfc8d291f",
+          "source": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+          "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+          "start": 22772,
+          "end": 23498,
+          "rank": 3,
+          "label": "irrelevant",
+          "reason": "Workshop and wagon mechanics.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_f748bb4336c0257ac9023130d5a74044c742217e",
+          "source": "campaign/drafts/CAP011_RASCUNHO.md",
+          "sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+          "start": 229,
+          "end": 875,
+          "rank": 4,
+          "label": "irrelevant",
+          "reason": "Other wagon incident and animals.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_0917871fd47d4ac77e182717e388e4021e5c9d4d",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 3220,
+          "end": 3677,
+          "rank": 5,
+          "label": "irrelevant",
+          "reason": "Inn supplier and wagon.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_53033e0028ce00ee562bf1257f2b5d6a8124adb2",
+          "source": "campaign/drafts/CAP011_RASCUNHO.md",
+          "sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+          "start": 4248,
+          "end": 4629,
+          "rank": 6,
+          "label": "irrelevant",
+          "reason": "Other passage and wagon accident.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        }
+      ]
+    },
+    {
+      "id": "dev023",
+      "query": "Que orientação de estrada recebeu Elion após auxiliar o carroceiro?",
+      "records": [
+        {
+          "id": "w_0b5aabeb903d3529ee3c32ffe99d23f71ff430dc",
+          "source": "campaign/confirmed/capitulo_cap001.md",
+          "sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+          "start": 58,
+          "end": 589,
+          "rank": 1,
+          "label": "irrelevant",
+          "reason": "Editorial note and opening chronology, not road advice.",
+          "partial_redundancy": false,
+          "content_class_issue": "editorial"
+        },
+        {
+          "id": "w_bbcafa4f092602751d92ee2c046a6adb667352eb",
+          "source": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+          "sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+          "start": 29287,
+          "end": 29866,
+          "rank": 2,
+          "label": "irrelevant",
+          "reason": "Musical company discussion.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_15ec948517a9e0ed4bcb0ae7bf2030a458bbdef5",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 1615,
+          "end": 1962,
+          "rank": 3,
+          "label": "irrelevant",
+          "reason": "Merek transport introduction; not advice after helping driver.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "p_126af2bd28dc0c5b5bd45a0e2cc42bd2f7896240",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 44,
+          "end": 187,
+          "rank": 4,
+          "label": "irrelevant",
+          "reason": "Editorial draft status.",
+          "partial_redundancy": false,
+          "content_class_issue": "editorial"
+        },
+        {
+          "id": "w_faac400100df7cf4d2f9fe036d0eef857b2ae5e7",
+          "source": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+          "sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+          "start": 7942,
+          "end": 8138,
+          "rank": 5,
+          "label": "irrelevant",
+          "reason": "Administrative identification advice.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_d6d0c4a08a38dd6aedced6b20f867cc9d1c2f6da",
+          "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+          "sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+          "start": 16860,
+          "end": 17358,
+          "rank": 6,
+          "label": "irrelevant",
+          "reason": "Literacy and camping reflection.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        },
+        {
+          "id": "w_14698245710daf48faf2ce1d7af57a588cb8100f",
+          "source": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+          "sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+          "start": 7309,
+          "end": 7922,
+          "rank": 7,
+          "label": "irrelevant",
+          "reason": "Dami's different road guidance; plausible distractor, not the requested event.",
+          "partial_redundancy": false,
+          "content_class_issue": null
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "irrelevant": 22,
+    "complementary": 4
+  },
+  "limits": "All 26 returned records for four failures of prior combined method manually reviewed. Only 4 complementary records, 22 irrelevant to the specific question, no essential; one partly redundant complementary record. Not full pooled relevance audit of 33 queries or independent precision estimate."
+}
