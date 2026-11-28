@@ -81,7 +81,7 @@ def reconcile(root,h,c,prose):
 
 
 def transition(before,after):
-    require(before["head_sha256"]!=after["head_sha256"] or before==after,"Same HEAD changed Codex")
+    require(before.get("projection_id",before["head_sha256"])!=after.get("projection_id",after["head_sha256"]) or before==after,"Same projection changed Codex")
     validate_transition(before["characters"],after["characters"])
     for k,rows in before["collections"].items():
         require({digest(v) for v in rows}<={digest(v) for v in after["collections"][k]},"Historical collection lost: "+k)
