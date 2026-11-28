@@ -1,0 +1,258 @@
+{
+  "schema": "eidoryn/noncanon-episode-lab/1.0",
+  "classification": "NON_CANON_OPERATOR_GENERATED_PUBLIC_DEVELOPMENT",
+  "base_head": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "scope": "Five complete compact narrative arcs, not full-length class quotas or independent reviews. lab02 is counterfactual from CAP033; other four are independent alternate protagonists with one inaugural power each. No canonical choice or save.",
+  "episodes": [
+    {
+      "id": "lab01",
+      "type": "transicao",
+      "skill": "INFINITE TREASURY",
+      "name": "Neris",
+      "title": "O preço de uma tigela",
+      "date": "28 de Brotar de 843",
+      "opening": "06:40",
+      "closing": "08:15",
+      "place": "Entreposto fictício de Laranjal",
+      "auth": "Encontrar pouso e provisões, pagar o preço combinado e não assumir compromisso permanente.",
+      "mode": "COMPRESSAO",
+      "capability": "acesso dimensional abundante",
+      "effect": "retirou moedas e uma manta utilizável",
+      "query": "tigela de caldo",
+      "quote": "A tigela de caldo fumegava entre os dedos de Neris.",
+      "review": "O humor da hospedaria e a negociação dão consequência social à riqueza sem reduzir o poder.",
+      "path": "experiments/engine6-episode-lab/lab01.md",
+      "chapter": "cap901",
+      "options": [
+        {
+          "id": "lab01_o1",
+          "intent": "Buscar a estrada do norte",
+          "gain": "Conhecer novas rotas",
+          "risk": "Informações de viagem incompletas",
+          "consequence": "Possível partida após verificar condições"
+        },
+        {
+          "id": "lab01_o2",
+          "intent": "Ajudar a conferir o telhado",
+          "gain": "Aprender a técnica local",
+          "risk": "Tomar parte do tempo da manhã",
+          "consequence": "Serviço pontual sem contrato permanente"
+        },
+        {
+          "id": "lab01_o3",
+          "intent": "Consultar a feira",
+          "gain": "Comparar bens e preços",
+          "risk": "Exposição a curiosos",
+          "consequence": "Conhecimento comercial"
+        },
+        {
+          "id": "lab01_o4",
+          "intent": "Descansar junto ao pomar",
+          "gain": "Recuperar disposição",
+          "risk": "Adiar a partida",
+          "consequence": "Manhã tranquila e sem compromisso"
+        }
+      ]
+    },
+    {
+      "id": "lab02",
+      "type": "regular",
+      "skill": "CREATION",
+      "name": "Elion",
+      "title": "O mapa que não escolhe",
+      "date": "28 de Brotar de 843",
+      "opening": "11:30",
+      "closing": "13:05",
+      "place": "Abrigo do mapa público · Praça das Comportas · Três Moinhos · Valemir · Ildara",
+      "auth": "Em simulação, permanecer em Três Moinhos, cuidar do ovo, consultar informação local e criar um suporte simples, sem escolher destino nem revelar o ninho.",
+      "mode": "NATURAL",
+      "capability": "criação imediata de matéria",
+      "effect": "criou um apoio portátil de madeira e tecido",
+      "query": "apoio de madeira",
+      "quote": "Um apoio de madeira surgiu inteiro entre suas mãos, forrado de tecido.",
+      "review": "O avanço é pequeno mas concreto: melhora do cuidado, informação distinguida de confirmação e escolha regional preservada.",
+      "path": "experiments/engine6-episode-lab/lab02.md",
+      "chapter": "cap902",
+      "options": [
+        {
+          "id": "lab02_o1",
+          "intent": "Confirmar a rota a Poço da Gansa",
+          "gain": "Acesso a transportadores",
+          "risk": "Serviços e horários incertos",
+          "consequence": "Preparação de viagem comercial"
+        },
+        {
+          "id": "lab02_o2",
+          "intent": "Investigar trilhas do Vale do Salgueiro",
+          "gain": "Exploração de natureza",
+          "risk": "Condições rurais desconhecidas",
+          "consequence": "Possível percurso de bosque"
+        },
+        {
+          "id": "lab02_o3",
+          "intent": "Consultar cargas para Pedra Salgada",
+          "gain": "Estudo de água e sal",
+          "risk": "Relato de escassez não confirmado",
+          "consequence": "Informação antes de aceitar ajuda"
+        },
+        {
+          "id": "lab02_o4",
+          "intent": "Permanecer até obter itinerários maiores",
+          "gain": "Planejamento de longo alcance",
+          "risk": "Adiar exploração regional",
+          "consequence": "Melhor informação para próxima etapa"
+        }
+      ]
+    },
+    {
+      "id": "lab03",
+      "type": "imersivo",
+      "skill": "DRAGON LORD",
+      "name": "Maera",
+      "title": "A voz além das escamas",
+      "date": "28 de Brotar de 843",
+      "opening": "14:00",
+      "closing": "16:10",
+      "place": "Vale fictício de Candeias",
+      "auth": "Convocar um dragão, impedir dano ao rebanho e conversar depois sem exigir amizade ou pacto.",
+      "mode": "IMERSAO",
+      "capability": "convocação, compreensão e comando real de dragões",
+      "effect": "convocou e ordenou afastamento do rebanho; ordem cumprida",
+      "query": "pedra de basalto",
+      "quote": "O dragão pousou sobre a pedra de basalto.",
+      "review": "A autoridade resolve o perigo; diálogo posterior preserva personalidade e liberdade social.",
+      "path": "experiments/engine6-episode-lab/lab03.md",
+      "chapter": "cap903",
+      "options": [
+        {
+          "id": "lab03_o1",
+          "intent": "Perguntar sobre as montanhas",
+          "gain": "Conhecimento do território",
+          "risk": "O dragão pode recusar conversa",
+          "consequence": "Informações sem pacto"
+        },
+        {
+          "id": "lab03_o2",
+          "intent": "Ajudar pastores a reorganizar o rebanho",
+          "gain": "Confiança comunitária",
+          "risk": "Trabalho demorado",
+          "consequence": "Rebanho reorganizado"
+        },
+        {
+          "id": "lab03_o3",
+          "intent": "Voltar ao caminho do vale",
+          "gain": "Manter ritmo de viagem",
+          "risk": "Perder oportunidade de diálogo",
+          "consequence": "Partida sem compromisso"
+        },
+        {
+          "id": "lab03_o4",
+          "intent": "Observar o céu com os moradores",
+          "gain": "Compreender temores locais",
+          "risk": "Reações divergentes",
+          "consequence": "Conhecimento social"
+        }
+      ]
+    },
+    {
+      "id": "lab04",
+      "type": "epico",
+      "skill": "TIME STOP",
+      "name": "Aren",
+      "title": "O segundo que não caiu",
+      "date": "28 de Brotar de 843",
+      "opening": "17:20",
+      "closing": "17:45",
+      "place": "Ponte fictícia de Vidrofrio",
+      "auth": "Resgatar pessoas diante de colapso iminente, retomar o tempo quando estiverem seguras e não iniciar perseguição.",
+      "mode": "EPICO",
+      "capability": "suspensão voluntária do tempo",
+      "effect": "parou o tempo, deslocou vítimas e retomou voluntariamente",
+      "query": "corrimão de ferro",
+      "quote": "O corrimão de ferro inclinou-se sobre o rio.",
+      "review": "O perigo é resolvido por uso pleno do poder, com geografia clara e reações limitadas ao antes e depois.",
+      "path": "experiments/engine6-episode-lab/lab04.md",
+      "chapter": "cap904",
+      "options": [
+        {
+          "id": "lab04_o1",
+          "intent": "Auxiliar o isolamento da ponte",
+          "gain": "Reduzir risco residual",
+          "risk": "Demanda de trabalho",
+          "consequence": "Travessia interditada localmente"
+        },
+        {
+          "id": "lab04_o2",
+          "intent": "Conversar com o construtor",
+          "gain": "Investigar a origem da falha",
+          "risk": "Causa ainda incerta",
+          "consequence": "Informação técnica inicial"
+        },
+        {
+          "id": "lab04_o3",
+          "intent": "Acompanhar os resgatados até o posto",
+          "gain": "Apoio imediato",
+          "risk": "Adiar viagem",
+          "consequence": "Entrega segura ao atendimento"
+        },
+        {
+          "id": "lab04_o4",
+          "intent": "Retomar a estrada por outra passagem",
+          "gain": "Manter destino aberto",
+          "risk": "Desvio desconhecido",
+          "consequence": "Nova rota após confirmação"
+        }
+      ]
+    },
+    {
+      "id": "lab05",
+      "type": "especial",
+      "skill": "METEOR",
+      "name": "Ilyan",
+      "title": "A estrela que abriu o vale",
+      "date": "28 de Brotar de 843",
+      "opening": "08:00",
+      "closing": "12:30",
+      "place": "Vale fictício das Duas Pedras",
+      "auth": "Remover um bloqueio rochoso em área evacuada, controlar o impacto, verificar efeitos e não aceitar cargo ou contrato adicional.",
+      "mode": "EPICO",
+      "capability": "convocação e controle de meteoro real",
+      "effect": "impacto controlado abriu passagem em rocha isolada",
+      "query": "marco de calcário",
+      "quote": "O marco de calcário indicava o limite da área evacuada.",
+      "review": "Espetáculo mágico com preparação causal, êxito físico e consequência ambiental e política não automática.",
+      "path": "experiments/engine6-episode-lab/lab05.md",
+      "chapter": "cap905",
+      "options": [
+        {
+          "id": "lab05_o1",
+          "intent": "Acompanhar a vistoria da passagem",
+          "gain": "Aprender sobre a rocha",
+          "risk": "Demora até nova inspeção",
+          "consequence": "Avaliação de segurança"
+        },
+        {
+          "id": "lab05_o2",
+          "intent": "Retornar à vila para conversar",
+          "gain": "Conhecer reações locais",
+          "risk": "Expectativas de novos serviços",
+          "consequence": "Diálogo sem assumir cargo"
+        },
+        {
+          "id": "lab05_o3",
+          "intent": "Seguir pela estrada antiga",
+          "gain": "Evitar esperar liberação",
+          "risk": "Desvio mais longo",
+          "consequence": "Viagem por rota existente"
+        },
+        {
+          "id": "lab05_o4",
+          "intent": "Descansar no posto de observação",
+          "gain": "Recuperar disposição",
+          "risk": "Adiar outros objetivos",
+          "consequence": "Intervalo sem compromisso"
+        }
+      ]
+    }
+  ]
+}
