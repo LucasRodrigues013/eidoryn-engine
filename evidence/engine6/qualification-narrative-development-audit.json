@@ -1,0 +1,178 @@
+{
+  "schema": "eidoryn/narrative-development-operator-review/1.0",
+  "status": "PARTIAL_OPERATOR_REVIEW_NOT_INDEPENDENT",
+  "tested_commit": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "scope": "Four purposefully chosen existing excerpts CAP001/002/006/007; qualitative review and existing literal spans; no new story, no reserved corpus, no independent score.",
+  "verified_spans": 16,
+  "samples": [
+    {
+      "chapter": "cap001",
+      "classification": "canonical",
+      "focus": [
+        "emotion",
+        "character_voice",
+        "perspective",
+        "power_contract",
+        "epistemic_uncertainty"
+      ],
+      "finding": "The text separates imagined threats from known facts and establishes Elion's self-directed secrecy decision rather than removing an ability. Close-third-person interiority is supported in this excerpt.",
+      "limitation": "Local evidence only; does not prove five-power integrity for all scenes, nor establish threats as actual events.",
+      "source": "campaign/confirmed/capitulo_cap001.md",
+      "source_sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+      "spans": [
+        {
+          "start": 10009,
+          "end": 10114,
+          "excerpt": "Elion não sabia se essas pessoas existiam. Não tinha sequer provas de que alguém se interessaria por ele."
+        },
+        {
+          "start": 10221,
+          "end": 10254,
+          "excerpt": "CREATION permaneceria em segredo."
+        },
+        {
+          "start": 10380,
+          "end": 10433,
+          "excerpt": "O poder era seu. O momento de revelá-lo também seria."
+        }
+      ]
+    },
+    {
+      "chapter": "cap002",
+      "classification": "draft",
+      "focus": [
+        "dialogue",
+        "character_voice",
+        "emotion",
+        "pace",
+        "world_autonomy"
+      ],
+      "finding": "Iria teaches through practical exercises, has responsibilities independent of Elion and sets her own conditions. Elion's learning is incremental and his talent does not automatically solve a different social problem.",
+      "limitation": "This is an unpromoted draft excerpt; dialogue quality and pacing remain subjective. No claim of author agreement or canon promotion.",
+      "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "spans": [
+        {
+          "start": 18956,
+          "end": 18983,
+          "excerpt": "— É uma técnica pedagógica."
+        },
+        {
+          "start": 19464,
+          "end": 19577,
+          "excerpt": "Para exercitar, entregou-lhe um pequeno cartão com o nome **Orvald** e outro com a indicação **Casa das Letras**."
+        },
+        {
+          "start": 19977,
+          "end": 20072,
+          "excerpt": "Ela não resolveu o problema por ele; ouviu, fez duas perguntas objetivas e combinou um retorno."
+        },
+        {
+          "start": 20457,
+          "end": 20559,
+          "excerpt": "Não ofereceu vaga imediata nem tratou o talento musical de Elion como passe livre para qualquer coisa."
+        }
+      ]
+    },
+    {
+      "chapter": "cap006",
+      "classification": "draft",
+      "focus": [
+        "adventure",
+        "action",
+        "dialogue",
+        "consequences",
+        "immersion",
+        "world_autonomy"
+      ],
+      "finding": "Discovery, ordinary action and consequence are linked in local chronology. The woman's naming is explicit dialogue; the driver's directions follow assistance, not a separate Dami conversation. Local characters possess their own ordinary knowledge.",
+      "limitation": "Seasonal generalization and route advice are character statements, not omniscient guarantees. No inference about unrecorded actors or future outcomes.",
+      "source": "campaign/drafts/CAP006_RASCUNHO.md",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "spans": [
+        {
+          "start": 1561,
+          "end": 1686,
+          "excerpt": "Uma velha conduzia uma pequena carroça de mão mais adiante. Quando Elion lhe descreveu o encontro, ela respondeu sem espanto:"
+        },
+        {
+          "start": 1688,
+          "end": 1745,
+          "excerpt": "— Cervo de bruma. Às vezes vêm dos baixios nesta estação."
+        },
+        {
+          "start": 2045,
+          "end": 2167,
+          "excerpt": "Elion se ofereceu para ajudar; com o homem indicando onde empurrar, ambos conseguiram devolver a carroça ao terreno firme."
+        },
+        {
+          "start": 2278,
+          "end": 2411,
+          "excerpt": "— Então não siga pelo próximo desvio à esquerda. É acesso de propriedade. Cevada Alta fica depois da subida, pela estrada mais larga."
+        },
+        {
+          "start": 2413,
+          "end": 2508,
+          "excerpt": "A ajuda não rendeu moedas nem promessas. Rendeu uma informação útil e um agradecimento sincero."
+        }
+      ]
+    },
+    {
+      "chapter": "cap007",
+      "classification": "draft",
+      "focus": [
+        "creativity",
+        "sensory",
+        "immersion",
+        "adventure",
+        "consequences",
+        "power_contract"
+      ],
+      "finding": "Creation is used in a completed practical action without a new power limitation. Sensory description of two moons and insects supports wonder; experiential map-making expresses a consequence of exploration.",
+      "limitation": "No automatic judgment of epic quality, and no evidence here about use of other four protected powers. Unpromoted draft.",
+      "source": "campaign/drafts/CAP007_RASCUNHO.md",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "spans": [
+        {
+          "start": 1506,
+          "end": 1681,
+          "excerpt": "Quando teve privacidade, CREATION respondeu ao seu pensamento. Uma barraca compacta, um isolante e uma manta adequada ao frio da primavera materializaram-se, prontos para uso."
+        },
+        {
+          "start": 1794,
+          "end": 1870,
+          "excerpt": "Não havia necessidade de ostentar o impossível para dormir confortavelmente."
+        },
+        {
+          "start": 1945,
+          "end": 2128,
+          "excerpt": "Os insetos-lanterna surgiram depois do escurecer. Pequenos pontos de luz verde-âmbar flutuavam entre a vegetação, enquanto Elya e Varek iluminavam as nuvens em tonalidades diferentes."
+        },
+        {
+          "start": 2188,
+          "end": 2279,
+          "excerpt": "Pela primeira vez, traçou uma rota entre dois lugares que conhecia por experiência própria."
+        }
+      ]
+    }
+  ],
+  "diagnostics": {
+    "chapters": 11,
+    "words": 26868,
+    "characters": 169003,
+    "dialogue_line_words": 6760,
+    "chapters_without_legacy_flags": 11,
+    "same_source_metric_parity": true,
+    "literary_improvement_measured": false
+  },
+  "limitations": [
+    "Narrative metrics are objective legacy-compatible counts; no literary score, no guarantee of prose quality or length quota.",
+    "Selected excerpts are development examples, not a representative or blind sample. All judgments are operator judgments, not author approval.",
+    "No comparative baseline/candidate prose pair produced or scored; no blind preference, agreement, critical-integrity or factual precision gate claimed. No population of all critical events defined."
+  ],
+  "author_agreement": "MISSING",
+  "blind_preference": "MISSING",
+  "independent_review": false,
+  "canon_changed": false
+}

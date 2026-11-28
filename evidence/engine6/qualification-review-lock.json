@@ -1,0 +1,38 @@
+{
+  "schema": "eidoryn/engine6-review-lock/1.0",
+  "status": "FROZEN_FOR_REVIEW_ONLY_NOT_RELEASE",
+  "qualification": "HOLD",
+  "implementation_commit": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "view": "eidoryn.engine6_review_view.ReviewView",
+  "mode": "exact_mix",
+  "character_budget": 12000,
+  "record_limit": 10,
+  "cache_capacity": 512,
+  "scope_contract": "Verified index and source map, caller supplies explicit audience, cursor, kinds and entities. No automatic reserved load or runtime integration. Primary evaluation is director advisory; actor scope tested synthetically and must be independently assessed.",
+  "selection_reason": "33/33 and 36/36 at primary budget, zero individual regression vs both 31/33 references, zero overlap; exact_mix lower measured cold and warm batch times than reserved_mix, despite slightly lower MRR. Both use known development labels only for scoring, not ranking.",
+  "limitations": [
+    "3000-character mode: 31/33, misses dev015/dev023, loses dev015 vs 29-hit structural reference; not quality-qualified. Keep separate filtered reference, no automatic per-question routing.",
+    "12000-character exact_mix slower than compact and union_round references in this run. No official latency reduction demonstrated. Known-anchor precision lower bound 0.1 is not exhaustive relevance precision.",
+    "Public development cases are not independent. Independent reviewer and private label channel not yet identified; no reserved labels opened. This pin may not be tuned against reserved results; if changed after disclosure, new independent set required.",
+    "This is a review-only pin and not final release freeze, activation, certification, candidate config change, or approval of runtime integration."
+  ],
+  "evaluation_requirements": {
+    "protocol": "docs/operations/ENGINE_6_SEMANTIC_REVIEW_PROTOCOL.md",
+    "handoff": "docs/operations/ENGINE_6_INDEPENDENT_REVIEW_HANDOFF.md",
+    "transition": "docs/operations/ENGINE_6_QUALIFICATION_TRANSITION.md",
+    "independent_reviewer": "MISSING",
+    "private_case_channel": "MISSING",
+    "private_case_hash": "MISSING",
+    "reviewer_report": "MISSING",
+    "author_agreement": "MISSING",
+    "blind_preference": "MISSING",
+    "recurrence_baseline": "MISSING",
+    "comparable_latency_report": "MISSING"
+  },
+  "production_activated": false,
+  "learned_model_activated": false,
+  "canon_promotion": false,
+  "chat_hook": false,
+  "embedding": "MISSING_NOT_EXECUTED"
+}
