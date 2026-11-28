@@ -1,0 +1,268 @@
+{
+  "schema": "eidoryn/semantic-passage-evidence/1.0",
+  "tested_commit": "c3c4cf235de0b8a252059955b4a06bc100ae2d57",
+  "ci_run": 46093793034,
+  "ci_job": 140820468809,
+  "ci_conclusion": "success",
+  "targeted_tests": {
+    "previous_guard": 4,
+    "new_passage": 7,
+    "passed": 11
+  },
+  "result": {
+    "status": "DEVELOPMENT_PASSAGE_EXPERIMENT",
+    "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+    "sources": 11,
+    "queries": 11,
+    "line_count": 2049,
+    "passage_count": 2042,
+    "build_seconds": 0.021283720999999645,
+    "budget": 12000,
+    "limit": 10,
+    "repeats": 3,
+    "results": {
+      "line": {
+        "hit1": 6,
+        "hit5": 7,
+        "hit10": 7,
+        "mean_chars": 909.5454545454545,
+        "median_workload_seconds": 0.3457878000000001,
+        "cases": [
+          {
+            "id": "hist001",
+            "rank": null,
+            "chars": 500,
+            "records": 10
+          },
+          {
+            "id": "hist002",
+            "rank": 1,
+            "chars": 788,
+            "records": 10
+          },
+          {
+            "id": "hist003",
+            "rank": 1,
+            "chars": 1737,
+            "records": 10
+          },
+          {
+            "id": "hist004",
+            "rank": null,
+            "chars": 779,
+            "records": 10
+          },
+          {
+            "id": "hist005",
+            "rank": 1,
+            "chars": 1119,
+            "records": 10
+          },
+          {
+            "id": "hist006",
+            "rank": null,
+            "chars": 885,
+            "records": 10
+          },
+          {
+            "id": "hist007",
+            "rank": null,
+            "chars": 615,
+            "records": 10
+          },
+          {
+            "id": "hist008",
+            "rank": 1,
+            "chars": 930,
+            "records": 10
+          },
+          {
+            "id": "hist009",
+            "rank": 1,
+            "chars": 897,
+            "records": 10
+          },
+          {
+            "id": "hist010",
+            "rank": 1,
+            "chars": 938,
+            "records": 10
+          },
+          {
+            "id": "hist011",
+            "rank": 2,
+            "chars": 817,
+            "records": 10
+          }
+        ]
+      },
+      "passage": {
+        "hit1": 7,
+        "hit5": 8,
+        "hit10": 8,
+        "mean_chars": 4458,
+        "median_workload_seconds": 1.186314502000009,
+        "cases": [
+          {
+            "id": "hist001",
+            "rank": null,
+            "chars": 2289,
+            "records": 10
+          },
+          {
+            "id": "hist002",
+            "rank": 2,
+            "chars": 3466,
+            "records": 10
+          },
+          {
+            "id": "hist003",
+            "rank": 1,
+            "chars": 8160,
+            "records": 10
+          },
+          {
+            "id": "hist004",
+            "rank": null,
+            "chars": 2497,
+            "records": 10
+          },
+          {
+            "id": "hist005",
+            "rank": 1,
+            "chars": 5502,
+            "records": 10
+          },
+          {
+            "id": "hist006",
+            "rank": 1,
+            "chars": 4990,
+            "records": 10
+          },
+          {
+            "id": "hist007",
+            "rank": null,
+            "chars": 4803,
+            "records": 10
+          },
+          {
+            "id": "hist008",
+            "rank": 1,
+            "chars": 4613,
+            "records": 10
+          },
+          {
+            "id": "hist009",
+            "rank": 1,
+            "chars": 5370,
+            "records": 10
+          },
+          {
+            "id": "hist010",
+            "rank": 1,
+            "chars": 3968,
+            "records": 9
+          },
+          {
+            "id": "hist011",
+            "rank": 1,
+            "chars": 3380,
+            "records": 10
+          }
+        ],
+        "regressed_hit10": []
+      },
+      "hybrid": {
+        "hit1": 6,
+        "hit5": 8,
+        "hit10": 8,
+        "mean_chars": 2657.4545454545455,
+        "median_workload_seconds": 1.5427206750000018,
+        "cases": [
+          {
+            "id": "hist001",
+            "rank": null,
+            "chars": 1270,
+            "records": 10
+          },
+          {
+            "id": "hist002",
+            "rank": 1,
+            "chars": 2024,
+            "records": 10
+          },
+          {
+            "id": "hist003",
+            "rank": 1,
+            "chars": 5016,
+            "records": 10
+          },
+          {
+            "id": "hist004",
+            "rank": null,
+            "chars": 1362,
+            "records": 10
+          },
+          {
+            "id": "hist005",
+            "rank": 1,
+            "chars": 3121,
+            "records": 10
+          },
+          {
+            "id": "hist006",
+            "rank": 2,
+            "chars": 2621,
+            "records": 10
+          },
+          {
+            "id": "hist007",
+            "rank": null,
+            "chars": 2943,
+            "records": 10
+          },
+          {
+            "id": "hist008",
+            "rank": 1,
+            "chars": 2883,
+            "records": 10
+          },
+          {
+            "id": "hist009",
+            "rank": 1,
+            "chars": 3617,
+            "records": 10
+          },
+          {
+            "id": "hist010",
+            "rank": 1,
+            "chars": 2206,
+            "records": 10
+          },
+          {
+            "id": "hist011",
+            "rank": 2,
+            "chars": 2169,
+            "records": 10
+          }
+        ],
+        "regressed_hit10": []
+      }
+    },
+    "validation_scored": false,
+    "reserved_scored": false,
+    "integrated": false,
+    "activated": false
+  },
+  "decision": {
+    "status": "HOLD",
+    "experimental_preference": "hybrid for further development, not qualified; passage yields equal hit10 and better hit1 but larger context; hybrid slower than passage and line",
+    "remaining_development_misses": [
+      "hist001",
+      "hist004",
+      "hist007"
+    ],
+    "limits": "Same output cap but actual characters differ, hit of one gold anchor not exhaustive semantic recall; no validation or reserved scoring. Latency worsened; no Class 7 credit. No old files changed except audit workflow; no production integration or activation."
+  },
+  "next": "Investigate generic Portuguese morphology, query normalization and precomputed ranking features using development only. Freeze candidate before independent review; compare fixed actual context budgets and repeated timing, preserve all prior regressions and source boundaries."
+}
