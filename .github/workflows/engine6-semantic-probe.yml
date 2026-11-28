@@ -2,7 +2,7 @@ name: Engine 6 | semantic-only historical probe
 on:
   push:
     branches: ['audit/engine6-semantic-20261127']
-    paths: ['src/eidoryn/engine6_structural.py','scripts/test_engine6_structural.py','scripts/engine6_structural_probe.py','evidence/engine6/semantic-development-support.json','.github/workflows/engine6-semantic-probe.yml']
+    paths: ['src/eidoryn/engine6_compact.py','scripts/test_engine6_compact.py','scripts/engine6_compact_probe.py','.github/workflows/engine6-semantic-probe.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,7 +22,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - name: Verify all previous files unchanged
-        run: git diff --exit-code 712a3a6df0bb68f647fdbeacb324eebc71e2f702 HEAD -- . ':!.github/workflows/engine6-semantic-probe.yml' ':!src/eidoryn/engine6_structural.py' ':!scripts/test_engine6_structural.py' ':!scripts/engine6_structural_probe.py' ':!evidence/engine6/semantic-development-support.json' ':!docs/operations/ENGINE_6_EMBEDDING_FEASIBILITY.md'
+        run: git diff --exit-code 7a977e8186104ca80363e7f91d51784268230a49 HEAD -- . ':!.github/workflows/engine6-semantic-probe.yml' ':!src/eidoryn/engine6_compact.py' ':!scripts/test_engine6_compact.py' ':!scripts/engine6_compact_probe.py'
       - name: Isolated pinned experimental dependencies
         run: |
           python -m venv --system-site-packages /tmp/eidoryn-semantic-venv
@@ -34,7 +34,8 @@ jobs:
           /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_indexed.py -v
           /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_advanced.py -v
           /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_structural.py -v
-      - name: Development-only structural comparison
-        run: python scripts/engine6_structural_probe.py
+          /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_compact.py -v
+      - name: Development-only compact comparison
+        run: python scripts/engine6_compact_probe.py
       - name: Verify read-only
         run: git diff --exit-code
