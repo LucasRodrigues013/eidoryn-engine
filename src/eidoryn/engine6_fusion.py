@@ -50,7 +50,7 @@ class SelectiveView:
             for n in range(1,4):
                 if i-n>=0 and seq[u].end-seq[i-n].start<=cap:l=i-n
                 if j+n<len(seq) and seq[j+n].end-seq[l].start<=cap:u=j+n
-        if l==i and u==j:return r
+        # Preserve the legacy expansion identifier even for unchanged multi-line spans.
         return self.epi.span(seq[l:u+1])
     def scene_rank(self,q,limit=50):
         idx=self.epi.line_rank;scores=defaultdict(float);body=set()
