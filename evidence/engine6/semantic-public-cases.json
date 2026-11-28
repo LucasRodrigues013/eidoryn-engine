@@ -1,0 +1,216 @@
+{
+  "schema": "eidoryn/semantic-audit-draft/1.0",
+  "base_commit": "8bf4350323ff5e95718a2253451834368b9ac729",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "classification": "OPERATOR_AUTHORED_PUBLIC_NOT_INDEPENDENT",
+  "development": "cap001-cap011",
+  "validation": "cap012-cap022",
+  "reserved": "cap023-cap033 — source partition only; no reserved labels generated or published; require separate reviewer before future tuning",
+  "cases": [
+    {
+      "id": "hist001",
+      "chapter": "cap001",
+      "partition": "development",
+      "category": "fatos",
+      "query": "Qual poder Elion decidiu manter oculto ao chegar?",
+      "answer": "CREATION",
+      "evidence": "CREATION permaneceria em segredo."
+    },
+    {
+      "id": "hist002",
+      "chapter": "cap002",
+      "partition": "development",
+      "category": "relacoes",
+      "query": "Qual era o parentesco do homem que olhou Elion com curiosidade em relação a Brena?",
+      "answer": "irmão",
+      "evidence": "O irmão de Brena lançou a Elion um olhar de curiosidade."
+    },
+    {
+      "id": "hist003",
+      "chapter": "cap003",
+      "partition": "development",
+      "category": "tempo",
+      "query": "Em que manhã o quarto seria liberado se Elion não renovasse a reserva?",
+      "answer": "26 de Brotar",
+      "evidence": "O último café fica na manhã de vinte e cinco; o quarto é liberado na manhã de vinte e seis"
+    },
+    {
+      "id": "hist004",
+      "chapter": "cap004",
+      "partition": "development",
+      "category": "fatos",
+      "query": "Qual comprovação Brena escreveu sobre hospedagem e pagamentos?",
+      "answer": "Hospedado desde 17, diárias pagas, reserva até manhã de 26",
+      "evidence": "Escrevi que está hospedado aqui desde o dia dezessete, que pagou suas diárias e que tem reserva até a manhã do dia vinte e seis"
+    },
+    {
+      "id": "hist005",
+      "chapter": "cap005",
+      "partition": "development",
+      "category": "contexto",
+      "query": "O que Elion fez com a proposta de viajar com a caravana antes de sair?",
+      "answer": "Dispensou a proposta antes de Merek esperar",
+      "evidence": "dispensou a proposta da caravana antes que Merek precisasse esperá-lo"
+    },
+    {
+      "id": "hist006",
+      "chapter": "cap006",
+      "partition": "development",
+      "category": "fatos",
+      "query": "Que aparência tinha o animal extraordinário que atravessou a estrada junto aos dois filhotes?",
+      "answer": "Grande, cinzento, galhadas largas, névoa fina",
+      "evidence": "Era grande, de pelagem cinzenta, com galhadas largas."
+    },
+    {
+      "id": "hist007",
+      "chapter": "cap007",
+      "partition": "development",
+      "category": "inventario",
+      "query": "Quais equipamentos de acampamento CREATION produziu em Cevada Alta?",
+      "answer": "Barraca compacta, isolante e manta",
+      "evidence": "Uma barraca compacta, um isolante e uma manta adequada ao frio da primavera materializaram-se"
+    },
+    {
+      "id": "hist008",
+      "chapter": "cap008",
+      "partition": "development",
+      "category": "relacoes",
+      "query": "Quem ofereceu uma pequena fruta amarelada ao viajante?",
+      "answer": "Maela",
+      "evidence": "Maela soltou uma gargalhada. Retirou da cesta uma pequena fruta amarelada"
+    },
+    {
+      "id": "hist009",
+      "chapter": "cap009",
+      "partition": "development",
+      "category": "identidade",
+      "query": "Qual personagem recolheu a cesta e se despediu perto da nascente?",
+      "answer": "Borun",
+      "evidence": "Borun recolheu sua cesta e se despediu."
+    },
+    {
+      "id": "hist010",
+      "chapter": "cap010",
+      "partition": "development",
+      "category": "tempo",
+      "query": "Quando Elion estava na trilha das colinas?",
+      "answer": "22 de Brotar 843, 13h26",
+      "evidence": "22 de Brotar de 843 · 13h26 · Trilha das colinas"
+    },
+    {
+      "id": "hist011",
+      "chapter": "cap011",
+      "partition": "development",
+      "category": "contexto",
+      "query": "O que foi retirado da barreira da passagem da antiga vigia?",
+      "answer": "A madeira que fechava a passagem; autoria não identificada nessa fala",
+      "evidence": "Alguém tirou a madeira que fechava a passagem."
+    },
+    {
+      "id": "hist012",
+      "chapter": "cap012",
+      "partition": "validation",
+      "category": "identidade",
+      "query": "Qual era a profissão de Liora e seu companheiro na rota de Cevada Alta a Três Moinhos?",
+      "answer": "Mensageiros",
+      "evidence": "Somos mensageiros — disse ela. — Trabalhamos principalmente entre Cevada Alta e Três Moinhos."
+    },
+    {
+      "id": "hist013",
+      "chapter": "cap013",
+      "partition": "validation",
+      "category": "inventario",
+      "query": "O que surgiu imediatamente quando Elion criou seu armamento na torre de vigia?",
+      "answer": "Espada e bainha",
+      "evidence": "A espada e sua bainha apareceram imediatamente."
+    },
+    {
+      "id": "hist014",
+      "chapter": "cap014",
+      "partition": "validation",
+      "category": "fatos",
+      "query": "Depois de ser lançado contra sacos pelo golem, Elion viu rasgo ou ferimento perceptível?",
+      "answer": "Não",
+      "evidence": "Nem um rasgo. Nenhum ferimento perceptível."
+    },
+    {
+      "id": "hist015",
+      "chapter": "cap015",
+      "partition": "validation",
+      "category": "relacoes",
+      "query": "O que Isera fez quando os pés de Neren tocaram o chão?",
+      "answer": "Abraçou Neren; sem inferir parentesco",
+      "evidence": "Isera puxou-o para um abraço tão apertado que o jovem soltou um protesto."
+    },
+    {
+      "id": "hist016",
+      "chapter": "cap016",
+      "partition": "validation",
+      "category": "inventario",
+      "query": "Elion abandonou sua espada de dois gumes ao adquirir outra?",
+      "answer": "Não; ambas continuavam suas",
+      "evidence": "As duas pertenciam a ele. Não precisava abandonar nenhuma."
+    },
+    {
+      "id": "hist017",
+      "chapter": "cap017",
+      "partition": "validation",
+      "category": "tempo",
+      "query": "Em qual data e hora estava na comporta auxiliar do posto dos canais?",
+      "answer": "22 de Brotar 843, 19h12",
+      "evidence": "22 de Brotar de 843 · 19h12 · Comporta auxiliar do posto dos canais"
+    },
+    {
+      "id": "hist018",
+      "chapter": "cap018",
+      "partition": "validation",
+      "category": "identidade",
+      "query": "A carta de Liora identificava nominalmente o viajante de capa cinzenta e remendo vermelho?",
+      "answer": "Não; identidade desconhecida",
+      "evidence": "Usava capa cinzenta com um remendo vermelho. Não sabemos seu nome."
+    },
+    {
+      "id": "hist019",
+      "chapter": "cap019",
+      "partition": "validation",
+      "category": "inventario",
+      "query": "Quais dois componentes Isera conservava separadamente no armário?",
+      "answer": "Cunha metálica do guardião e placa verde da comporta",
+      "evidence": "A primeira era a cunha metálica encontrada entre os destroços do guardião. A segunda, a placa verde da comporta."
+    },
+    {
+      "id": "hist020",
+      "chapter": "cap020",
+      "partition": "validation",
+      "category": "contexto",
+      "query": "Para onde deveria seguir a entrega com o pedido de artífice?",
+      "answer": "Responsáveis pelas comportas de Três Moinhos",
+      "evidence": "Entregue aos responsáveis pelas comportas de Três Moinhos. O pedido de artífice está junto."
+    },
+    {
+      "id": "hist021",
+      "chapter": "cap021",
+      "partition": "validation",
+      "category": "fatos",
+      "query": "O que Elion conseguia recuperar mentalmente ao recordar o desenho?",
+      "answer": "Linhas e legendas; comparar referências",
+      "evidence": "Conseguia percorrer mentalmente as linhas, recuperar suas legendas e comparar diferentes referências."
+    },
+    {
+      "id": "hist022",
+      "chapter": "cap022",
+      "partition": "validation",
+      "category": "inventario",
+      "query": "Que documentos e pertences Elion verificou antes de considerar partir para Três Moinhos?",
+      "answer": "Documentos de Orvald, chave da hospedaria e bolsa de moedas",
+      "evidence": "Separou os documentos de Orvald, verificou a chave da hospedaria e conferiu a bolsa de moedas."
+    }
+  ],
+  "limitations": [
+    "One positive literal per case; hit@k only, not exhaustive semantic recall.",
+    "No generated story or simulated campaign mutation.",
+    "The reserved population must be labelled by independent evaluator without exposing it to developers.",
+    "Use only development documents and labels for future training; validation already public, not blind.",
+    "Fact answers are proposed labels, not independently adjudicated."
+  ]
+}

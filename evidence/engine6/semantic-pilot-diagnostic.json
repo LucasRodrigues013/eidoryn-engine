@@ -1,0 +1,30 @@
+{
+  "schema": "eidoryn/semantic-diagnostic/1.0",
+  "candidate_commit": "8bf4350323ff5e95718a2253451834368b9ac729",
+  "ci_run": 46091879895,
+  "ci_job": 140814426622,
+  "tests_passed": 369,
+  "original_replays_passed": 9,
+  "pilot": {
+    "correct": 4,
+    "total": 6,
+    "recall_at_1": 0.6666666666666666,
+    "weights": [
+      0,
+      0,
+      2.3764713601827787,
+      0.18142080203643327
+    ],
+    "all_six_positive_negative_tied": true,
+    "missed": [
+      "v3",
+      "v6"
+    ],
+    "method": "Independent reproduction of arithmetic in JS from pinned engine6_ai.py and pilot source; aggregate matched CI; not actual Python execution."
+  },
+  "qualification": "HOLD",
+  "production_activated": false,
+  "changes_to_motor": false,
+  "changes_to_campaign": false,
+  "independent_review": false
+}

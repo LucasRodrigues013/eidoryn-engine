@@ -1,0 +1,24 @@
+name: Engine 6 | semantic-only historical probe
+on:
+  push:
+    branches: ['audit/engine6-semantic-20261127']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  semantic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify protected baseline unchanged
+        run: git diff --exit-code 8bf4350323ff5e95718a2253451834368b9ac729 HEAD -- campaign checkpoints snapshots eidoryn-engine AGENTS.md src tests_v5 config
+      - name: Historical public evidence probe only
+        run: python scripts/engine6_semantic_probe.py
+      - name: Verify read-only
+        run: git diff --exit-code
