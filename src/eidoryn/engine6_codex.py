@@ -25,7 +25,7 @@ DIRECT={"name":"name","aliases":"aliases","id":"identifiers","npc_id":"identifie
         "mannerisms":"mannerisms","vocabulary":"vocabulary","voice":"voice","voice_baseline":"voice",
         "competencies":"competencies","experience":"competencies","skills":"abilities","abilities":"abilities",
         "selected_skill":"abilities","boundaries":"boundaries","personal_boundaries":"boundaries",
-        "knowledge":"knowledge","secrets":"knowledge","private_motives":"knowledge","relationship_to_elion":"relationships",
+        "knowledge":"knowledge","secrets":"knowledge","relationship_to_elion":"relationships",
         "inventory":"inventory_resources","resources":"inventory_resources","location":"location_agenda",
         "location_context":"location_agenda","agenda":"location_agenda","physical":"physical_emotional",
         "emotional":"physical_emotional","conflicts":"history","loyalties":"relationships"}
