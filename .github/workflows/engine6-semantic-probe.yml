@@ -2,6 +2,7 @@ name: Engine 6 | semantic-only historical probe
 on:
   push:
     branches: ['audit/engine6-semantic-20261127']
+    paths: ['src/eidoryn/engine6_semantic_guard.py','scripts/engine6_semantic_guard_probe.py','scripts/test_engine6_semantic_guard.py','.github/workflows/engine6-semantic-probe.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,9 +17,12 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - name: Verify protected baseline unchanged
-        run: git diff --exit-code 8bf4350323ff5e95718a2253451834368b9ac729 HEAD -- campaign checkpoints snapshots eidoryn-engine AGENTS.md src tests_v5 config
-      - name: Historical public evidence probe only
-        run: python scripts/engine6_semantic_probe.py
+      - name: Verify unchanged existing motor and tests
+        run: |
+          git diff --exit-code 8bf4350323ff5e95718a2253451834368b9ac729 HEAD -- campaign checkpoints snapshots eidoryn-engine AGENTS.md config tests_v5 src ':!src/eidoryn/engine6_semantic_guard.py'
+      - name: Targeted semantic guard tests
+        run: python scripts/test_engine6_semantic_guard.py -v
+      - name: Development-only paired semantic probe
+        run: python scripts/engine6_semantic_guard_probe.py
       - name: Verify read-only
         run: git diff --exit-code
