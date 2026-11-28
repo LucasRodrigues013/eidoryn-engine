@@ -4,7 +4,7 @@ on:
     branches: ['development/engine-6-class-7']
   pull_request:
     branches: [main]
-    paths: ['src/eidoryn/engine6.py', 'tests_v5/test_engine6.py', '.github/workflows/engine6-development.yml']
+    paths: ['src/eidoryn/engine6.py', 'tests_v5/test_engine6.py', 'src/eidoryn/engine6_context.py', 'tests_v5/test_engine6_context.py', 'config/PUBLICATION_POLICY.json', '.github/workflows/engine6-development.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -32,6 +32,8 @@ jobs:
           python -m eidoryn.runtime verify
           python -m unittest discover -s tests_v5 -v
           git diff --exit-code
+      - name: Verify real campaign shadow adapter (no prose in logs)
+        run: python -m eidoryn.engine6_context
       - name: Candidate qualification remains HOLD until independent evidence
         run: |
           python -c "import json; from eidoryn.engine6 import qualification; print(json.dumps(qualification({},None,None,False)))"

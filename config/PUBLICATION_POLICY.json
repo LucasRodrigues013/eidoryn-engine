@@ -1,0 +1,34 @@
+{
+  "schema": "eidoryn/publication-policy/1.0",
+  "status": "AUTHOR_APPROVED",
+  "decision_date": "2026-11-27",
+  "authorization": "Autorizado a migrarmos pra 100% público, altere todos os dados e considere assim o novo normal e vamos avançar para próxima etapa",
+  "repository": "LucasRodrigues013/eidoryn-engine",
+  "visibility_verified": "public",
+  "authority_branch": "main",
+  "public_scope": [
+    "engine",
+    "documentation",
+    "fictional_canon",
+    "fictional_campaign",
+    "drafts",
+    "fictional_character_profiles",
+    "fictional_director_material",
+    "synthetic_tests",
+    "engineering_evidence"
+  ],
+  "excluded": [
+    "credentials",
+    "access_tokens",
+    "real_person_sensitive_data",
+    "third_party_private_material",
+    "other_project_canon"
+  ],
+  "fictional_epistemology_unchanged": true,
+  "canon_promotion": false,
+  "chat_hook": false,
+  "release_status": "ENGINE_6_DEVELOPMENT",
+  "supersedes": "Only previous repository privacy/publication clauses; historical files and pinned sources remain byte-identical until qualified migration.",
+  "evaluation": "Public cases count as development or disclosed validation, never genuinely blind reserved cases. Independent unseen evaluation requires a separately controlled protocol; if unavailable, HOLD.",
+  "license": "No license grant inferred from public visibility."
+}
