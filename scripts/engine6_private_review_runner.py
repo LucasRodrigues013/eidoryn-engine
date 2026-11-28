@@ -1,7 +1,7 @@
 """Offline private runner; no campaign discovery, model, publication or narrative.
 Inputs must be prepared and independently verified by evaluator. No raw logging.
 """
-import json,os,subprocess,argparse
+import json,os,subprocess,argparse,stat,hashlib
 from pathlib import Path
 from collections import defaultdict
 from types import MappingProxyType
@@ -87,15 +87,45 @@ def assert_checkout(root):
     root=Path(root).resolve()
     def git(*args):return subprocess.check_output(["git","-C",str(root),*args],stderr=subprocess.DEVNULL,text=True).strip()
     require(git("rev-parse",PIN+"^{commit}")==PIN,"Frozen commit unavailable")
-    require(not git("diff","--name-only",PIN,"--","src") and not git("ls-files","--others","--exclude-standard","src"),"Frozen implementation changed")
+    # Verify actual bytes against immutable Git blobs, including assume-unchanged files.
+    listing=subprocess.check_output(["git","-C",str(root),"ls-tree","-rz",PIN,"--","src"])
+    expected=set()
+    for entry in listing.split(b"\0"):
+        if not entry:continue
+        meta,name=entry.split(b"\t",1);mode,kind,h=meta.decode("ascii").split()
+        require(kind=="blob" and mode in ("100644","100755"),"Unsupported source entry")
+        rel=Path(os.fsdecode(name));p=root/rel
+        require(not p.is_symlink() and p.resolve()==p and p.is_file(),"Unsafe source path")
+        raw=p.read_bytes()
+        require(hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==h,"Frozen source bytes changed")
+        expected.add(rel)
+    require(bool(expected),"Missing frozen sources")
+    for p in (root/"src").rglob("*"):
+        require(not p.is_symlink(),"Source symlink forbidden")
+        if p.is_file():require(p.relative_to(root) in expected,"Unexpected source file; use clean checkout and python -B")
+    require(not git("diff","--name-only",PIN,"--","src"),"Frozen implementation changed")
     import eidoryn
     require(Path(eidoryn.__file__).resolve().is_relative_to(root/"src"),"Wrong imported package")
     return root
 
+def private_path(path,roots,existing):
+    # POSIX custodian-only directory and input files. Trusted environment, not sandbox.
+    require(os.name=="posix","POSIX private runner required")
+    p=Path(os.path.abspath(path))
+    require(p.resolve()==p and not p.is_symlink(),"Symbolic link or redirected path")
+    require(all(not p.is_relative_to(r) for r in roots),"Private files must be outside checkouts")
+    d=p.parent.stat()
+    require(stat.S_ISDIR(d.st_mode) and d.st_uid==os.getuid() and d.st_mode&0o077==0,"Private directory permissions")
+    if existing:
+        s=p.stat()
+        require(stat.S_ISREG(s.st_mode) and s.st_uid==os.getuid() and s.st_mode&0o077==0 and s.st_nlink==1,"Private input permissions/type")
+    else:require(not p.exists(),"Output already exists")
+    return p
+
 def private_write(path,value):
     data=(json.dumps(value,ensure_ascii=False,sort_keys=True)+"\n").encode("utf-8")
     # No overwrite; owner-only on POSIX. Custodian must secure parent directory.
-    fd=os.open(path,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600)
+    fd=os.open(path,os.O_WRONLY|os.O_CREAT|os.O_EXCL|os.O_NOFOLLOW,0o600)
     with os.fdopen(fd,"wb") as f:f.write(data)
     return sha(data)
 
@@ -106,8 +136,9 @@ def main():
     args=p.parse_args()
     try:
         root=assert_checkout(args.root)
-        files=[Path(x).resolve() for x in (args.cases,args.corpus,args.output)]
-        require(all(not x.is_relative_to(root) for x in files),"Private files must be outside checkout")
+        roots=(root,Path(__file__).resolve().parents[1])
+        files=[private_path(x,roots,i<2) for i,x in enumerate((args.cases,args.corpus,args.output))]
+        require(len(set(files))==3,"Distinct input/output files")
         package=sealed_package(files[0].read_bytes(),args.cases_sha)
         corpus=load_corpus(files[1].read_bytes(),package["corpus_sha256"])
         validate_gold(package,corpus)

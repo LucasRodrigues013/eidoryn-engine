@@ -1,0 +1,31 @@
+name: Engine 6 | private CLI end to end
+on:
+  push:
+    branches: ['audit/engine6-semantic-20261127']
+    paths: ['scripts/engine6_private_review_runner.py','scripts/engine6_aggregate_export.py','scripts/test_engine6_private_cli.py','.github/workflows/engine6-private-cli.yml']
+permissions:
+  contents: read
+jobs:
+  cli:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONPATH: src:scripts
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Protected diff
+        run: |
+          git diff --exit-code c62baa8937633dcd7abf63f6c401e161626d5e69 HEAD -- . ':!scripts/engine6_private_review_runner.py' ':!scripts/engine6_aggregate_export.py' ':!scripts/test_engine6_private_cli.py' ':!docs/operations/ENGINE_6_PRIVATE_CLI_VALIDATION.md' ':!.github/workflows/engine6-private-cli.yml' ':!.github/workflows/engine6-private-runner.yml'
+          git diff --exit-code 4fe04eb69d0c84bf0d8016f94589374c753e0ee9 HEAD -- src config campaign tests_v5
+      - name: Prior instrument and runner tests
+        run: |
+          python -B scripts/test_engine6_qualification_instruments.py -v
+          python -B scripts/test_engine6_private_review_runner.py -v
+      - name: End-to-end synthetic CLI
+        run: python -B scripts/test_engine6_private_cli.py -v
+      - name: Read-only verification
+        run: git diff --exit-code
