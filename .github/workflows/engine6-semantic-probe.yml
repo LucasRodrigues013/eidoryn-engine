@@ -18,7 +18,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - name: Verify all previous files unchanged
-        run: git diff --exit-code 758d81bd8203a4f151d2b7c71257414bed965ad6 HEAD -- . ':!.github/workflows/engine6-semantic-probe.yml' ':!src/eidoryn/engine6_indexed.py' ':!scripts/test_engine6_indexed.py' ':!scripts/engine6_indexed_probe.py'
+        run: git diff --exit-code 758d81bd8203a4f151d2b7c71257414bed965ad6 HEAD -- . ':!.github/workflows/engine6-semantic-probe.yml' ':!src/eidoryn/engine6_indexed.py' ':!scripts/test_engine6_indexed.py' ':!scripts/engine6_indexed_probe.py' ':!docs/operations/ENGINE_6_INDEPENDENT_REVIEW_HANDOFF.md'
       - name: Targeted regression tests
         run: |
           python scripts/test_engine6_semantic_guard.py -v

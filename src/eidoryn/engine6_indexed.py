@@ -4,7 +4,7 @@ No network, training, runtime hook or campaign writes.
 from collections import Counter, defaultdict
 from math import log
 from .core import require, nonempty
-from .engine6 import EvidenceIndex,tokens
+from .engine6 import EvidenceIndex,tokens,KINDS
 from .engine6_passages import _same
 
 # Generic Portuguese function words; preserve negation, numbers, and names.
@@ -29,6 +29,8 @@ class ScopedBM25:
         require(mode in ("exact","morph"),"Invalid normalization")
         self.mode=mode
         self.rows=index.visible(audience,at,kinds,entities)
+        self.scope=(audience,at,frozenset(KINDS if kinds is None else kinds),frozenset(entities))
+        self.source_refs=frozenset((r.source,r.source_sha256) for r in self.rows)
         self.lengths=[];self.postings=defaultdict(list)
         for i,r in enumerate(self.rows):
             c=Counter(terms(r.text,mode))
@@ -65,8 +67,18 @@ def interleave(a,b):
 
 def retrieve(indexes,query,mode,limit=10,budget=12000):
     require(mode in ("exact_line","exact_passage","exact_hybrid","morph_line","morph_passage","morph_hybrid","fusion"),"Invalid mode")
+    required={"exact_line":("exact_line",),"exact_passage":("exact_passage",),
+              "morph_line":("morph_line",),"morph_passage":("morph_passage",),
+              "exact_hybrid":("exact_line","exact_passage"),
+              "morph_hybrid":("morph_line","morph_passage"),
+              "fusion":("exact_line","exact_passage","morph_line","morph_passage")}[mode]
+    require(all(k in indexes and isinstance(indexes[k],ScopedBM25)
+                and indexes[k].mode==k.split("_")[0] for k in required),"Missing or mismatched index")
+    first=indexes[required[0]]
+    require(all(indexes[k].scope==first.scope and indexes[k].source_refs==first.source_refs
+                for k in required),"Mixed retrieval scope or sources")
     def r(k):return indexes[k].ranked(query,limit)
-    if mode in indexes: rows=r(mode)
+    if len(required)==1: rows=r(mode)
     elif mode=="exact_hybrid":rows=interleave(r("exact_line"),r("exact_passage"))
     elif mode=="morph_hybrid":rows=interleave(r("morph_line"),r("morph_passage"))
     else:rows=interleave(interleave(r("exact_line"),r("exact_passage")),

@@ -1,4 +1,5 @@
 import unittest
+from eidoryn.core import RuleError
 from eidoryn.engine6 import Evidence,EvidenceIndex,text_hash
 from eidoryn.engine6_ai import rank
 from eidoryn.engine6_indexed import ScopedBM25,terms,pack,retrieve
@@ -45,4 +46,20 @@ class IndexedTests(unittest.TestCase):
     def test_hybrid_exact_same_view(self):
         y=ScopedBM25(index(),"director",0);a=retrieve({"exact_line":y,"exact_passage":y},"hospedagem","exact_hybrid")
         self.assertEqual(a["records"],y.ranked("hospedagem"))
+    def test_refuse_mixed_audiences(self):
+        x=index();a=ScopedBM25(x,"director",0);b=ScopedBM25(x,"other",0)
+        with self.assertRaises(RuleError):
+            retrieve({"exact_line":a,"exact_passage":b},"hospedagem","exact_hybrid")
+    def test_refuse_mixed_times(self):
+        x=index();a=ScopedBM25(x,"director",0);b=ScopedBM25(x,"director",99)
+        with self.assertRaises(RuleError):
+            retrieve({"exact_line":a,"exact_passage":b},"hospedagem","exact_hybrid")
+    def test_refuse_mixed_classes(self):
+        x=index();a=ScopedBM25(x,"director",0);b=ScopedBM25(x,"director",0,kinds=("draft",))
+        with self.assertRaises(RuleError):
+            retrieve({"exact_line":a,"exact_passage":b},"hospedagem","exact_hybrid")
+    def test_refuse_wrong_normalization(self):
+        x=ScopedBM25(index(),"director",0,mode="morph")
+        with self.assertRaises(RuleError):
+            retrieve({"exact_line":x},"hospedagem","exact_line")
 if __name__=="__main__":unittest.main()
