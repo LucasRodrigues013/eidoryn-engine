@@ -1,0 +1,63 @@
+{
+  "schema": "eidoryn/engine6-active-release/1.0",
+  "status": "VALIDATED_FOR_MAIN_ACTIVATION",
+  "authorization": "Explicit author request to activate Engine 6 definitively as GitHub default.",
+  "basis_main": "a0b37324d44037c4901dc771ed381907f9ea35df",
+  "basis_candidate": "4a3e6da41f27b7294fc91919d3734cfbb3f1a918",
+  "validated_release": "13b36d1910fecd598479276caebcf90845dc054f",
+  "engine_version": "6.0.0+editorial.1.7.0",
+  "entrypoint": "eidoryn.engine6_runtime",
+  "class7_qualification": "HOLD",
+  "validation": {
+    "initial_run": 46155233421,
+    "initial_suite": {
+      "total": 369,
+      "passed": 366,
+      "historical_pin_failures": 3
+    },
+    "final_run": 46155338119,
+    "final_job": 141010643361,
+    "conclusion": "success",
+    "historical_tests": 6,
+    "active_targeted_tests": 16,
+    "active_provenance": {
+      "sources": 69,
+      "unknown_slots": 909
+    },
+    "disposable_preparation": {
+      "concept_records": 43,
+      "exact_mix_records": 10,
+      "request_not_published": true,
+      "idempotent": true
+    },
+    "protected_blobs_unchanged": 299
+  },
+  "preserved": {
+    "last_canon": "cap001",
+    "cursor": "cap033",
+    "revision": 1,
+    "drafts": 32,
+    "known_slots": 331,
+    "character_groups": 31,
+    "world_fronts": 10,
+    "protected_powers": 5,
+    "prior_distinct_tests": 490,
+    "author_approvals": 20,
+    "annotations": 286,
+    "prior_replays": 9
+  },
+  "administrative_head": {
+    "old": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+    "new": "ddf7682e25b69ca823ad88cd949cccbaf1a5a903644b3d720b5dbcb1612f7462",
+    "cursor_changed": false,
+    "canon_advanced": false
+  },
+  "limitations": [
+    "Actual player-authorized CAP034 narrative and submission not yet performed; test preparation used disposable isolated fixture only.",
+    "Operational release does not certify Class 7 or independent literary/semantic quality.",
+    "No automatic chat hook; narrator must send real request and submission; GitHub Actions handles events.",
+    "No new paid dependencies; actual quota and charges not independently verified.",
+    "Pinned historical tests retain original HEAD; do not rebase historical evidence."
+  ],
+  "next": "Publish validated release to main via non-force fast-forward, verify official files and autosave; use the new resume prompt."
+}
