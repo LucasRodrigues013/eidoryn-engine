@@ -25,8 +25,10 @@ jobs:
         run: git diff --exit-code e117bd4f61f5525727ae7fff8617e74f31ee1561 HEAD -- . ':!.github/workflows/engine6-semantic-probe.yml' ':!src/eidoryn/engine6_advanced.py' ':!scripts/test_engine6_advanced.py' ':!scripts/engine6_advanced_probe.py' ':!scripts/engine6_semantic_requirements.txt' ':!evidence/engine6/semantic-development-expanded.json'
       - name: Isolated pinned experimental dependencies
         run: |
-          python3.12 -m venv /tmp/eidoryn-semantic-venv
-          /tmp/eidoryn-semantic-venv/bin/pip install --disable-pip-version-check --only-binary=:all: -r scripts/engine6_semantic_requirements.txt
+          python --version
+          python -m venv --system-site-packages /tmp/eidoryn-semantic-venv
+          /tmp/eidoryn-semantic-venv/bin/python -m pip install --disable-pip-version-check --only-binary=:all: -r scripts/engine6_semantic_requirements.txt
+          /tmp/eidoryn-semantic-venv/bin/python -c 'import numpy, scipy, sklearn, nltk; print(numpy.__version__,scipy.__version__,sklearn.__version__,nltk.__version__)'
       - name: Targeted regression tests
         run: |
           /tmp/eidoryn-semantic-venv/bin/python scripts/test_engine6_semantic_guard.py -v
