@@ -4,7 +4,7 @@ on:
     branches: ['development/engine-6-class-7']
   pull_request:
     branches: [main]
-    paths: ['src/eidoryn/engine6.py', 'tests_v5/test_engine6.py', 'src/eidoryn/engine6_context.py', 'tests_v5/test_engine6_context.py', 'src/eidoryn/engine6_people.py', 'tests_v5/test_engine6_people.py', 'src/eidoryn/engine6_world.py', 'tests_v5/test_engine6_world.py', 'config/PUBLICATION_POLICY.json', '.github/workflows/engine6-development.yml']
+    paths: ['src/eidoryn/engine6.py', 'tests_v5/test_engine6.py', 'src/eidoryn/engine6_context.py', 'tests_v5/test_engine6_context.py', 'src/eidoryn/engine6_people.py', 'tests_v5/test_engine6_people.py', 'src/eidoryn/engine6_world.py', 'tests_v5/test_engine6_world.py', 'src/eidoryn/engine6_narrative.py', 'tests_v5/test_engine6_narrative.py', 'config/PUBLICATION_POLICY.json', '.github/workflows/engine6-development.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -38,6 +38,8 @@ jobs:
         run: python -m eidoryn.engine6_people
       - name: Verify world projection and causal planning (no director content in logs)
         run: python -m eidoryn.engine6_world
+      - name: Compare literary metrics against sealed historical prose
+        run: python -m eidoryn.engine6_narrative
       - name: Candidate qualification remains HOLD until independent evidence
         run: |
           python -c "import json; from eidoryn.engine6 import qualification; print(json.dumps(qualification({},None,None,False)))"
