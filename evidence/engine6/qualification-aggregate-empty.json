@@ -1,0 +1,18 @@
+{
+  "schema": "eidoryn/qualification-aggregate/1.0",
+  "implementation_commit": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "policy": {
+    "mode": "exact_mix",
+    "budget": 12000,
+    "limit": 10,
+    "cache": 512
+  },
+  "package_sha256": null,
+  "population_sha256": null,
+  "review_attestation_sha256": null,
+  "independent_review_attested": false,
+  "metrics": {},
+  "critical_regressions": null,
+  "unauthorized_promotions": null
+}
