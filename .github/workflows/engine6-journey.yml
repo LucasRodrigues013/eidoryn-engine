@@ -1,0 +1,50 @@
+name: Engine 6 | Journey readiness
+on:
+  push:
+    branches: ['audit/engine6-convergence-7']
+    paths: ['scripts/engine6_journey.py','.github/workflows/engine6-journey.yml']
+permissions:
+  contents: read
+jobs:
+  readiness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      PYTHONPATH: src:scripts
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Preserve campaign and existing engine
+        run: |
+          git diff --exit-code efa366b5d6308bbad7cc2805c73928e73faf9140 HEAD -- campaign checkpoints snapshots config data src tests_v5 scripts/engine7_shadow_bridge.py
+      - name: Real cursor handoff and missing-choice guard
+        run: |
+          python -B - <<'PY'
+          import json
+          from engine6_journey import handoff,safe_summary
+          from eidoryn import engine6_operational as op
+          from pathlib import Path
+          root=Path(".")
+          x=handoff(root)
+          s=safe_summary(x)
+          assert s["next_chapter"]=="cap034" and s["status"]=="AWAITING_REAL_CHOICE"
+          assert s["option_count"]==4 and s["free_action"] is True
+          assert s["character_groups"]==31 and s["known_slots"]==331 and s["protected_powers"]==5
+          assert s["advisory"] is None and not s["choice_executed"] and not s["campaign_changed"] and not s["production_activated"]
+          assert not (root/op.runtime.REQUEST/"cap034.json").exists()
+          assert not (root/op.runtime.PREP/"cap034.json").exists()
+          try:
+              handoff(root,"cap034")
+          except (ValueError,OSError):
+              pass
+          else:
+              raise AssertionError("Missing request accepted")
+          assert op.authority(root)==x["authority"]
+          print(json.dumps(s,ensure_ascii=False,sort_keys=True))
+          print("MISSING_REQUEST_REFUSED; AUTHORITY_UNCHANGED")
+          PY
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
