@@ -1,0 +1,538 @@
+{
+  "schema": "eidoryn/convergence7-cycle/1.0",
+  "cycle": 1,
+  "status": "TARGETED_CORRECTIONS_VERIFIED_SHADOW_HOLD",
+  "engine_name": "EIDORYN Engine 6",
+  "class7": "HOLD",
+  "source_checkpoint": "0609ae2b0bff52b971058d4c41e4308ae0d1922a",
+  "original_authorized_shadow_branch": "audit/engine6-semantic-20261127",
+  "branch": "audit/engine6-convergence-7",
+  "main": "a0b37324d44037c4901dc771ed381907f9ea35df",
+  "development": "8bf4350323ff5e95718a2253451834368b9ac729",
+  "frozen_exact_mix": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "visibility": {
+    "eidoryn": "public",
+    "cronicas": "public",
+    "no_reserved_labels_or_sensitive_data_published": true
+  },
+  "method_reference": {
+    "repo": "LucasRodrigues013/cronicas",
+    "r36": "9b34bc491275028fe32fff018b405ab94dcc5c8a",
+    "omega": "97679a36b0a9cff33ee231c844c018e49658dc8f",
+    "turbo_v3": "922752cd98ec19961fa1ec7a8385f659c9280d2f",
+    "paths": [
+      "docs/operations/OMEGA_DEVELOPMENT_CONSTRAINTS.md",
+      "docs/omega-cycle-1-checkpoint.md",
+      "docs/omega008-recovery-results.md",
+      "docs/omega008-c-bulk-design.md",
+      "docs/omega-homologation-results.md",
+      "docs/r36-controlled-production-release.md",
+      "audit/omega008-c/turbo-v3/recovery-checkpoint-0116-validated.json"
+    ],
+    "validated_checkpoint_blob": "646366e51791243b4e387fd6dd0faf144f4dc9ab",
+    "reported_macrolots": 116,
+    "reported_staging_records": 4941,
+    "classification": "Reference methodology only. No content copied, no runtime dependency. Counts are source-reported, not EIDORYN evidence.",
+    "applied": [
+      "Red/green adversarial regression before change",
+      "Exact source provenance with explicit unknowns",
+      "Separate staging from author/canon/release authority",
+      "Public-safe aggregate and readback"
+    ]
+  },
+  "prior_evidence": {
+    "regression": {
+      "tests": 484,
+      "run": 46149221577
+    },
+    "historical_prefix_transitions": 32,
+    "original_submission_replays": 9,
+    "public_development_hits": "33/33",
+    "anchors": "36/36",
+    "author_approvals": 20,
+    "episodes": 5,
+    "learned_pilot_recall": 0.6666666666666666,
+    "shadow_bridge_run": 46149422960,
+    "prospective_trial": "AUTHORIZED_AWAITING_REAL_REQUEST_PREPARATION",
+    "rerun_all": false
+  },
+  "red": {
+    "commit": "ef656f0f096023417e4feb7a1e3a2e868366d4e8",
+    "run": 46150359109,
+    "job": 140995435209,
+    "tests": 6,
+    "failed_subchecks": 9,
+    "errors": 4,
+    "conclusion": "failure"
+  },
+  "green": {
+    "commit": "878c38e6990c2f0167cecf5dd0dd09dba03e644e",
+    "run": 46150430107,
+    "job": 140995651555,
+    "tests": [
+      6,
+      14,
+      4
+    ],
+    "total": 24,
+    "conclusion": "success",
+    "steps": [
+      {
+        "name": "Set up job",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Protected diff",
+        "conclusion": "success"
+      },
+      {
+        "name": "Targeted regression cases",
+        "conclusion": "success"
+      },
+      {
+        "name": "Existing adaptive and Codex tests",
+        "conclusion": "success"
+      },
+      {
+        "name": "Actual source and receipt audit",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "corrections": [
+    {
+      "file": "src/eidoryn/engine6_adaptive.py",
+      "change": "Separate suggestions from actual criticism/correction incidents; validate nested feedback digest and status/kind."
+    },
+    {
+      "file": "src/eidoryn/engine6_codex_provenance.py",
+      "change": "Strict JSON pointer syntax, bounds, missing members; type-exact canonical digest comparison; reject boolean offsets."
+    }
+  ],
+  "new_tests": 6,
+  "distinct_tests_previously_or_now_passed": 490,
+  "actual_comparison": {
+    "baseline": {
+      "audit_ns": 651997375,
+      "author_approvals": 20,
+      "campaign_changed": false,
+      "codex": {
+        "collections": {
+          "chronology": {
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 1011
+          },
+          "environment": {
+            "LITERAL_OPERATOR_INTERPRETATION": 13
+          },
+          "events": {
+            "LITERAL_OPERATOR_INTERPRETATION": 3,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 730
+          },
+          "institutions": {
+            "LITERAL_OPERATOR_INTERPRETATION": 2,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 2
+          },
+          "inventory": {
+            "LITERAL_OPERATOR_INTERPRETATION": 10,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 513
+          },
+          "knowledge": {
+            "HISTORICAL_ROUTE_PENDING": 4,
+            "LITERAL_OPERATOR_INTERPRETATION": 7,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 1730
+          },
+          "locations": {
+            "LITERAL_OPERATOR_INTERPRETATION": 2,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 507
+          },
+          "objects": {
+            "LITERAL_OPERATOR_INTERPRETATION": 7,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 93
+          },
+          "pending": {
+            "HISTORICAL_ROUTE_PENDING": 4,
+            "LITERAL_OPERATOR_INTERPRETATION": 3,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 97
+          },
+          "points": {
+            "LITERAL_OPERATOR_INTERPRETATION": 3,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 609
+          },
+          "relationships": {
+            "DOSSIER_NOT_CURRENT_PRESENCE": 13,
+            "LITERAL_OPERATOR_INTERPRETATION": 5,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 6
+          },
+          "routes": {
+            "LITERAL_OPERATOR_INTERPRETATION": 11
+          }
+        },
+        "field_claim_labels": {
+          "COMPOSITE_HISTORICAL_DESCRIPTION_NOT_FIELD_VERIFIED": 4,
+          "DOSSIER_NOT_CURRENT_PRESENCE": 78,
+          "HISTORICAL_ROUTE_PENDING": 35,
+          "LITERAL_OPERATOR_INTERPRETATION": 92,
+          "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 2628
+        },
+        "groups": 31,
+        "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+        "slots": 1240,
+        "source_private_motives": {
+          "EMPTY_PRIVATE_MOTIVES_SOURCE_NOT_ABSENCE": 13
+        },
+        "sources_checked": 69,
+        "status": "CODEX_PROVENANCE_AUDIT_PASS",
+        "unknown_slots": 988
+      },
+      "codex_digest": "49040710faea6ce3459921e0f6fa06e91d0908c39a029213079f8c809d3de2ef",
+      "feedback": {
+        "issues": 1,
+        "praise": 0,
+        "record_sha256": "ff032fb7448496444dc19657f73652cdf58b00e77912dd0ca39b2eb03c4a9259",
+        "recurring": 0,
+        "suggestions": 0,
+        "unique": 1
+      },
+      "receipts": [
+        {
+          "approved": 8,
+          "packet_blob": "e45f2ed7abf3cee5817ed4a6be0b61191db46c76",
+          "path": "evidence/engine6/qualification-author-review-01-receipt-01.json"
+        },
+        {
+          "approved": 12,
+          "packet_blob": "15248814db94d65bb15201e756efcf35bae8b2fc",
+          "path": "evidence/engine6/qualification-author-review-02-receipt-01.json"
+        }
+      ]
+    },
+    "campaign_changed": false,
+    "candidate": {
+      "audit_ns": 673733868,
+      "author_approvals": 20,
+      "campaign_changed": false,
+      "codex": {
+        "collections": {
+          "chronology": {
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 1011
+          },
+          "environment": {
+            "LITERAL_OPERATOR_INTERPRETATION": 13
+          },
+          "events": {
+            "LITERAL_OPERATOR_INTERPRETATION": 3,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 730
+          },
+          "institutions": {
+            "LITERAL_OPERATOR_INTERPRETATION": 2,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 2
+          },
+          "inventory": {
+            "LITERAL_OPERATOR_INTERPRETATION": 10,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 513
+          },
+          "knowledge": {
+            "HISTORICAL_ROUTE_PENDING": 4,
+            "LITERAL_OPERATOR_INTERPRETATION": 7,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 1730
+          },
+          "locations": {
+            "LITERAL_OPERATOR_INTERPRETATION": 2,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 507
+          },
+          "objects": {
+            "LITERAL_OPERATOR_INTERPRETATION": 7,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 93
+          },
+          "pending": {
+            "HISTORICAL_ROUTE_PENDING": 4,
+            "LITERAL_OPERATOR_INTERPRETATION": 3,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 97
+          },
+          "points": {
+            "LITERAL_OPERATOR_INTERPRETATION": 3,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 609
+          },
+          "relationships": {
+            "DOSSIER_NOT_CURRENT_PRESENCE": 13,
+            "LITERAL_OPERATOR_INTERPRETATION": 5,
+            "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 6
+          },
+          "routes": {
+            "LITERAL_OPERATOR_INTERPRETATION": 11
+          }
+        },
+        "field_claim_labels": {
+          "COMPOSITE_HISTORICAL_DESCRIPTION_NOT_FIELD_VERIFIED": 4,
+          "DOSSIER_NOT_CURRENT_PRESENCE": 78,
+          "HISTORICAL_ROUTE_PENDING": 35,
+          "LITERAL_OPERATOR_INTERPRETATION": 92,
+          "SOURCE_VALUE_VERIFIED_NOT_SEMANTIC_PROOF": 2628
+        },
+        "groups": 31,
+        "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+        "slots": 1240,
+        "source_private_motives": {
+          "EMPTY_PRIVATE_MOTIVES_SOURCE_NOT_ABSENCE": 13
+        },
+        "sources_checked": 69,
+        "status": "CODEX_PROVENANCE_AUDIT_PASS",
+        "unknown_slots": 988
+      },
+      "codex_digest": "49040710faea6ce3459921e0f6fa06e91d0908c39a029213079f8c809d3de2ef",
+      "feedback": {
+        "issues": 1,
+        "praise": 0,
+        "record_sha256": "ff032fb7448496444dc19657f73652cdf58b00e77912dd0ca39b2eb03c4a9259",
+        "recurring": 0,
+        "suggestions": 0,
+        "unique": 1
+      },
+      "receipts": [
+        {
+          "approved": 8,
+          "packet_blob": "e45f2ed7abf3cee5817ed4a6be0b61191db46c76",
+          "path": "evidence/engine6/qualification-author-review-01-receipt-01.json"
+        },
+        {
+          "approved": 12,
+          "packet_blob": "15248814db94d65bb15201e756efcf35bae8b2fc",
+          "path": "evidence/engine6/qualification-author-review-02-receipt-01.json"
+        }
+      ]
+    },
+    "certified": false,
+    "identical_codex_projection": true,
+    "identical_existing_feedback": true,
+    "independent": false,
+    "single_audit_timing_only": true,
+    "status": "PASS"
+  },
+  "summary": {
+    "field_claim_records": 2837,
+    "collection_claim_records": 5385,
+    "known_slots": 252,
+    "unknown_slots": 988,
+    "source_count": 69,
+    "single_audit_duration_change": 0.033338313670358,
+    "official_latency": false
+  },
+  "rubric": "docs/operations/ENGINE_6_CONVERGENCE_7_RUBRIC.md",
+  "matrix": [
+    {
+      "id": 1,
+      "name": "Arquitetura",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 2,
+      "name": "Engenharia de software",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 3,
+      "name": "Inteligência adaptativa",
+      "before": 6,
+      "after": 6,
+      "status": "PROVISIONAL_RUBRIC_CORE_REPRODUCIBLE_KNOWN_GAPS",
+      "reason": "Real feedback deduplication and experiment machinery already reproducible; corrected proposal-vs-incident and nested digest checks. Only one historical verified feedback record in this audit, no matched cohorts or independent recurrence metric."
+    },
+    {
+      "id": 4,
+      "name": "Memória histórica",
+      "before": 6,
+      "after": 6,
+      "status": "PROVISIONAL_RUBRIC_CORE_REPRODUCIBLE_KNOWN_GAPS",
+      "reason": "Reproducible native Codex, 69 sources, 31 groups, identical 1240 slots and 988 unknowns; stricter provenance, no new semantic claims or coverage. Independent adjudication missing."
+    },
+    {
+      "id": 5,
+      "name": "Recuperação contextual",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 6,
+      "name": "Inteligência narrativa",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 7,
+      "name": "Qualidade literária",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 8,
+      "name": "Desenvolvimento de personagens",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 9,
+      "name": "Simulação de mundo vivo",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 10,
+      "name": "Planejamento narrativo",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 11,
+      "name": "Coerência temporal",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 12,
+      "name": "Coerência causal",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 13,
+      "name": "Governança",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 14,
+      "name": "Proteção do cânone",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 15,
+      "name": "Experiência do usuário",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 16,
+      "name": "Design narrativo",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 17,
+      "name": "Eficiência",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 18,
+      "name": "Testabilidade",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 19,
+      "name": "Recuperação e continuidade",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    },
+    {
+      "id": 20,
+      "name": "Sustentabilidade Free-Only",
+      "before": null,
+      "after": null,
+      "status": "NOT_EVALUATED_IN_THIS_CYCLE",
+      "reason": "No new comprehensive dimension-specific evaluation; retained evidence is not a score."
+    }
+  ],
+  "average": null,
+  "average_reason": "2/20 provisional scoped ratings, no full comparable dimension evaluation; no global score",
+  "official_gates": {
+    "passed": 0,
+    "missing": 10,
+    "critical_regressions": null,
+    "unauthorized_promotions": null,
+    "independent_review": false
+  },
+  "remaining_audit": {
+    "reviewed_source": "Directly reviewed key modules adaptive, provenance, Codex, live, AI, context, operational, related tests, latest evidence and cycle docs; inventory of all module paths, not exhaustive line-by-line review of all modules.",
+    "priority": [
+      "Build bounded source-bound semantic curation queue using existing Codex and chapter refs; no second ledger; do not open reserved evaluation questions.",
+      "Inspect remaining module interactions, world, people, narrative/design and lab contracts; prioritize genuine failing behavior rather than new frameworks.",
+      "Prepare actual noncanonical paired narrative trials under current scope and authorized free cloud runner, with comparison rubric; no fiction canon advancement.",
+      "Develop representative segregated evaluation without public reserved labels; offline evaluator step waived for earlier internal trial, no independent evidence assumed.",
+      "Operational use of authorized old shadow bridge requires genuine next request/preparation; convergence branch is separate and not authorized for actual use. New source changes require new integration/regression review before migration."
+    ]
+  },
+  "free_only": {
+    "new_paid_services": false,
+    "local_computer_dependency": false,
+    "network_api_cost_added": false,
+    "github_runner_bill_unverified": true,
+    "dependencies_added": false
+  },
+  "effects": {
+    "main_changed": false,
+    "canon_changed": false,
+    "policy_changed": false,
+    "narrative_generated": false,
+    "production_activated": false,
+    "reserved_questions_accessed": false,
+    "embedding": "MISSING_NOT_EXECUTED"
+  },
+  "limitations": [
+    "Targeted red cases demonstrate defects, not security audit or independent semantic benchmark; all six methods fail on red with nine failures and four errors, green passes.",
+    "No new records or semantic claims recovered; projection digest unchanged, 988 slots still unknown. No new full historical replay; prior 32 transitions and 9 original replays retained.",
+    "One baseline and candidate provenance audit timing, different sequence/environment state, not performance qualification. No new retrieval tuning or literary pair in this cycle.",
+    "Original exact Mix authorized branch remains byte-identical; convergence modifies two other src modules, so original private runner exact src pin will reject this new branch. Do not treat old release authorization as approval of new branch. Full integration before migration needed.",
+    "Free cloud GitHub Actions used, no paid dependency, actual account billing/quota not accessible; zero additional billing cannot be certified."
+  ]
+}
