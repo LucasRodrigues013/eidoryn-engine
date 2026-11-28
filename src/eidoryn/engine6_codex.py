@@ -202,11 +202,13 @@ def from_campaign(root):
     c.records("points",plan,["nodes"],"OPPORTUNITY_NOT_OCCURRED")
     collisions=c.finish()
     require(g.verify(root)["head_sha256"]==h["head_sha256"],"Mixed HEAD")
-    return {"classification":"DIRECTOR_ONLY_DERIVED_CODEX","head_sha256":h["head_sha256"],
+    result={"classification":"DIRECTOR_ONLY_DERIVED_CODEX","head_sha256":h["head_sha256"],
             "current_cursor":deepcopy(h["resume_cursor"]["last_scene"]),"characters":c.people,
             "collections":c.collections,"identity_collisions":collisions,"source_count":len(c.sources),
             "historical_snapshots":historical,"drafts_without_structured_snapshot":missing,
             "current_inventory_not_complete":True,"unknown_is_not_zero":True,"campaign_changed":False}
+    from .engine6_codex_history import enrich
+    return enrich(root,h,idx,result)
 
 def summary(root):
     c=from_campaign(root);p=c["characters"]
@@ -215,6 +217,8 @@ def summary(root):
             "identity_review_groups":sum(v["identity_status"]=="REVIEW_REQUIRED" for v in p.values()),
             "collections":{k:len(v) for k,v in c["collections"].items()},"source_count":c["source_count"],
             "historical_snapshots":c["historical_snapshots"],"drafts_without_structured_snapshot":c["drafts_without_structured_snapshot"],
+            "prose_chapters_read":len(c["literary_coverage"]),"literal_mentions":sum(x["mentions"] for x in c["literary_coverage"]),
+            "curated_extractions":c["curated_extractions"],"held_extractions":c["held_extractions"],"semantic_extraction_complete":False,
             "campaign_changed":False,"semantic_review_required":True}
 
 if __name__=="__main__":

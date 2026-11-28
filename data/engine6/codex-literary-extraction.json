@@ -1,0 +1,368 @@
+{
+  "schema": "eidoryn/codex-literary-extraction/1.0",
+  "classification": "OPERATOR_REVIEW_NOT_INDEPENDENT",
+  "basis_head": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "annotations": [
+    {
+      "chapter": "cap001",
+      "source_sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+      "category": "characters",
+      "person": "Tessa Varn",
+      "field": "role",
+      "quote": "A padeira deixou o cesto sobre a bancada.",
+      "value": "padeira"
+    },
+    {
+      "chapter": "cap001",
+      "source_sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+      "category": "relationships",
+      "person": "Tessa Varn",
+      "field": "relationships",
+      "quote": "Agradeceu a Tessa por mais do que a sopa. Ela lhe entregou um pedaço de pão que sobrara do forno anterior e pediu, sem exigir explicações íntimas, que voltasse algum dia para contar se havia encontrado onde dormir.",
+      "value": "Agradeceu a Tessa por mais do que a sopa. Ela lhe entregou um pedaço de pão que sobrara do forno anterior e pediu, sem exigir explicações íntimas, que voltasse algum dia para contar se havia encontrado onde dormir."
+    },
+    {
+      "chapter": "cap001",
+      "source_sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+      "category": "characters",
+      "person": "Malvi Copa",
+      "field": "attire",
+      "quote": "A capa azul dela estava puída nas bordas",
+      "value": "capa azul puída nas bordas"
+    },
+    {
+      "chapter": "cap001",
+      "source_sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+      "category": "objects",
+      "person": null,
+      "field": null,
+      "quote": "o alaúde mostrava pequenos reparos",
+      "value": "o alaúde mostrava pequenos reparos"
+    },
+    {
+      "chapter": "cap001",
+      "source_sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+      "category": "relationships",
+      "person": "Malvi Copa",
+      "field": "relationships",
+      "quote": "Malvi e Soren tinham seu próprio trabalho, seus próprios acordos e uma discussão ainda não resolvida sobre o último verso de uma canção.",
+      "value": "Malvi e Soren tinham seu próprio trabalho, seus próprios acordos e uma discussão ainda não resolvida sobre o último verso de uma canção."
+    },
+    {
+      "chapter": "cap001",
+      "source_sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+      "category": "characters",
+      "person": "Brena Salo",
+      "field": "role",
+      "quote": "— Brena Salo. Cuido da hospedaria com meu irmão.",
+      "value": "cuida da hospedaria com o irmão"
+    },
+    {
+      "chapter": "cap001",
+      "source_sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+      "category": "characters",
+      "person": "Elion",
+      "field": "attire",
+      "quote": "Seu conjunto preto de detalhes dourados atraía olhares ocasionais de admiração, não de reverência.",
+      "value": "conjunto preto de detalhes dourados"
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "relationships",
+      "person": "Oren",
+      "field": "relationships",
+      "quote": "O irmão de Brena lançou a Elion um olhar de curiosidade.",
+      "value": "irmão de Brena"
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "characters",
+      "person": "Hadrik Tor",
+      "field": "build",
+      "quote": "Um homem robusto apareceu limpando os dedos num pedaço de estopa.",
+      "value": "robusto"
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "characters",
+      "person": "Hadrik Tor",
+      "field": "hair",
+      "quote": "Tinha cabelos grisalhos, um antebraço marcado por uma queimadura antiga",
+      "value": "grisalhos"
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "characters",
+      "person": "Hadrik Tor",
+      "field": "distinctive_marks",
+      "quote": "um antebraço marcado por uma queimadura antiga",
+      "value": "queimadura antiga no antebraço"
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "characters",
+      "person": "Neli",
+      "field": "competencies",
+      "quote": "Neli verificou a peça sob orientação do mestre, retirou uma rebarba quase invisível e testou a manivela.",
+      "value": "Neli verificou a peça sob orientação do mestre, retirou uma rebarba quase invisível e testou a manivela."
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "characters",
+      "person": "Iria Fen",
+      "field": "role",
+      "quote": "Ela se apresentou como **Iria Fen**, professora de leitura funcional e escrita para moradores e viajantes.",
+      "value": "professora de leitura funcional e escrita"
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "inventory",
+      "person": "Elion",
+      "field": "inventory_resources",
+      "quote": "comprou uma pequena tira de cordão para prender a chave da hospedaria, usando uma das moedas recebidas dos músicos.",
+      "value": "comprou uma pequena tira de cordão para prender a chave da hospedaria, usando uma das moedas recebidas dos músicos."
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "knowledge",
+      "person": "Elion",
+      "field": "knowledge",
+      "quote": "Elion disse que dominava a leitura em outra escrita, que compreendia a fala local mas não sabia interpretar seus sinais e que precisava aprender a reconhecer ruas, preços, contratos e documentos comuns.",
+      "value": "Elion disse que dominava a leitura em outra escrita, que compreendia a fala local mas não sabia interpretar seus sinais e que precisava aprender a reconhecer ruas, preços, contratos e documentos comuns."
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "environment",
+      "person": null,
+      "field": null,
+      "quote": "A Casa das Letras ocupava um edifício de pedras claras, com dois pátios internos e janelas altas que deixavam entrar a luz sem aquecer demais as salas.",
+      "value": "A Casa das Letras ocupava um edifício de pedras claras, com dois pátios internos e janelas altas que deixavam entrar a luz sem aquecer demais as salas."
+    },
+    {
+      "chapter": "cap002",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "category": "environment",
+      "person": null,
+      "field": null,
+      "quote": "Havia estalos de metal quente, cheiro de óleo, couro e carvão, madeira marcada por medições e rodas de diferentes tamanhos penduradas na parede.",
+      "value": "Havia estalos de metal quente, cheiro de óleo, couro e carvão, madeira marcada por medições e rodas de diferentes tamanhos penduradas na parede."
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Brena Salo",
+      "field": "build",
+      "quote": "Ela era uma mulher de corpo sólido, ombros largos e cintura marcada pelo avental amarrado com firmeza.",
+      "value": "corpo sólido, ombros largos"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Brena Salo",
+      "field": "hair",
+      "quote": "Os cabelos castanhos, presos num nó prático, traziam fios prateados perto das têmporas.",
+      "value": "castanhos, nó prático, fios prateados"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Oren",
+      "field": "appearance",
+      "quote": "Tinha os mesmos olhos atentos, uma barba curta mal-aparada e um jeito ligeiramente curvado de andar, como se estivesse sempre escapando por baixo de alguma encomenda pesada.",
+      "value": "Tinha os mesmos olhos atentos, uma barba curta mal-aparada e um jeito ligeiramente curvado de andar, como se estivesse sempre escapando por baixo de alguma encomenda pesada."
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Iria Fen",
+      "field": "adult",
+      "quote": "Era uma mulher adulta de beleza discreta",
+      "value": true
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Iria Fen",
+      "field": "hair",
+      "quote": "cabelos escuros presos num coque que começava a perder a batalha contra alguns fios soltos",
+      "value": "escuros, presos em coque"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Iria Fen",
+      "field": "eyes",
+      "quote": "olhos acastanhados",
+      "value": "acastanhados"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Enni Del",
+      "field": "appearance",
+      "quote": "A escrivã era uma mulher de sessenta e tantos anos, pequena e ereta, com óculos de aro de cobre presos por um cordão. Tinha pele fina, vincos ao redor da boca e dos olhos, cabelos brancos presos de maneira severa e dedos manchados de tinta até quase as unhas.",
+      "value": "A escrivã era uma mulher de sessenta e tantos anos, pequena e ereta, com óculos de aro de cobre presos por um cordão. Tinha pele fina, vincos ao redor da boca e dos olhos, cabelos brancos presos de maneira severa e dedos manchados de tinta até quase as unhas."
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Enni Del",
+      "field": "role",
+      "quote": "A escrivã era uma mulher de sessenta e tantos anos",
+      "value": "escrivã"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Enni Del",
+      "field": "hair",
+      "quote": "cabelos brancos presos de maneira severa",
+      "value": "brancos"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Neli",
+      "field": "adult",
+      "quote": "Era uma jovem adulta de pele morena",
+      "value": true
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Neli",
+      "field": "skin",
+      "quote": "Era uma jovem adulta de pele morena",
+      "value": "morena"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Neli",
+      "field": "hair",
+      "quote": "cabelos escuros presos num lenço curto",
+      "value": "escuros, presos em lenço curto"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Neli",
+      "field": "distinctive_marks",
+      "quote": "pequenas cicatrizes de oficina nos dedos",
+      "value": "cicatrizes de oficina nos dedos"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Soren",
+      "field": "height",
+      "quote": "Soren estava ao lado, alto e magro, cabelo castanho caindo sobre a testa",
+      "value": "alto"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Soren",
+      "field": "build",
+      "quote": "Soren estava ao lado, alto e magro, cabelo castanho caindo sobre a testa",
+      "value": "magro"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Soren",
+      "field": "hair",
+      "quote": "cabelo castanho caindo sobre a testa",
+      "value": "castanho"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Malvi Copa",
+      "field": "goals",
+      "quote": "Malvi queria fundar uma companhia teatral pequena",
+      "value": "fundar uma companhia teatral pequena"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "characters",
+      "person": "Soren",
+      "field": "boundaries",
+      "quote": "Soren preferia não prometer viagens antes de conhecer os contratantes.",
+      "value": "não prometer viagens antes de conhecer os contratantes"
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "inventory",
+      "person": "Elion",
+      "field": "inventory_resources",
+      "quote": "Elion adquiriu o manual, pagou a taxa de uso da mesa e pediu que Iria lhe ensinasse a escrever corretamente o próprio nome no cadastro de leitores.",
+      "value": "Elion adquiriu o manual, pagou a taxa de uso da mesa e pediu que Iria lhe ensinasse a escrever corretamente o próprio nome no cadastro de leitores."
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "inventory",
+      "person": "Elion",
+      "field": "inventory_resources",
+      "quote": "Sobre o banco estavam seu cartão de exercícios, a cópia simples do mapa de Orvald e a tira de papel que comprovava a reserva até a manhã de vinte e seis de Brotar.",
+      "value": "Sobre o banco estavam seu cartão de exercícios, a cópia simples do mapa de Orvald e a tira de papel que comprovava a reserva até a manhã de vinte e seis de Brotar."
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "locations",
+      "person": null,
+      "field": null,
+      "quote": "Os arredores eram uma rede de povoados, não um deserto entre cidades grandiosas. **Cevada Alta** abastecia parte das caravanas com grãos; **Três Moinhos** dependia do trabalho de rodas e canais; **Vale do Salgueiro** aparecia ligado a campos e pequenas propriedades; **Poço da Gansa** era marcado como parada rural; **Pedra Salgada**, mais distante no conjunto de rotas, figurava em mapas de abastecimento.",
+      "value": "Os arredores eram uma rede de povoados, não um deserto entre cidades grandiosas. **Cevada Alta** abastecia parte das caravanas com grãos; **Três Moinhos** dependia do trabalho de rodas e canais; **Vale do Salgueiro** aparecia ligado a campos e pequenas propriedades; **Poço da Gansa** era marcado como parada rural; **Pedra Salgada**, mais distante no conjunto de rotas, figurava em mapas de abastecimento."
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "institutions",
+      "person": null,
+      "field": null,
+      "quote": "As terras de Auren, de Miravel e das Cidades Livres não se encaixam num único governo só porque estão na mesma região.",
+      "value": "As terras de Auren, de Miravel e das Cidades Livres não se encaixam num único governo só porque estão na mesma região."
+    },
+    {
+      "chapter": "cap003",
+      "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+      "category": "points",
+      "person": null,
+      "field": null,
+      "quote": "Uma jovem elyriana consultava outra mesa. O cabelo, muito claro, caía numa trança grossa até o meio das costas; as orelhas tinham pontas delicadas, e a pele dourada de sol contrastava com a gola verde-escura de seu casaco.",
+      "value": "Uma jovem elyriana consultava outra mesa. O cabelo, muito claro, caía numa trança grossa até o meio das costas; as orelhas tinham pontas delicadas, e a pele dourada de sol contrastava com a gola verde-escura de seu casaco."
+    }
+  ],
+  "held": []
+}

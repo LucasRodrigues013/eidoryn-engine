@@ -78,7 +78,10 @@ def prepared_context(root,chapter):
     ctx=memory.from_campaign(root);require(ctx.head_sha256==before["head_sha256"],"Mixed HEAD")
     records=rank(ctx.index,intent,"director",ctx.at,limit=100,mode=c["retrieval"])
     pack=context_pack(records,c["character_budget"])
+    codex_view=codex.summary(root)
+    require(codex_view["head_sha256"]==before["head_sha256"],"Mixed Codex HEAD")
     payload={"classification":"DIRECTOR_ONLY_ADVISORY_NOT_NARRATED_FACT",
+             "codex_summary":codex_view,
              "authority":before,"preparation_sha256":pin,"request_sha256":digest(req),
              "retrieval":c["retrieval"],"used_characters":pack["used_characters"],
              "omitted":list(pack["omitted"]),
