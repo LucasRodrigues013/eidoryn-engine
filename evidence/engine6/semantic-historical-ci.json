@@ -1,0 +1,1076 @@
+{
+  "schema": "eidoryn/semantic-historical-evidence/1.0",
+  "ci_run": 46093469412,
+  "ci_job": 140819466637,
+  "source_commit": "8c8ff9bb4643c190a57db2b1a871e1c286da0cd9",
+  "result": {
+    "status": "PUBLIC_HISTORICAL_PROBE_NOT_QUALIFICATION",
+    "head": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+    "chapter_count": 33,
+    "reserved_chapters": [
+      "cap023",
+      "cap024",
+      "cap025",
+      "cap026",
+      "cap027",
+      "cap028",
+      "cap029",
+      "cap030",
+      "cap031",
+      "cap032",
+      "cap033"
+    ],
+    "model_weights": [
+      0,
+      0,
+      2.3764713601827787,
+      0.18142080203643327
+    ],
+    "results": {
+      "development": {
+        "valid": 11,
+        "invalid": 0,
+        "categories": {
+          "fatos": 3,
+          "relacoes": 2,
+          "tempo": 2,
+          "contexto": 2,
+          "inventario": 1,
+          "identidade": 1
+        },
+        "hit_counts": {
+          "lexical": {
+            "hit1": 2,
+            "hit5": 3,
+            "hit10": 4
+          },
+          "bm25": {
+            "hit1": 6,
+            "hit5": 7,
+            "hit10": 7
+          },
+          "concept": {
+            "hit1": 2,
+            "hit5": 4,
+            "hit10": 5
+          },
+          "learned": {
+            "hit1": 0,
+            "hit5": 0,
+            "hit10": 0
+          }
+        }
+      },
+      "validation": {
+        "valid": 11,
+        "invalid": 0,
+        "categories": {
+          "identidade": 2,
+          "inventario": 4,
+          "fatos": 2,
+          "relacoes": 1,
+          "tempo": 1,
+          "contexto": 1
+        },
+        "hit_counts": {
+          "lexical": {
+            "hit1": 7,
+            "hit5": 8,
+            "hit10": 9
+          },
+          "bm25": {
+            "hit1": 7,
+            "hit5": 10,
+            "hit10": 11
+          },
+          "concept": {
+            "hit1": 7,
+            "hit5": 9,
+            "hit10": 10
+          },
+          "learned": {
+            "hit1": 0,
+            "hit5": 0,
+            "hit10": 0
+          }
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "hist001",
+        "partition": "development",
+        "category": "fatos",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/confirmed/capitulo_cap001.md",
+        "source_sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+        "gold_spans": [
+          [
+            10221,
+            10254
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist002",
+        "partition": "development",
+        "category": "relacoes",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+        "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+        "gold_spans": [
+          [
+            3621,
+            3677
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist003",
+        "partition": "development",
+        "category": "tempo",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP003_DIA3_RASCUNHO_20261110.md",
+        "source_sha256": "85440a8251a50787c5c8c617cab0ea477794e79486588a9d396ee31614f6c6d7",
+        "gold_spans": [
+          [
+            6296,
+            6489
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": 3,
+            "hit1": false,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": 2,
+            "hit1": false,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist004",
+        "partition": "development",
+        "category": "fatos",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP004_DIA4_SESSAO_V4_5_RASCUNHO.md",
+        "source_sha256": "5db65801b8642dd62bfd83bfa978a3fdde0ac2332432b5fa286d3648748dc18f",
+        "gold_spans": [
+          [
+            4335,
+            4499
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          }
+        }
+      },
+      {
+        "id": "hist005",
+        "partition": "development",
+        "category": "contexto",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP005_RASCUNHO_INTEGRAL.md",
+        "source_sha256": "29a637e1c566d72f50634c1af953b5f408668e1d4b79b024f9073ffd359ee7a0",
+        "gold_spans": [
+          [
+            7924,
+            8129
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist006",
+        "partition": "development",
+        "category": "fatos",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP006_RASCUNHO.md",
+        "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+        "gold_spans": [
+          [
+            935,
+            1153
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist007",
+        "partition": "development",
+        "category": "inventario",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP007_RASCUNHO.md",
+        "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+        "gold_spans": [
+          [
+            1506,
+            1792
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist008",
+        "partition": "development",
+        "category": "relacoes",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP008_RASCUNHO.md",
+        "source_sha256": "13385c89a5f7068c5d3fb86e7a9aba3d24137649fc8769a7a9ce7bfbccdd71fb",
+        "gold_spans": [
+          [
+            561,
+            660
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist009",
+        "partition": "development",
+        "category": "identidade",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP009_RASCUNHO.md",
+        "source_sha256": "4c7132d2a19d3a1f8bb72d61a4af0eef2b5c05548e3586f0e4d12ec0181f15d0",
+        "gold_spans": [
+          [
+            3208,
+            3505
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist010",
+        "partition": "development",
+        "category": "tempo",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP010_RASCUNHO.md",
+        "source_sha256": "2699445c14bb4bd4d2688c304987fe55d4619958a8a322dac0f15a545bc55dd5",
+        "gold_spans": [
+          [
+            41,
+            121
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": 6,
+            "hit1": false,
+            "hit5": false,
+            "hit10": true,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": 3,
+            "hit1": false,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist011",
+        "partition": "development",
+        "category": "contexto",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP011_RASCUNHO.md",
+        "source_sha256": "934016982f6433a7f192c99ef011ff5924b5eb79887a4aa8e569c2e03f1fc40c",
+        "gold_spans": [
+          [
+            4125,
+            4205
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 2,
+            "hit1": false,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": 8,
+            "hit1": false,
+            "hit5": false,
+            "hit10": true,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist012",
+        "partition": "validation",
+        "category": "identidade",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP012_RASCUNHO.md",
+        "source_sha256": "3724da6df8b943ae16d5088c587757df412ca971d437f4b3f0293e8a59d4558c",
+        "gold_spans": [
+          [
+            438,
+            533
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": 8,
+            "hit1": false,
+            "hit5": false,
+            "hit10": true,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          }
+        }
+      },
+      {
+        "id": "hist013",
+        "partition": "validation",
+        "category": "inventario",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP013_RASCUNHO.md",
+        "source_sha256": "d2c1eb19a59b5cb99ee225871a8e2ddcb0faf88a081e63b34f2cd55b022755a7",
+        "gold_spans": [
+          [
+            1642,
+            1885
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": 4,
+            "hit1": false,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 10,
+            "hit1": false,
+            "hit5": false,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": 4,
+            "hit1": false,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist014",
+        "partition": "validation",
+        "category": "fatos",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP014_RASCUNHO.md",
+        "source_sha256": "d36c3ac0332c4a176871485c5eca985ee8c18a45817cc39ecf6900294a682ea4",
+        "gold_spans": [
+          [
+            1556,
+            1794
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist015",
+        "partition": "validation",
+        "category": "relacoes",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP015_RASCUNHO.md",
+        "source_sha256": "ef8c95828cfbdb48cb73152c2cb957dd038c21c5669abcdb6ab72bb707dd1e12",
+        "gold_spans": [
+          [
+            820,
+            932
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist016",
+        "partition": "validation",
+        "category": "inventario",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP016_RASCUNHO.md",
+        "source_sha256": "15a9da5600ad2b9f051a64d1d18cf8fe02fcdea343b4ec57b010dbdda2ac6fdd",
+        "gold_spans": [
+          [
+            1669,
+            1943
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist017",
+        "partition": "validation",
+        "category": "tempo",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP017_RASCUNHO.md",
+        "source_sha256": "b3cb86edd8943584a01156d2677c400f3bdee33e1687522bd31c537b2d081990",
+        "gold_spans": [
+          [
+            47,
+            116
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist018",
+        "partition": "validation",
+        "category": "identidade",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP018_RASCUNHO.md",
+        "source_sha256": "801410fbe7b4eae814ec5d6cbded7d8f19426e246a895a75b046745c861baeb7",
+        "gold_spans": [
+          [
+            2160,
+            2387
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 2,
+            "hit1": false,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist019",
+        "partition": "validation",
+        "category": "inventario",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP019_RASCUNHO.md",
+        "source_sha256": "672ada727ddad70ea9270d41bfa140b0fb4774840745b9a4e134e39499612f7e",
+        "gold_spans": [
+          [
+            1478,
+            1654
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist020",
+        "partition": "validation",
+        "category": "contexto",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP020_RASCUNHO.md",
+        "source_sha256": "cc4cae449928269204de35838e90982eba3da440837439710a9a07ed7c4ef0d8",
+        "gold_spans": [
+          [
+            3922,
+            4015
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 2,
+            "hit1": false,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": 5,
+            "hit1": false,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist021",
+        "partition": "validation",
+        "category": "fatos",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP021_RASCUNHO.md",
+        "source_sha256": "a6964d92d75e2278d46698723c023803dc7f9358994bfe08a8bdbf828bd1211b",
+        "gold_spans": [
+          [
+            2432,
+            2590
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": 1,
+            "hit1": true,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      },
+      {
+        "id": "hist022",
+        "partition": "validation",
+        "category": "inventario",
+        "status": "LITERAL_VERIFIED",
+        "path": "campaign/drafts/CAP022_RASCUNHO.md",
+        "source_sha256": "0251e5a4853dc54085ef1c17cfeb0b2dcf2da1705df8d4b316bce72789d20ca0",
+        "gold_spans": [
+          [
+            3775,
+            3869
+          ]
+        ],
+        "modes": {
+          "lexical": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 10
+          },
+          "bm25": {
+            "first_gold_rank": 2,
+            "hit1": false,
+            "hit5": true,
+            "hit10": true,
+            "returned": 10
+          },
+          "concept": {
+            "first_gold_rank": 9,
+            "hit1": false,
+            "hit5": false,
+            "hit10": true,
+            "returned": 10
+          },
+          "learned": {
+            "first_gold_rank": null,
+            "hit1": false,
+            "hit5": false,
+            "hit10": false,
+            "returned": 0
+          }
+        }
+      }
+    ],
+    "independent_review": false,
+    "activated": false
+  },
+  "decision": {
+    "status": "HOLD",
+    "reason": "Public historical probe shows learned model retrieves 0/22 gold anchors at 10; BM25 is stronger in development but insufficient for certification. Evidence is a single proposed literal anchor per query, not exhaustive or independently reviewed recall. No weight tuning, protected files or policy changes; chapters 23–33 not evaluated. Keep learned_model_activated false, and require independent review and comparative development before changing operational selection."
+  }
+}
