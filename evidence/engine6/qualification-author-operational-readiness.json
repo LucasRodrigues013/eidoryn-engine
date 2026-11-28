@@ -1,0 +1,165 @@
+{
+  "schema": "eidoryn/qualification-author-operational-readiness/1.0",
+  "source_checkpoint": "7f6a7fe01602950b230e658889306082a52b9782",
+  "frozen_candidate_commit": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "qualification": "HOLD",
+  "author_review": {
+    "packet": "evidence/engine6/qualification-author-review-01.json",
+    "items": 8,
+    "verified_literal_spans": 16,
+    "approvals": 0,
+    "rejections": 0,
+    "deferred": 0,
+    "pending": 8,
+    "agreement": null,
+    "scope": "Targeted development review; no official metric"
+  },
+  "feasibility": {
+    "operational_latency": {
+      "status": "MISSING",
+      "sources": [
+        "src/eidoryn/engine6_operational.py",
+        "src/eidoryn/engine6_review_view.py",
+        "docs/operations/ENGINE_6_CYCLE_09.md",
+        "evidence/engine6/semantic-final-development-ci.json"
+      ],
+      "existing_request_preparation_paths": [
+        "campaign/preparations/cap025.json",
+        "campaign/preparations/cap026.json",
+        "campaign/preparations/cap027.json",
+        "campaign/preparations/cap028.json",
+        "campaign/preparations/cap029.json",
+        "campaign/preparations/cap030.json",
+        "campaign/preparations/cap031.json",
+        "campaign/preparations/cap032.json",
+        "campaign/preparations/cap033.json",
+        "campaign/requests/cap025.json",
+        "campaign/requests/cap026.json",
+        "campaign/requests/cap027.json",
+        "campaign/requests/cap028.json",
+        "campaign/requests/cap029.json",
+        "campaign/requests/cap030.json",
+        "campaign/requests/cap031.json",
+        "campaign/requests/cap032.json",
+        "campaign/requests/cap033.json"
+      ],
+      "cap034_request_present": false,
+      "cap034_preparation_present": false,
+      "reason": "Operational prepared_context uses configured concept/lexical, authoritative persisted and recomputed request/preparation for the next chapter, plus codex and authority checks. Frozen Exact Mix is a standalone retrieval view, not equivalent operational pipeline. No real next request/preparation in checked tree. Do not manufacture player request or open reserved historical preparations. Prior development batch excludes common loading and full runtime preparation. No new timing or official latency claim.",
+      "prior_development_12000_pilot": {
+        "compact": {
+          "cold_plus_batch_seconds": 0.07808380399998782,
+          "batch_seconds": 0.010538312999990751,
+          "hit10": 29
+        },
+        "union_round": {
+          "cold_plus_batch_seconds": 0.44359769899998724,
+          "batch_seconds": 0.12219731499998687,
+          "hit10": 32
+        },
+        "exact_mix": {
+          "cold_plus_batch_seconds": 0.5923859909999791,
+          "batch_seconds": 0.20969425499998096,
+          "hit10": 33
+        },
+        "linked": {
+          "cold_plus_batch_seconds": 0.3459298160000088,
+          "batch_seconds": 0.05541388200001052,
+          "hit10": 31
+        },
+        "linked_compact": {
+          "cold_plus_batch_seconds": 0.3874351890000085,
+          "batch_seconds": 0.0969192550000102,
+          "hit10": 31
+        }
+      },
+      "measurement_plan": "After authorization and comparable adapter/contract, run paired isolated copies on same verified workload, same machine, >=5 odd paired repeats, full load/hash/index/preparation cold and warm, RSS, output contract and quality; no runtime writes. Use pinned exact_mix and official legacy baseline, no adjustment against reserved data."
+    },
+    "recurrence": {
+      "status": "MISSING",
+      "sources": [
+        "src/eidoryn/engine6_adaptive.py",
+        "docs/operations/ENGINE_6_CYCLE_09.md",
+        "evidence/engine6/qualification-instruments-ci.json"
+      ],
+      "reason": "Existing feedback classifier and distinct-case deduplication; documented one feedback sample/no longitudinal comparison. No validated matched baseline/current cohort found in inspected evidence. Historical benchmark misses are not longitudinal operational incidents.",
+      "plan": "Pre-register taxonomy, severity, comparable workload and exposure, observation periods and incident adjudication; count distinct cases and preserve feedback references, no fabricated zero baseline."
+    },
+    "blind_preference": {
+      "status": "MISSING",
+      "sources": [
+        "experiments/engine6-episode-lab/manifest.json",
+        "docs/operations/ENGINE_6_EPISODE_LAB.md",
+        "evidence/engine6/episode-lab-ci.json"
+      ],
+      "existing_episodes": [
+        {
+          "id": "lab01",
+          "type": "transicao",
+          "skill": "INFINITE TREASURY",
+          "chapter": "cap901"
+        },
+        {
+          "id": "lab02",
+          "type": "regular",
+          "skill": "CREATION",
+          "chapter": "cap902"
+        },
+        {
+          "id": "lab03",
+          "type": "imersivo",
+          "skill": "DRAGON LORD",
+          "chapter": "cap903"
+        },
+        {
+          "id": "lab04",
+          "type": "epico",
+          "skill": "TIME STOP",
+          "chapter": "cap904"
+        },
+        {
+          "id": "lab05",
+          "type": "especial",
+          "skill": "METEOR",
+          "chapter": "cap905"
+        }
+      ],
+      "reason": "Five noncanonical arcs with distinct tasks, powers and/or protagonists; self-review only. No matched baseline/candidate prose pair documented in inspected records. Comparing different arcs as blind alternatives would confound task and style. No new prose, no votes or unverified pairs.",
+      "plan": "Independent custodian identifies already-existing distinct versions of same authorized task and source, verifies pairing, masks order/identity, records allocation digest and votes privately. If none, ask author for separate future scope authorization, retain MISSING."
+    },
+    "independent_review": {
+      "status": "MISSING",
+      "handoff": "docs/operations/ENGINE_6_EVALUATOR_DELIVERY.md",
+      "reviewer_appointed": false,
+      "private_channel_verified": false,
+      "private_package_sealed": false,
+      "reserved_accessed": false
+    }
+  },
+  "preserved": {
+    "original_tests": 369,
+    "replays": 9,
+    "semantic_tests": 82,
+    "instrument_tests": 13,
+    "previously_approved_not_rerun": true,
+    "development_hits": "33/33",
+    "anchors": "36/36",
+    "algorithm_unchanged": true
+  },
+  "decisions": {
+    "no_new_benchmark": true,
+    "no_new_narrative": true,
+    "no_approval_inferred": true,
+    "canon_promoted": false,
+    "production_activated": false,
+    "embedding": "MISSING_NOT_EXECUTED"
+  },
+  "limitations": [
+    "Feasibility review of listed files and full path metadata, not exhaustive search of all Git history or external private material. Existing reserved request/preparation paths only inspected as metadata; no contents opened.",
+    "Author packet intentionally selected from four favorable/illustrative examples; cannot establish representative 90% or independent metrics. No votes yet; the 8-item population is fixed for this round only.",
+    "Prior pilot timing is not operational equivalence; Exact Mix was slower than compact and union_round in that pilot. No new timing or recurrence evidence claimed.",
+    "Review instruments cannot prove independence or custody, and this handoff does not appoint or contact an evaluator. All ten official metrics remain MISSING."
+  ],
+  "next": "Collect explicit item decisions using packet id author-review-01, preserve partial pending items, append separate public receipt only with explicit authorization; do not alter canon/policy. Appoint distinct reviewer and authorize private channel; provide handoff and frozen pins, seal representative package privately. Obtain comparable operational baseline and blind pairs; keep HOLD."
+}

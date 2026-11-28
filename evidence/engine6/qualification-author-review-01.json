@@ -1,0 +1,207 @@
+{
+  "schema": "eidoryn/author-review-packet/1.0",
+  "id": "author-review-01",
+  "status": "AWAITING_EXPLICIT_AUTHOR_JUDGMENTS",
+  "qualification": "HOLD",
+  "source_checkpoint": "7f6a7fe01602950b230e658889306082a52b9782",
+  "frozen_candidate_commit": "4fe04eb69d0c84bf0d8016f94589374c753e0ee9",
+  "head_sha256": "a02cf55f46a2299a184525ea2a499b1de68939008e5162f78baef8b826434053",
+  "scope": "Eight targeted development author-review items from existing four CAP001/002/006/007 excerpts; not a representative independent sample or official author-agreement population.",
+  "population": 8,
+  "verified_literal_spans": 16,
+  "judgment_contract": {
+    "allowed": [
+      "approve",
+      "reject",
+      "defer"
+    ],
+    "unanswered": "pending",
+    "default": null,
+    "approvals": 0,
+    "rejections": 0,
+    "deferred": 0,
+    "pending": 8,
+    "agreement": null,
+    "completion": 0,
+    "denominator": "Eight items frozen before votes; report resolved and full coverage separately; do not silently exclude pending/deferred. Do not fill official gate from this small targeted packet.",
+    "recording": "Separate append-only receipt after explicit user submission authorizing public recording of item codes and verdicts. No private notes, no approval inferred. Review decisions alone do not modify rules, canon, engine, or choice."
+  },
+  "items": [
+    {
+      "id": "A01",
+      "title": "Terceira pessoa próxima e incerteza",
+      "proposal": "Manter a percepção de Elion separada dos fatos: os perigos que ele imagina não devem ser narrados como acontecimentos confirmados.",
+      "chapter": "cap001",
+      "classification": "canonical",
+      "source": "campaign/confirmed/capitulo_cap001.md",
+      "source_sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+      "spans": [
+        {
+          "start": 10009,
+          "end": 10114,
+          "excerpt": "Elion não sabia se essas pessoas existiam. Não tinha sequer provas de que alguém se interessaria por ele."
+        }
+      ],
+      "verdict": null
+    },
+    {
+      "id": "A02",
+      "title": "Liberdade de utilizar e revelar poderes",
+      "proposal": "A decisão de manter CREATION em segredo deve ser voluntária e reversível por Elion, nunca uma restrição artificial do poder nem uma escolha imposta pelo motor.",
+      "chapter": "cap001",
+      "classification": "canonical",
+      "source": "campaign/confirmed/capitulo_cap001.md",
+      "source_sha256": "8520ba7fa45755febeb83d3e3a34b3c55016fb47278dffbecdc23aa3e1c9db63",
+      "spans": [
+        {
+          "start": 10221,
+          "end": 10254,
+          "excerpt": "CREATION permaneceria em segredo."
+        },
+        {
+          "start": 10380,
+          "end": 10433,
+          "excerpt": "O poder era seu. O momento de revelá-lo também seria."
+        }
+      ],
+      "verdict": null
+    },
+    {
+      "id": "A03",
+      "title": "Autonomia dos personagens",
+      "proposal": "Iria deve possuir responsabilidades próprias e poder estabelecer condições, sem tratar o protagonista como centro obrigatório do mundo.",
+      "chapter": "cap002",
+      "classification": "draft",
+      "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "spans": [
+        {
+          "start": 19977,
+          "end": 20072,
+          "excerpt": "Ela não resolveu o problema por ele; ouviu, fez duas perguntas objetivas e combinou um retorno."
+        },
+        {
+          "start": 20457,
+          "end": 20559,
+          "excerpt": "Não ofereceu vaga imediata nem tratou o talento musical de Elion como passe livre para qualquer coisa."
+        }
+      ],
+      "verdict": null
+    },
+    {
+      "id": "A04",
+      "title": "Aprendizado e progressão orgânica",
+      "proposal": "O domínio da escrita local pode ser adquirido gradualmente por exercício e diálogo; isso não reduz nem modifica os cinco poderes inaugurais.",
+      "chapter": "cap002",
+      "classification": "draft",
+      "source": "campaign/drafts/CAP002_DIA2_CONTINUACAO_RASCUNHO_20261110.md",
+      "source_sha256": "9e95a16c8ba7fe45fcd53a9e23f9f924776456ba59e4874c8f73233b08fa1c3c",
+      "spans": [
+        {
+          "start": 18956,
+          "end": 18983,
+          "excerpt": "— É uma técnica pedagógica."
+        },
+        {
+          "start": 19464,
+          "end": 19577,
+          "excerpt": "Para exercitar, entregou-lhe um pequeno cartão com o nome **Orvald** e outro com a indicação **Casa das Letras**."
+        }
+      ],
+      "verdict": null
+    },
+    {
+      "id": "A05",
+      "title": "Descoberta e conhecimento situado",
+      "proposal": "Elion deve descobrir informações por experiência e diálogo; o relato da mulher sobre o cervo de bruma permanece uma informação atribuída a ela, não uma garantia universal.",
+      "chapter": "cap006",
+      "classification": "draft",
+      "source": "campaign/drafts/CAP006_RASCUNHO.md",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "spans": [
+        {
+          "start": 1561,
+          "end": 1686,
+          "excerpt": "Uma velha conduzia uma pequena carroça de mão mais adiante. Quando Elion lhe descreveu o encontro, ela respondeu sem espanto:"
+        },
+        {
+          "start": 1688,
+          "end": 1745,
+          "excerpt": "— Cervo de bruma. Às vezes vêm dos baixios nesta estação."
+        }
+      ],
+      "verdict": null
+    },
+    {
+      "id": "A06",
+      "title": "Consequências proporcionais das ações",
+      "proposal": "A ajuda ao carroceiro pode resultar em informação e gratidão, sem exigir recompensa monetária, compromisso ou avanço artificial.",
+      "chapter": "cap006",
+      "classification": "draft",
+      "source": "campaign/drafts/CAP006_RASCUNHO.md",
+      "source_sha256": "839405b9463dc9ffa59b27e680755d9e03c0570bea3d1b2c9fff9d70574f4ed9",
+      "spans": [
+        {
+          "start": 2045,
+          "end": 2167,
+          "excerpt": "Elion se ofereceu para ajudar; com o homem indicando onde empurrar, ambos conseguiram devolver a carroça ao terreno firme."
+        },
+        {
+          "start": 2278,
+          "end": 2411,
+          "excerpt": "— Então não siga pelo próximo desvio à esquerda. É acesso de propriedade. Cevada Alta fica depois da subida, pela estrada mais larga."
+        },
+        {
+          "start": 2413,
+          "end": 2508,
+          "excerpt": "A ajuda não rendeu moedas nem promessas. Rendeu uma informação útil e um agradecimento sincero."
+        }
+      ],
+      "verdict": null
+    },
+    {
+      "id": "A07",
+      "title": "Uso pleno e cotidiano de CREATION",
+      "proposal": "A criação imediata de equipamentos úteis deve funcionar sem custo ou limitação arbitrária nova; discrição é uma preferência do personagem, não uma obrigação.",
+      "chapter": "cap007",
+      "classification": "draft",
+      "source": "campaign/drafts/CAP007_RASCUNHO.md",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "spans": [
+        {
+          "start": 1506,
+          "end": 1681,
+          "excerpt": "Quando teve privacidade, CREATION respondeu ao seu pensamento. Uma barraca compacta, um isolante e uma manta adequada ao frio da primavera materializaram-se, prontos para uso."
+        },
+        {
+          "start": 1794,
+          "end": 1870,
+          "excerpt": "Não havia necessidade de ostentar o impossível para dormir confortavelmente."
+        }
+      ],
+      "verdict": null
+    },
+    {
+      "id": "A08",
+      "title": "Imersão e memória de exploração",
+      "proposal": "Descrição sensorial e conhecimento adquirido em viagem devem enriquecer a fantasia e deixar consequências úteis, como o mapa pessoal de Elion, sem impor cotas de prosa.",
+      "chapter": "cap007",
+      "classification": "draft",
+      "source": "campaign/drafts/CAP007_RASCUNHO.md",
+      "source_sha256": "2e6692631b0d7ec2540e7cf073b45f31e9bd4892264f5d0066ce4f6a952e1a7f",
+      "spans": [
+        {
+          "start": 1945,
+          "end": 2128,
+          "excerpt": "Os insetos-lanterna surgiram depois do escurecer. Pequenos pontos de luz verde-âmbar flutuavam entre a vegetação, enquanto Elya e Varek iluminavam as nuvens em tonalidades diferentes."
+        },
+        {
+          "start": 2188,
+          "end": 2279,
+          "excerpt": "Pela primeira vez, traçou uma rota entre dois lugares que conhecia por experiência própria."
+        }
+      ],
+      "verdict": null
+    }
+  ]
+}
