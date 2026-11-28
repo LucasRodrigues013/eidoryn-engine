@@ -2,7 +2,7 @@ name: Engine 6 | Convergence 7 historical lot 004
 on:
   push:
     branches: ['audit/engine6-convergence-7']
-    paths: ['scripts/engine6_convergence7_lot004.py','.github/workflows/engine6-convergence7-lot004.yml']
+    paths: ['scripts/engine6_convergence7_lot004.py','.github/workflows/engine6-convergence7-lot004.yml','data/engine6/codex-literary-extraction.json','evidence/engine6/convergence7-historical-lot-004.json']
 permissions:
   contents: read
 jobs:
